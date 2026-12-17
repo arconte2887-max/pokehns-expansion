@@ -28,30 +28,30 @@ OlivineCityHouse3_EventScriptFishingGuruRefused::
 	end
 
 OlivineCity_Text_OfferGoodRod:
-	.string "OLIVINE is on the sea!\p"
-	.string "And if it's on the sea, there\n"
-	.string "are bound to be fish!\p"
-	.string "I've fished here for 30 years.\p"
-	.string "Would you like to face the sea\n"
-	.string "and try your hand at fishing?$"
+	.string "OLIVINOPOLI è sul mare!\p"
+	.string "E se è sul mare, allora\n"
+	.string "ci saranno sicuramente dei pesci!\p"
+	.string "Pesco qui da 30 anni.\p"
+	.string "Vuoi affrontare il mare\n"
+	.string "e provare a pescare?$"
 
 OlivineCity_Text_GiveGoodRod:
-	.string "Ah, hahah! We have ourselves\n"
-	.string "a new angler in the making!$"
+	.string "Ah, ahah! Abbiamo un\n"
+	.string "nuovo pescatore in erba!$"
 
 OlivineCity_Text_GaveGoodRod:
-	.string "Fish aren't only found in the\n"
-	.string "sea--they're wherever there's\l"
-	.string "water.\p"
-	.string "By the way, your POKéDEX shows\n"
-	.string "fishing groups for POKéMON.\p"
-	.string "Different spots may contain\n"
-	.string "similar fish types.$"
+	.string "I pesci non si trovano soltanto nel\n"
+	.string "mare: si trovano ovunque ci sia\l"
+	.string "dell'acqua.\p"
+	.string "A proposito, il tuo POKéDEX mostra\n"
+	.string "i gruppi di POKéMON che puoi pescare.\p"
+	.string "In luoghi diversi potresti trovare\n"
+	.string "specie di pesci simili.$"
 
 OlivineCity_Text_DontWantGoodRod:
-	.string "Whaaat? You don't like to fish!?\n"
-	.string "That's incomprehensible!$"
+	.string "Cooosa? Non ti piace pescare!?\n"
+	.string "È incomprensibile!$"
 
 OlivineCity_Text_HaveGoodRod:
-	.string "How are things?\n"
-	.string "Did you land the big one?$"
+	.string "Come va?\n"
+	.string "Hai pescato quello grosso?$"
