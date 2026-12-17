@@ -1786,49 +1786,49 @@ gTVPokemonNewsBattleFrontierText07::
 	.string "L'ALLENATORE {STR_VAR_1} ha stabilito\n"
 	.string "un nuovo record di {STR_VAR_2} vittorie\l"
 	.string "consecutive nella sfida Lotta Singola\l"
-	.string "del BATTLE FACTORY.\p"
+	.string "della FABBRICA LOTTA.\p"
 	.string "Complimenti a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText08::
 	.string "L'ALLENATORE {STR_VAR_1} ha stabilito\n"
 	.string "un nuovo record di {STR_VAR_2} vittorie\l"
 	.string "consecutive nella sfida Lotta Doppia\l"
-	.string "del BATTLE FACTORY.\p"
+	.string "della FABBRICA LOTTA.\p"
 	.string "Complimenti a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText09::
 	.string "L'ALLENATORE {STR_VAR_1} ha stabilito\n"
 	.string "un nuovo record superando {STR_VAR_2}\l"
 	.string "stanze nella sfida Scelta Lotta\l"
-	.string "del BATTLE PIKE.\p"
+	.string "della SERPE LOTTA.\p"
 	.string "Complimenti a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText10::
 	.string "L'ALLENATORE {STR_VAR_1} ha stabilito\n"
 	.string "un nuovo record di {STR_VAR_2} vittorie\l"
-	.string "consecutive nei tornei KO della\l"
-	.string "BATTLE ARENA.\p"
+	.string "consecutive nei tornei KO dell'\l"
+	.string "ARENA LOTTA.\p"
 	.string "Complimenti a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText11::
 	.string "L'ALLENATORE {STR_VAR_1} ha stabilito\n"
 	.string "un nuovo record di {STR_VAR_2} vittorie\l"
 	.string "consecutive nella sfida Sala Lotta\l"
-	.string "Singola del BATTLE PALACE.\p"
+	.string "Singola del PALAZZO LOTTA.\p"
 	.string "Complimenti a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText12::
 	.string "L'ALLENATORE {STR_VAR_1} ha stabilito\n"
 	.string "un nuovo record di {STR_VAR_2} vittorie\l"
 	.string "consecutive nella sfida Sala Lotta\l"
-	.string "Doppia del BATTLE PALACE.\p"
+	.string "Doppia del PALAZZO LOTTA.\p"
 	.string "Complimenti a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText13::
 	.string "L'ALLENATORE {STR_VAR_1} ha stabilito\n"
 	.string "un nuovo record superando {STR_VAR_2}\l"
 	.string "piani nella sfida Avventura Lotta\l"
-	.string "della BATTLE PYRAMID.\p"
+	.string "della PIRAMIDE LOTTA.\p"
 	.string "Complimenti a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText14::
