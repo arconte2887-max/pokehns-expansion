@@ -4416,21 +4416,21 @@ Route131_Text_ReliDefeat:
 	.string "nemmeno lavorando insieme…$"
 
 Route131_Text_ReliPostBattle:
-	.string "RELI: The people of PACIFIDLOG are\n"
-	.string "together with the sea and POKéMON from\l"
-	.string "the time they are born.$"
+	.string "RELI: Gli abitanti di PACIFIDLOG vivono\n"
+	.string "in armonia con il mare e i POKéMON\l"
+	.string "fin dal giorno in cui nascono.$"
 
 Route131_Text_ReliNotEnoughMons:
-	.string "RELI: You don't have two POKéMON?\n"
-	.string "We can't enjoy a battle, then.$"
+	.string "RELI: Non hai due POKéMON?\n"
+	.string "Allora non possiamo divertirci a lottare.$"
 
 Route131_Text_IanIntro:
-	.string "IAN: I'm doing my best together with\n"
-	.string "my sis!$"
+	.string "IAN: Sto dando il massimo insieme\n"
+	.string "a mia sorella!$"
 
 Route131_Text_IanDefeat:
-	.string "IAN: I did my best with my sis,\n"
-	.string "but we still couldn't win…$"
+	.string "IAN: Mi sono impegnato al massimo con\n"
+	.string "mia sorella, ma non siamo riusciti a vincere…$"
 
 Route131_Text_IanPostBattle:
 	.string "IAN: You know how PACIFIDLOG is\n"
