@@ -4200,33 +4200,31 @@ Route128_Text_AlexaDefeat:
 	.string "Come può essere successo?!$"
 
 Route128_Text_AlexaPostBattle:
-	.string "Dopo tutto quello che ho fatto per\n"
-	.string "arrivare fin qui, non mi arrenderò\l"
-	.string "per una sola battuta d'arresto.$"
+	.string "Dopo tutta la fatica fatta per arrivare\n"
+	.string "fin qui, non mi arrenderò per una sconfitta.$"
 
 Route128_Text_RubenIntro:
-	.string "Non esiste un ALLENATORE più forte di me!$"
+	.string "Non esiste ALLENATORE più forte di me!$"
 
 Route128_Text_RubenDefeat:
 	.string "Non è possibile!$"
 
 Route128_Text_RubenPostBattle:
-	.string "Probabilmente non esiste un ALLENATORE\n"
+	.string "Probabilmente non esiste ALLENATORE\n"
 	.string "più forte di te!$"
 
 Route128_Text_WayneIntro:
-	.string "Voglio visitare CENERIDE, così ho\n"
-	.string "catturato un POKéMON che conosce\l"
-	.string "CASCATA per risalire le cascate.$"
+	.string "Voglio visitare l'ALTOPIANO BLU, così\n"
+	.string "ho catturato un POKéMON che conosce\l"
+	.string "CASCATA per superare le cascate.$"
 
 Route128_Text_WayneDefeat:
-	.string "Sono a pezzi!$"
+	.string "Sono rimasto a bocca asciutta!$"
 
 Route128_Text_WaynePostBattle:
 	.string "Uffa!\p"
 	.string "Il mio POKéMON conosce CASCATA, ma\n"
-	.string "non ho la MEDAGLIA della PALESTRA\l"
-	.string "di CENERIDE!$"
+	.string "non ho la MEDAGLIA della PALESTRA di IRIDOPOLI!$"
 
 Route128_Text_HarrisonIntro:
 	.string "Sembri davvero forte.\n"
@@ -4234,21 +4232,19 @@ Route128_Text_HarrisonIntro:
 
 Route128_Text_HarrisonDefeat:
 	.string "Ahi!\n"
-	.string "Immagino fosse impossibile vincere.$"
+	.string "Era impossibile vincere.$"
 
 Route128_Text_HarrisonPostBattle:
-	.string "Nei dintorni di CENERIDE ci sono\n"
+	.string "Intorno all'ALTOPIANO BLU ci sono\n"
 	.string "tantissimi ALLENATORI forti.\p"
-	.string "Pensi che io sia fuori dalla mia\n"
-	.string "portata?$"
+	.string "Forse non sono ancora alla loro altezza?$"
 
 Route128_Text_CarleeIntro:
-	.string "La luce del sole sembra più intensa\n"
-	.string "in questa zona.$"
+	.string "Qui il sole sembra più forte.$"
 
 Route128_Text_CarleeDefeat:
-	.string "Non riuscivo a vedere bene a causa\n"
-	.string "del riflesso del sole.$"
+	.string "Il riverbero del sole mi impediva\n"
+	.string "di vedere bene.$"
 
 Route128_Text_CarleePostBattle:
 	.string "Dovrei tornare presto.\n"
@@ -4275,13 +4271,13 @@ Route129_Text_AllisonDefeat:
 
 Route129_Text_AllisonPostBattle:
 	.string "Sai qual è la cosa più bella\n"
-	.string "dei triathlon?\p"
+	.string "del triathlon?\p"
 	.string "Mettere alla prova la propria forza\n"
-	.string "e resistenza contro la natura!$"
+	.string "e resistenza contro Madre Natura!$"
 
 Route129_Text_ReedIntro:
 	.string "Ehi, ehi!\n"
-	.string "Diamoci dentro!$"
+	.string "Cominciamo subito!$"
 
 Route129_Text_ReedDefeat:
 	.string "Basta, sono sconfitto.\n"
