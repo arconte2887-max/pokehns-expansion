@@ -106,32 +106,37 @@ Alola_Melemele_BattleDugtrio_Text_0:
 	.string "Cha-Cha!$"
 
 Alola_AkalaCave_TrainerBattleHiker_Text_0:
-	.string "You must be tough if you made it all the\nway up here!$"
+	.string "Devi essere forte per essere arrivato\n"
+	.string "fin quassù!$"
 
 Alola_AkalaCave_TrainerBattleHiker_Text_1:
-	.string "Tougher than me!$"
+	.string "Sei più forte di me!$"
 
 Alola_AkalaCave_TrainerBattleHiker_Text_2:
-	.string "I had to stop climbing because it was\n"
-	.string "getting far too hot.\p"
-	.string "It's like someone's got a fire going\n"
-	.string "up on the peak…$"
+	.string "Ho dovuto smettere di salire perché\n"
+	.string "faceva davvero troppo caldo.\p"
+	.string "Sembra che lassù sulla cima ci sia\n"
+	.string "qualcuno che ha acceso un fuoco…$"
 
 Alola_AkalaCave_TrainerBattlePicnicker_Text_0:
-	.string "I'm tired from all this walking,\nlet's have a battle!$"
+	.string "Sono stanca di camminare,\n"
+	.string "facciamo una lotta!$"
 
 Alola_AkalaCave_TrainerBattlePicnicker_Text_1:
-	.string "Well that was refreshing!$"
+	.string "È stato davvero rigenerante!$"
 
 Alola_AkalaCave_TrainerBattlePicnicker_Text_2:
-	.string "I'm usually not this tired but\n"
-	.string "the heat in this cave is exhausting!$"
+	.string "Di solito non sono così stanca,\n"
+	.string "ma il caldo di questa grotta è estenuante!$"
 
 Alola_AkalaCave_TrainerBattleCamper_Text_0:
-	.string "Check me out!\nI caught some strong POKéMON!$"
+	.string "Guarda qua!\n"
+	.string "Ho catturato dei POKéMON fortissimi!$"
 
 Alola_AkalaCave_TrainerBattleCamper_Text_1:
-	.string "Not bad,\nbut not good enough!$"
+	.string "Niente male,\n"
+	.string "ma non abbastanza!$"
 
 Alola_AkalaCave_TrainerBattleCamper_Text_2:
-	.string "Is it warm in here or is it just me?$"
+	.string "Fa caldo qui dentro o sono io?$"
+
