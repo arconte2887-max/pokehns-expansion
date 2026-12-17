@@ -19,11 +19,11 @@ Gate_RuinsOfAlph_Route32_EventScript_Youngster::
 	end
 
 Gate_RuinsOfAlph_Route32_Text_PokefanM:
-	.string "You're studying the RUINS?\n"
-	.string "I see a scientist in the making.$"
+	.string "Stai studiando le ROVINE?\n"
+	.string "Vedo un futuro scienziato!$"
 
 Gate_RuinsOfAlph_Route32_Text_Youngster:
-	.string "There are drawings on stone\n"
-	.string "panels.\p"
-	.string "I tried moving them.\n"
-	.string "I wonder what they are.$"
+	.string "Ci sono dei disegni su pannelli\n"
+	.string "di pietra.\p"
+	.string "Ho provato a spostarli.\n"
+	.string "Chissà a cosa servono.$"
