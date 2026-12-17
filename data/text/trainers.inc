@@ -4432,66 +4432,67 @@ Route131_Text_IanDefeat::
 	.string "IAN: Mi sono impegnato con mia sorella,\n"
 	.string "ma non siamo riusciti a vincere…$"
 
-Route131_Text_IanPostBattle::
-	.string "IAN: Sai che OROCEA è una città\n"
+Route131_Text_IanPostBattle:
+	.string "IAN: Sai che PACIFIDLOG è una città\n"
 	.string "galleggiante?\p"
 	.string "Quindi, ovunque ci sia il mare,\n"
-	.string "quella è una parte di OROCEA!$"
+	.string "quella è una parte di PACIFIDLOG!$"
 
-Route131_Text_IanNotEnoughMons::
+Route131_Text_IanNotEnoughMons:
 	.string "IAN: Se hai due POKéMON,\n"
-	.string "accetteremo la tua sfida!$"
+	.string "accetteremo la sfida!$"
 
-Route131_Text_TaliaIntro::
-	.string "Se riuscirai a battermi, ti darò\n"
-	.string "un'informazione molto utile!$"
+Route131_Text_TaliaIntro:
+	.string "Se riesci a battermi, ti darò\n"
+	.string "un'informazione preziosa!$"
 
-Route131_Text_TaliaDefeat::
+Route131_Text_TaliaDefeat:
 	.string "Oh?\n"
 	.string "Ho perso?$"
 
 Route131_Text_TaliaPostBattle:
-	.string "There is an odd place nearby.\n"
-	.string "There's a huge tower there.\l"
-	.string "Why don't you go take a look?$"
+	.string "Qui vicino c'è un luogo insolito.\n"
+	.string "C'è una torre enorme.\l"
+	.string "Perché non vai a dare un'occhiata?$"
 
 Route131_Text_KevinIntro:
-	.string "The people of PACIFIDLOG are\n"
-	.string "a peaceful bunch.\p"
-	.string "They never get angry.\n"
-	.string "That goes for me, too.$"
+	.string "Gli abitanti di PACIFIDLOG sono\n"
+	.string "persone tranquille.\p"
+	.string "Non si arrabbiano mai.\n"
+	.string "Nemmeno io!$"
 
 Route131_Text_KevinDefeat:
-	.string "Oops!$"
+	.string "Ops!$"
 
 Route131_Text_KevinPostBattle:
-	.string "Tch! …Oh, wait.\n"
-	.string "I'm not angry. Honestly!\p"
-	.string "But, boy, you're strong!\n"
-	.string "Hahaha!$"
+	.string "Tsk! …Oh, aspetta.\n"
+	.string "Non sono arrabbiato. Davvero!\p"
+	.string "Però, caspita, sei forte!\n"
+	.string "Ahahaha!$"
 
 Route132_Text_GilbertIntro:
-	.string "I used to catch colds all the time as\n"
-	.string "a kid, but I became totally fit after\l"
-	.string "I started swimming.$"
+	.string "Da bambino prendevo sempre il raffreddore,\n"
+	.string "ma sono diventato sanissimo dopo aver\l"
+	.string "iniziato a nuotare.$"
 
 Route132_Text_GilbertDefeat:
-	.string "I crave more power…$"
+	.string "Desidero più forza…$"
 
 Route132_Text_GilbertPostBattle:
-	.string "TRAINERS travel the fields and\n"
-	.string "mountains, so they must be fit, too.$"
+	.string "Gli ALLENATORI viaggiano per campi\n"
+	.string "e montagne, quindi devono essere\l"
+	.string "in forma anche loro.$"
 
 Route132_Text_DanaIntro:
-	.string "I try not to swim where the currents\n"
-	.string "are too strong.$"
+	.string "Cerco di non nuotare dove le correnti\n"
+	.string "sono troppo forti.$"
 
 Route132_Text_DanaDefeat:
-	.string "Oh, please, no!$"
+	.string "Oh, ti prego, no!$"
 
 Route132_Text_DanaPostBattle:
-	.string "If I get swept away, I'll lose all my\n"
-	.string "sense of place…$"
+	.string "Se venissi trascinata via dalla corrente,\n"
+	.string "perderei completamente l'orientamento…$"
 
 Route132_Text_RonaldIntro:
 	.string "Win or lose, you'll never know until\n"
