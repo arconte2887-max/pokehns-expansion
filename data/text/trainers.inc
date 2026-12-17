@@ -4610,12 +4610,12 @@ Route133_Text_LindaPostBattle:
 	.string "Che seccatura!$"
 
 Route133_Text_WarrenIntro:
-	.string "Voglio vincere come tutti gli altri,\n"
-	.string "ma non alleverò i POKéMON come loro.$"
+	.string "Voglio vincere come tutti gli altri, ma\n"
+	.string "non alleverò i POKéMON come gli altri.$"
 
 Route133_Text_WarrenDefeat:
 	.string "Accidenti!\n"
-	.string "Il mio metodo è ancora troppo blando!$"
+	.string "Il mio metodo è ancora troppo debole!$"
 
 Route133_Text_WarrenPostBattle:
 	.string "È molto più divertente fare le cose\n"
@@ -4623,84 +4623,84 @@ Route133_Text_WarrenPostBattle:
 	.string "Mi sembra ovvio!$"
 
 Route133_Text_BeckIntro:
-	.string "Sono venuto fin qui insieme ai miei\n"
-	.string "POKéMON UCCELLO.$"
+	.string "Sono venuto fin qui con i miei\n"
+	.string "POKéMON VOLANTI.$"
 
 Route133_Text_BeckDefeat:
 	.string "Tu…\n"
 	.string "Sei incredibilmente forte!$"
 
 Route133_Text_BeckPostBattle:
-	.string "I'd like to go back to FORTREE,\n"
-	.string "but I've grown to like this place, too.$"
+	.string "Vorrei tornare a FORESTOPOLI,\n"
+	.string "ma ormai mi sono affezionato anche a questo posto.$"
 
 Route133_Text_MollieIntro:
-	.string "I must have battled thousands\n"
-	.string "of times. I've lost count.$"
+	.string "Devo aver lottato migliaia di volte.\n"
+	.string "Ho perso il conto.$"
 
 Route133_Text_MollieDefeat:
-	.string "I may have lost thousands of times,\n"
-	.string "but a loss still stings.$"
+	.string "Forse ho perso migliaia di volte,\n"
+	.string "ma una sconfitta fa sempre male.$"
 
 Route133_Text_MolliePostBattle:
-	.string "Keep at this, youngster. So you can\n"
-	.string "become like my husband and me.$"
+	.string "Continua così, giovanotto. Potrai\n"
+	.string "diventare come me e mio marito.$"
 
 Route133_Text_ConorIntro:
-	.string "Young people are too happy to go with\n"
-	.string "the flow. They're without direction.$"
+	.string "I giovani seguono troppo volentieri\n"
+	.string "la corrente. Non hanno una direzione.$"
 
 Route133_Text_ConorDefeat:
-	.string "You have a firm sense of purpose.$"
+	.string "Hai uno scopo ben preciso.$"
 
 Route133_Text_ConorPostBattle:
-	.string "Don't let others lead you astray.\n"
-	.string "Don't lose direction as you grow older.$"
+	.string "Non lasciare che gli altri ti sviano.\n"
+	.string "Non perdere la tua strada crescendo.$"
 
 Route134_Text_JackIntro:
-	.string "Even those POKéMON that can swim are\n"
-	.string "carried along by the rapid currents.$"
+	.string "Anche i POKéMON capaci di nuotare\n"
+	.string "vengono trascinati dalle forti correnti.$"
 
 Route134_Text_JackDefeat:
 	.string "Aiyeeeeh!$"
 
 Route134_Text_JackPostBattle:
-	.string "I think POKéMON enjoy the fast-running\n"
-	.string "currents around these parts.$"
+	.string "Credo che i POKéMON amino le forti\n"
+	.string "correnti che scorrono da queste parti.$"
 
 Route134_Text_LaurelIntro:
-	.string "My LUVDISC are looking for a fun\n"
-	.string "match. Will you join us?$"
+	.string "I miei LUVDISC cercano una lotta\n"
+	.string "divertente. Vuoi unirti a noi?$"
 
 Route134_Text_LaurelDefeat:
-	.string "Oopsie!$"
+	.string "Ops!$"
 
 Route134_Text_LaurelPostBattle:
-	.string "There's a collector who's after\n"
-	.string "the SCALES of LUVDISC.$"
+	.string "C'è un collezionista che cerca\n"
+	.string "le SQUAME di LUVDISC.$"
 
 Route134_Text_AlexIntro:
-	.string "Okeydokey! That's enough rest, gang!\n"
-	.string "It's time for a match!$"
+	.string "Bene! Basta riposare, squadra!\n"
+	.string "È ora di lottare!$"
 
 Route134_Text_AlexDefeat:
-	.string "Tuckered out again…$"
+	.string "Sono di nuovo esausto…$"
 
 Route134_Text_AlexPostBattle:
-	.string "My BIRD POKéMON get tired quickly after\n"
-	.string "a long flight…$"
+	.string "I miei POKéMON VOLANTI si stancano\n"
+	.string "in fretta dopo un lungo volo…$"
 
 Route134_Text_HitoshiIntro:
-	.string "You're a POKéMON TRAINER.\n"
-	.string "No need for words. We battle now.$"
+	.string "Sei un ALLENATORE POKéMON.\n"
+	.string "Non servono parole. Lottiamo.$"
 
 Route134_Text_HitoshiDefeat:
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 Route134_Text_HitoshiPostBattle:
-	.string "It was I who challenged you, and yet\n"
-	.string "I lost. I am deeply shamed…$"
+	.string "Sono stato io a sfidarti, eppure\n"
+	.string "ho perso. Mi vergogno profondamente…$"
 
 Route134_Text_AaronIntro:
 	.string "The savage tide in this area serves to\n"
