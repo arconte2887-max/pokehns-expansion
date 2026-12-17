@@ -598,195 +598,195 @@ Route107_Text_DarrinIntro:
 	.string "Devo essermi addormentato mentre\n"
 	.string "mi lasciavo trasportare dalle onde.$"
 
-
 Route107_Text_DarrinDefeated:
-	.string "Ahaha, I lost…\n"
-	.string "I'll take a snooze, I think…$"
+	.string "Ahaha, ho perso…\n"
+	.string "Credo che farò un pisolino…$"
 
 Route107_Text_DarrinPostBattle:
-	.string "Floating and being rocked by\n"
-	.string "the waves--it's like sleeping in\l"
-	.string "a plush, comfy bed.$"
+	.string "Lasciarsi cullare dalle onde…\n"
+	.string "È come dormire in un letto\l"
+	.string "morbido e comodissimo.$"
 
 Route107_Text_TonyIntro:
-	.string "The sea is like my backyard.\n"
-	.string "Let's battle!$"
+	.string "Il mare è come il mio giardino.\n"
+	.string "Combattiamo!$"
 
 Route107_Text_TonyDefeated:
-	.string "I lost on my home field…\n"
-	.string "I'm in shock!$"
+	.string "Ho perso in casa mia…\n"
+	.string "Sono sconvolto!$"
 
 Route107_Text_TonyPostBattle:
-	.string "I swim the seas with a heart full of\n"
-	.string "dreams…\p"
-	.string "It's a song!\n"
-	.string "Anyways, I'm swimming some more.$"
+	.string "Nuoto nei mari con il cuore pieno\n"
+	.string "di sogni…\p"
+	.string "È una canzone!\n"
+	.string "Comunque, torno a nuotare.$"
 
 Route107_Text_TonyRegister:
-	.string "You've shocked me to the bone!\n"
-	.string "Well, so you won't forget me…$"
+	.string "Mi hai sconvolto fin nel profondo!\n"
+	.string "Così non ti dimenticherò…$"
 
 Route107_Text_TonyRematchIntro:
-	.string "Swimming in the big, wide sea,\n"
-	.string "my POKéMON has grown stronger!$"
+	.string "Nuotando nel vasto mare,\n"
+	.string "i miei POKéMON sono diventati più forti!$"
 
 Route107_Text_TonyRematchDefeated:
-	.string "What a shock!\p"
-	.string "My POKéMON has gotten stronger, but\n"
-	.string "I stayed weak as a TRAINER!$"
+	.string "Che colpo!\p"
+	.string "I miei POKéMON sono diventati più forti,\n"
+	.string "ma io sono rimasto un ALLENATORE debole!$"
 
 Route107_Text_TonyRematchPostBattle:
-	.string "What you learn in battle makes you\n"
-	.string "a stronger TRAINER.\l"
-	.string "The waves taught me that.$"
+	.string "Ciò che impari lottando ti rende\n"
+	.string "un ALLENATORE più forte.\l"
+	.string "Me lo hanno insegnato le onde.$"
 
 Route107_Text_DeniseIntro:
-	.string "Do you know a little town called\n"
-	.string "DEWFORD?$"
+	.string "Conosci un paesino chiamato\n"
+	.string "BRUNIFOGGIA?$"
 
 Route107_Text_DeniseDefeated:
-	.string "I hate this!$"
+	.string "Odio tutto questo!$"
 
 Route107_Text_DenisePostBattle:
-	.string "A weird saying is getting really\n"
-	.string "trendy at DEWFORD HALL.$"
+	.string "Un modo di dire strano sta diventando\n"
+	.string "molto popolare alla SALA di BRUNIFOGGIA.$"
 
 Route107_Text_BethIntro:
-	.string "Did you want to battle me?\n"
-	.string "Sure, I'll go with you!$"
+	.string "Volevi combattere con me?\n"
+	.string "Certo, accetto la sfida!$"
 
 Route107_Text_BethDefeated:
-	.string "I wasn't good enough for you.$"
+	.string "Non sono stata alla tua altezza.$"
 
 Route107_Text_BethPostBattle:
-	.string "I think you're going to keep getting\n"
-	.string "better. I'll go for it, too!$"
+	.string "Penso che continuerai a migliorare.\n"
+	.string "Anch'io darò il massimo!$"
 
 Route107_Text_LisaIntro:
-	.string "LISA: We challenge you as a sister\n"
-	.string "and brother!$"
+	.string "LISA: Ti sfidiamo come fratello\n"
+	.string "e sorella!$"
 
 Route107_Text_LisaDefeated:
-	.string "LISA: Awesome.\n"
-	.string "You're in a different class of tough.$"
+	.string "LISA: Incredibile.\n"
+	.string "Sei di un'altra categoria!$"
 
 Route107_Text_LisaPostBattle:
-	.string "LISA: Do you have any friends who\n"
-	.string "would go to the beach with you?$"
+	.string "LISA: Hai amici che verrebbero\n"
+	.string "in spiaggia con te?$"
 
 Route107_Text_LisaNotEnoughPokemon:
-	.string "LISA: If you want to battle with us,\n"
-	.string "bring more POKéMON.$"
+	.string "LISA: Se vuoi combattere con noi,\n"
+	.string "porta altri POKéMON.$"
 
 Route107_Text_RayIntro:
-	.string "RAY: We always battle POKéMON,\n"
-	.string "me and my sister.\p"
-	.string "I always lose, but we can beat you\n"
-	.string "2-on-2!$"
+	.string "RAY: Io e mia sorella combattiamo\n"
+	.string "sempre insieme con i POKéMON.\p"
+	.string "Perdo sempre, ma in una lotta\n"
+	.string "due contro due possiamo batterti!$"
 
 Route107_Text_RayDefeated:
-	.string "RAY: Wowee, you're at a higher level\n"
-	.string "than us!$"
+	.string "RAY: Caspita, sei a un livello\n"
+	.string "superiore al nostro!$"
 
 Route107_Text_RayPostBattle:
-	.string "RAY: My sister gave me my POKéMON.\n"
-	.string "I raised it, and now it's my important\l"
-	.string "partner!$"
+	.string "RAY: Mia sorella mi ha regalato il mio POKéMON.\n"
+	.string "L'ho allevato e ora è il mio\l"
+	.string "compagno più importante!$"
 
 Route107_Text_RayNotEnoughPokemon:
-	.string "RAY: If you want to battle us,\n"
-	.string "go bring some more POKéMON!$"
+	.string "RAY: Se vuoi combattere con noi,\n"
+	.string "vai a prendere altri POKéMON!$"
 
 Route107_Text_CamronIntro:
-	.string "I'm in the middle of a triathlon,\n"
-	.string "but I'm nowhere near tired!$"
+	.string "Sto facendo un triathlon,\n"
+	.string "ma non sono neanche lontanamente stanco!$"
 
 Route107_Text_CamronDefeated:
-	.string "That exhausted me…$"
+	.string "Mi hai sfinito…$"
 
 Route107_Text_CamronPostBattle:
-	.string "I still have swimming and running left\n"
-	.string "to do after this.\p"
-	.string "Am I going to be okay?$"
+	.string "Dopo questa prova devo ancora nuotare\n"
+	.string "e correre.\p"
+	.string "Ce la farò?$"
 
 Route108_Text_JeromeIntro:
-	.string "My dream is to swim the world's seven\n"
-	.string "seas!$"
+	.string "Il mio sogno è nuotare nei sette\n"
+	.string "mari del mondo!$"
 
 Route108_Text_JeromeDefeated:
-	.string "I won't be able to swim the seven seas\n"
-	.string "like this…$"
+	.string "Di questo passo non riuscirò\n"
+	.string "a nuotare nei sette mari…$"
 
 Route108_Text_JeromePostBattle:
-	.string "Playing with marine POKéMON is one of\n"
-	.string "the pleasures of swimming!$"
+	.string "Giocare con i POKéMON marini è uno\n"
+	.string "dei piaceri del nuoto!$"
 
 Route108_Text_MatthewIntro:
-	.string "Ahoy, there! Are you going out to\n"
-	.string "the ABANDONED SHIP, too?$"
+	.string "Ehilà! Anche tu stai andando\n"
+	.string "alla NAVE ABBANDONATA?$"
 
 Route108_Text_MatthewDefeated:
-	.string "I'm sinking!\n"
+	.string "Sto affondando!\n"
 	.string "Glub… Glub…$"
 
 Route108_Text_MatthewPostBattle:
-	.string "Some people even go inside that\n"
-	.string "ABANDONED SHIP.$"
+	.string "C'è persino chi entra\n"
+	.string "nella NAVE ABBANDONATA.$"
 
 Route108_Text_TaraIntro:
-	.string "My liar of a boyfriend told me that\n"
-	.string "I look great in a bikini…$"
+	.string "Il mio ragazzo bugiardo mi ha detto\n"
+	.string "che sto benissimo in bikini…$"
 
 Route108_Text_TaraDefeated:
-	.string "Oh, boo!$"
+	.string "Uffa!$"
 
 Route108_Text_TaraPostBattle:
-	.string "Even if it's a lie, I love being told\n"
-	.string "I look great…\l"
-	.string "We girls are so complex…$"
+	.string "Anche se è una bugia, adoro sentirmi\n"
+	.string "dire che sono bellissima…\l"
+	.string "Noi ragazze siamo così complicate…$"
 
 Route108_Text_MissyIntro:
-	.string "I love the sea!\n"
-	.string "I forget all my worries when I swim!$"
+	.string "Adoro il mare!\n"
+	.string "Quando nuoto dimentico tutte le preoccupazioni!$"
 
 Route108_Text_MissyDefeated:
-	.string "When I lose a battle, I get all\n"
-	.string "stressed out!$"
+	.string "Quando perdo una lotta,\n"
+	.string "mi prende un sacco di stress!$"
 
 Route108_Text_MissyPostBattle:
-	.string "Work off your stress by swimming!\n"
-	.string "It's so healthy!$"
+	.string "Nuotare aiuta a scaricare lo stress!\n"
+	.string "Fa benissimo alla salute!$"
 
 Route108_Text_CoryIntro:
-	.string "I love WATER-type POKéMON.\n"
-	.string "I love other POKéMON, too!$"
+	.string "Adoro i POKéMON di tipo ACQUA.\n"
+	.string "Ma mi piacciono anche gli altri POKéMON!$"
 
 Route108_Text_CoryDefeated:
-	.string "Waaah! I lost!\n"
-	.string "Waaah! Waaah!$"
+	.string "Uaaah! Ho perso!\n"
+	.string "Uaaah! Uaaah!$"
 
 Route108_Text_CoryPostBattle:
-	.string "Shouting is good for me!\n"
-	.string "It uplifts me!$"
+	.string "Urlare mi fa bene!\n"
+	.string "Mi dà la carica!$"
 
 Route108_Text_CoryRegister:
-	.string "I love tough TRAINERS, too!\n"
-	.string "Register me in your POKéNAV!$"
+	.string "Adoro anche gli ALLENATORI forti!\n"
+	.string "Registrami nel tuo POKéNAV!$"
 
 Route108_Text_CoryRematchIntro:
-	.string "Win or lose, I love battling at sea!$"
+	.string "Che si vinca o si perda, adoro\n"
+	.string "combattere in mare!$"
 
 Route108_Text_CoryRematchDefeated:
-	.string "Waaah! I lost again!\n"
-	.string "Waaah! Waaah!$"
+	.string "Uaaah! Ho perso di nuovo!\n"
+	.string "Uaaah! Uaaah!$"
 
 Route108_Text_CoryRematchPostBattle:
-	.string "If you're faced with a challenge,\n"
-	.string "try shouting at the sea!$"
+	.string "Quando devi affrontare una sfida,\n"
+	.string "prova a urlare verso il mare!$"
 
 Route108_Text_CarolinaIntro:
-	.string "I take huge pride in my POKéMON.\n"
-	.string "We'll show you one speedy battle!$"
+	.string "Vado molto fiera dei miei POKéMON.\n"
+	.string "Ti mostreremo una lotta fulminea!$"
 
 Route108_Text_CarolinaDefeated:
 	.string "That wasn't cute at all.$"
