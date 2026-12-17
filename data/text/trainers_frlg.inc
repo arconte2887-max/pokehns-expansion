@@ -185,73 +185,73 @@ Route11_Text_JasperRematchIntro::
 	.string "Non mi stanco mai!$"
 
 Route11_Text_EddieRematchIntro::
-	.string "You know, right?\n"
-	.string "Let's go, but don't cheat!$"
+	.string "Lo sai, vero?\n"
+	.string "Andiamo, ma niente imbrogli!$"
 
 Route11_Text_BraxtonRematchIntro::
-	.string "Hi, there!\p"
-	.string "But be careful!\n"
-	.string "I'm still laying down some cables!$"
+	.string "Ehilà!\p"
+	.string "Ma fai attenzione!\n"
+	.string "Sto ancora posando dei cavi!$"
 
 Route11_Text_DillonRematchIntro::
-	.string "I became a TRAINER a while ago.\n"
-	.string "But, I think I can win.$"
+	.string "Sono diventato ALLENATORE da poco.\n"
+	.string "Ma credo di poter vincere.$"
 
 Route11_Text_DirkRematchIntro::
 	.string "Fwahaha!\n"
-	.string "I have never lost!\p"
-	.string "…And if I did, I've forgotten all\n"
-	.string "about it!$"
+	.string "Non ho mai perso!\p"
+	.string "…E se è successo, l'ho già\n"
+	.string "dimenticato!$"
 
 Route11_Text_DarianRematchIntro::
-	.string "I have never won before…\p"
-	.string "Perhaps I am destined to remain\n"
-	.string "that way…$"
+	.string "Non ho mai vinto…\p"
+	.string "Forse sono destinato a continuare\n"
+	.string "così…$"
 
 Route11_Text_YasuRematchIntro::
-	.string "I'm the best in my class.\n"
-	.string "I train every morning and night!$"
+	.string "Sono il migliore della classe.\n"
+	.string "Mi alleno ogni mattina e sera!$"
 
 Route11_Text_BernieRematchIntro::
-	.string "Keep your eyes out for live wires!$"
+	.string "Attento ai cavi elettrici scoperti!$"
 
 Route11_Text_DaveRematchIntro::
-	.string "I raised my POKéMON carefully.\n"
-	.string "They should be ready by now.\l"
-	.string "This time, they should win, too.$"
+	.string "Ho allenato con cura i miei POKéMON.\n"
+	.string "Ormai dovrebbero essere pronti.\l"
+	.string "Stavolta vinceranno!$"
 
 Route12_Text_NedRematchIntro::
-	.string "Yeah!\n"
-	.string "I got a bite, here!\l"
-	.string "Th-this might be the real thing!$"
+	.string "Sì!\n"
+	.string "Ha abboccato!\l"
+	.string "Q-questa potrebbe essere quella buona!$"
 
 Route12_Text_ChipRematchIntro::
-	.string "You're finally here.\n"
-	.string "Fishing is a waiting game.$"
+	.string "Finalmente sei arrivato.\n"
+	.string "La pesca è un gioco di pazienza.$"
 
 Route12_Text_JustinRematchIntro::
-	.string "Still can't find a MOON STONE…\n"
-	.string "Have you found one?$"
+	.string "Non riesco ancora a trovare una PIETRALUNARE…\n"
+	.string "Tu ne hai trovata una?$"
 
 Route12_Text_LucaRematchIntro::
-	.string "Electricity has always been my\n"
-	.string "specialty.\p"
-	.string "I don't know a thing about POKéMON\n"
-	.string "of the sea, though.$"
+	.string "L'elettricità è sempre stata\n"
+	.string "la mia specialità.\p"
+	.string "Però non so nulla dei POKéMON\n"
+	.string "marini.$"
 
 Route12_Text_HankRematchIntro::
-	.string "The FISHING FOOL vs. POKéMON KID!\n"
-	.string "Another round, fight!$"
+	.string "IL PESCA-PESCA contro il RAGAZZO POKéMON!\n"
+	.string "Un altro round, combattiamo!$"
 
 Route12_Text_ElliotRematchIntro::
-	.string "I love fishing, don't get me wrong.\n"
-	.string "But, I wish I had more work…\l"
-	.string "…It's hard to give up fishing!$"
+	.string "Adoro pescare, non fraintendermi.\n"
+	.string "Ma vorrei avere più lavoro…\l"
+	.string "…È difficile rinunciare alla pesca!$"
 
 Route12_Text_AndrewRematchIntro::
-	.string "What's catching?\p"
-	.string "You'll never know unless you beat\n"
-	.string "me!$"
+	.string "Che cosa abbocca?\p"
+	.string "Non lo saprai mai finché non mi\n"
+	.string "batterai!$"
 
 Route12_Text_JesRematchIntro::
 	.string "JES: I'll win here today and\n"
