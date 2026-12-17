@@ -1491,95 +1491,93 @@ Route111_Text_HaydenPostBattle:
 	.string "Forse potrei grigliare delle BACCHE…$"
 
 Route111_Text_BiancaIntro:
-	.string "Did you come from MAUVILLE?\n"
-	.string "Then you should be full of energy!$"
+	.string "Vieni da CICLAMIPOLI?\n"
+	.string "Allora sarai pieno di energie!$"
 
 Route111_Text_BiancaDefeat:
-	.string "Ooh lala!\n"
-	.string "That's a lot to take!$"
+	.string "Oh là là!\n"
+	.string "È stato davvero troppo!$"
 
 Route111_Text_BiancaPostBattle:
-	.string "This road here…\n"
-	.string "You have quite a ways to travel.$"
+	.string "Questa strada…\n"
+	.string "Hai ancora molta strada da fare.$"
 
 Route112_Text_BriceIntro:
-	.string "Hahahaha!\n"
-	.string "How about we have a battle?\l"
-	.string "You and me!\l"
-	.string "Hahahaha!$"
+	.string "Ahahahaha!\n"
+	.string "Che ne dici di una lotta?\l"
+	.string "Tu e io!\l"
+	.string "Ahahahaha!$"
 
 Route112_Text_BriceDefeat:
-	.string "I lost!\n"
-	.string "Hahahaha!$"
+	.string "Ho perso!\n"
+	.string "Ahahahaha!$"
 
 Route112_Text_BricePostBattle:
-	.string "Hahahahaha! Something flew up my nose!\n"
-	.string "Hahahaha-hatchoo!$"
+	.string "Ahahahahaha! Mi è entrato qualcosa nel naso!\n"
+	.string "Ahahahaha-etchù!$"
 
 Route112_Text_TrentIntro:
-	.string "My legs are solid from pounding up\n"
-	.string "and down the mountains.\p"
-	.string "They're not going to buckle easily,\n"
-	.string "friend!$"
+	.string "Ho le gambe d'acciaio dopo aver\n"
+	.string "percorso su e giù queste montagne.\p"
+	.string "Non cederanno facilmente,\n"
+	.string "amico!$"
 
 Route112_Text_TrentDefeat:
-	.string "Ouch! My legs cramped up!$"
+	.string "Ahi! Mi è venuto un crampo alle gambe!$"
 
 Route112_Text_TrentPostBattle:
-	.string "Try hiking, and I mean really\n"
-	.string "pounding, on these mountain trails\l"
-	.string "with a heavy pack weighing dozens of\l"
-	.string "pounds.\p"
-	.string "That, my friend, will get your body\n"
-	.string "into serious shape.$"
+	.string "Prova a fare escursioni su questi\n"
+	.string "sentieri di montagna, camminando\l"
+	.string "davvero tanto con uno zaino pesante.\p"
+	.string "Vedrai che il tuo corpo entrerà\n"
+	.string "in una forma eccezionale.$"
 
 Route112_Text_TrentRegister:
-	.string "Ow, my legs have cramped up.\n"
-	.string "Can you grab me some bandages from\l"
-	.string "my backpack?\p"
-	.string "No, that's my POKéNAV!\n"
-	.string "Oh, fine, I'll register you.$"
+	.string "Ahi, mi sono venuti i crampi.\n"
+	.string "Puoi prendermi delle bende dallo\l"
+	.string "zaino?\p"
+	.string "No, quello è il mio POKéNAV!\n"
+	.string "Va bene, ti registrerò.$"
 
 Route112_Text_TrentRematchIntro:
-	.string "I've been keeping fit by hiking.\n"
-	.string "Power, I have in spades!$"
+	.string "Mi tengo in forma facendo escursioni.\n"
+	.string "Ho una forza da vendere!$"
 
 Route112_Text_TrentRematchDefeat:
-	.string "I got trumped in power?$"
+	.string "Sono stato sopraffatto dalla tua forza?$"
 
 Route112_Text_TrentRematchPostBattle:
-	.string "I hear there are some seriously tough\n"
-	.string "TRAINERS on top of MT. CHIMNEY.\p"
-	.string "I intend to get up there and give them\n"
-	.string "a challenge!$"
+	.string "Ho sentito che in cima al MONTE CAMINO\n"
+	.string "ci sono ALLENATORI davvero forti.\p"
+	.string "Voglio salire fin lassù e sfidarli!$"
 
 Route112_Text_LarryIntro:
-	.string "I'm strong.\n"
-	.string "I won't cry if I lose.$"
+	.string "Sono forte.\n"
+	.string "Non piangerò se perderò.$"
 
 Route112_Text_LarryDefeat:
-	.string "Waaaah!$"
+	.string "Uaaaah!$"
 
 Route112_Text_LarryPostBattle:
-	.string "I'm not crying because I miss my mommy!\n"
-	.string "Snivel…$"
+	.string "Non sto piangendo perché mi manca\n"
+	.string "la mamma!\n"
+	.string "Sniff…$"
 
 Route112_Text_CarolIntro:
-	.string "When you're out on a picnic, why,\n"
-	.string "you simply have to sing!\l"
-	.string "Come on, sing with me!$"
+	.string "Quando fai un picnic, devi cantare!\l"
+	.string "Dai, canta insieme a me!$"
 
 Route112_Text_CarolDefeat:
-	.string "Oh, you're so strong!$"
+	.string "Oh, sei fortissimo!$"
 
 Route112_Text_CarolPostBattle:
-	.string "It doesn't matter if you're good or bad\n"
-	.string "at singing or POKéMON.\p"
-	.string "If you have the most fun, you win!$"
+	.string "Non importa se sei bravo o meno\n"
+	.string "a cantare o con i POKéMON.\p"
+	.string "Se ti diverti più degli altri, hai vinto!$"
 
 Route112_Text_BryantIntro:
-	.string "I caught hot POKéMON in FIERY PATH!\n"
-	.string "Take a look!$"
+	.string "Ho catturato POKéMON scottanti\n"
+	.string "nel CAMMINO ARDENTE! Guarda!$"
 
 Route112_Text_BryantDefeat:
 	.string "What a bumpy ride that was!$"
