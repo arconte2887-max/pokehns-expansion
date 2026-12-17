@@ -35,27 +35,27 @@ GoldenrodDeptStore4_EventScript_Sign::
 	end
 
 GoldenrodDeptStore_Text_4FCooltrainerM:
-    .string "Hey. I love strong POKéMON.\p"
-    .string "I feed them PROTEIN to crank up\n"
-    .string "their ATTACK.$"
+    .string "Ehi. Adoro i POKéMON forti.\p"
+    .string "Do loro PROTEINE per aumentare\n"
+    .string "il loro ATTACCO.$"
 
 GoldenrodDeptStore_Text_4FBugCatcher:
-    .string "IRON adds to your POKéMON's\n"
-    .string "DEFENSE.$"
+    .string "Il FERRO aumenta la\n"
+    .string "DIFESA dei tuoi POKéMON.$"
 
 GoldenrodDeptStore_Text_4FGameboyKid:
-    .string "There were rumours that some\n"
-    .string "POKéMON evolve only by\l"
-    .string "being traded via a Game Link\l"
-    .string "cable.\p"
+    .string "Circolavano voci secondo cui alcuni\n"
+    .string "POKéMON si evolvono soltanto\l"
+    .string "scambiandoli tramite un cavo\l"
+    .string "Game Link.\p"
     .string "Pfft...\p"
-    .string "Such misinformation.\p"
-    .string "I know some of the rumoured\n"
-    .string "POKéMON:\l"
-    .string "MACHOKE, KADABRA, HAUNTER and,\l"
-    .string "um, GRAVELER,\l"
-    .string "but they all evolve through\l"
-    .string "level up.$"
+    .string "Che disinformazione.\p"
+    .string "Conosco alcuni dei POKéMON di cui si\n"
+    .string "parla:\l"
+    .string "MACHOKE, KADABRA, HAUNTER e, \l"
+    .string "ehm, GRAVELER,\l"
+    .string "ma si evolvono tutti salendo\l"
+    .string "di livello.$"
 
 GoldenrodDeptStore4_EventScript_Clerk::
 	lock
@@ -78,5 +78,5 @@ GoldenrodDeptStore4_Pokemart:
 	pokemartlistend
 
 GoldenrodDeptStore_Text_4FDirectory:
-    .string "Let Us Pump Up Your POKéMON!\p"
-    .string "4F MEDICINE BOX$"
+    .string "Potenzia i tuoi POKéMON!\p"
+    .string "4° PIANO: REPARTO MEDICINALI$"
