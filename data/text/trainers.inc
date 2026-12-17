@@ -1998,88 +1998,88 @@ Route115_Text_TimothyPostBattle:
 	.string "È ciò in cui credo…$"
 
 Route115_Text_TimothyRegister:
-	.string "Hmm… A loss this thorough has been\n"
-	.string "a distant memory.\p"
-	.string "If you would allow it, I wish for\n"
-	.string "another opportunity to do battle.$"
+	.string "Hmm… Non ricordavo una sconfitta\n"
+	.string "così netta.\p"
+	.string "Se me lo permetti, vorrei avere\n"
+	.string "un'altra occasione per lottare.$"
 
 Route115_Text_TimothyRematchIntro:
-	.string "Hm… As always, your agility speaks\n"
-	.string "for itself.\l"
-	.string "Come, keep me company!$"
+	.string "Hm… Come sempre, la tua agilità\n"
+	.string "parla da sé.\l"
+	.string "Vieni, fammi compagnia!$"
 
 Route115_Text_TimothyRematchDefeat:
-	.string "As strong as ever!$"
+	.string "Sei forte come sempre!$"
 
 Route115_Text_TimothyPostRematch:
-	.string "All it takes is effort!\p"
-	.string "I lost because I haven't put in enough\n"
-	.string "effort!$"
+	.string "Basta impegnarsi!\p"
+	.string "Ho perso perché non mi sono\n"
+	.string "impegnato abbastanza!$"
 
 Route115_Text_KoichiIntro:
-	.string "You!\p"
-	.string "My MACHOP!\p"
-	.string "Demand a battle!$"
+	.string "Tu!\p"
+	.string "Il mio MACHOP!\p"
+	.string "Pretendete una lotta!$"
 
 Route115_Text_KoichiDefeat:
-	.string "Ouch, ouch, ouch!$"
+	.string "Ahi, ahi, ahi!$"
 
 Route115_Text_KoichiPostBattle:
-	.string "My MACHOP crew!\p"
-	.string "So long as they seek power, I will\n"
-	.string "grow strong with them!$"
+	.string "La mia squadra di MACHOP!\p"
+	.string "Finché cercheranno la forza,\n"
+	.string "io diventerò forte insieme a loro!$"
 
 Route115_Text_NobIntro:
-	.string "My strongest skill is busting bricks\n"
-	.string "with my forehead!$"
+	.string "La mia abilità migliore è spaccare\n"
+	.string "mattoni con la fronte!$"
 
 Route115_Text_NobDefeat:
-	.string "Ugwaaaah!\n"
-	.string "My head is busted!$"
+	.string "Uguaaaah!\n"
+	.string "Mi sono spaccato la testa!$"
 
 Route115_Text_NobPostBattle:
-	.string "I've been teaching my POKéMON karate.\p"
-	.string "It looks like they'll get a lot better\n"
-	.string "than me. I'm excited about that.$"
+	.string "Sto insegnando karate ai miei POKéMON.\p"
+	.string "A quanto pare diventeranno molto\n"
+	.string "più bravi di me. Ne sono felice.$"
 
 Route115_Text_NobRegister:
-	.string "You impress me! Give me a rematch\n"
-	.string "after I redo my training!$"
+	.string "Mi hai impressionato! Sfìdami ancora\n"
+	.string "dopo che avrò ripreso ad allenarmi!$"
 
 Route115_Text_NobRematchIntro:
-	.string "After you beat me, we trained hard to\n"
-	.string "improve our skills.\l"
-	.string "Come on, give us a rematch!$"
+	.string "Dopo la tua vittoria ci siamo allenati\n"
+	.string "duramente per migliorare.\l"
+	.string "Dai, concedici una rivincita!$"
 
 Route115_Text_NobRematchDefeat:
-	.string "Ugwaaah!\n"
-	.string "We lost again!$"
+	.string "Uguaaaah!\n"
+	.string "Abbiamo perso di nuovo!$"
 
 Route115_Text_NobPostRematch:
-	.string "My POKéMON will grow stronger!\n"
-	.string "I'll redouble my training!$"
+	.string "I miei POKéMON diventeranno più forti!\n"
+	.string "Raddoppierò gli allenamenti!$"
 
 Route115_Text_CyndyIntro:
-	.string "This beach is my secret training spot!\n"
-	.string "Don't come butting in!$"
+	.string "Questa spiaggia è il mio luogo segreto\n"
+	.string "di allenamento! Non intrometterti!$"
 
 Route115_Text_CyndyDefeat:
-	.string "I haven't trained enough!$"
+	.string "Non mi sono allenata abbastanza!$"
 
 Route115_Text_CyndyPostBattle:
-	.string "The sand acts as a cushion to reduce\n"
-	.string "impact and prevent injury.\l"
-	.string "This is the perfect place to train.$"
+	.string "La sabbia attutisce gli urti e\n"
+	.string "previene gli infortuni.\l"
+	.string "È il luogo perfetto per allenarsi.$"
 
 Route115_Text_CyndyRegister:
-	.string "Okay, fine, you're free to come here.\n"
-	.string "In return, I'd like to battle you again.$"
+	.string "Va bene, puoi venire qui.\n"
+	.string "In cambio, vorrei lottare ancora con te.$"
 
 Route115_Text_CyndyRematchIntro:
-	.string "Okay, let's get this battle on!$"
+	.string "Bene, cominciamo questa lotta!$"
 
 Route115_Text_CyndyRematchDefeat:
-	.string "I can battle but my POKéMON…$"
+	.string "Io so lottare, ma i miei POKéMON…$"
 
 Route115_Text_CyndyPostRematch:
 	.string "Even when I lose, I still get some\n"
