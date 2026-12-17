@@ -3000,124 +3000,124 @@ Route120_Text_JennaPostBattle:
 Route120_Text_JeffreyIntro:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "Want to battle?$"
+	.string "Vuoi lottare?$"
 
 Route120_Text_JeffreyDefeat:
-	.string "Lost it…$"
+	.string "Ho perso…$"
 
 Route120_Text_JeffreyPostBattle:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "I'll try harder…$"
+	.string "Mi impegnerò di più…$"
 
 Route120_Text_JeffreyRegister:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "Do you have a POKéNAV…?$"
+	.string "Hai un POKéNAV…?$"
 
 Route120_Text_JeffreyRematchIntro:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "Want to battle again?$"
+	.string "Vuoi lottare ancora?$"
 
 Route120_Text_JeffreyRematchDefeat:
 	.string "… … … … … …\n"
-	.string "I lost again…$"
+	.string "Ho perso di nuovo…$"
 
 Route120_Text_JeffreyPostRematch:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "I'll try harder…\l"
-	.string "For my precious BUG POKéMON…$"
+	.string "Mi impegnerò di più…\l"
+	.string "Per i miei adorati POKéMON COLEOTTERO…$"
 
 Route120_Text_JenniferIntro:
-	.string "POKéMON have many special abilities.\n"
-	.string "If you want to become a first-class\l"
-	.string "TRAINER, learn about them.$"
+	.string "I POKéMON hanno molte abilità speciali.\n"
+	.string "Se vuoi diventare un ALLENATORE\l"
+	.string "di prima classe, devi conoscerle.$"
 
 Route120_Text_JenniferDefeat:
-	.string "You're obviously thinking.$"
+	.string "Si vede che stai riflettendo.$"
 
 Route120_Text_JenniferPostBattle:
-	.string "The special abilities of POKéMON\n"
-	.string "will make battle styles change.$"
+	.string "Le abilità speciali dei POKéMON\n"
+	.string "cambieranno il modo di lottare.$"
 
 Route120_Text_ChipIntro:
-	.string "Who might you be?\p"
-	.string "Are you perhaps searching for ancient\n"
-	.string "ruins that are rumored to possibly\l"
-	.string "exist according to legend?$"
+	.string "Chi potresti essere?\p"
+	.string "Forse stai cercando antiche rovine\n"
+	.string "che, secondo le leggende, potrebbero\l"
+	.string "trovarsi da queste parti?$"
 
 Route120_Text_ChipDefeat:
-	.string "What a disgraceful setback…$"
+	.string "Che battuta d'arresto vergognosa…$"
 
 Route120_Text_ChipPostBattle:
-	.string "That giant rock… I would like to\n"
-	.string "believe it may indeed contain ancient\l"
-	.string "ruins. But I see no entrance.$"
+	.string "Quell'enorme roccia… Vorrei credere\n"
+	.string "che nasconda davvero antiche rovine.\l"
+	.string "Ma non vedo alcun ingresso.$"
 
 Route120_Text_ClarissaIntro:
-	.string "Why am I carrying this parasol?\p"
-	.string "I'll tell you if you can win against me.$"
+	.string "Perché porto questo parasole?\p"
+	.string "Te lo dirò se riuscirai a battermi.$"
 
 Route120_Text_ClarissaDefeat:
-	.string "A parasol can't ward off POKéMON\n"
-	.string "attacks…$"
+	.string "Un parasole non può proteggere dagli\n"
+	.string "attacchi dei POKéMON…$"
 
 Route120_Text_ClarissaPostBattle:
-	.string "I don't think strong sunlight is good\n"
-	.string "for my POKéMON.\l"
-	.string "So I shield them with my parasol.$"
+	.string "Non credo che il sole forte faccia\n"
+	.string "bene ai miei POKéMON.\l"
+	.string "Perciò li proteggo con il parasole.$"
 
 Route120_Text_AngelicaIntro:
-	.string "Me, POKéMON, and my parasol…\p"
-	.string "If any one of them is missing,\n"
-	.string "the picture of beauty will be ruined.$"
+	.string "Io, i POKéMON e il mio parasole…\p"
+	.string "Se ne mancasse anche solo uno,\n"
+	.string "la bellezza dell'insieme svanirebbe.$"
 
 Route120_Text_AngelicaDefeat:
-	.string "You've completely ruined my beauty…$"
+	.string "Hai rovinato completamente la mia bellezza…$"
 
 Route120_Text_AngelicaPostBattle:
-	.string "A parasol wouldn't suit you at all.\p"
-	.string "Why, something like this would only\n"
-	.string "get in your way.$"
+	.string "Un parasole non ti starebbe affatto bene.\p"
+	.string "Una cosa del genere finirebbe solo\n"
+	.string "per intralciarti.$"
 
 Route120_Text_KeigoIntro:
-	.string "I will adopt the movements of POKéMON\n"
-	.string "and create new ninja techniques.$"
+	.string "Studierò i movimenti dei POKéMON\n"
+	.string "per creare nuove tecniche ninja.$"
 
 Route120_Text_KeigoDefeat:
-	.string "The creation of new ninja techniques\n"
-	.string "is but a distant dream…$"
+	.string "Creare nuove tecniche ninja resta\n"
+	.string "ancora un sogno lontano…$"
 
 Route120_Text_KeigoPostBattle:
-	.string "Perhaps I ought to apprentice under\n"
-	.string "a ninja sensei.$"
+	.string "Forse dovrei diventare apprendista\n"
+	.string "di un maestro ninja.$"
 
 Route120_Text_RileyIntro:
-	.string "We ninja conceal ourselves under our\n"
-	.string "camouflage cloaks.\l"
-	.string "I bet you didn't know where I was!$"
+	.string "Noi ninja ci nascondiamo sotto\n"
+	.string "mantelli mimetici.\l"
+	.string "Scommetto che non mi avevi visto!$"
 
 Route120_Text_RileyDefeat:
-	.string "I lost!\n"
-	.string "I should camouflage my shame!$"
+	.string "Ho perso!\n"
+	.string "Dovrei mimetizzare la mia vergogna!$"
 
 Route120_Text_RileyPostBattle:
-	.string "Our camouflage cloaks are all\n"
-	.string "handmade.$"
+	.string "I nostri mantelli mimetici sono\n"
+	.string "tutti fatti a mano.$"
 
 Route120_Text_CallieIntro:
-	.string "If you don't pay attention,\n"
-	.string "you could get hurt!$"
+	.string "Se non presti attenzione,\n"
+	.string "potresti farti male!$"
 
 Route120_Text_CallieDefeat:
-	.string "Ouch!\n"
-	.string "I was the one to get hurt.$"
+	.string "Ahi!\n"
+	.string "Alla fine mi sono fatta male io.$"
 
 Route120_Text_CalliePostBattle:
-	.string "I wonder… Should I evolve my POKéMON?\n"
-	.string "They're cute the way they are, though.$"
+	.string "Mi chiedo… Dovrei far evolvere il mio POKéMON?\n"
+	.string "Però è così carino anche com'è.$"
 
 Route120_Text_LeonelIntro:
 	.string "Your party POKéMON…\n"
