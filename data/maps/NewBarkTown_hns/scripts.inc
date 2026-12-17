@@ -238,14 +238,14 @@ NewBarkTown_Text_FatManState2:
 	.string "Te l'ha regalato tua mamma?$"
 
 NewBarkTown_Text_FatManState3:
-	.string "Ehi, {PLAYER}!\\p"
+	.string "Ehi, {PLAYER}!\p"
 	.string "Ho sentito che il PROF. ELM ha\n"
 	.string "scoperto alcuni nuovi POKéMON.$"
 
 NewBarkTown_Text_LassState2:
-	.string "Aspetta, {PLAYER}!\\p"
+	.string "Aspetta, {PLAYER}!\p"
 	.string "È pericoloso uscire senza\n"
-	.string "un POKéMON!\\p"
+	.string "un POKéMON!\p"
 	.string "I POKéMON selvatici sbucano dall'erba\n"
 	.string "alta lungo la strada per la prossima città.$"
 
@@ -254,16 +254,16 @@ NewBarkTown_Text_LassState3:
 	.string "Vorrei averne uno anch'io!$"
 
 NewBarkTown_Text_LassState4:
-	.string "Ciao, {PLAYER}! Parti di nuovo?\\p"
+	.string "Ciao, {PLAYER}! Parti di nuovo?\p"
 	.string "Dovresti avvisare tua mamma\n"
 	.string "quando esci.$"
 
 NewBarkTown_Text_LassState5:
 	.string "Chiama tua mamma con il POKéGEAR\n"
-	.string "per dirle come stai.$\\p"
+	.string "per dirle come stai.$\p"
 
 NewBarkTown_Text_Silver1:
-	.string ". . .\\p"
+	.string ". . .\p"
 	.string "Quindi questo è il famoso\n"
 	.string "LABORATORIO POKéMON di ELM…$"
 
@@ -271,7 +271,7 @@ NewBarkTown_Text_Silver2:
 	.string "…Che cosa hai da guardare?$"
 
 NewBarkTown_Text_Sign:
-	.string "BORGO FOGLIANOVA\\p"
+	.string "BORGO FOGLIANOVA\p"
 	.string "La città dove soffiano i venti\n"
 	.string "di un nuovo inizio$"
 
