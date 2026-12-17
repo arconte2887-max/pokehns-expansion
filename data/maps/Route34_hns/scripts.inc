@@ -147,7 +147,7 @@ Route34_Text_YoungsterIan_After:
 
 Route34_Text_CamperTodd_Seen:
 	.string "Sono sicuro delle mie capacità\n"
-	.string "raise con i POKéMON.\p"
+	.string "di allevare i POKéMON.\p"
 	.string "Vuoi vedere?$"
 
 Route34_Text_CamperTodd_Beaten:
@@ -163,7 +163,7 @@ Route34_Text_ToddRegister:
 
 Route34_Text_ToddRematchIntro:
 	.string "Sono sicuro delle mie capacità\n"
-	.string "raise con i POKéMON.\p"
+	.string "di allevare i POKéMON.\p"
 	.string "Vuoi vedere?$"
 
 Route34_Text_ToddRematchDefeat:
