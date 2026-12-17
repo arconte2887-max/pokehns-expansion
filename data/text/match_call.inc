@@ -2353,12 +2353,12 @@ MatchCall_Text_May5::
 	.string "Abita appena a nord del deserto.$"
 
 MatchCall_Text_May6::
-	.string "MAY: Hi, {PLAYER}{KUN}!\p"
-	.string "Did you know about the MIRAGE\n"
-	.string "TOWER in the desert?\p"
-	.string "They say, like a mirage, it seems\n"
-	.string "to mysteriously come and go.\p"
-	.string "I wish I could see it.$"
+	.string "MAY: Ciao, {PLAYER}{KUN}!\p"
+	.string "Conosci la TORRE MIRAGGIO\n"
+	.string "nel deserto?\p"
+	.string "Dicono che, come un miraggio,\n"
+	.string "appaia e scompaia misteriosamente.\p"
+	.string "Mi piacerebbe vederla!$"
 
 MatchCall_Text_May7::
 	.string "MAY: {PLAYER}{KUN}, evviva!\n"
