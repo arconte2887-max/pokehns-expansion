@@ -18,16 +18,16 @@ MahoganyTown_House1_EventScript_TeacherDuring::
 
 
 MahoganyRedGyaradosHouse_Text_BlackBelt:
-    .string "I heard that a red GYARADOS appeared\n"
-    .string "at the LAKE.\p"
-    .string "That's odd, since even ordinary\n"
-    .string "GYARADOS are rare in that lake…$"
+    .string "Ho sentito che un GYARADOS rosso è apparso\n"
+    .string "al LAGO.\p"
+    .string "È strano, perché persino i normali\n"
+    .string "GYARADOS sono rari in quel lago…$"
 
 MahoganyRedGyaradosHouse_Text_Teacher:
-    .string "My favorite radio program? I'd say\n"
-    .string "POKéMON MUSIC.$"
+    .string "Il mio programma radiofonico preferito? Direi\n"
+    .string "MUSICA POKéMON.$"
 
 MahoganyRedGyaradosHouse_Text_Teacher_Rockets:
-    .string "I've been hearing laughter on the\n"
+    .string "Continuo a sentire delle risate alla\n"
     .string "radio…\p"
-    .string "It's creepy.$"
+    .string "È inquietante.$"
