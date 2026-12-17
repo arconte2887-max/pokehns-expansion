@@ -16,13 +16,13 @@ GoldenrodCity_NameRatersHouse_EventScript_ToggleShiniesRefused::
 	end
 
 GoldenrodCity_NameRatersHouse_Text_AskToggleShinies:
-	.string "Would you like to toggle the Unique\n"
-	.string "Shiny Colors setting?$"
+	.string "Vuoi attivare o disattivare l'impostazione\n"
+	.string "Colori Cromatici Unici?$"
 
 GoldenrodCity_NameRatersHouse_Text_ToggleShinies:
-	.string "Shiny Colors Toggled!\p"
-	.string "View your setting at the CHALLENGE\n"
-	.string "VIEWER at any PC.$"
+	.string "Impostazione Colori Cromatici modificata!\p"
+	.string "Puoi controllare l'impostazione nel VISUALIZZATORE\n"
+	.string "SFIDE da qualsiasi PC.$"
 
 GoldenrodCity_NameRatersHouse_EventScript_RenameRival::
 	msgbox GoldenrodCity_NameRatersHouse_Text_RenameRival, MSGBOX_DEFAULT
@@ -32,10 +32,10 @@ GoldenrodCity_NameRatersHouse_EventScript_RenameRival::
 	end
 
 GoldenrodCity_NameRatersHouse_Text_RenameRival:
-	.string "It's the news...\p"
-	.string "The POLICE are looking for this\n"
-	.string "REDHEADED BOY!\p"
-	.string "Do YOU know his name?$"
+	.string "Ecco le notizie...\p"
+	.string "La POLIZIA sta cercando questo\n"
+	.string "RAGAZZO DAI CAPELLI ROSSI!\p"
+	.string "TU sai come si chiama?$"
 
 GoldenrodCity_NameRatersHouse_EventScript_NameRater::
 	lock
@@ -99,51 +99,51 @@ GoldenrodCity_NameRatersHouse_EventScript_NewNameDifferent::
 	end
 
 GoldenrodCity_NameRatersHouse_Text_PleasedToRateMonNickname:
-	.string "Hi, hi! I'm the NAME RATER!\n"
-	.string "I'm the fortune-teller of names!\p"
-	.string "I shall be pleased to rate your\n"
-	.string "POKéMON's nickname.$"
+	.string "Salve, salve! Sono il GIUDICE DEI NOMI!\n"
+	.string "Sono il veggente dei nomi!\p"
+	.string "Sarò lieto di valutare il soprannome\n"
+	.string "del tuo POKéMON.$"
 
 GoldenrodCity_NameRatersHouse_Text_CritiqueWhichMonNickname:
-	.string "Which POKéMON's nickname should\n"
-	.string "I critique?$"
+	.string "Di quale POKéMON vuoi che giudichi\n"
+	.string "il soprannome?$"
 
 GoldenrodCity_NameRatersHouse_Text_FineNameSuggestBetterOne:
-	.string "Hmmm… {STR_VAR_1}, is it? That is\n"
-	.string "quite a fine name you bestowed.\p"
-	.string "But! What say you, if I were to\n"
-	.string "suggest a slightly better name?$"
+	.string "Mmh… {STR_VAR_1}, eh? È\n"
+	.string "un nome davvero bello che gli hai dato.\p"
+	.string "Ma! Che ne dici se ti\n"
+	.string "proponessi un nome leggermente migliore?$"
 
 GoldenrodCity_NameRatersHouse_Text_WhatShallNewNameBe:
-	.string "Ah, good. Then, what shall the new\n"
-	.string "nickname be?$"
+	.string "Bene. Allora, quale sarà il nuovo\n"
+	.string "soprannome?$"
 
 GoldenrodCity_NameRatersHouse_Text_MonShallBeKnownAsName:
-	.string "Done! From now on, this POKéMON\n"
-	.string "shall be known as {STR_VAR_1}!\p"
-	.string "It is a better name than before!\n"
-	.string "How fortunate for you!$"
+	.string "Fatto! D'ora in poi questo POKéMON\n"
+	.string "si chiamerà {STR_VAR_1}!\p"
+	.string "È un nome migliore del precedente!\n"
+	.string "Che fortuna per te!$"
 
 GoldenrodCity_NameRatersHouse_Text_DoVisitAgain:
-	.string "I see.\n"
-	.string "Do come visit again.$"
+	.string "Capisco.\n"
+	.string "Torna a trovarmi.$"
 
 GoldenrodCity_NameRatersHouse_Text_NameNoDifferentYetSuperior:
-	.string "Done! From now on, this POKéMON\n"
-	.string "shall be known as {STR_VAR_1}!\p"
-	.string "It looks no different from before,\n"
-	.string "and yet, this is vastly superior!\p"
-	.string "How fortunate for you!$"
+	.string "Fatto! D'ora in poi questo POKéMON\n"
+	.string "si chiamerà {STR_VAR_1}!\p"
+	.string "Non sembra diverso da prima,\n"
+	.string "eppure questo nome è decisamente migliore!\p"
+	.string "Che fortuna per te!$"
 
 GoldenrodCity_NameRatersHouse_Text_MagnificentName:
 	.string "Hmmm… {STR_VAR_1} it is!\p"
-	.string "This is a magnificent nickname!\n"
-	.string "It is impeccably beyond reproach!\p"
-	.string "You'll do well to cherish your\n"
-	.string "{STR_VAR_1} now and beyond.$"
+	.string "È un soprannome magnifico!\n"
+	.string "È assolutamente impeccabile!\p"
+	.string "Ti conviene custodire con cura il tuo\n"
+	.string "{STR_VAR_1}, da oggi in poi.$"
 
 GoldenrodCity_NameRatersHouse_Text_ThatIsMerelyAnEgg:
-	.string "Now, now.\n"
-	.string "That is merely an EGG!$"
+	.string "Su, su.\n"
+	.string "Ma quello è soltanto un UOVO!$"
 
 
