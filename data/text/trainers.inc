@@ -344,91 +344,91 @@ Route104_Text_HaleyPostRematch:
 	.string "Ma sono comunque arrabbiata per aver perso!$"
 
 Route104_Text_WinstonIntro:
-	.string "Oh, sure, I'll accept your challenge.\n"
-	.string "I have a lot of money.$"
+	.string "Oh, certo, accetto la tua sfida.\n"
+	.string "Ho un sacco di soldi.$"
 
 Route104_Text_WinstonDefeat:
-	.string "Why couldn't I win?$"
+	.string "Perché non sono riuscito a vincere?$"
 
 Route104_Text_WinstonPostBattle:
-	.string "There are some things money can't buy.\n"
-	.string "That's POKéMON…$"
+	.string "Ci sono cose che il denaro non può comprare.\n"
+	.string "I POKéMON sono una di queste…$"
 
 Route104_Text_WinstonRegister1:
 	.string "Hm?\n"
-	.string "Ah, you've obtained a POKéNAV.\p"
-	.string "I will gladly register you.\n"
-	.string "After all, I have plenty of money.$"
+	.string "Ah, hai ottenuto un POKéNAV.\p"
+	.string "Ti registrerò volentieri.\n"
+	.string "Dopotutto, ho un sacco di soldi.$"
 
 Route104_Text_WinstonRegister2:
 	.string "Hm?\n"
-	.string "Ah, you've obtained a POKéNAV.\p"
-	.string "I will gladly register you.\n"
-	.string "After all, I have plenty of money.$"
+	.string "Ah, hai ottenuto un POKéNAV.\p"
+	.string "Ti registrerò volentieri.\n"
+	.string "Dopotutto, ho un sacco di soldi.$"
 
 Route104_Text_WinstonRematchIntro:
-	.string "After I lost to you, I learned a bunch\n"
-	.string "of things about POKéMON.$"
+	.string "Dopo aver perso contro di te, ho\n"
+	.string "imparato molte cose sui POKéMON.$"
 
 Route104_Text_WinstonRematchDefeat:
-	.string "I lost again?\n"
-	.string "Why couldn't I win?$"
+	.string "Ho perso di nuovo?\n"
+	.string "Perché non riesco a vincere?$"
 
 Route104_Text_WinstonPostRematch:
-	.string "I'm fabulously wealthy, but I can't\n"
-	.string "seem to win at POKéMON…\p"
-	.string "It's so deep, the world of POKéMON…$"
+	.string "Sono incredibilmente ricco, ma non\n"
+	.string "riesco a vincere con i POKéMON…\p"
+	.string "Il mondo dei POKéMON è così profondo…$"
 
 Route104_Text_CindyIntro:
-	.string "We must have been fated to meet.\n"
-	.string "May I ask you for a battle?$"
+	.string "Dovevamo incontrarci per destino.\n"
+	.string "Posso chiederti una lotta?$"
 
 Route104_Text_CindyDefeat:
-	.string "Oh, my!$"
+	.string "Oh, cielo!$"
 
 Route104_Text_CindyPostBattle:
-	.string "“Hello” is the beginning of “good-bye.”\n"
-	.string "I hope we meet again.$"
+	.string "«Ciao» è l'inizio di un «arrivederci».\n"
+	.string "Spero che ci incontreremo ancora.$"
 
 Route104_Text_CindyRegister1:
-	.string "Hello, we meet again.\p"
-	.string "We seem to be drawn together. Let's\n"
-	.string "register each other in our POKéNAVS.$"
+	.string "Ciao, ci incontriamo di nuovo.\p"
+	.string "Sembra che siamo attratti l'uno dall'altra.\n"
+	.string "Registriamoci nei nostri POKéNAV.$"
 
 Route104_Text_CindyRegister2:
-	.string "We should commemorate how we seem\n"
-	.string "to be drawn to each other.\p"
-	.string "Let's register each other in our\n"
-	.string "POKéNAVS.$"
+	.string "Dovremmo ricordare questa attrazione\n"
+	.string "che ci lega.\p"
+	.string "Registriamoci nei nostri POKéNAV.$"
 
 Route104_Text_CindyRematchIntro:
-	.string "Hello, we meet again.\n"
-	.string "May I ask you for a battle?$"
+	.string "Ciao, ci incontriamo di nuovo.\n"
+	.string "Posso chiederti una lotta?$"
 
 Route104_Text_CindyRematchDefeat:
-	.string "Oh, my…\n"
-	.string "I did the best that I could…$"
+	.string "Oh, cielo…\n"
+	.string "Ho fatto del mio meglio…$"
 
 Route104_Text_CindyPostRematch:
-	.string "“Hello” is the beginning of “good-bye.”\n"
-	.string "I hope we meet again.$"
+	.string "«Ciao» è l'inizio di un «arrivederci».\n"
+	.string "Spero che ci incontreremo ancora.$"
 
 Route104_Text_DarianIntro:
-	.string "I fished up a tough-looking POKéMON!\p"
-	.string "It has this magical quality to it!\n"
-	.string "It surely looks tough, yes it does!$"
+	.string "Ho pescato un POKéMON dall'aspetto\n"
+	.string "robusto!\p"
+	.string "Ha qualcosa di magico!\n"
+	.string "Sembra proprio forte!$"
 
 Route104_Text_DarianDefeat:
-	.string "What the…$"
+	.string "Ma che…$"
 
 Route104_Text_DarianPostBattle:
-	.string "Hey, MAGIKARP, you sure don't live up\n"
-	.string "to your name, do you?$"
+	.string "Ehi, MAGIKARP, non sei proprio\n"
+	.string "all'altezza del tuo nome, vero?$"
 
 Route105_Text_FosterIntro:
-	.string "There's supposed to be a mystical\n"
-	.string "rock around here.\l"
-	.string "Do you know anything about it?$"
+	.string "Da queste parti dovrebbe esserci\n"
+	.string "una roccia mistica.\l"
+	.string "Ne sai qualcosa?$"
 
 Route105_Text_FosterDefeated:
 	.string "I was thinking too much about that\n"
