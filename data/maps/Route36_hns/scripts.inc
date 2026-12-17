@@ -323,7 +323,7 @@ Route36_Text_Sign:
 	.string "PERCORSO 36$"
 
 Route36_Text_Sign_RuinsNorth:
-	.string "RUINS OF ALPH\n"
+	.string "ROVINE DI ALPH\n"
 	.string "INGRESSO NORD$"
 
 Route36_Text_Tips1:
