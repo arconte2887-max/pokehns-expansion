@@ -36,7 +36,7 @@ GoldenrodDeptStore4_EventScript_Sign::
 
 GoldenrodDeptStore_Text_4FCooltrainerM:
     .string "Ehi. Adoro i POKéMON forti.\p"
-    .string "Do loro PROTEINE per aumentare\n"
+    .string "Gli do PROTEINA per aumentare\n"
     .string "il loro ATTACCO.$"
 
 GoldenrodDeptStore_Text_4FBugCatcher:
