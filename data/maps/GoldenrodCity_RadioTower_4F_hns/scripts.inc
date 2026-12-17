@@ -158,7 +158,7 @@ GoldenrodCity_RadioTower_4F4_Text_ExecutiveM2After:
 
 GoldenrodCity_RadioTower_4F4_Text_GruntF4Seen:
 	.string "Non trovi che i POKéMON siano carini?\p"
-	.string "Troverò carini i tuoi POKéMON...\p"
+	.string "Troverò carini i miei POKéMON...\p"
 	.string "dopo che avranno sconfitto i tuoi!$"
 
 GoldenrodCity_RadioTower_4F4_Text_GruntF4Beaten:
