@@ -314,71 +314,71 @@ Route14_Text_BeckRematchIntro::
 	.string "Tenerle senza usarle è inutile.$"
 
 Route14_Text_MarlonRematchIntro::
-	.string "Have you taught your bird POKéMON\n"
-	.string "how to FLY?\p"
-	.string "You'll be able to soar with it into\n"
-	.string "the sky! Give it a try.$"
+	.string "Hai insegnato ai tuoi POKéMON UCCELLO\n"
+	.string "la mossa VOLO?\p"
+	.string "Potrai solcare il cielo insieme a loro!\n"
+	.string "Prova!$"
 
 Route14_Text_DonaldRematchIntro::
-	.string "The legend of the winged mirages…\n"
-	.string "You've heard it, right?$"
+	.string "La leggenda dei miraggi alati…\n"
+	.string "Ne hai sentito parlare, vero?$"
 
 Route14_Text_BennyRematchIntro::
-	.string "I'm really not into it, but okay.\n"
-	.string "Let's go!$"
+	.string "Non ne ho molta voglia, ma va bene.\n"
+	.string "Cominciamo!$"
 
 Route14_Text_LukasRematchIntro::
-	.string "Hey!\n"
-	.string "I remember you!\p"
-	.string "C'mon, c'mon.\n"
-	.string "Let's go, let's go, let's go!$"
+	.string "Ehi!\n"
+	.string "Mi ricordo di te!\p"
+	.string "Dai, dai.\n"
+	.string "Andiamo, andiamo, andiamo!$"
 
 Route14_Text_IsaacRematchIntro::
-	.string "You're here again, huh?\n"
-	.string "Shut up and battle.$"
+	.string "Sei di nuovo qui, eh?\n"
+	.string "Basta parlare e lotta.$"
 
 Route14_Text_GeraldRematchIntro::
-	.string "We've been riding here because of\n"
-	.string "the wide-open spaces.$"
+	.string "Veniamo qui in bici perché\n"
+	.string "ci sono tanti spazi aperti.$"
 
 Route14_Text_MalikRematchIntro::
-	.string "POKéMON battle, right?\n"
-	.string "Cool! Rumble!$"
+	.string "Una lotta POKéMON, vero?\n"
+	.string "Forte! Scateniamoci!$"
 
 Route14_Text_KiriRematchIntro::
-	.string "KIRI: JAN, I hope we win today.$"
+	.string "KIRI: JAN, spero che oggi vinceremo.$"
 
 Route14_Text_JanRematchIntro::
-	.string "JAN: KIRI, here we go!\n"
-	.string "Let's win for sure this time!$"
+	.string "JAN: KIRI, si parte!\n"
+	.string "Stavolta dobbiamo vincere!$"
 
 Route15_Text_KindraRematchIntro::
-	.string "I'm going to keep battling with the\n"
-	.string "POKéMON I got in trades.$"
+	.string "Continuerò a lottare con i POKéMON\n"
+	.string "che ho ottenuto tramite scambi.$"
 
 Route15_Text_BeckyRematchIntro::
-	.string "You look gentle, so I think I can\n"
-	.string "beat you.\p"
-	.string "I'll give it one more go!$"
+	.string "Hai un'aria gentile, quindi penso\n"
+	.string "di poterti battere.\p"
+	.string "Ci riprovo un'altra volta!$"
 
 Route15_Text_EdwinRematchIntro::
-	.string "When I whistle, bird POKéMON\n"
-	.string "gather around.\p"
-	.string "They're amazingly cute!$"
+	.string "Quando fischio, i POKéMON UCCELLO\n"
+	.string "si radunano intorno a me.\p"
+	.string "Sono incredibilmente carini!$"
 
 Route15_Text_ChesterRematchIntro::
-	.string "Hmm? My birds are shivering!\n"
-	.string "Wait, aren't you that TRAINER…$"
+	.string "Mh? I miei uccelli tremano!\n"
+	.string "Aspetta, non sei quell'ALLENATORE…$"
 
 Route15_Text_GraceRematchIntro::
-	.string "Oh, you're a little cutie!\n"
-	.string "So like a darling POKéMON!\l"
-	.string "I remember you now!$"
+	.string "Oh, che bel tipetto!\n"
+	.string "Sembri un POKéMON adorabile!\l"
+	.string "Ora mi ricordo di te!$"
 
 Route15_Text_OliviaRematchIntro::
-	.string "I raise POKéMON for protection\n"
-	.string "because I live alone.\p"
-	.string "That hasn't changed.$"
+	.string "Alleno POKéMON per proteggermi,\n"
+	.string "perché vivo da sola.\p"
+	.string "Non è cambiato nulla.$"
 
 Route15_Text_ErnestRematchIntro::
 	.string "Hey, kid! C'mon!\n"
