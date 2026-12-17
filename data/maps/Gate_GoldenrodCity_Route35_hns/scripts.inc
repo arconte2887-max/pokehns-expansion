@@ -76,58 +76,58 @@ Gate_GoldenrodCity_Route35_EventScript_Fisher::
 	end
 
 Route35GoldenrodGate_Text_RandyAskFavor:
-	.string "Excuse me, kid! Can you do a guy\n"
-	.string "a favor?\p"
-	.string "Can you take this POKéMON with MAIL\n"
-	.string "to my friend?\p"
-	.string "He's on ROUTE 31.$"
+	.string "Ehi, ragazzo! Potresti fare un favore a un\n"
+	.string "uomo?\p"
+	.string "Puoi portare questo POKéMON con una LETTERA\n"
+	.string "a un mio amico?\p"
+	.string "Si trova sul PERCORSO 31.$"
 
 Route35GoldenrodGate_Text_RandyThanks:
-	.string "You will? Perfect! Thanks, kid!\p"
-	.string "My pal's a chubby guy who snoozes\n"
-	.string "all the time.\p"
-	.string "You'll recognize him right away!$"
+	.string "Davvero? Perfetto! Grazie, ragazzo!\p"
+	.string "Il mio amico è un tipo paffuto che dorme\n"
+	.string "in continuazione.\p"
+	.string "Lo riconoscerai subito!$"
 
 Route35GoldenrodGate_Text_ReceivedMonWithMail:
-	.string "{PLAYER} received a POKéMON with MAIL.$"
+	.string "{PLAYER} ha ricevuto un POKéMON con una LETTERA.$"
 
 Route35GoldenrodGate_Text_RandyWeirdTree:
-	.string "Make sure to put it at the front of\n"
-	.string "your team when you find my friend!\p"
-	.string "ROUTE 31!\p"
-	.string "Oh, yeah. There was a weird tree\n"
-	.string "blocking the road.\p"
-	.string "I wonder if it's been cleared?$"
+	.string "Assicurati di metterlo in testa alla\n"
+	.string "squadra quando troverai il mio amico!\p"
+	.string "PERCORSO 31!\p"
+	.string "Ah, già. C'era uno strano albero\n"
+	.string "che bloccava la strada.\p"
+	.string "Chissà se è stato rimosso?$"
 
 Route35GoldenrodGate_Text_CantCarryMoreMon:
-	.string "You can't carry another POKéMON…$"
+	.string "Non puoi portare con te un altro POKéMON…$"
 
 Route35GoldenrodGate_Text_RandyNeverMind:
-	.string "Oh… Never mind, then…$"
+	.string "Oh… Lascia perdere, allora…$"
 
 Route35GoldenrodGate_Text_ThanksForDelivery:
-	.string "Thanks, kid! You made the delivery\n"
-	.string "for me!\p"
-	.string "Here's something for your trouble!$"
+	.string "Grazie, ragazzo! Hai consegnato il pacco\n"
+	.string "al posto mio!\p"
+	.string "Ecco qualcosa per il disturbo!$"
 
 Route35GoldenrodGate_Text_RandyMyPalSnoozing:
-	.string "My pal was snoozing, right? Heh,\n"
-	.string "what'd I say?$"
+	.string "Il mio amico dormiva, vero? Eh,\n"
+	.string "che ti avevo detto?$"
 
 Route35GoldenrodGate_Text_PokefanF_TreeBlocking:
-	.string "A strange tree is blocking the road.\p"
-	.string "It wriggles around if you talk to it.\p"
-	.string "I heard it became wild when someone\n"
-	.string "watered it with a SQUIRTBOTTLE.$"
+	.string "A strange tree is che bloccava la strada.\p"
+	.string "Si dimena se gli parli.\p"
+	.string "Ho sentito che è diventato selvatico quando qualcuno\n"
+	.string "l'ha annaffiato con un ANNAFFIATOIO.$"
 
 Route35GoldenrodGate_Text_PokefanF_Lullaby:
-	.string "I like the POKéMON Lullaby they play\n"
-	.string "on the radio.$"
+	.string "Mi piace la Ninnananna POKéMON che trasmettono\n"
+	.string "alla radio.$"
 
 Route35GoldenrodGate_Text_Fisher:
-	.string "I wonder how many kinds of POKéMON\n"
-	.string "there are in the world.\p"
-	.string "Three years ago, PROF.OAK said that\n"
-	.string "there were 150 different kinds.\p"
-	.string "But recently I heard there's\n"
-	.string "over 400!$"
+	.string "Mi chiedo quante specie di POKéMON\n"
+	.string "esistano al mondo.\p"
+	.string "Tre anni fa, il PROF. OAK disse che\n"
+	.string "esistevano 150 specie diverse.\p"
+	.string "Ma di recente ho sentito che ce ne sono\n"
+	.string "più di 400!$"
