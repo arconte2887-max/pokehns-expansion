@@ -2744,28 +2744,29 @@ Route119_Text_GregPostBattle:
 
 Route119_Text_KentIntro:
 	.string "Il CIRCOLO DEGLI IMITATORI è nato\n"
-	.string "da persone che amano imitare.\p"
+	.string "tra persone che amano imitare gli altri.\p"
 	.string "La lotta comincia appena ci incontriamo!$"
 
 Route119_Text_KentDefeat:
 	.string "Mi arrendo!$"
 
 Route119_Text_KentPostBattle:
-	.string "Vuoi unirti al nostro CIRCOLO DEGLI IMITATORI?$"
+	.string "Non vuoi unirti al nostro\n"
+	.string "CIRCOLO DEGLI IMITATORI?$"
 
 Route119_Text_JacksonIntro:
-	.string "Chi possiede conoscenza e tecniche\n"
+	.string "Chi possiede conoscenze e tecniche\n"
 	.string "per sopravvivere?\p"
 	.string "I POKéMON RANGER, ecco chi!$"
 
 Route119_Text_JacksonDefeat:
-	.string "Non avevo abbastanza conoscenze\n"
-	.string "sui POKéMON…$"
+	.string "Non avevo abbastanza esperienza\n"
+	.string "con i POKéMON…$"
 
 Route119_Text_JacksonPostBattle:
 	.string "Allontanarsi dalla civiltà e risvegliare\n"
 	.string "lo spirito selvaggio che è in noi!\p"
-	.string "Questa è la nostra visione.$"
+	.string "Questa è la nostra filosofia.$"
 
 Route119_Text_JacksonRegister:
 	.string "Spero che mi concederai una rivincita\n"
