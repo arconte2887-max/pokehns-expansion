@@ -16,7 +16,7 @@ Ecruteak_Text_ItemfinderTrueSpirit:
 Ecruteak_Text_ItemfinderExplanation:
 	.string "Ci sono molti strumenti sparsi\n"
 	.string "in giro, anche se non si notano.\p"
-	.string "Usa il CERCASPETTRO per controllare se\n"
+	.string "Usa il CERCASTRUMENTI per controllare se\n"
 	.string "c'è uno strumento per terra vicino a te.\p"
 	.string "Non indica il punto esatto,\n"
 	.string "quindi dovrai cercarlo da solo.\p"
