@@ -196,11 +196,6 @@ gFameCheckerFlavorText_Erika0:: @ 0x81AE009
 	.string "ERIKA\l"
 	.string "La principessa amante della natura!$"
 
-
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}CELADON CITY POKéMON GYM\n"
-	.string "LEADER: ERIKA\l"
-	.string "The Nature-Loving Princess!$"
-
 gFameCheckerFlavorText_Erika1:: @ 0x81AE072
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo di POKéMON preferito?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Studio l'arte della composizione\n"
