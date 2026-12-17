@@ -1828,93 +1828,91 @@ Route114_Text_NancyPostBattle:
 
 Route114_Text_SteveIntro:
 	.string "Ufufufufufu…\n"
-	.string "Want to battle against my POKéMON?$"
+	.string "Vuoi lottare contro i miei POKéMON?$"
 
 Route114_Text_SteveDefeat:
-	.string "M-My POKéMON…$"
+	.string "I-i miei POKéMON…$"
 
 Route114_Text_StevePostBattle:
-	.string "A big body that's all lumpy and hard,\n"
-	.string "enormous horns, and vicious fangs…\p"
+	.string "Un corpo enorme, pieno di protuberanze,\n"
+	.string "corna gigantesche e zanne feroci…\p"
 	.string "Ufufufufu…\n"
-	.string "I wish I had a POKéMON like that…$"
+	.string "Vorrei tanto un POKéMON così…$"
 
 Route114_Text_SteveRegister:
-	.string "Don't forget what you've done to me!\n"
-	.string "I'll make it so you can't forget!$"
+	.string "Non dimenticare ciò che mi hai fatto!\n"
+	.string "Farò in modo che tu non possa scordarlo!$"
 
 Route114_Text_SteveRematchIntro:
 	.string "Ufufufufufu…\n"
-	.string "Come on, battle my POKéMON…$"
+	.string "Dai, affronta i miei POKéMON…$"
 
 Route114_Text_SteveRematchDefeat:
-	.string "I feel so lucky getting to see your\n"
-	.string "POKéMON…$"
+	.string "Mi sento così fortunato a poter vedere\n"
+	.string "i tuoi POKéMON…$"
 
 Route114_Text_StevePostRematch:
 	.string "Ufufufufufu…\p"
-	.string "When I see POKéMON battling, I get all\n"
-	.string "shivery and shaky…$"
+	.string "Quando vedo i POKéMON lottare,\n"
+	.string "mi vengono i brividi…$"
 
 Route114_Text_BernieIntro:
-	.string "If you're lighting a campfire,\n"
-	.string "make sure you have water handy.$"
+	.string "Se accendi un falò,\n"
+	.string "assicurati di avere dell'acqua a portata di mano.$"
 
 Route114_Text_BernieDefeat:
-	.string "Thanks for dousing my fire!$"
+	.string "Grazie per aver spento il mio fuoco!$"
 
 Route114_Text_BerniePostBattle:
-	.string "You really do have to be careful with\n"
-	.string "any sort of fire in a forest.\p"
-	.string "Don't ever underestimate the power\n"
-	.string "of fire.$"
+	.string "Bisogna fare molta attenzione con\n"
+	.string "qualsiasi tipo di fuoco nel bosco.\p"
+	.string "Non sottovalutare mai la sua potenza.$"
 
 Route114_Text_BernieRegister:
-	.string "You set my spirit on fire.\n"
-	.string "Let's register each other!$"
+	.string "Hai acceso il mio spirito.\n"
+	.string "Registriamoci a vicenda!$"
 
 Route114_Text_BernieRematchIntro:
-	.string "Have you learned to keep water handy\n"
-	.string "for campfires?$"
+	.string "Hai imparato a tenere dell'acqua\n"
+	.string "a portata di mano quando accendi un falò?$"
 
 Route114_Text_BernieRematchDefeat:
-	.string "I got hosed down before I could\n"
-	.string "flare up, I guess.$"
+	.string "Mi hai spento prima che potessi\n"
+	.string "divampare, a quanto pare.$"
 
 Route114_Text_BerniePostRematch:
-	.string "You really do have to be careful with\n"
-	.string "any sort of fire in a forest.\p"
-	.string "Don't ever underestimate the power\n"
-	.string "of fire.$"
+	.string "Bisogna fare molta attenzione con\n"
+	.string "qualsiasi tipo di fuoco nel bosco.\p"
+	.string "Non sottovalutare mai la sua potenza.$"
 
 Route114_Text_ClaudeIntro:
-	.string "If we were fishing, you wouldn't stand\n"
-	.string "a chance against me.\l"
-	.string "So, bring on your POKéMON!$"
+	.string "Se pescassimo, non avresti\n"
+	.string "nessuna possibilità contro di me.\l"
+	.string "Quindi fatti sotto con i POKéMON!$"
 
 Route114_Text_ClaudeDefeat:
-	.string "If we were fishing, I would've won…$"
+	.string "Se avessimo pescato, avrei vinto…$"
 
 Route114_Text_ClaudePostBattle:
-	.string "I think I'll try my luck at landing\n"
-	.string "a big one at METEOR FALLS.\p"
-	.string "There has to be something in there.\n"
-	.string "I just know it.$"
+	.string "Credo che proverò a pescare qualcosa\n"
+	.string "di grosso alle CASCATE METEORO.\p"
+	.string "Sono certo che lì ci sia qualcosa.\n"
+	.string "Ne sono sicuro.$"
 
 Route114_Text_NolanIntro:
-	.string "I like to fish. But I also like to\n"
-	.string "battle!\p"
-	.string "If anyone challenges me, I'm there,\n"
-	.string "even if I'm fishing.$"
+	.string "Mi piace pescare, ma mi piace anche\n"
+	.string "lottare!\p"
+	.string "Se qualcuno mi sfida, accetto,\n"
+	.string "anche mentre sto pescando.$"
 
 Route114_Text_NolanDefeat:
-	.string "I like to battle, but that doesn't\n"
-	.string "mean I'm good at it…$"
+	.string "Mi piace lottare, ma non significa\n"
+	.string "che sia bravo…$"
 
 Route114_Text_NolanPostBattle:
-	.string "This time I'll do it!\p"
-	.string "I always think that, so I can't walk\n"
-	.string "away from fishing or POKéMON.$"
+	.string "Stavolta ci riuscirò!\p"
+	.string "Lo penso sempre, quindi non riesco\n"
+	.string "a rinunciare né alla pesca né ai POKéMON.$"
 
 Route114_Text_TyraIntro:
 	.string "TYRA: Well, sure.\n"
