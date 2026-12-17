@@ -4590,197 +4590,197 @@ Route133_Text_FranklinPostBattle:
 	.string "Devo essere maledetto…$"
 
 Route133_Text_DebraIntro:
-	.string "I've led a life of woe and misery…\n"
-	.string "I've been cast away, and this is where\l"
-	.string "I've drifted…$"
+	.string "Ho vissuto una vita di dolore e\n"
+	.string "miseria… Sono stata abbandonata e\l"
+	.string "la corrente mi ha trascinata fin qui…$"
 
 Route133_Text_DebraDefeat:
-	.string "Another loss…$"
+	.string "Un'altra sconfitta…$"
 
 Route133_Text_DebraPostBattle:
-	.string "A life adrift…\n"
-	.string "I don't want it anymore!$"
+	.string "Una vita alla deriva…\n"
+	.string "Non la voglio più!$"
 
 Route133_Text_LindaIntro:
-	.string "Welcome!\n"
-	.string "I've been expecting you!$"
+	.string "Benvenuto!\n"
+	.string "Ti stavo aspettando!$"
 
 Route133_Text_LindaDefeat:
-	.string "No! Please!$"
+	.string "No! Ti prego!$"
 
 Route133_Text_LindaPostBattle:
-	.string "A strong child TRAINER…\n"
-	.string "That's so annoying!$"
+	.string "Un giovane ALLENATORE così forte…\n"
+	.string "Che irritazione!$"
 
 Route133_Text_WarrenIntro:
-	.string "I want to win like everyone else, but I\n"
-	.string "won't raise POKéMON like everyone else.$"
+	.string "Voglio vincere come tutti gli altri, ma\n"
+	.string "non alleverò i POKéMON come fanno loro.$"
 
 Route133_Text_WarrenDefeat:
-	.string "Darn it!\n"
-	.string "My way is still too slack!$"
+	.string "Accidenti!\n"
+	.string "Il mio metodo è ancora troppo blando!$"
 
 Route133_Text_WarrenPostBattle:
-	.string "It's way more fun to do things the way\n"
-	.string "I want than to be like everybody else.\l"
-	.string "I mean, that's obvious!$"
+	.string "È molto più divertente fare le cose\n"
+	.string "a modo mio che comportarmi come tutti.\l"
+	.string "Mi sembra ovvio!$"
 
 Route133_Text_BeckIntro:
-	.string "I came all the way out here with my\n"
-	.string "BIRD POKéMON.$"
+	.string "Sono arrivato fin qui insieme ai miei\n"
+	.string "POKéMON UCCELLO.$"
 
 Route133_Text_BeckDefeat:
-	.string "You…\n"
-	.string "You're stunningly cool!$"
+	.string "Tu…\n"
+	.string "Sei incredibilmente in gamba!$"
 
 Route133_Text_BeckPostBattle:
-	.string "I'd like to go back to FORTREE,\n"
-	.string "but I've grown to like this place, too.$"
+	.string "Vorrei tornare a FORESTOPOLI,\n"
+	.string "ma ormai mi sono affezionato anche a questo posto.$"
 
 Route133_Text_MollieIntro:
-	.string "I must have battled thousands\n"
-	.string "of times. I've lost count.$"
+	.string "Devo aver lottato migliaia di volte.\n"
+	.string "Ho perso il conto.$"
 
 Route133_Text_MollieDefeat:
-	.string "I may have lost thousands of times,\n"
-	.string "but a loss still stings.$"
+	.string "Forse ho perso migliaia di volte,\n"
+	.string "ma una sconfitta brucia sempre.$"
 
 Route133_Text_MolliePostBattle:
-	.string "Keep at this, youngster. So you can\n"
-	.string "become like my husband and me.$"
+	.string "Continua così, giovanotto. Potrai\n"
+	.string "diventare come me e mio marito.$"
 
 Route133_Text_ConorIntro:
-	.string "Young people are too happy to go with\n"
-	.string "the flow. They're without direction.$"
+	.string "I giovani seguono troppo volentieri\n"
+	.string "la corrente. Non hanno una direzione.$"
 
 Route133_Text_ConorDefeat:
-	.string "You have a firm sense of purpose.$"
+	.string "Hai uno scopo ben preciso.$"
 
 Route133_Text_ConorPostBattle:
-	.string "Don't let others lead you astray.\n"
-	.string "Don't lose direction as you grow older.$"
+	.string "Non lasciare che gli altri ti sviano.\n"
+	.string "Non perdere la tua direzione crescendo.$"
 
 Route134_Text_JackIntro:
-	.string "Even those POKéMON that can swim are\n"
-	.string "carried along by the rapid currents.$"
+	.string "Anche i POKéMON capaci di nuotare\n"
+	.string "vengono trascinati dalle forti correnti.$"
 
 Route134_Text_JackDefeat:
 	.string "Aiyeeeeh!$"
 
 Route134_Text_JackPostBattle:
-	.string "I think POKéMON enjoy the fast-running\n"
-	.string "currents around these parts.$"
+	.string "Credo che ai POKéMON piacciano le\n"
+	.string "correnti impetuose di queste zone.$"
 
 Route134_Text_LaurelIntro:
-	.string "My LUVDISC are looking for a fun\n"
-	.string "match. Will you join us?$"
+	.string "I miei LUVDISC cercano una lotta\n"
+	.string "divertente. Vuoi unirti a noi?$"
 
 Route134_Text_LaurelDefeat:
-	.string "Oopsie!$"
+	.string "Ops!$"
 
 Route134_Text_LaurelPostBattle:
-	.string "There's a collector who's after\n"
-	.string "the SCALES of LUVDISC.$"
+	.string "C'è un collezionista che cerca\n"
+	.string "le SQUAME dei LUVDISC.$"
 
 Route134_Text_AlexIntro:
-	.string "Okeydokey! That's enough rest, gang!\n"
-	.string "It's time for a match!$"
+	.string "Benissimo! Basta riposare, ragazzi!\n"
+	.string "È ora di lottare!$"
 
 Route134_Text_AlexDefeat:
-	.string "Tuckered out again…$"
+	.string "Sono di nuovo esausto…$"
 
 Route134_Text_AlexPostBattle:
-	.string "My BIRD POKéMON get tired quickly after\n"
-	.string "a long flight…$"
+	.string "I miei POKéMON UCCELLO si stancano\n"
+	.string "rapidamente dopo un lungo volo…$"
 
 Route134_Text_HitoshiIntro:
-	.string "You're a POKéMON TRAINER.\n"
-	.string "No need for words. We battle now.$"
+	.string "Sei un ALLENATORE POKéMON.\n"
+	.string "Non servono parole. Lottiamo.$"
 
 Route134_Text_HitoshiDefeat:
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 Route134_Text_HitoshiPostBattle:
-	.string "It was I who challenged you, and yet\n"
-	.string "I lost. I am deeply shamed…$"
+	.string "Sono stato io a sfidarti, eppure\n"
+	.string "ho perso. Mi vergogno profondamente…$"
 
 Route134_Text_AaronIntro:
-	.string "The savage tide in this area serves to\n"
-	.string "make us stronger than ever.$"
+	.string "La corrente impetuosa di questa zona\n"
+	.string "ci rende più forti che mai.$"
 
 Route134_Text_AaronDefeat:
-	.string "I willingly concede defeat.$"
+	.string "Accetto volentieri la sconfitta.$"
 
 Route134_Text_AaronPostBattle:
-	.string "We will return for more training at\n"
-	.string "METEOR FALLS.\p"
-	.string "If you'd like, you should go, too.\n"
-	.string "It will definitely toughen you up!$"
+	.string "Torneremo ad allenarci alle\n"
+	.string "CASCATE METEORO.\p"
+	.string "Se vuoi, dovresti andarci anche tu.\n"
+	.string "Ti renderanno sicuramente più forte!$"
 
 Route134_Text_KelvinIntro:
-	.string "O-our boat!\n"
-	.string "The tide carried it away!$"
+	.string "La-nostra barca!\n"
+	.string "La corrente l'ha trascinata via!$"
 
 Route134_Text_KelvinDefeat:
 	.string "Awawawawah!\n"
-	.string "Please, stop! Please!$"
+	.string "Ti prego, fermati! Ti prego!$"
 
 Route134_Text_KelvinPostBattle:
-	.string "If we can't SURF, how are we supposed\n"
-	.string "to get home?\p"
-	.string "Actually, I know a fainted POKéMON\n"
-	.string "can still SURF, but it feels wrong.$"
+	.string "Se non possiamo usare SURF, come\n"
+	.string "faremo a tornare a casa?\p"
+	.string "In realtà so che anche un POKéMON\n"
+	.string "esausto può usare SURF, ma non mi sembra giusto.$"
 
 Route134_Text_MarleyIntro:
-	.string "Can your POKéMON dodge our\n"
-	.string "lightning-quick attacks?$"
+	.string "I tuoi POKéMON riusciranno a evitare\n"
+	.string "i nostri attacchi fulminei?$"
 
 Route134_Text_MarleyDefeat:
-	.string "I never knew such a technique existed!\n"
-	.string "You've defeated us thoroughly.$"
+	.string "Non sapevo esistesse una tecnica simile!\n"
+	.string "Ci hai sconfitto senza lasciarci scampo.$"
 
 Route134_Text_MarleyPostBattle:
-	.string "I haven't lost my passion for speed.\n"
-	.string "I will try harder.$"
+	.string "Non ho perso la passione per la velocità.\n"
+	.string "Mi impegnerò ancora di più.$"
 
 Route134_Text_ReynaIntro:
-	.string "My POKéMON can't be taken down\n"
-	.string "easily!$"
+	.string "I miei POKéMON non si lasciano\n"
+	.string "sconfiggere facilmente!$"
 
 Route134_Text_ReynaDefeat:
-	.string "You're kidding!\n"
-	.string "Explain how I lost!$"
+	.string "Non ci credo!\n"
+	.string "Spiegami come ho fatto a perdere!$"
 
 Route134_Text_ReynaPostBattle:
-	.string "Haha!\n"
-	.string "You won, all right!\p"
-	.string "I'll work my way back up by taking on\n"
-	.string "TRAINERS I happen to meet!$"
+	.string "Ahah!\n"
+	.string "Hai proprio vinto!\p"
+	.string "Risalirò la china sfidando gli\n"
+	.string "ALLENATORI che incontrerò!$"
 
 Route134_Text_HudsonIntro:
-	.string "Listen, have you seen another SAILOR\n"
-	.string "around here?$"
+	.string "Senti, hai visto un altro MARINAIO\n"
+	.string "da queste parti?$"
 
 Route134_Text_HudsonDefeat:
-	.string "Now, that's something!$"
+	.string "Questo sì che è notevole!$"
 
 Route134_Text_HudsonPostBattle:
-	.string "Our boat drifted out to sea.\p"
-	.string "My buddy's a timid fellow, so I'm\n"
-	.string "worried about him.$"
+	.string "La nostra barca è andata alla deriva.\p"
+	.string "Il mio compagno è un tipo timido,\n"
+	.string "e sono preoccupato per lui.$"
 
 VSSeeker_Text_BatteryNotChargedNeedXSteps::
-	.string "The battery isn't charged enough.\p"
-	.string "No. of steps required to fully\n"
-	.string "charge the battery: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
+	.string "La batteria non è abbastanza carica.\p"
+	.string "Passi necessari per caricare\n"
+	.string "completamente la batteria: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_NoTrainersWithinRange::
-	.string "There are no Trainers within range\n"
-	.string "who can battle…\p"
-	.string "The VS Seeker was turned off.{PAUSE_UNTIL_PRESS}$"
+	.string "Non ci sono ALLENATORI nei dintorni\n"
+	.string "disponibili a lottare…\p"
+	.string "Il Cercasfide è stato disattivato.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_TrainersNotReady::
-	.string "The other Trainers don't appear\n"
-	.string "to be ready for battle.\p"
-	.string "Let's wait till later.{PAUSE_UNTIL_PRESS}$"
+	.string "Gli altri ALLENATORI non sembrano\n"
+	.string "pronti a lottare.\p"
+	.string "Aspettiamo un altro momento.{PAUSE_UNTIL_PRESS}$"
