@@ -1410,85 +1410,85 @@ Route111_Text_BrookeRematchIntro:
 	.string "i tuoi POKéMON?$"
 
 Route111_Text_BrookeRematchDefeat:
-	.string "You've taught them good moves!$"
+	.string "Hai insegnato loro delle belle mosse!$"
 
 Route111_Text_BrookePostRematch:
-	.string "Maybe I should have stopped my\n"
-	.string "POKéMON from evolving until they\l"
-	.string "learned better moves…$"
+	.string "Forse avrei dovuto impedire ai miei\n"
+	.string "POKéMON di evolversi finché non\l"
+	.string "avessero imparato mosse migliori…$"
 
 Route111_Text_CeliaIntro:
-	.string "I shouldn't have come to a place like\n"
-	.string "this for a picnic!$"
+	.string "Non sarei dovuta venire a fare un\n"
+	.string "picnic in un posto come questo!$"
 
 Route111_Text_CeliaDefeat:
-	.string "Aww!\n"
-	.string "I really shouldn't have come!$"
+	.string "Uffa!\n"
+	.string "Non sarei dovuta venire!$"
 
 Route111_Text_CeliaPostBattle:
-	.string "In a sandstorm like this, I can't set\n"
-	.string "the places for a picnic even with my\l"
-	.string "GO-GOGGLES on…$"
+	.string "Con una tempesta di sabbia così,\n"
+	.string "non posso nemmeno preparare il picnic\l"
+	.string "con gli OCCHIALI DA DESERTO…$"
 
 Route111_Text_BryanIntro:
-	.string "How tough are you?\n"
-	.string "We shall expose that secret!$"
+	.string "Quanto sei forte?\n"
+	.string "Scopriremo questo segreto!$"
 
 Route111_Text_BryanDefeat:
-	.string "Oh! Your strength!\n"
-	.string "It is shrouded in mystery!$"
+	.string "Oh! La tua forza!\n"
+	.string "È avvolta nel mistero!$"
 
 Route111_Text_BryanPostBattle:
-	.string "This desert hoards mysteries in\n"
-	.string "its shifting sands!$"
+	.string "Questo deserto nasconde misteri\n"
+	.string "tra le sue sabbie mobili!$"
 
 Route111_Text_BrandenIntro:
-	.string "I'll give you some of my sandwich\n"
-	.string "if you'll lose.$"
+	.string "Ti darò un po' del mio panino\n"
+	.string "se ti lasci battere.$"
 
 Route111_Text_BrandenDefeat:
-	.string "Tch! I thought a sandwich would be\n"
-	.string "enough of a bribe…$"
+	.string "Tsk! Credevo che un panino fosse\n"
+	.string "una ricompensa sufficiente…$"
 
 Route111_Text_BrandenPostBattle:
-	.string "My SANDSHREW loves eating\n"
-	.string "my sandwiches.$"
+	.string "Il mio SANDSHREW adora mangiare\n"
+	.string "i miei panini.$"
 
 Route111_Text_TyronIntro:
-	.string "This is my favorite kind of POKéMON!$"
+	.string "Questo è il mio tipo di POKéMON preferito!$"
 
 Route111_Text_TyronDefeat:
-	.string "Wait!\n"
-	.string "Did you get a good look at my POKéMON?$"
+	.string "Aspetta!\n"
+	.string "Hai visto bene il mio POKéMON?$"
 
 Route111_Text_TyronPostBattle:
-	.string "When having a battle, I get a kick out\n"
-	.string "of showing off my POKéMON.\p"
-	.string "I bet everyone feels that way when\n"
-	.string "they enter a battle!$"
+	.string "Quando lotto, mi diverto a mostrare\n"
+	.string "i miei POKéMON.\p"
+	.string "Immagino che tutti si sentano così\n"
+	.string "quando affrontano una lotta!$"
 
 Route111_Text_CelinaIntro:
-	.string "Show me how to put a little excitement\n"
-	.string "into my life.$"
+	.string "Insegnami a dare un po' di brio\n"
+	.string "alla mia vita.$"
 
 Route111_Text_CelinaDefeat:
-	.string "Oh… My…\n"
-	.string "That was too much excitement.$"
+	.string "Oh… cielo…\n"
+	.string "È stata troppa emozione.$"
 
 Route111_Text_CelinaPostBattle:
-	.string "My pulse is still racing.\n"
-	.string "You're one fabulous TRAINER.$"
+	.string "Il cuore mi batte ancora forte.\n"
+	.string "Sei un ALLENATORE straordinario.$"
 
 Route111_Text_HaydenIntro:
-	.string "When you're as famished as I am,\n"
-	.string "there is no room for pity!$"
+	.string "Quando hai tanta fame quanto me,\n"
+	.string "non c'è spazio per la pietà!$"
 
 Route111_Text_HaydenDefeat:
-	.string "Groan…$"
+	.string "Uff…$"
 
 Route111_Text_HaydenPostBattle:
-	.string "My stomach is grumbling!\n"
-	.string "Maybe I can grill some BERRIES…$"
+	.string "Mi brontola lo stomaco!\n"
+	.string "Forse potrei grigliare delle BACCHE…$"
 
 Route111_Text_BiancaIntro:
 	.string "Did you come from MAUVILLE?\n"
