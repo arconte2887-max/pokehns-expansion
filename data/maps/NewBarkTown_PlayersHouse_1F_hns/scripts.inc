@@ -157,45 +157,45 @@ NewBarkTown_PlayersHouse_1F_EventScript_ExitSavings::
 	return
 
 NewBarkTown_PlayersHouse_1F_Text_MomAnythingElse:
-	.string "Is there anything else I can\n"
-	.string "help you with, sweetie?$"
+	.string "C'è qualcos'altro in cui posso\n"
+	.string "aiutarti, tesoro?$"
 
 NewBarkTown_PlayersHouse_1F_Text_CurrentSavings:
-	.string "I'm holding {STR_VAR_2}\n"
-	.string "for you right now.$"
+	.string "Ti sto conservando {STR_VAR_2}\n"
+	.string "in questo momento.$"
 
 NewBarkTown_PlayersHouse_1F_Text_EnableSaving:
-	.string "Do you want me to save some of the\n"
-	.string "money you earn?$"
+	.string "Vuoi che metta da parte una parte\n"
+	.string "dei soldi che guadagni?$"
 
 NewBarkTown_PlayersHouse_1F_Text_SavingEnabled:
-	.string "Okay! I'll save 25% of\n"
-	.string "the money you earn from battles.$"
+	.string "Va bene! Metterò da parte il 25%\n"
+	.string "dei soldi che guadagni nelle lotte.$"
 
 NewBarkTown_PlayersHouse_1F_Text_DisableSaving:
-	.string "Would you like me to stop\n"
-	.string "saving for you?$"
+	.string "Vuoi che smetta di\n"
+	.string "mettere da parte i tuoi soldi?$"
 
 NewBarkTown_PlayersHouse_1F_Text_SavingDisabled:
-	.string "Okay, I'll stop saving for now.$"
+	.string "Va bene, per ora smetterò di risparmiare.$"
 
 NewBarkTown_PlayersHouse_1F_Text_Goodbye:
-	.string "Take care, sweetie!$"
+	.string "Abbi cura di te, tesoro!$"
 
 NewBarkTown_PlayersHouse_1F_Text_DepositSuccess:
-	.string "MOM: Sounds good! I'll put that in\n"
-	.string "savings for you.$"
+	.string "MAMMA: Va bene! Metterò quei soldi\n"
+	.string "da parte per te.$"
 
 NewBarkTown_PlayersHouse_1F_Text_WithdrawSuccess:
-	.string "MOM: Here you go!$"
+	.string "MAMMA: Ecco a te!$"
 
 NewBarkTown_PlayersHouse_1F_Text_NoMoneyToDeposit:
-	.string "MOM: You don't have any money to\n"
-	.string "deposit right now, sweetie.$"
+	.string "MAMMA: Al momento non hai soldi da\n"
+	.string "depositare, tesoro.$"
 
 NewBarkTown_PlayersHouse_1F_Text_NoMoneyToWithdraw:
-	.string "MOM: I haven't saved any money\n"
-	.string "for you yet, honey.$"
+	.string "MAMMA: Non ho ancora messo da parte\n"
+	.string "nessun soldo per te, tesoro.$"
 
 NewBarkTown_PlayersHouse_1F_EventScript_MomsIntroTrigger1::
 	lock
@@ -303,56 +303,56 @@ NewBarkTown_PlayersHouse_1F_MovementFaceLeft:
 	step_end
 
 NewBarkTown_PlayersHouse_1F_Text_ElmsLookingForYou:
-	.string "Oh, {PLAYER}…! Our neighbor,\n"
-	.string "PROF.ELM, was looking for you.\p"
-	.string "He said he wanted you to do\n"
-	.string "something for him.\p"
-	.string "Oh! I almost forgot! Your POKéGEAR\n"
-	.string "is back from the repair shop.\p"
-	.string "Here you go!$"
+	.string "Oh, {PLAYER}…! Il nostro vicino,\n"
+	.string "il PROF. ELM, ti stava cercando.\p"
+	.string "Ha detto che voleva chiederti di fare\n"
+	.string "qualcosa per lui.\p"
+	.string "Oh! Quasi dimenticavo! Il tuo POKéGEAR\n"
+	.string "è tornato dal negozio di riparazioni.\p"
+	.string "Ecco a te!$"
 
 NewBarkTown_PlayersHouse_1F_Text_ObtainedPokeGear:
-	.string "{PLAYER} obtained the POKéGEAR.$"
+	.string "{PLAYER} ha ottenuto il POKéGEAR.$"
 
 NewBarkTown_PlayersHouse_1F_Text_ExplainPokeGear:
-	.string "MOM: Phone numbers are stored\n"
-	.string "in memory.\p"
-	.string "Just choose a name you want to call.\n"
-	.string "I've already registered my number.\p"
-	.string "Gee, isn't that convenient?$"
+	.string "MAMMA: I numeri di telefono vengono salvati\n"
+	.string "in memoria.\p"
+	.string "Ti basta scegliere il nome che vuoi chiamare.\n"
+	.string "Ho già registrato il mio numero.\p"
+	.string "Non è comodo?$"
 
 NewBarkTown_PlayersHouse_1F_Text_WearTheseRunningShoes:
-	.string "Oh, and don't forget your\n"
-	.string "RUNNING SHOES!$"
+	.string "Oh, e non dimenticare le tue\n"
+	.string "SCARPE DA CORSA!$"
 
 NewBarkTown_PlayersHouse_1F_Text_SwitchShoesWithRunningShoes:
-	.string "{PLAYER} switched shoes with the\n"
-	.string "RUNNING SHOES.$"
+	.string "{PLAYER} ha indossato le\n"
+	.string "SCARPE DA CORSA.$"
 
 NewBarkTown_PlayersHouse_1F_Text_ExplainRunningShoes:
-	.string "MOM: {PLAYER}, press the B Button\n"
-	.string "while wearing these to run fast!$"
+	.string "MAMMA: {PLAYER}, premi il pulsante B\n"
+	.string "mentre le indossi per correre velocemente!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomHurryUpElmIsWaiting:
-	.string "MOM: PROF.ELM is waiting for you.\p"
-	.string "Hurry up, baby!$"
+	.string "MAMMA: Il PROF. ELM ti sta aspettando.\p"
+	.string "Sbrigati, tesoro!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomsFriend:
-	.string "Hi, {PLAYER}!\p"
-	.string "I'm visiting!\p"
-	.string "Have you heard?\p"
-	.string "My daughter is adamant about\n"
-	.string "becoming PROF.ELM's assistant.\p"
-	.string "She really loves POKéMON!$"
+	.string "Ciao, {PLAYER}!\p"
+	.string "Sono venuta a trovarti!\p"
+	.string "Hai saputo?\p"
+	.string "Mia figlia è determinata a\n"
+	.string "diventare l'assistente del PROF. ELM.\p"
+	.string "Adora davvero i POKéMON!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomLeaving:
-	.string "MOM: Wow, that's a cute POKéMON.\n"
-	.string "Where did you get it?\p"
+	.string "MAMMA: Wow, che POKéMON carino.\n"
+	.string "Dove l'hai trovato?\p"
 	.string "…\p"
-	.string "So, you're leaving on an adventure...\n"
-	.string "That does sound challenging...\p"
-	.string "Just be careful.\p"
-	.string "POKéMON are your friends.\n"
-	.string "You need to work as a team.\p"
-	.string "Now, go on!\n"
-	.string "I'm behind you all the way!$"
+	.string "Quindi parti per un'avventura...\n"
+	.string "Sembra una bella sfida...\p"
+	.string "Fai attenzione.\p"
+	.string "I POKéMON sono tuoi amici.\n"
+	.string "Dovete collaborare come una squadra.\p"
+	.string "Ora vai!\n"
+	.string "Farò sempre il tifo per te!$"
