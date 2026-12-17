@@ -100,7 +100,7 @@ CianwoodCity_Text_ManiacHowsdoing:
 CianwoodCity_Text_ManiacAskReturn:
 	.string "Ciao! Come sta il mio POKéMON?\p"
 	.string "Credo di essere al sicuro, quindi posso\n"
-	.string "have it tornare?$"
+	.string "riaverlo?$"
 
 CianwoodCity_Text_ManiacThankYou:
 	.string "Grazie!$"
