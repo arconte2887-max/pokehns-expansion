@@ -20,8 +20,8 @@ GoldenrodCity_FlowerShop_EventScript_MintClerkNotReady::
 	end
 
 GoldenrodCity_FlowerShop_Text_MintClerkNotReady:
-	.string "We are currently out of stock.\p"
-	.string "Please come back later.$"
+	.string "Al momento siamo senza scorte.\p"
+	.string "Torna più tardi.$"
 
 	.align 2
 GoldenrodCity_FlowerShop_Mints:
@@ -109,53 +109,53 @@ GoldenrodCity_FlowerShop_EventScript_Floria3::
 	end
 
 GoldenrodCity_FlowerShop_Text_Floria:
-	.string "When I told my sis about the jiggly\n"
-	.string "tree, she said it's dangerous.\p"
-	.string "If I beat WHITNEY, I wonder if\n"
-	.string "she'll lend me her water bottle…$"
+	.string "Quando ho raccontato a mia sorella dell'albero\n"
+	.string "che si muove, ha detto che è pericoloso.\p"
+	.string "Mi chiedo se, battendo CHIARA,\n"
+	.string "mi presterà il suo annaffiatoio…$"
 
 GoldenrodCity_FlowerShop_Text_Owner1:
-.string "Apparently, there is an odd tree\n"
-.string "on ROUTE 36.\p"
-.string "They say it dances when you water\n"
-.string "it...\p"
-.string "Oh, of course not!\p"
-.string "This is a flower shop, so we do\n"
-.string "have watering cans...\p"
-.string "But I cannot let you have one!\n"
-.string "It's too dangerous!\p"
-.string "Well, maybe if you manage to\n"
-.string "defeat gym leader WHITNEY, it\l"
-.string "might be okay.$"
+.string "A quanto pare, c'è uno strano albero\n"
+.string "sul PERCORSO 36.\p"
+.string "Si dice che balli quando lo annaffi\n"
+.string "...\p"
+.string "Oh, certo che no!\p"
+.string "Questo è un negozio di fiori, quindi vendiamo\n"
+.string "annaffiatoi...\p"
+.string "Ma non posso dartene uno!\n"
+.string "È troppo pericoloso!\p"
+.string "Beh, forse se riuscirai a\n"
+.string "sconfiggere la CAPOPALESTRA CHIARA, allora\l"
+.string "potrei dartelo.$"
 
 GoldenrodCity_FlowerShop_Text_Owner2:
-.string "Apparently, there is an odd tree\n"
-.string "on ROUTE 36.\p"
-.string "They say it dances when you water\n"
-.string "it...\p"
-.string "Oh, that's a PLAINBADGE from\n"
-.string "the GOLDENROD GYM!\p"
-.string "Did you defeat WHITNEY?!\p"
-.string "Well, then there's nothing to worry\n"
-.string "about, is there?\p"
-.string "I'll let you use this SQUIRTBOTTLE\n"
-.string "for a while then.\l"
+.string "A quanto pare, c'è uno strano albero\n"
+.string "sul PERCORSO 36.\p"
+.string "Si dice che balli quando lo annaffi\n"
 .string "...\p"
-.string "Oh, never mind. Keep it!$"
+.string "Oh, quella è la MEDAGLIA PIANA della\n"
+.string "PALESTRA di FIORDOROPOLI!\p"
+.string "Hai sconfitto CHIARA?!\p"
+.string "Beh, allora non c'è nulla di cui preoccuparsi\n"
+.string "vero?\p"
+.string "Ti presterò questo ANNAFFIATOIO\n"
+.string "per un po'.\l"
+.string "...\p"
+.string "Oh, lascia perdere. Tienilo!$"
 
 GoldenrodCity_FlowerShop_Text_Owner3:
-.string "The odd tree is on ROUTE 36.\n"
-.string "Please be careful!$"
+.string "The odd tree is sul PERCORSO 36.\n"
+.string "Fai attenzione!$"
 
 GoldenrodCity_FlowerShop_Text_Owner4:
-    .string "Lalala lalalala. Have plenty of\n"
-    .string "water, my lovely!$"
+    .string "Lalala lalalala. Bevi tanta\n"
+    .string "acqua, tesoro mio!$"
 
 GoldenrodCity_FlowerShop_Text_FloriaYouBeatWhitney:
-    .string "Wow, you beat WHITNEY? Cool!$"
+    .string "Wow, hai battuto CHIARA? Forte!$"
 
 GoldenrodCity_FlowerShop_Text_FloriaItWasAMon:
-    .string "So it really was a POKéMON!$"
+    .string "Allora era davvero un POKéMON!$"
 
 
 GoldenrodCity_FlowerShop_EventScript_RandomBerryGirl::
