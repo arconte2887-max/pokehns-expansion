@@ -202,8 +202,8 @@ BlackthornGrampsRefusesEntryText:
 	.string "Per favore, vattene.$"
 
 BlackthornGrampsGrantsEntryText:
-	.string "Se SANDRA lo permette, anche suo non-\n"
-	.string "no, il nostro MAESTRO, acconsentirà.\p"
+	.string "Se SANDRA lo permette, anche suo nonno,\n"
+	.string "il nostro MAESTRO, acconsentirà.\p"
 	.string "Puoi entrare.$"
 
 BlackBeltText_VoicesInMyHead:
