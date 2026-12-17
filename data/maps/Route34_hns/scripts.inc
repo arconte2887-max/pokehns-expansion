@@ -124,160 +124,160 @@ Route34_EventScript_Item_Embargo::
 
 
 Route34_Text_YoungsterSamuel_Seen:
-	.string "Hey! I'm looking for MANKEY!$"
+	.string "Ehi! Sto cercando un MANKEY!$"
 
 Route34_Text_YoungsterSamuel_Beaten:
-	.string "Beaten by a passing stranger!$"
+	.string "Battuto da uno sconosciuto di passaggio!$"
 
 Route34_Text_YoungsterSamuel_After:
-	.string "I'm going to train even harder.\p"
-	.string "After all, I'm trying to become\n"
-	.string "a GYM LEADER.$"
+	.string "Mi allenerò ancora più duramente.\p"
+	.string "Voglio diventare\n"
+	.string "un CAPOPALESTRA.$"
 
 Route34_Text_YoungsterIan_Seen:
-	.string "I'm the best in my class at\n"
-	.string "POKéMON.$"
+	.string "Sono il migliore della mia classe\n"
+	.string "con i POKéMON.$"
 
 Route34_Text_YoungsterIan_Beaten:
-	.string "No! There are better trainers…$"
+	.string "No! Ci sono Allenatori più forti…$"
 
 Route34_Text_YoungsterIan_After:
-	.string "I'm trying hard so I can be the\n"
-	.string "star in my class.$"
+	.string "Mi sto impegnando per diventare\n"
+	.string "il migliore della classe.$"
 
 Route34_Text_CamperTodd_Seen:
-	.string "I'm confident in my ability to\n"
-	.string "raise POKéMON.\p"
-	.string "Want to see?$"
+	.string "Sono sicuro delle mie capacità\n"
+	.string "raise con i POKéMON.\p"
+	.string "Vuoi vedere?$"
 
 Route34_Text_CamperTodd_Beaten:
-	.string "Did I screw up my training?$"
+	.string "Ho sbagliato qualcosa nell'allenamento?$"
 
 Route34_Text_CamperTodd_After:
-	.string "Maybe I should take one to DAY-CARE,\n"
-	.string "or maybe use some items…$"
+	.string "Forse dovrei affidarne uno alla PENSIONE,\n"
+	.string "oppure usare qualche strumento…$"
 
 Route34_Text_ToddRegister:
-	.string "Maybe I should take one to DAY-CARE,\n"
-	.string "or maybe use some items…$"
+	.string "Forse dovrei affidarne uno alla PENSIONE,\n"
+	.string "oppure usare qualche strumento…$"
 
 Route34_Text_ToddRematchIntro:
-	.string "I'm confident in my ability to\n"
-	.string "raise POKéMON.\p"
-	.string "Want to see?$"
+	.string "Sono sicuro delle mie capacità\n"
+	.string "raise con i POKéMON.\p"
+	.string "Vuoi vedere?$"
 
 Route34_Text_ToddRematchDefeat:
-	.string "Did I screw up my training?$"
+	.string "Ho sbagliato qualcosa nell'allenamento?$"
 
 Route34_Text_ToddPostRematch:
-	.string "Maybe I should take one to DAY-CARE,\n"
-	.string "or maybe use some items…$"
+	.string "Forse dovrei affidarne uno alla PENSIONE,\n"
+	.string "oppure usare qualche strumento…$"
 
 Route34_Text_GinaRegister:
-	.string "You're too strong to be a\n"
-	.string "practice partner.$"
+	.string "Sei troppo forte per essere un\n"
+	.string "compagno di allenamento.$"
 
 Route34_Text_PicnickerGina_Seen:
-	.string "Are you a TRAINER?\p"
-	.string "Let's have a practice battle.$"
+	.string "Sei un ALLENATORE?\p"
+	.string "Facciamo una lotta di prova.$"
 
 Route34_Text_PicnickerGina_Beaten:
-	.string "Oh, no! I just can't win…$"
+	.string "Oh, no! Non riesco proprio a vincere…$"
 
 Route34_Text_PicnickerGina_After:
-	.string "You're too strong to be a\n"
-	.string "practice partner.$"
+	.string "Sei troppo forte per essere un\n"
+	.string "compagno di allenamento.$"
 
 Route34_Text_OfficerKeith_Seen:
-	.string "Who goes there?\n"
-	.string "What are you up to?$"
+	.string "Chi va là?\n"
+	.string "Che cosa stai facendo?$"
 
 Route34_Text_OfficerKeith_Win:
-	.string "You're a tough little kid.$"
+	.string "Sei un ragazzino tosto.$"
 
 Route34_Text_OfficerKeith_After:
-	.string "Yep, nothing wrong today.\p"
-	.string "Be good and stay out of trouble.$"
+	.string "Già, oggi è tutto tranquillo.\p"
+	.string "Fa' il bravo e non cacciarti nei guai.$"
 
 Route34_Text_OfficerKeith_Daytime:
-	.string "I'm on patrol for suspicious\n"
-	.string "individuals.$"
+	.string "Sono di pattuglia, cerco\n"
+	.string "individui sospetti.$"
 
 Route34_Text_PokefanBrandon_Seen:
-	.string "I just got my POKéMON back from\n"
-	.string "DAY-CARE.\p"
-	.string "Let's see how much stronger it got!$"
+	.string "Ho appena ripreso il mio POKéMON\n"
+	.string "dalla PENSIONE.\p"
+	.string "Vediamo quanto è diventato più forte!$"
 
 Route34_Text_PokefanBrandon_Beaten:
-	.string "Why does it end this way?$"
+	.string "Perché è finita così?$"
 
 Route34_Text_PokefanBrandon_After:
-	.string "My POKéMON came back with new moves.\p"
-	.string "That confounded me to no end!$"
+	.string "Il mio POKéMON è tornato con nuove mosse.\p"
+	.string "Questa cosa mi ha lasciato di stucco!$"
 
 Route34_Text_Sign_IlexForest:
-	.string "ILEX FOREST\n"
-	.string "THROUGH THE GATE$"
+	.string "BOSCO DI LECCI\n"
+	.string "OLTRE IL CANCELLO$"
 
 Route34_Text_Sign_Route34:
-	.string "ROUTE 34\n"
-	.string "GOLDENROD CITY - AZALEA TOWN\p"
-	.string "ILEX FOREST SOMEWHERE BETWEEN$"
+	.string "PERCORSO 34\n"
+	.string "FIORDOROPOLI - AZALOPOLI\p"
+	.string "BOSCO DI LECCI SOMEWHERE BETWEEN$"
 
 Route34_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "BERRY trees grow new BERRIES\n"
-	.string "several times a day.\p"
-	.string "Note which trees bear which\n"
-	.string "BERRIES.$"
+	.string "CONSIGLI PER ALLENATORI\p"
+	.string "Gli alberi di BACCHE producono nuove BACCHE\n"
+	.string "più volte al giorno.\p"
+	.string "Ricorda quali alberi producono\n"
+	.string "quali BACCHE.$"
 
 Route34_Text_CooltrainerIrene_Seen:
-	.string "IRENE: Who are you?!$"
+	.string "IRENE: E tu chi saresti?!$"
 
 Route34_Text_CooltrainerIrene_Beaten:
-	.string "IRENE: Ohhh! You're too strong!$"
+	.string "IRENE: Ohhh! Sei troppo forte!$"
 
 Route34_Text_CooltrainerIrene_After1:
-	.string "IRENE: My sister KATE will get you\n"
-	.string "for this!$"
+	.string "IRENE: Mia sorella KATE ti farà\n"
+	.string "pagare per questo!$"
 
 Route34_Text_CooltrainerIrene_After2:
-	.string "IRENE: Isn't this beach great?\p"
-	.string "It's our secret little getaway!$"
+	.string "IRENE: Questa spiaggia è fantastica, vero?\p"
+	.string "È il nostro piccolo rifugio segreto!$"
 
 Route34_Text_CooltrainerJenn_Seen:
-	.string "JENN: What the...?\n"
-	.string "What are you doing?$"
+	.string "JENN: Ma che...?\n"
+	.string "Che cosa stai facendo?$"
 
 Route34_Text_CooltrainerJenn_Beaten:
-	.string "JENN: So sorry, IRENE! Dear Sis!$"
+	.string "JENN: Scusami tanto, IRENE! Sorellina cara!$"
 
 Route34_Text_CooltrainerJenn_After1:
-	.string "JENN: Don't get cocky! My sister\n"
-	.string "KATE is tough!$"
+	.string "JENN: Non montarti la testa! Mia sorella\n"
+	.string "KATE è molto forte!$"
 
 Route34_Text_CooltrainerJenn_After2:
-	.string "JENN: Sunlight makes your body\n"
-	.string "stronger.$"
+	.string "JENN: La luce del sole rende il tuo corpo\n"
+	.string "più forte.$"
 
 Route34_Text_CooltrainerKate_Seen:
-	.string "KATE: I must pay you back for\n"
-	.string "taking care of my sisters!$"
+	.string "KATE: Devo vendicarmi per aver\n"
+	.string "fatto del male alle mie sorelle!$"
 
 Route34_Text_CooltrainerKate_Beaten:
-	.string "KATE: No! I can't believe I lost.$"
+	.string "KATE: No! Non posso credere di aver perso.$"
 
 Route34_Text_CooltrainerKate_GiveSoftSand:
-	.string "KATE: You are so strong.\n"
-	.string "We lost with no excuses...\p"
-	.string "Here, take this!$"
+	.string "KATE: Sei davvero forte.\n"
+	.string "Abbiamo perso, non ci sono scuse...\p"
+	.string "Tieni, prendi questo!$"
 
 Route34_Text_CooltrainerKate_After:
-	.string "KATE: I'm sorry we jumped you.\p"
-	.string "We never expected anyone to find\n"
-	.string "us here. You sure startled us.$"
+	.string "KATE: Mi dispiace che ti abbiamo aggredito.\p"
+	.string "Non pensavamo che qualcuno ci avrebbe\n"
+	.string "trovate qui. Ci hai proprio colte di sorpresa.$"
 
 
 Route34_Text_Sign_DayCare:
-	.string "DAY-CARE\p"
-	.string "LET US RAISE YOUR POKéMON FOR YOU!$"
+	.string "PENSIONE\p"
+	.string "AFFIDACI I TUOI POKéMON!$"
