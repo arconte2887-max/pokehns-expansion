@@ -408,7 +408,7 @@ BlackthornGym_Text_GuideGotoDragonsDen:
     .string "A volte non sa perdere molto bene,\n"
 	.string "però\p"
     .string "A quanto pare devi andare alla\n"
-    .string "DRAGON'S DEN if you want that GYM MEDAGLIA!$"
+    .string "TANA DEL DRAGO se vuoi ottenere la MEDAGLIA della PALESTRA!$"
 
 BlackthornGym_Text_GuideWinText:
     .string "Sei stato bravissimo a battere SANDRA!\p"
