@@ -17,88 +17,88 @@ Route10_EventScript_PowerPlantSign::
 	end
 
 Route10_Text_MarkIntro::
-	.string "Wow, you came all the way here?\n"
-	.string "Maybe you're a POKéMANIAC, too?\l"
-	.string "Want to see my collection?$"
+	.string "Wow, sei arrivato fin qui?\n"
+	.string "Forse sei anche tu un POKéMANIACO?\l"
+	.string "Vuoi vedere la mia collezione?$"
 
 Route10_Text_MarkDefeat::
-	.string "Humph.\n"
-	.string "I'm not angry!$"
+	.string "Umpf.\n"
+	.string "Non sono arrabbiato!$"
 
 Route10_Text_MarkPostBattle::
-	.string "I have more rare POKéMON at home!$"
+	.string "A casa ho altri POKéMON rari!$"
 
 Route10_Text_ClarkIntro::
-	.string "Ha-hahah-ah-ha!$"
+	.string "Ah-ahahah-ah-ah!$"
 
 Route10_Text_ClarkDefeat::
-	.string "Ha-haha!\n"
-	.string "Not laughing!\l"
-	.string "Ha-hay fever! Haha-ha-choo!$"
+	.string "Ah-ahah!\n"
+	.string "Non sto ridendo!\l"
+	.string "È la febbre da fieno! Ah-ah-cciù!$"
 
 Route10_Text_ClarkPostBattle::
-	.string "Haha-ha-choo!\n"
-	.string "Ha-choo!\l"
-	.string "Snort! Snivel!$"
+	.string "Ah-ah-cciù!\n"
+	.string "Etciù!\l"
+	.string "Sniff! Sniff!$"
 
 Route10_Text_HermanIntro::
-	.string "Hi, kid!\n"
-	.string "Want to see my POKéMON?$"
+	.string "Ehi, ragazzino!\n"
+	.string "Vuoi vedere i miei POKéMON?$"
 
 Route10_Text_HermanDefeat::
 	.string "Oh, no!\n"
-	.string "My POKéMON!$"
+	.string "I miei POKéMON!$"
 
 Route10_Text_HermanPostBattle::
-	.string "I don't like you.\n"
-	.string "I don't like anyone better than me!$"
+	.string "Non mi piaci.\n"
+	.string "Non mi piace nessuno che sia meglio di me!$"
 
 Route10_Text_HeidiIntro::
-	.string "I've been out at a POKéMON GYM\n"
-	.string "a few times.\p"
-	.string "…But I always lose.$"
+	.string "Sono stata in una PALESTRA POKéMON\n"
+	.string "qualche volta.\p"
+	.string "…Ma perdo sempre.$"
 
 Route10_Text_HeidiDefeat::
-	.string "Ohh!\n"
-	.string "After all my training!$"
+	.string "Ohhh!\n"
+	.string "Dopo tutto il mio allenamento!$"
 
 Route10_Text_HeidiPostBattle::
-	.string "I noticed some POKéMANIACS\n"
-	.string "prowling around.\p"
-	.string "Can you imagine? Them?\n"
-	.string "Up here in the mountains?$"
+	.string "Ho notato alcuni POKéMANIACI\n"
+	.string "che si aggirano da queste parti.\p"
+	.string "Te lo immagini? Loro?\n"
+	.string "Quassù in montagna?$"
 
 Route10_Text_TrentIntro::
 	.string "Ah!\n"
-	.string "This mountain air is delicious!$"
+	.string "Quest'aria di montagna è deliziosa!$"
 
 Route10_Text_TrentDefeat::
-	.string "That cleared my head!$"
+	.string "Questo mi ha schiarito le idee!$"
 
 Route10_Text_TrentPostBattle::
-	.string "I feel bloated on mountain air!$"
+	.string "Mi sento gonfio d'aria di montagna!$"
 
 Route10_Text_CarolIntro::
-	.string "I'm feeling a bit faint.\n"
-	.string "I haven't hiked in some time.$"
+	.string "Mi sento un po' debole.\n"
+	.string "È da un po' che non faccio escursioni.$"
 
 Route10_Text_CarolDefeat::
-	.string "I'm too tired.\n"
-	.string "I wasn't up for it.$"
+	.string "Sono troppo stanca.\n"
+	.string "Non ce la facevo.$"
 
 Route10_Text_CarolPostBattle::
-	.string "The POKéMON here in the mountains\n"
-	.string "are so chunky…\p"
-	.string "I wish there were pink POKéMON\n"
-	.string "with a floral pattern!$"
+	.string "I POKéMON che vivono qui in montagna\n"
+	.string "sono così paffuti…\p"
+	.string "Vorrei che esistessero POKéMON rosa\n"
+	.string "con motivi floreali!$"
 
 Route10_Text_RockTunnelDetourToLavender::
-	.string "ROCK TUNNEL\n"
-	.string "Detour to LAVENDER TOWN$"
+	.string "TUNNEL ROCCIOSO\n"
+	.string "Deviazione per LAVANDONIA$"
 
 Route10_Text_RockTunnel::
 	.string "ROCK TUNNEL$"
 
 Route10_Text_PowerPlant::
-	.string "POWER PLANT$"
+	.string "CENTRALE ELETTRICA$"
 
