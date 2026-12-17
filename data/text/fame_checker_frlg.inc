@@ -1107,19 +1107,19 @@ gFameCheckerFlavorTextOriginObjectName_ProfOak1::
 	.string "PROF. OAK$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak2::
-	.string "AIDE$"
+	.string "ASSISTENTE$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak3::
-	.string "POKéMON JOURNAL$"
+	.string "RIVISTA POKéMON$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak4::
 	.string "AGATHA$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak5::
-	.string "AIDE$"
+	.string "ASSISTENTE$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy0::
-	.string "AIDE$"
+	.string "ASSISTENTE$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy1::
 	.string "DONNA$"
@@ -1128,13 +1128,13 @@ gFameCheckerFlavorTextOriginObjectName_Daisy2::
 	.string "UOMO$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy3::
-	.string "POKéMON JOURNAL$"
+	.string "RIVISTA POKéMON$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy4::
 	.string "ANZIANA$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy5::
-	.string "POKéMON JOURNAL$"
+	.string "RIVISTA POKéMON$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock0::
 	.string "CARTELLO$"
