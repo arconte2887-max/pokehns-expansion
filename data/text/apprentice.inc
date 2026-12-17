@@ -31,11 +31,11 @@ gText_ApprenticeChallenge7::
 	.string "di {STR_VAR_1}. Posso cominciare?$"
 
 gText_ApprenticeChallenge8::
-	.string "Eek! Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "Aaah! Sono l'apprendista n. {STR_VAR_2}\n"
 	.string "di {STR_VAR_1}! Farò del mio meglio!$"
 
 gText_ApprenticeChallenge9::
-	.string "Yeehaw! Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "Evviva! Sono l'apprendista n. {STR_VAR_2}\n"
 	.string "di {STR_VAR_1}! Preparati!$"
 
 gText_ApprenticeChallenge10::
@@ -359,7 +359,7 @@ gText_ApprenticeLevelModeThanks7::
 	.string "Abbi cura di te!$"
 
 gText_ApprenticePleaseTeach8::
-	.string "Eek! Eek! {PLAYER}!\n"
+	.string "Aaah! Aaah! {PLAYER}!\n"
 	.string "Mi hai rivolto la parola!\l"
 	.string "Io… Sono al settimo cielo!\p"
 	.string "Io! Mi chiamo {STR_VAR_1}!\n"
@@ -935,7 +935,7 @@ gText_ApprenticeItemAlreadyRecommended7::
 	.string "non ha bisogno di tenere strumenti?$"
 
 gText_ApprenticeWhatHeldItem8::
-	.string "Eek! {PLAYER}!\n"
+	.string "Aaah! {PLAYER}!\n"
 	.string "Io… Sono felicissimo di rivederti!\p"
 	.string "Oh-oh-oh! C'è una cosa che devo\n"
 	.string "assolutamente chiederti, {PLAYER}!\p"
@@ -943,7 +943,7 @@ gText_ApprenticeWhatHeldItem8::
 	.string "tenere il mio {STR_VAR_1}!$"
 
 gText_ApprenticeHoldNothing8::
-	.string "Oh, wow! Non mi aspettavo questa risposta!\n"
+	.string "Oh, caspita! Non mi aspettavo questa risposta!\n"
 	.string "Quindi non serve uno strumento?$"
 
 gText_ApprenticeThanksNoHeldItem8::
@@ -1372,7 +1372,7 @@ gText_ApprenticeMonFirstThanks7::
 	.string "Abbi cura di te!$"
 
 gText_ApprenticeWhichMonFirst8::
-	.string "Eek! {PLAYER}!\n"
+	.string "Aaah! {PLAYER}!\n"
 	.string "Io… Sono felicissimo di rivederti!\p"
 	.string "I miei POKéMON sono diventati\n"
 	.string "molto più forti!\p"
@@ -1677,7 +1677,7 @@ gText_ApprenticeMonThanks7::
 	.string "Abbi cura di te!$"
 
 gText_ApprenticeWhichMon8::
-	.string "Eek! {PLAYER}! Ci incontriamo di nuovo!\n"
+	.string "Aaah! {PLAYER}! Ci incontriamo di nuovo!\n"
 	.string "Io… Sono felicissimo!\p"
 	.string "Oh-oh-oh, ho un'idea!\n"
 	.string "Non devo lasciarmi sfuggire questa occasione!\p"
@@ -1969,7 +1969,7 @@ gText_ApprenticeMoveThanks7::
 	.string "Si prenda cura di sé!$"
 
 gText_ApprenticeWhichMove8::
-	.string "Eek! {PLAYER}! Ci incontriamo di nuovo!\n"
+	.string "Aaah! {PLAYER}! Ci incontriamo di nuovo!\n"
 	.string "Io… Sono felicissimo!\p"
 	.string "Quando ho bisogno, tu sei sempre\n"
 	.string "qui per me, {PLAYER}!\p"
@@ -2159,7 +2159,7 @@ gText_ApprenticePickWinSpeech1::
 
 gText_ApprenticeWinSpeechThanks1::
 	.string "{STR_VAR_1}\p"
-	.string "Oh, wow! È fantastica!\n"
+	.string "Oh, caspita! È fantastica!\n"
 	.string "Va bene, dirò proprio questa!\p"
 	.string "Grazie per avermi insegnato finora!\n"
 	.string "Da oggi in poi darò il massimo\l"
@@ -2305,7 +2305,7 @@ gText_ApprenticeWinSpeechThanks7::
 	.string "Addio!$"
 
 gText_ApprenticePickWinSpeech8::
-	.string "Eek! Ho visto {PLAYER}!\n"
+	.string "Aaah! Ho visto {PLAYER}!\n"
 	.string "Io… Sono felicissimo di vederti!\p"
 	.string "Oh-oh-oh! C'è una cosa che devo\n"
 	.string "assolutamente chiederti!\p"
