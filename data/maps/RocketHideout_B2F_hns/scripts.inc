@@ -666,7 +666,7 @@ RocketHideout_B2F_Text_LanceMonMaster:
 
 RocketHideout_B2F_Text_B2FTransmitter:
     .string "È il trasmettitore radio che\n"
-    .string "sending the sinister segnale.\p"
+    .string "invia il segnale sinistro.\p"
     .string "Funziona a pieno regime.$"
 
 RocketHideout_B2F_Text_B2FDeactivateTransmitter:
