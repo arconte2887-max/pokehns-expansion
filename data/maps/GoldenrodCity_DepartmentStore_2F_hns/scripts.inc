@@ -35,20 +35,20 @@ GoldenrodDeptStore2_EventScript_Sign::
 	end
 
 GoldenrodDeptStore_Text_2FYoungster:
-    .string "POKéGEAR can store up to 100 phone\n"
-    .string "numbers.\p"
-    .string "It's hard to decide which numbers\n"
-    .string "to keep.$"
+    .string "Il POKéGEAR può memorizzare fino a 100 numeri\n"
+    .string "di telefono.\p"
+    .string "È difficile decidere quali numeri\n"
+    .string "conservare.$"
 
 GoldenrodDeptStore_Text_2FCooltrainerF:
-    .string "I got my ABRA at the GAME CORNER.\p"
-    .string "Now it's my best partner.$"
+    .string "Ho ottenuto il mio ABRA alla SALA GIOCHI.\p"
+    .string "Ora è il mio compagno migliore.$"
 
 GoldenrodDeptStore_Text_2FGentleman:
-    .string "This DEPT.STORE makes me realize\n"
-    .string "that GOLDENROD is a big city.\p"
-    .string "The selection here is unmatched\n"
-    .string "anywhere else.$"
+    .string "Questo GRANDE MAGAZZINO mi fa capire\n"
+    .string "quanto sia grande FIORDOROPOLI.\p"
+    .string "L'assortimento qui non ha eguali\n"
+    .string "altrove.$"
 
 GoldenrodDeptStore2_EventScript_Clerk::
 	lock
@@ -206,24 +206,24 @@ GoldenrodDeptStore_EventScript_ExitVendingMachine::
 	end
 
 GoldenrodDeptStore_Text_WhichDrinkWouldYouLike:
-	.string "It's a VENDING MACHINE.\n"
-	.string "Which drink would you like?$"
+	.string "È un DISTRIBUTORE AUTOMATICO.\n"
+	.string "Quale bevanda desideri?$"
 
 GoldenrodDeptStore_Text_DrinkClankedDown:
 	.string "Clang!\p"
-	.string "A can of {STR_VAR_1} dropped down.$"
+	.string "È caduta una lattina di {STR_VAR_1}.$"
 
 GoldenrodDeptStore_Text_ExtraDrinkClankedDown:
 	.string "Clang!\p"
-	.string "Score! An extra can of {STR_VAR_1}\n"
-	.string "dropped down!$"
+	.string "Che fortuna! È caduta un'altra lattina di {STR_VAR_1}\n"
+	.string "!$"
 
 GoldenrodDeptStore_Text_NotEnoughMoney:
-	.string "Not enough money…$"
+	.string "Non hai abbastanza denaro…$"
 
 GoldenrodDeptStore_Text_DecidedAgainstBuyingDrink:
-	.string "Decided against buying a drink.$"
+	.string "Hai deciso di non comprare una bevanda.$"
 
 GoldenrodDeptStore_Text_2FDirectory:
-    .string "Your Travel Companion\p"
-    .string "2F TRAINER'S MARKET$"
+    .string "Il tuo compagno di viaggio\p"
+    .string "2° PIANO: MERCATO DEGLI ALLENATORI$"
