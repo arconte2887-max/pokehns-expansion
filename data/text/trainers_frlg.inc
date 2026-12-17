@@ -948,43 +948,44 @@ SevenIsland_SevaultCanyon_Text_EvanRematchIntro::
 	.string "usarli nel modo giusto!$"
 
 SevenIsland_SevaultCanyon_Text_JacksonRematchIntro::
-	.string "I work to protect the environment.\n"
-	.string "In turn, nature protects me!$"
+	.string "Mi impegno a proteggere l'ambiente.\n"
+	.string "In cambio, la natura protegge me!$"
 
 SevenIsland_SevaultCanyon_Text_KatelynRematchIntro::
-	.string "Every time we meet, you have those\n"
-	.string "snazzy shoes on.$"
+	.string "Ogni volta che ci incontriamo,\n"
+	.string "indossi quelle scarpe eleganti.$"
 
 SevenIsland_SevaultCanyon_Text_LeroyRematchIntro::
-	.string "You must have gotten tougher.\n"
-	.string "Let me battle you, please!$"
+	.string "Devi essere diventato più forte.\n"
+	.string "Ti prego, fammi lottare con te!$"
 
 SevenIsland_SevaultCanyon_Text_MichelleRematchIntro::
-	.string "I was given the best possible\n"
-	.string "education to become this strong.\p"
-	.string "I won't lose this time.\n"
-	.string "Absolutely not!$"
+	.string "Ho ricevuto la migliore istruzione\n"
+	.string "possibile per diventare così forte.\p"
+	.string "Stavolta non perderò.\n"
+	.string "Assolutamente!$"
 
 SevenIsland_SevaultCanyon_Text_LexRematchIntro::
-	.string "LEX: My darling NYA, together\n"
-	.string "we will win for certain!$"
+	.string "LEX: Mia adorata NYA, insieme\n"
+	.string "vinceremo di sicuro!$"
 
 SevenIsland_SevaultCanyon_Text_NyaRematchIntro::
-	.string "NYA: I won't drag down my mentor\n"
-	.string "LEX! We're going to win!$"
+	.string "NYA: Non deluderò il mio mentore\n"
+	.string "LEX! Vinceremo!$"
 
 SevenIsland_TanobyRuins_Text_BrandonRematchIntro::
-	.string "Have you discovered anything about\n"
-	.string "this stone chamber?$"
+	.string "Hai scoperto qualcosa su questa\n"
+	.string "camera di pietra?$"
 
 SevenIsland_TanobyRuins_Text_BenjaminRematchIntro::
-	.string "A mystic POKéMON is said to sleep\n"
-	.string "inside here.$"
+	.string "Si dice che qui dentro dorma\n"
+	.string "un POKéMON mistico.$"
 
 SevenIsland_TanobyRuins_Text_EdnaRematchIntro::
-	.string "My teacher is showing me how to\n"
-	.string "paint some more.$"
+	.string "Il mio insegnante mi sta mostrando\n"
+	.string "altre tecniche di pittura.$"
 
 SevenIsland_TanobyRuins_Text_CliffordRematchIntro::
-	.string "Today, in addition to our lesson,\n"
-	.string "we came to see the chamber again.$"
+	.string "Oggi, oltre alla lezione,\n"
+	.string "siamo tornati a vedere la camera.$"
+
