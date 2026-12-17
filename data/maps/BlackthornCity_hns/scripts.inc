@@ -39,17 +39,17 @@ BlackthornCity_Text_ElmName:
 	.string "PROF.ELM$"
 
 BlackthornCity_Text_BaobaCall:
-	.string "WARDEN BAOBA: {PLAYER}!\p"
-	.string "This is WARDEN BAOBA.\p"
-	.string "I'm calling to tell you that\n"
-	.string "the SAFARI ZONE has expanded!\p"
-	.string "Please come visit!$"
+	.string "GUARDIANO BAOBA: {PLAYER}!\p"
+	.string "Sono il GUARDIANO BAOBA.\p"
+	.string "Ti chiamo per dirti che\n"
+	.string "la ZONA SAFARI si è ampliata!\p"
+	.string "Vieni a trovarci!$"
 
 BlackthornCity_Text_ElmCall:
-	.string "PROF.ELM: Hello, {PLAYER}?\p"
-	.string "I have something here for you.\n"
-	.string "Could you swing by my LAB?\p"
-	.string "See you later!$"
+	.string "PROF. ELM: Pronto, {PLAYER}?\p"
+	.string "Ho qualcosa qui per te.\n"
+	.string "Potresti passare dal mio LABORATORIO?\p"
+	.string "A presto!$"
 
 BlackThornCity_EventScript_Sage::
 	lock
@@ -179,83 +179,83 @@ BlackthornCity_EventScript_SantosCompleted::
 
 
 BlackthornCity_Text_ClairNotReady:
-	.string "CLAIR, our GYM LEADER, has been\n"
-	.string "following your progress.\p"
-	.string "However, she only battles trainers\n"
-	.string "who already have 7 badges.$"
+	.string "SANDRA, la nostra CAPOPALESTRA, ha\n"
+	.string "seguito i tuoi progressi.\p"
+	.string "Tuttavia, sfida soltanto gli Allenatori\n"
+	.string "che possiedono già 7 MEDAGLIE.$"
 
 BlackthornCity_Text_ClairIsIn:
-	.string "CLAIR, our GYM LEADER, is waiting\n"
-	.string "for you.\p"
-	.string "However, it would be impossible for\n"
-	.string "a run-of-the-mill trainer to win.$"
+	.string "SANDRA, la nostra CAPOPALESTRA, ti aspetta\n"
+	.string ".\p"
+	.string "Tuttavia, sarebbe impossibile per\n"
+	.string "un Allenatore qualunque vincere.$"
 
 BlackthornCity_Text_ClairIsBeaten:
-	.string "You defeated CLAIR?\p"
-	.string "That's amazing!\p"
-	.string "I've never heard of her losing to\n"
-	.string "anyone other than LANCE.$"
+	.string "Hai sconfitto SANDRA?\p"
+	.string "È incredibile!\p"
+	.string "Non ho mai sentito che abbia perso contro\n"
+	.string "qualcuno che non fosse LANCE.$"
 
 BlackthornGrampsRefusesEntryText:
-	.string "No. Only chosen trainers may train\n"
-	.string "here.\p"
-	.string "Please leave.$"
+	.string "No. Soltanto gli Allenatori prescelti possono allenarsi\n"
+	.string "qui.\p"
+	.string "Per favore, vattene.$"
 
 BlackthornGrampsGrantsEntryText:
-	.string "If CLAIR allows it, her grand-\n"
-	.string "father--our MASTER--will also.\p"
-	.string "You may enter.$"
+	.string "Se SANDRA lo permette, anche suo non-\n"
+	.string "no, il nostro MAESTRO, acconsentirà.\p"
+	.string "Puoi entrare.$"
 
 BlackBeltText_VoicesInMyHead:
-	.string "Arooo! Voices in my head!\p"
-	.string "Huh? I'm listening to my radio!$"
+	.string "Arooo! Voci nella mia testa!\p"
+	.string "Eh? Sto ascoltando la radio!$"
 
 BlackthornCooltrainerF1Text:
-	.string "Are you going to make your POKéMON\n"
-	.string "remember some moves?$"
+	.string "Vuoi far ricordare ai tuoi POKéMON\n"
+	.string "alcune mosse?$"
 
 BlackthornYoungsterText:
-	.string "Dragon masters all come from the city\n"
-	.string "of BLACKTHORN.$"
+	.string "I maestri dei draghi provengono tutti dalla città\n"
+	.string "di EBANOPOLI.$"
 
 BlackthornCity_MeetSantosText:
 	.string "SANTOS: …\p"
-	.string "I'm SANTOS of the weekday family.\p"
-	.string "Take a guess.$"
+	.string "Sono SANTOS della FAMIGLIA DEI GIORNI.\p"
+	.string "Prova a indovinare.$"
 
 BlackthornCity_SantosGivesGiftText:
-	.string "You can have this…$"
+	.string "Puoi prendere questo…$"
 
 BlackthornCity_SantosGaveGiftText:
 	.string "SANTOS: …\p"
-	.string "SPELL TAG…\p"
-	.string "GHOST-type moves get stronger…\p"
-	.string "It will frighten you…$"
+	.string "SPETTROTARGA…\p"
+	.string "Le mosse di tipo SPETTRO diventano più forti…\p"
+	.string "Ti farà paura…$"
 
 BlackthornCity_SantosSaturdayText:
 	.string "SANTOS: …\p"
-	.string "See you again on another Saturday…\p"
-	.string "I won't have any more gifts…$"
+	.string "Ci rivediamo un altro sabato…\p"
+	.string "Non avrò altri regali…$"
 
 BlackthornCity_SantosNopeText:
 	.string "SANTOS: No.$"
 
 BlackthornCooltrainerF2Text:
-	.string "Wow, you came through the ICE PATH?\p"
-	.string "You must be a real hotshot trainer!$"
+	.string "Wow, hai attraversato la VIA GELATA?\p"
+	.string "Devi essere un Allenatore davvero in gamba!$"
 
 BlackthornCitySignText:
-	.string "BLACKTHORN CITY\p"
-	.string "A Quiet Mountain Retreat$"
+	.string "EBANOPOLI\p"
+	.string "Un tranquillo rifugio tra le montagne$"
 
 BlackthornGymSignText:
-	.string "BLACKTHORN CITY POKéMON GYM\n"
-	.string "LEADER: CLAIR\p"
-	.string "The Blessed User of Dragon POKéMON$"
+	.string "EBANOPOLI POKéMON GYM\n"
+	.string "CAPOPALESTRA: SANDRA\p"
+	.string "La prescelta dei POKéMON Drago$"
 
 BlackthornCity_Text_MoveDeletersHouseSign:
-	.string "MOVE BROS' HOUSE$"
+	.string "CASA DEI FRATELLI MOSSE$"
 
 BlackthornCity_Text_DragonDenSign:
-	.string "DRAGON'S DEN AHEAD$"
+	.string "TANA DEL DRAGO PIÙ AVANTI$"
 
