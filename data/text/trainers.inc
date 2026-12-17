@@ -511,86 +511,84 @@ Route105_Text_AndresRematchIntro:
 	.string "Sei sicuro di volerlo fare?$"
 
 Route105_Text_AndresRematchDefeated:
-	.string "Yes…\n"
-	.string "I didn't think I could win.$"
+	.string "Sì…\n"
+	.string "Non credevo di poter vincere.$"
 
 Route105_Text_AndresRematchPostBattle:
-	.string "I may be weak at battling, but my\n"
-	.string "drive to explore can't be bested.\p"
-	.string "I will travel the seas all around\n"
-	.string "the world!$"
+	.string "Forse non sono bravo nelle lotte,\n"
+	.string "ma nessuno batte la mia voglia di esplorare.\p"
+	.string "Viaggerò per tutti i mari del mondo!$"
 
 Route105_Text_JosueIntro:
-	.string "I'm exhausted from swimming.\n"
-	.string "I'm just not used to it.\p"
-	.string "I need a battle for a change of pace!$"
+	.string "Sono esausto dopo aver nuotato.\n"
+	.string "Non sono proprio abituato.\p"
+	.string "Mi serve una lotta per cambiare ritmo!$"
 
 Route105_Text_JosueDefeated:
-	.string "I lost because I battled at sea.$"
+	.string "Ho perso perché ho lottato in mare.$"
 
 Route105_Text_JosuePostBattle:
-	.string "Yeah, for me, the sky is a much better\n"
-	.string "match than the sea.$"
+	.string "Sì, per me il cielo è molto meglio\n"
+	.string "del mare.$"
 
 Route106_Text_ElliotIntro:
-	.string "Which do you prefer, fishing in the\n"
-	.string "sea or a stream?$"
+	.string "Cosa preferisci, pescare in mare\n"
+	.string "o in un ruscello?$"
 
 Route106_Text_ElliotDefeated:
-	.string "Like in deep-sea fishing, I lost\n"
-	.string "spectacularly!$"
+	.string "Come nella pesca d'altura, ho subito\n"
+	.string "una sconfitta clamorosa!$"
 
 Route106_Text_ElliotPostBattle:
-	.string "Fishing is the greatest whether it's\n"
-	.string "in the sea or a stream.\l"
-	.string "You agree with me, right?$"
+	.string "Pescare è fantastico, sia in mare\n"
+	.string "che in un ruscello.\l"
+	.string "Sei d'accordo con me, vero?$"
 
 Route106_Text_ElliotRegister:
-	.string "Fishing's great, but so is battling.\n"
-	.string "If you don't mind, can we meet again?$"
+	.string "La pesca è fantastica, ma anche\n"
+	.string "le lotte lo sono. Ci rivediamo?$"
 
 Route106_Text_ElliotRematchIntro:
-	.string "I caught a bunch of POKéMON fishing.\n"
-	.string "I'll show you an impressive battle!$"
+	.string "Ho pescato un sacco di POKéMON.\n"
+	.string "Ti mostrerò una lotta spettacolare!$"
 
 Route106_Text_ElliotRematchDefeated:
-	.string "I lost again spectacularly!$"
+	.string "Ho perso di nuovo in modo clamoroso!$"
 
 Route106_Text_ElliotRematchPostBattle:
-	.string "Win or lose, POKéMON are the greatest!\n"
-	.string "You agree with me, right?$"
+	.string "Che si vinca o si perda, i POKéMON\n"
+	.string "sono fantastici! Sei d'accordo?$"
 
 Route106_Text_NedIntro:
-	.string "What do people do if they need to go\n"
-	.string "to a washroom?\p"
-	.string "What if my ROD hooks a big one while\n"
-	.string "I'm in the washroom? I just can't go…$"
+	.string "Cosa fa uno quando deve andare\n"
+	.string "in bagno?\p"
+	.string "E se la mia CANNA abbocca un pesce\n"
+	.string "enorme mentre sono in bagno? Non posso andarci…$"
 
 Route106_Text_NedDefeated:
-	.string "I lost because I'm trying to not go\n"
-	.string "to the washroom…$"
+	.string "Ho perso perché cercavo di non\n"
+	.string "andare in bagno…$"
 
 Route106_Text_NedPostBattle:
-	.string "Oh, no! I've got this feeling I'll hook\n"
-	.string "a big one!$"
+	.string "Oh, no! Ho la sensazione che stia per\n"
+	.string "abboccare un pesce enorme!$"
 
 Route106_Text_DouglasIntro:
-	.string "Hahahah! I'm a lousy runner, but in\n"
-	.string "the water you can't catch me!$"
+	.string "Ahahahah! Sono un pessimo corridore,\n"
+	.string "ma in acqua non mi prenderai!$"
 
 Route106_Text_DouglasDefeated:
-	.string "I give up!$"
+	.string "Mi arrendo!$"
 
 Route106_Text_DouglasPostBattle:
-	.string "I wouldn't lose in a swim race…$"
+	.string "Non perderei mai in una gara di nuoto…$"
 
 Route106_Text_KylaIntro:
-	.string "The sea is my backyard. I'm not going\n"
-	.string "to take it easy because you're a kid!$"
+	.string "Il mare è il mio cortile. Non mi\n"
+	.string "tratterrò solo perché sei un bambino!$"
 
 Route106_Text_KylaDefeated:
-	.string "Did you take it easy on me by any\n"
-	.string "chance?$"
+	.string "Per caso hai lottato senza impegnarti?$"
 
 Route106_Text_KylaPostBattle:
 	.string "Drifting along with the waves…\n"
