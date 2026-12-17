@@ -579,18 +579,18 @@ gTVTrainerFanClubSpecialText05::
 	.string "{STR_VAR_3} {STR_VAR_1}!$"
 
 gTVNameRaterText00::
-	.string "And now, it's time for…\n"
-	.string "THE NAME RATER SHOW.\p"
-	.string "I tell your POKéMON's fortune from\n"
-	.string "the nickname you've bestowed.\p"
-	.string "Advice is what I have to give, and it is\n"
-	.string "helpful advice that I offer.\p"
-	.string "Today, I shall do a reading of\n"
-	.string "the nickname {STR_VAR_3} of {STR_VAR_1}'s\l"
-	.string "POKéMON {STR_VAR_2}.\p"
+	.string "E ora è il momento di…\n"
+	.string "IL PROGRAMMA DELL'ESPERTO DI NOMI.\p"
+	.string "Rivelo il destino dei tuoi POKéMON\n"
+	.string "partendo dal soprannome che hai scelto.\p"
+	.string "Dispenso consigli, e sono sempre\n"
+	.string "consigli utili.\p"
+	.string "Oggi leggerò il destino del soprannome\n"
+	.string "{STR_VAR_3} del POKéMON {STR_VAR_2}\l"
+	.string "di {STR_VAR_1}.\p"
 	.string "Hmhm…\p"
 	.string "Hmm…\n"
-	.string "This nickname is…$"
+	.string "Questo soprannome…$"
 
 gTVNameRaterText01::
 	.string "Un soprannome che suggerisce talento\n"
