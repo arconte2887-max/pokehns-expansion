@@ -95,9 +95,9 @@ NewBarkTown_Lab_EventScript_ElmAideIsWaiting::
 
 NewBarkTown_Lab_Text_ElmAideIsWaiting:
 	.string "{PLAYER}!\p"
-	.string "What are you doing here?\p"
-	.string "My aide is still waiting for you\n"
-	.string "In VIOLET CITY!$"
+	.string "Che cosa ci fai qui?\p"
+	.string "Il mio assistente ti sta ancora\n"
+	.string "aspettando a VIOLAPOLI!$"
 
 NewBarkTown_Lab_EventScript_ElmIntro::
 	msgbox NewBarkTown_Lab_Text_ElmIntro, MSGBOX_YESNO
@@ -654,108 +654,105 @@ NewBarkTown_Lab_Movement_ElmStepForward:
 	step_end
 
 NewBarkTown_Lab_Text_ShouldntTouch:
-	.string "Probably shouldn't touch!$"
+	.string "Meglio non toccare!$"
 
 NewBarkTown_Lab_Text_ElmIntro:
-	.string "ELM: {PLAYER}! There you are!\p"
-	.string "I needed to ask you a favor.\p"
-	.string "I'm conducting new POKéMON\n"
-	.string "research right now. I was\l"
-	.string "wondering if you could help\l"
-	.string "me with it, {PLAYER}.\p"
-	.string "You see…\p"
-	.string "I'm writing a paper that I\n"
-	.string "want to present at a conference.\p"
-	.string "But there are some things I\n"
-	.string "don't quite understand yet.\p"
-	.string "So!\p"
-	.string "I'd like you to raise a\n"
-	.string "POKéMON that I recently caught.$"
+	.string "ELM: {PLAYER}! Eccoti qui!\p"
+	.string "Avrei bisogno di un favore.\p"
+	.string "Sto conducendo una nuova ricerca\n"
+	.string "sui POKéMON. Mi chiedevo se\l"
+	.string "potessi aiutarmi, {PLAYER}.\p"
+	.string "Vedi…\p"
+	.string "Sto scrivendo un articolo che\n"
+	.string "vorrei presentare a un convegno.\p"
+	.string "Ma ci sono ancora alcune cose\n"
+	.string "che non riesco a capire bene.\p"
+	.string "Ecco!\p"
+	.string "Vorrei che allevassi un POKéMON\n"
+	.string "che ho catturato di recente.$"
 
 NewBarkTown_Lab_Text_ElmAccepted:
-	.string "Thanks, {PLAYER}!\n"
-	.string "You're a great help!$"
+	.string "Grazie, {PLAYER}!\n"
+	.string "Mi sei di grande aiuto!$"
 
 NewBarkTown_Lab_Text_ElmRefused:
-	.string "But… Please, I need your\n"
-	.string "help!$"
+	.string "Ma… Ti prego, ho bisogno\n"
+	.string "del tuo aiuto!$"
 
 NewBarkTown_Lab_Text_ElmResearchAmbitions:
-	.string "When I announce my findings,\n"
-	.string "I'm sure we'll delve deeper\p"
-	.string "into the many mysteries of\n"
-	.string "POKéMON.\p"
-	.string "You can count on it!$"
+	.string "Quando presenterò i miei risultati,\n"
+	.string "sono certo che approfondiremo\p"
+	.string "i tanti misteri dei POKéMON.\p"
+	.string "Puoi contarci!$"
 
 NewBarkTown_Lab_Text_ElmGotAnEmail:
-	.string "Oh, hey! I got an e-mail!\p"
+	.string "Oh, ehi! Ho ricevuto un'e-mail!\p"
 	.string "… … … … … … … …\n"
-	.string "Hm… Uh-huh…\p"
-	.string "Okay…$"
+	.string "Mh… Ah-ah…\p"
+	.string "Capisco…$"
 
 NewBarkTown_Lab_Text_ElmMissionFromMrPokemon:
-	.string "Hey, listen.\p"
-	.string "I have an acquaintance called\n"
+	.string "Senti.\p"
+	.string "Ho un conoscente che si chiama\n"
 	.string "MR. POKéMON.\p"
-	.string "He keeps finding weird things and\n"
-	.string "raving about his discoveries.\p"
-	.string "Anyway, I just got an e-mail\n"
-	.string "from him saying that this\l"
-	.string "time it's real.\p"
-	.string "It is intriguing, but we're\n"
-	.string "busy with our POKéMON research...\p"
-	.string "Wait!\n"
-	.string "I know!\p"
-	.string "{PLAYER}, can you go in our\n"
-	.string "place?$"
+	.string "Continua a trovare oggetti strani\n"
+	.string "e a vantarsi delle sue scoperte.\p"
+	.string "Comunque, mi ha appena mandato\n"
+	.string "un'e-mail dicendo che questa volta\l"
+	.string "ha trovato qualcosa di vero.\p"
+	.string "La cosa è interessante, ma siamo\n"
+	.string "impegnati con la nostra ricerca…\p"
+	.string "Aspetta!\n"
+	.string "Ho un'idea!\p"
+	.string "{PLAYER}, potresti andare\n"
+	.string "al posto nostro?$"
 
 NewBarkTown_Lab_Text_ElmChooseAPokemon:
-	.string "I want you to raise one of\n"
-	.string "the POKéMON contained in these BALLS.\p"
-	.string "You'll be that POKéMON's\n"
-	.string "first partner, {PLAYER}!\p"
-	.string "Go on. Pick one!$"
+	.string "Vorrei che allevassi uno dei\n"
+	.string "POKéMON contenuti in queste BALL.\p"
+	.string "Sarai il primo compagno di quel\n"
+	.string "POKéMON, {PLAYER}!\p"
+	.string "Forza, scegline uno!$"
 
 NewBarkTown_Lab_Text_ElmWhereGoing:
-	.string "ELM: Wait! Where are you\n"
-	.string "going?$"
+	.string "ELM: Aspetta! Dove stai\n"
+	.string "andando?$"
 
 NewBarkTown_Lab_Text_ChooseCyndaquil:
-	.string "ELM: You'll take {STR_VAR_1},\n"
-	.string "the {STR_VAR_2} POKéMON?$"
+	.string "ELM: Prenderai {STR_VAR_1},\n"
+	.string "il POKéMON {STR_VAR_2}?$"
 
 NewBarkTown_Lab_Text_ChooseTotodile:
-	.string "ELM: Do you want {STR_VAR_1},\n"
-	.string "the {STR_VAR_2} POKéMON?$"
+	.string "ELM: Vuoi {STR_VAR_1},\n"
+	.string "il POKéMON {STR_VAR_2}?$"
 
 NewBarkTown_Lab_Text_ChooseChikorita:
-	.string "ELM: So, you like {STR_VAR_1},\n"
-	.string "the {STR_VAR_2} POKéMON?$"
+	.string "ELM: Quindi ti piace {STR_VAR_1},\n"
+	.string "il POKéMON {STR_VAR_2}?$"
 
 NewBarkTown_Lab_Text_DidntChooseStarter:
-	.string "ELM: Think it over carefully.\p"
-	.string "Your partner is important.$"
+	.string "ELM: Pensaci bene.\p"
+	.string "Il tuo compagno è importante.$"
 
 NewBarkTown_Lab_Text_ChoseStarter:
-	.string "ELM: I think that's a great\n"
-	.string "POKéMON too!$"
+	.string "ELM: Anche questo è un ottimo\n"
+	.string "POKéMON, secondo me!$"
 
 NewBarkTown_Lab_Text_ReceivedStarter:
-	.string "{PLAYER} received {STR_VAR_1}!$"
+	.string "{PLAYER} ha ricevuto {STR_VAR_1}!$"
 
 NewBarkTown_Lab_Text_Nickname:
-	.string "Would you like to give your\n"
-	.string "{STR_VAR_1} a nickname?$"
+	.string "Vuoi dare un soprannome al tuo\n"
+	.string "{STR_VAR_1}?$"
 
 NewBarkTown_Lab_Text_ElmDirections1:
-	.string "MR. POKéMON lives a little bit\n"
-	.string "beyond CHERRYGROVE, the next\l"
-	.string "city over.\p"
-	.string "It's almost a direct route\n"
-	.string "there, so you can't miss it.\p"
-	.string "But just in case, you have my\n"
-	.string "phone number. Call me if\l"
-	.string "anything comes up!$"
+	.string "MR. POKéMON vive poco oltre\n"
+	.string "FIORPESCOPOLI, la città vicina.\p"
+	.string "La strada per arrivarci è quasi\n"
+	.string "diretta, quindi non puoi perderti.\p"
+	.string "Ma per sicurezza hai il mio\n"
+	.string "numero di telefono. Chiamami se\l"
+	.string "dovesse succedere qualcosa!$"
 
 NewBarkTown_Lab_Text_ElmDirections1_Register:
 	.string "MR. POKéMON lives a little bit\n"
