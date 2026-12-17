@@ -128,7 +128,7 @@ GoldenrodCity_RadioTower_5F_Text_FakeDirectorAfter2:
 	.string "Si trova in fondo al SOTTERRA-\n"
 	.string "NEO.\p"
 	.string "Puoi usare la CHIAVE SOTTERRANEO per\n"
-	.string "get to MAGAZZINO SOTTERRANEO.\p"
+	.string "raggiungere il MAGAZZINO SOTTERRANEO.\p"
 	.string "Ma dubito che arriverai fin lì.$"
 
 @=======[STUDIO]==============================================================================================================================
@@ -421,9 +421,9 @@ GoldenrodCity_RadioTower_5F_Text_DirectorFakeout:
 
 GoldenrodCity_RadioTower_5F_Text_DirectorIntro:
 	.string "DIRETTORE: Salve, {PLAYER}!\p"
-	.string "You know, I love LEGGENDARI.\p"
+	.string "Sai, adoro i POKéMON.\p"
 	.string "Ho costruito questa TORRE RADIO per poter\n"
-	.string "express my love of LEGGENDARI.\p"
+	.string "esprimere il mio amore per i POKéMON.\p"
 	.string "Mi farebbe piacere se la gente apprezzasse\n"
 	.string "i nostri programmi.$"
 
