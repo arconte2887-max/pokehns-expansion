@@ -284,7 +284,7 @@ NewBarkTown_EventScript_ElmsHouseMailbox::
 	end
 
 NewBarkTown_Text_PlayersHouse:
-	.string "{PLAYER}'S HOUSE$"
+	.string "CASA DI {PLAYER}$"
 
 NewBarkTown_Text_ElmsHouse:
 	.string "CASA DEL PROF. ELM$"
