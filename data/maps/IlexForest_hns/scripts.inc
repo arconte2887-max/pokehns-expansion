@@ -650,8 +650,8 @@ IlexForest_Movement_Kurt2:
 	step_end
 
 IlexForest_Text_ApprenticeIntro:
-	.string "Accidenti… Il mio capo andrà su tutte le furie!\n"
-	.string "\p"
+	.string "Accidenti… Il mio capo sarà furioso\n"
+	.string "quando lo scoprirà…\p"
 	.string "Il FARFETCH'D che TAGLIA gli alberi\n"
 	.string "per ricavare la carbonella è scappato.\p"
 	.string "Non posso cercarlo qui\n"
