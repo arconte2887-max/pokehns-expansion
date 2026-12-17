@@ -1,58 +1,58 @@
 MoveRelearner_Text_WouldLearnNewMoves:
-	.string "Hi, I'm the Move Relearner.\n"
-	.string "Would you like to learn new moves?$"
+	.string "Ciao, sono l'Insegnamosse.\n"
+	.string "Vuoi far imparare nuove mosse?$"
 
 MoveRelearner_Text_LevelUpMoves:
-	.string "Level Up Moves$"
+	.string "Mosse apprese salendo di livello$"
 
 MoveRelearner_Text_EggMoves:
-	.string "Egg Moves$"
+	.string "Mosse Uovo$"
 
 MoveRelearner_Text_TMMoves:
-	.string "TM Moves$"
+	.string "Mosse MT$"
 
 MoveRelearner_Text_TutormoveMoves:
-	.string "Tutor Moves$"
+	.string "Mosse degli insegnanti$"
 
 MoveRelearner_Text_SeeYa:
-	.string "See ya!$"
+	.string "A presto!$"
 
 MoveRelearner_Text_AnythingElse:
-	.string "Is there anything else I may do for you?$"
+	.string "Posso fare qualcos'altro per te?$"
 
 MoveRelearner_Text_ChoosePkmn:
-	.string "Please choose your Pokémon.$"
+	.string "Scegli un Pokémon.$"
 
 MoveRelearner_Text_HaveNoPkmn:
-	.string "You have no Pokémon.$"
+	.string "Non hai Pokémon.$"
 
 MoveRelearner_Text_CantTeachMoveToEgg:
-	.string "Sorry…\n"
-	.string "But an Egg can't learn moves.$"
+	.string "Mi dispiace…\n"
+	.string "Ma un Uovo non può imparare mosse.$"
 
 MoveRelearner_Text_CantTeachMoveToPkmn:
-	.string "Sorry…\p"
-	.string "It doesn't appear as if I have any move\n"
-	.string "I can teach that Pokémon.$"
+	.string "Mi dispiace…\p"
+	.string "A quanto pare non conosco mosse\n"
+	.string "che questo Pokémon possa imparare.$"
 
 MoveRelearner_Text_LevelUpMoveLWR::
-	.string "level up move$"
+	.string "mossa appresa salendo di livello$"
 
 MoveRelearner_Text_EggMoveLWR::
-	.string "egg move$"
+	.string "mossa Uovo$"
 
 MoveRelearner_Text_TMMoveLWR::
-	.string "TM move$"
+	.string "mossa MT$"
 
 MoveRelearner_Text_TutorMoveLWR::
-	.string "tutor move$"
+	.string "mossa dell'insegnante$"
 
 MoveRelearner_Text_MoveLWR::
-	.string "move$"
+	.string "mossa$"
 
 MoveRelearner_Text_WhichXmoveShouldTeach:
-	.string "Which {STR_VAR_3} should I teach?$"
+	.string "Quale {STR_VAR_3} vuoi insegnargli?$"
 
 MoveRelearner_Text_ThankYouComeAgain:
-	.string "Thank you for using our services.\n"
-	.string "Please come again!$"
+	.string "Grazie per aver usufruito del nostro\n"
+	.string "servizio. Torna a trovarci!$
