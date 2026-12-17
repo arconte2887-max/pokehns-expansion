@@ -4703,81 +4703,82 @@ Route134_Text_HitoshiPostBattle:
 	.string "ho perso. Mi vergogno profondamente…$"
 
 Route134_Text_AaronIntro:
-	.string "Le correnti impetuose di questa zona\n"
-	.string "ci rendono più forti che mai.$"
+	.string "La marea impetuosa di questa zona\n"
+	.string "ci rende più forti che mai.$"
 
 Route134_Text_AaronDefeat:
-	.string "I willingly concede defeat.$"
+	.string "Accetto volentieri la sconfitta.$"
 
 Route134_Text_AaronPostBattle:
-	.string "We will return for more training at\n"
-	.string "METEOR FALLS.\p"
-	.string "If you'd like, you should go, too.\n"
-	.string "It will definitely toughen you up!$"
+	.string "Torneremo ad allenarci alle\n"
+	.string "CASCATE METEORA.\p"
+	.string "Se vuoi, dovresti andarci anche tu.\n"
+	.string "Ti renderà sicuramente più forte!$"
 
 Route134_Text_KelvinIntro:
-	.string "O-our boat!\n"
-	.string "The tide carried it away!$"
+	.string "L-la nostra barca!\n"
+	.string "La marea l'ha portata via!$"
 
 Route134_Text_KelvinDefeat:
 	.string "Awawawawah!\n"
-	.string "Please, stop! Please!$"
+	.string "Ti prego, fermati! Ti prego!$"
 
 Route134_Text_KelvinPostBattle:
-	.string "If we can't SURF, how are we supposed\n"
-	.string "to get home?\p"
-	.string "Actually, I know a fainted POKéMON\n"
-	.string "can still SURF, but it feels wrong.$"
+	.string "Se non possiamo usare SURF, come\n"
+	.string "faremo a tornare a casa?\p"
+	.string "In realtà so che un POKéMON esausto\n"
+	.string "può ancora usare SURF, ma non mi pare giusto.$"
 
 Route134_Text_MarleyIntro:
-	.string "Can your POKéMON dodge our\n"
-	.string "lightning-quick attacks?$"
+	.string "I tuoi POKéMON riusciranno a schivare\n"
+	.string "i nostri attacchi fulminei?$"
 
 Route134_Text_MarleyDefeat:
-	.string "I never knew such a technique existed!\n"
-	.string "You've defeated us thoroughly.$"
+	.string "Non sapevo che esistesse una tecnica simile!\n"
+	.string "Ci hai sconfitto senza lasciarci scampo.$"
 
 Route134_Text_MarleyPostBattle:
-	.string "I haven't lost my passion for speed.\n"
-	.string "I will try harder.$"
+	.string "Non ho perso la passione per la velocità.\n"
+	.string "Mi impegnerò ancora di più.$"
 
 Route134_Text_ReynaIntro:
-	.string "My POKéMON can't be taken down\n"
-	.string "easily!$"
+	.string "I miei POKéMON non si lasciano\n"
+	.string "sconfiggere facilmente!$"
 
 Route134_Text_ReynaDefeat:
-	.string "You're kidding!\n"
-	.string "Explain how I lost!$"
+	.string "Non ci credo!\n"
+	.string "Spiegami come ho fatto a perdere!$"
 
 Route134_Text_ReynaPostBattle:
-	.string "Haha!\n"
-	.string "You won, all right!\p"
-	.string "I'll work my way back up by taking on\n"
-	.string "TRAINERS I happen to meet!$"
+	.string "Ahah!\n"
+	.string "Hai vinto, non c'è dubbio!\p"
+	.string "Mi farò strada di nuovo sfidando\n"
+	.string "gli ALLENATORI che incontrerò!$"
 
 Route134_Text_HudsonIntro:
-	.string "Listen, have you seen another SAILOR\n"
-	.string "around here?$"
+	.string "Senti, hai visto un altro MARINAIO\n"
+	.string "da queste parti?$"
 
 Route134_Text_HudsonDefeat:
-	.string "Now, that's something!$"
+	.string "Questo sì che è qualcosa!$"
 
 Route134_Text_HudsonPostBattle:
-	.string "Our boat drifted out to sea.\p"
-	.string "My buddy's a timid fellow, so I'm\n"
-	.string "worried about him.$"
+	.string "La nostra barca è andata alla deriva.\p"
+	.string "Il mio compagno è un tipo timido,\n"
+	.string "quindi sono preoccupato per lui.$"
 
 VSSeeker_Text_BatteryNotChargedNeedXSteps::
-	.string "The battery isn't charged enough.\p"
-	.string "No. of steps required to fully\n"
-	.string "charge the battery: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
+	.string "La batteria non è abbastanza carica.\p"
+	.string "Passi necessari per caricarla\n"
+	.string "completamente: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_NoTrainersWithinRange::
-	.string "There are no Trainers within range\n"
-	.string "who can battle…\p"
-	.string "The VS Seeker was turned off.{PAUSE_UNTIL_PRESS}$"
+	.string "Non ci sono ALLENATORI nei dintorni\n"
+	.string "disponibili per una lotta…\p"
+	.string "Il CERCASfide è stato disattivato.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_TrainersNotReady::
-	.string "The other Trainers don't appear\n"
-	.string "to be ready for battle.\p"
-	.string "Let's wait till later.{PAUSE_UNTIL_PRESS}$"
+	.string "Gli altri ALLENATORI non sembrano\n"
+	.string "pronti a lottare.\p"
+	.string "Aspettiamo ancora un po'.{PAUSE_UNTIL_PRESS}$"
+
