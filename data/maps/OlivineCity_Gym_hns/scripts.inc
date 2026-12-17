@@ -72,17 +72,17 @@ OlivineCity_Gym_EventScript_MoveLeft4::
 	return
 
 OlivineCity_Gym_Text_Gent:
-	.string "I knew you'd come here.\p"
-	.string "Thank you for helping the GYM LEADER,\n"
-	.string "but battle is a separate matter.\p"
-	.string "Go for it!$"
+	.string "Sapevo che saresti venuto qui.\p"
+	.string "Grazie per aver aiutato la CAPOPALESTRA,\n"
+	.string "ma la lotta è un'altra cosa.\p"
+	.string "Forza!$"
 
 OlivineCity_Gym_Text_Gent2:
-	.string "Impressive!\n"
-	.string "You should continue your journey to\l"
-	.string "different places.\p"
-	.string "Since you can use SURF, why don't you\n"
-	.string "try it on the LAKE OF RAGE?$"
+	.string "Impressionante!\n"
+	.string "Dovresti proseguire il tuo viaggio verso\l"
+	.string "luoghi diversi.\p"
+	.string "Dato che sai usare SURF, perché non la\n"
+	.string "provi al LAGO D'IRA?$"
 
 OlivineCity_Gym_EventScript_Lass::
 	lock
@@ -155,17 +155,17 @@ OlivineCity_Gym_EventScript_MoveRight4::
 	return
 
 OlivineCity_Gym_Text_Lass:
-	.string "Giggle...\n"
-	.string "I know how capable you are\l"
-	.string "from the LIGHTHOUSE.\p"
-	.string "It's time you showed that side of\n"
-	.string "yourself to JASMINE! Good luck!$"
+	.string "Ih ih...\n"
+	.string "So quanto vali\l"
+	.string "da quando eri al FARO.\p"
+	.string "È ora che mostri questo tuo lato\n"
+	.string "anche a JASMINE! Buona fortuna!$"
 
 OlivineCity_Gym_Text_Lass2:
-	.string "You are amazing...\n"
-	.string "You should aim even higher, since\l"
-	.string "you have such potential.\p"
-	.string "Have you been to MAHOGANY TOWN?$"
+	.string "Sei incredibile...\n"
+	.string "Dovresti puntare ancora più in alto, visto che\l"
+	.string "hai un potenziale enorme.\p"
+	.string "Sei stato a MOGANIA?$"
 
 OlivineCity_Gym_EventScript_GymGuide::
 	lock
@@ -190,33 +190,33 @@ OlivineCity_Gym_EventScript_GymGuideAfter::
 	end
 
 OlivineCity_Gym_Text_GymGuideText:
-	.string "JASMINE uses the newly discovered\n"
-	.string "STEEL-type.\p"
-	.string "She's known for having not one,\n"
-	.string "but two aces.\p"
-	.string "The first is a metal bug that can\n"
-	.string "use a technique to boost its ATTACK.\p"
-	.string "While fire will hurt it, it can\n"
-	.string "sometimes endure powerful blows.\p"
-	.string "The second is a giant iron snake\n"
-	.string "with lots of powerful moves.\p"
-	.string "Approach it with caution.\p"
-	.string "It may look slow, but I've seen it\n"
-	.string "strike first with shocking displays\l"
-	.string "of SPEED.$"
+	.string "JASMINE usa il tipo ACCIAIO,\n"
+	.string "scoperto di recente.\p"
+	.string "È famosa perché non ha uno,\n"
+	.string "ma ben due assi nella manica.\p"
+	.string "Il primo è un insetto metallico che può\n"
+	.string "usare una tecnica per aumentare il suo ATTACCO.\p"
+	.string "Il fuoco lo danneggia, ma a volte può\n"
+	.string "resistere anche a colpi potenti.\p"
+	.string "Il secondo è un enorme serpente d'acciaio\n"
+	.string "con molte mosse potenti.\p"
+	.string "Affrontalo con cautela.\p"
+	.string "Può sembrare lento, ma l'ho visto\n"
+	.string "attaccare per primo con impressionanti\l"
+	.string "dimostrazioni di VELOCITÀ.$"
 
 OlivineCity_Gym_Text_GymGuideWinText:
-	.string "That was awesome.\p"
-	.string "The STEEL-type, huh?\p"
-	.string "That was a close encounter of an\n"
-	.string "unknown kind!$"
+	.string "È stato fantastico.\p"
+	.string "Il tipo ACCIAIO, eh?\p"
+	.string "È stato un incontro ravvicinato di\n"
+	.string "tipo sconosciuto!$"
 
 OlivineCity_Gym_Text_GymGuidePreText:
-	.string "JASMINE, the GYM LEADER, is at the\n"
-	.string "LIGHTHOUSE.\p"
-	.string "She's been tending to a sick POKéMON.\p"
-	.string "A strong trainer has to be\n"
-	.string "compassionate.$"
+	.string "JASMINE, la CAPOPALESTRA, è al\n"
+	.string "FARO.\p"
+	.string "Si sta prendendo cura di un POKéMON malato.\p"
+	.string "Un Allenatore forte deve anche essere\n"
+	.string "compassionevole.$"
 
 OlivineCity_Gym_EventScript_Jasmine::
 	lock
@@ -275,49 +275,49 @@ OlivineCity_Gym_EventScript_Jasmine_Defeated::
 
 
 OlivineCity_Gym_Text_JasmineSteelTypeIntro:
-	.string "…Thank you for your help at the\n"
+	.string "…Grazie per il tuo aiuto al\n"
 	.string "LIGHTHOUSE…\p"
-	.string "But this is different.\n"
-	.string "Please allow me to introduce myself.\p"
-	.string "I am JASMINE, a GYM LEADER.\n"
-	.string "I use the STEEL-type.\p"
-	.string "…Do you know about the STEEL-type?\p"
-	.string "It's a type that was only recently\n"
-	.string "discovered.\p"
-	.string "…Um… May I begin?$"
+	.string "Ma questa è una cosa diversa.\n"
+	.string "Permettimi di presentarmi.\p"
+	.string "Sono JASMINE, una CAPOPALESTRA.\n"
+	.string "I use the scoperto di recente.\p"
+	.string "…Conosci il tipo ACCIAIO?\p"
+	.string "È un tipo scoperto soltanto di\n"
+	.string "recente.\p"
+	.string "…Ehm… Possiamo cominciare?$"
 
 OlivineCity_Gym_Text_JasmineBetterTrainer:
-	.string "…You are a better trainer than me,\n"
-	.string "in both skill and kindness.\p"
-	.string "In accordance with LEAGUE rules,\n"
-	.string "I confer upon you this BADGE.$"
+	.string "…Sei un Allenatore migliore di me,\n"
+	.string "sia per abilità sia per gentilezza.\p"
+	.string "In base alle regole della LEGA,\n"
+	.string "ti conferisco questa MEDAGLIA.$"
 
 OlivineCity_Gym_Text_ReceivedMineralBadge:
-	.string "{PLAYER} received MINERALBADGE.$"
+	.string "{PLAYER} ha ricevuto la MEDAGLIA MINERAL.$"
 
 OlivineCity_Gym_Text_JasmineBadgeSpeech:
-	.string "MINERALBADGE raises POKéMON's \n"
-	.string "SPECIAL DEFENSE.\p"
-	.string "…Um… Please take this too…$"
+	.string "La MEDAGLIA MINERAL aumenta la\n"
+	.string "DIFESA SPECIALE dei POKéMON.\p"
+	.string "…Ehm… Prendi anche questo…$"
 
 OlivineCity_Gym_Text_JasmineIronTailSpeech:
-	.string "…You could use that TM to teach\n"
-	.string "IRON TAIL.$"
+	.string "…Puoi usare questa MT per insegnare\n"
+	.string "CODACCIAIO.$"
 
 OlivineCity_Gym_Text_JasmineGoodLuck:
-	.string "Um… I don't know how to say this,\n"
-	.string "but good luck…$"
+	.string "Ehm… Non so come dirlo,\n"
+	.string "ma buona fortuna…$"
 
 OlivineCity_Gym_Text_JasmineRematchText:
-	.string "…Congratulations, JOHTO CHAMPION.\p"
-	.string "You have become so strong…\p"
-	.string "I wonder if I have improved.\p"
-	.string "Would you like to test that?\p"
-	.string "Want to have a rematch with me?$"
+	.string "…Congratulazioni, CAMPIONE di JOHTO.\p"
+	.string "Sei diventato così forte…\p"
+	.string "Mi chiedo se sono migliorata.\p"
+	.string "Vuoi verificarlo?\p"
+	.string "Vuoi una rivincita con me?$"
 
 OlivineCity_Gym_Text_JasmineRematchDefeatText:
-	.string "…You are a better trainer than me,\n"
-	.string "in both skill and kindness.$"
+	.string "…Sei un Allenatore migliore di me,\n"
+	.string "sia per abilità sia per gentilezza.$"
 
 OlivineCity_Gym_EventScript_Statue::
 	lock
@@ -334,11 +334,11 @@ OlivineCity_Gym_EventScript_Statue2::
 	end
 
 OlivineCity_Gym_Text_GymStatue:
-	.string "OLIVINE CITY POKéMON GYM$"
+	.string "PALESTRA POKéMON di OLIVINOPOLI$"
 
 OlivineCity_Gym_Text_GymStatueCertified:
-	.string "OLIVINE CITY POKéMON GYM\p"
-	.string "JASMINE'S CERTIFIED TRAINERS:\n"
+	.string "PALESTRA POKéMON di OLIVINOPOLI\p"
+	.string "ALLENATORI CERTIFICATI DA JASMINE:\n"
 	.string "{PLAYER}$"
 
 OlivineCity_Gym_EventScript_Jasmine_Trade::
@@ -369,23 +369,23 @@ OlivineCity_Gym_EventScript_JasmineTradeCompleted::
 	end
 
 OlivineCity_Gym_Text_JasmineWantToTrade:
-	.string "…Um, {PLAYER}…\n"
-	.string "I have something to ask you.\p"
-	.string "I've raised this STEELIX since it\n"
-	.string "was a little ONIX.\p"
-	.string "But I think RUSTY would be happier\n"
-	.string "with a trainer like you.\p"
-	.string "Would you trade any of your\n"
-	.string "POKéMON for my RUSTY?$"
+	.string "…Ehm, {PLAYER}…\n"
+	.string "Vorrei chiederti una cosa.\p"
+	.string "Allevo questo STEELIX da quando era\n"
+	.string "un piccolo ONIX.\p"
+	.string "Ma credo che RUSTY sarebbe più felice\n"
+	.string "con un Allenatore come te.\p"
+	.string "Scambieresti uno dei tuoi\n"
+	.string "POKéMON con il mio RUSTY?$"
 
 OlivineCity_Gym_Text_JasmineTakeCare:
-	.string "…Thank you.\n"
-	.string "Please be kind to RUSTY…$"
+	.string "…Grazie.\n"
+	.string "Tratta bene RUSTY…$"
 
 OlivineCity_Gym_Text_JasmineDeclineTrade:
-	.string "…Oh… That's okay.\n"
-	.string "I understand…$"
+	.string "…Oh… Va bene.\n"
+	.string "Capisco…$"
 
 OlivineCity_Gym_Text_JasmineTradeCompleted:
-	.string "…How is RUSTY doing?\n"
-	.string "I hope you're taking good care…$"
+	.string "…Come sta RUSTY?\n"
+	.string "Spero che tu ti stia prendendo cura di lui…$"
