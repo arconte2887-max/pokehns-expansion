@@ -754,68 +754,67 @@ ThreeIsland_BondBridge_Text_NikkiRematchIntro::
 	.string "Dobbiamo lottare ancora?$"
 
 ThreeIsland_BondBridge_Text_VioletRematchIntro::
-	.string "From where have you come, and\n"
-	.string "where are you bound?$"
+	.string "Da dove vieni e dove sei diretto?$"
 
 ThreeIsland_BondBridge_Text_AmiraRematchIntro::
-	.string "I want to swim without my float\n"
-	.string "ring soon.$"
+	.string "Vorrei riuscire presto a nuotare\n"
+	.string "senza salvagente.$"
 
 ThreeIsland_BondBridge_Text_AlexisRematchIntro::
-	.string "Yay, yay!\n"
+	.string "Evviva, evviva!\n"
 	.string "POKéMON!$"
 
 ThreeIsland_BondBridge_Text_TishaRematchIntro::
-	.string "Oh, no, didn't I tell you already?\n"
-	.string "Please, stay away from me!$"
+	.string "Oh, no, non te l'avevo già detto?\n"
+	.string "Per favore, stammi alla larga!$"
 
 ThreeIsland_BondBridge_Text_JoyRematchIntro::
-	.string "JOY: We've gotten stronger!\n"
-	.string "Lots and lots!$"
+	.string "JOY: Siamo diventate più forti!\n"
+	.string "Molto, molto più forti!$"
 
 ThreeIsland_BondBridge_Text_MegRematchIntro::
-	.string "MEG: You can't beat us today!$"
+	.string "MEG: Oggi non puoi batterci!$"
 
 FiveIsland_WaterLabyrinth_Text_AlizeRematchIntro::
-	.string "Oh, hello!\p"
-	.string "Are you raising your POKéMON in a\n"
-	.string "good environment?$"
+	.string "Oh, salve!\p"
+	.string "Stai allevando i tuoi POKéMON\n"
+	.string "in un ambiente adatto?$"
 
 FiveIsland_ResortGorgeous_Text_DaisyRematchIntro::
-	.string "With these hands, I will create\n"
-	.string "my victory today.$"
+	.string "Con queste mani conquisterò\n"
+	.string "la vittoria oggi.$"
 
 FiveIsland_ResortGorgeous_Text_CelinaRematchIntro::
-	.string "Must I repeat myself?\n"
-	.string "I'm trying to paint.\l"
-	.string "Please keep out of my sight!$"
+	.string "Devo ripetermi?\n"
+	.string "Sto cercando di dipingere.\l"
+	.string "Per favore, non farti vedere!$"
 
 FiveIsland_ResortGorgeous_Text_RaynaRematchIntro::
-	.string "I haven't made any progress…\n"
-	.string "I still can't get the right angle…$"
+	.string "Non ho fatto progressi…\n"
+	.string "Non riesco ancora a trovare l'angolazione giusta…$"
 
 FiveIsland_ResortGorgeous_Text_JackiRematchIntro::
-	.string "Oh, you will give me another\n"
-	.string "opportunity to match wits with you?$"
+	.string "Oh, mi darai un'altra occasione\n"
+	.string "per misurarmi con te?$"
 
 FiveIsland_ResortGorgeous_Text_GillianRematchIntro::
-	.string "They're almost finished making the\n"
-	.string "pool for my POKéMON.\p"
-	.string "You must drop in for a visit.$"
+	.string "Stanno quasi finendo la piscina\n"
+	.string "per i miei POKéMON.\p"
+	.string "Devi assolutamente venire a trovarmi.$"
 
 FiveIsland_ResortGorgeous_Text_DestinRematchIntro::
-	.string "I'm a good runner.\n"
-	.string "I've gotten even faster!$"
+	.string "Sono un bravo corridore.\n"
+	.string "Sono diventato ancora più veloce!$"
 
 FiveIsland_ResortGorgeous_Text_TobyRematchIntro::
-	.string "I say, friend!\n"
-	.string "Let us enjoy our time together!$"
+	.string "Ebbene, amico!\n"
+	.string "Godiamoci il tempo insieme!$"
 
 FiveIsland_MemorialPillar_Text_MiloRematchIntro::
-	.string "I'm the eldest of the BIRD\n"
-	.string "BROTHERS. Remember me?\p"
-	.string "That's right, I'm the one who loves\n"
-	.string "birds for their beaks!$"
+	.string "Sono il maggiore dei FRATELLI\n"
+	.string "UCCELLO. Ti ricordi di me?\p"
+	.string "Esatto, sono quello che ama gli\n"
+	.string "uccelli per via dei loro becchi!$"
 
 FiveIsland_MemorialPillar_Text_ChazRematchIntro::
 	.string "I'm the middle kid of the BIRD\n"
