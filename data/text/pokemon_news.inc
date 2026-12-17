@@ -1,165 +1,226 @@
-
 gPokeNewsTextSlateport_Upcoming::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "SLATEPORT's most popular kind of guy,\n"
-	.string "the ENERGY GURU, is in the news again!\p"
-	.string "He promises to, “Stupendously go for\n"
-	.string "it in just this many days: {STR_VAR_1}!”\p"
-	.string "While he refused to elaborate on what\n"
-	.string "he will stupendously go for, the\l"
-	.string "ENERGY GURU advised, “Save up your\l"
-	.string "money. That'll be good…”\p"
-	.string "It sounds like a trip to SLATEPORT\n"
-	.string "would be well worth your while that day.\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "Il personaggio più popolare di PORTO
+"
+	.string "SELCEP OLI, il GURU DELL'ENERGIA,l"
+	.string "torna a far parlare di sé!p"
+	.string "Ha promesso che «si darà da fare alla
+"
+	.string "grande tra soli {STR_VAR_1} giorni!»p"
+	.string "Non ha voluto spiegare in cosa consista
+"
+	.string "questa grande impresa, ma ha consigliato:l"
+	.string "«Mettete da parte i vostri soldi.l"
+	.string "Vi torneranno utili…»p"
+	.string "Quel giorno, un viaggio a PORTO
+"
+	.string "SELCEPOLI potrebbe valerne la pena.p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextSlateport_Ongoing::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "This is the news you've all been\n"
-	.string "waiting for!\p"
-	.string "SLATEPORT'S ENERGY GURU is going\n"
-	.string "for it stupendously in the MARKET!\p"
-	.string "He promises unbeatable bargain\n"
-	.string "prices on CALCIUM and PROTEIN!\p"
-	.string "A trip to SLATEPORT CITY sounds\n"
-	.string "worthwhile. Why not visit and shop\l"
-	.string "to your heart's content?\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "Ecco la notizia che tutti aspettavate!p"
+	.string "Il GURU DELL'ENERGIA di PORTO
+"
+	.string "SELCEPOLI si sta dando da fare allal"
+	.string "grande al MERCATO!p"
+	.string "Promette prezzi imbattibili su
+"
+	.string "CALCIO e PROTEINA!p"
+	.string "Una visita a PORTO SELCEPOLI sembra
+"
+	.string "proprio una buona idea. Perché nonl"
+	.string "andarci e fare acquisti a volontà?p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextSlateport_Ending::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "This is the news you've all been\n"
-	.string "waiting for!\p"
-	.string "SLATEPORT'S ENERGY GURU is going\n"
-	.string "for it stupendously in the MARKET!\p"
-	.string "He promises unbeatable bargain\n"
-	.string "prices on CALCIUM and PROTEIN!\p"
-	.string "According to the ENERGY GURU, he\n"
-	.string "still has ample merchandise left.\p"
-	.string "Why not visit SLATEPORT CITY for\n"
-	.string "a most enjoyable shopping trip?\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "Ecco la notizia che tutti aspettavate!p"
+	.string "Il GURU DELL'ENERGIA di PORTO
+"
+	.string "SELCEPOLI si sta dando da fare allal"
+	.string "grande al MERCATO!p"
+	.string "Promette prezzi imbattibili su
+"
+	.string "CALCIO e PROTEINA!p"
+	.string "Secondo il GURU DELL'ENERGIA, ha
+"
+	.string "ancora molta merce a disposizione.p"
+	.string "Perché non andare a PORTO SELCEPOLI
+"
+	.string "e concederti una piacevole giornatal"
+	.string "di shopping?p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextGameCorner_Upcoming::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "It's approaching!\n"
-	.string "It's finally coming!\p"
-	.string "The GAME CORNER's service day will be\n"
-	.string "here in just this many days: {STR_VAR_1}!\p"
-	.string "Even those who are usually unlucky\n"
-	.string "may be lucky on this particular day!\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "Si avvicina!
+"
+	.string "Finalmente sta per arrivare!p"
+	.string "Tra soli {STR_VAR_1} giorni ci sarà la
+"
+	.string "giornata speciale del CASINÒ!p"
+	.string "In quell'occasione potrebbe essere
+"
+	.string "fortunato persino chi di solito non
+"
+	.string "ne ha mai avuta!p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextGameCorner_Ongoing::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "It's here!\n"
-	.string "It's finally arrived!\p"
-	.string "GAME CORNER's service day has finally\n"
-	.string "arrived!\p"
-	.string "Could you be lucky at the SLOTS \n"
-	.string "and ROULETTE?\p"
-	.string "The location is MAUVILLE CITY.\n"
-	.string "This is the place!\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "È arrivata!
+"
+	.string "Finalmente è qui!p"
+	.string "La giornata speciale del CASINÒ
+"
+	.string "è finalmente arrivata!p"
+	.string "La fortuna sarà dalla tua parte alle
+"
+	.string "SLOT MACHINE e alla ROULETTE?p"
+	.string "L'appuntamento è a CICLAMIPOLI.
+"
+	.string "È proprio lì che devi andare!p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextGameCorner_Ending::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "It's here!\n"
-	.string "It's finally arrived!\p"
-	.string "GAME CORNER's service day has finally\n"
-	.string "arrived!\p"
-	.string "Could you be lucky at the SLOTS\n"
-	.string "and ROULETTE?\p"
-	.string "Time is limited and has almost run out.\n"
-	.string "The location is MAUVILLE CITY.\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "È arrivata!
+"
+	.string "Finalmente è qui!p"
+	.string "La giornata speciale del CASINÒ
+"
+	.string "è finalmente arrivata!p"
+	.string "La fortuna sarà dalla tua parte alle
+"
+	.string "SLOT MACHINE e alla ROULETTE?p"
+	.string "Il tempo sta per scadere!
+"
+	.string "L'appuntamento è a CICLAMIPOLI.p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextLilycove_Upcoming::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "We've just received wonderful news\n"
-	.string "from LILYCOVE DEPARTMENT STORE.\p"
-	.string "The DEPARTMENT STORE's clear-out sale\n"
-	.string "will be in just this many days: {STR_VAR_1}!\p"
-	.string "That thingamajig or that doodad that\n"
-	.string "you've always wanted could be yours!\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "Abbiamo appena ricevuto una splendida
+"
+	.string "notizia dai MAGAZZINI di PORTOVECCHIO.p"
+	.string "Tra soli {STR_VAR_1} giorni inizierà la
+"
+	.string "grande svendita dei MAGAZZINI!p"
+	.string "Quell'oggetto o quell'accessorio che
+"
+	.string "desideri da tanto potrebbe finalmente
+"
+	.string "essere tuo!p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextLilycove_Ongoing::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "This is the news you've all been\n"
-	.string "waiting for!\p"
-	.string "LILYCOVE DEPARTMENT STORE's clear-out\n"
-	.string "sale has finally arrived!\p"
-	.string "All the thingamajigs and doodads that\n"
-	.string "you've always dreamt about…\p"
-	.string "You may be in for fateful encounters\n"
-	.string "with them all!\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "Ecco la notizia che tutti aspettavate!p"
+	.string "La grande svendita dei MAGAZZINI di
+"
+	.string "PORTOVECCHIO è finalmente iniziata!p"
+	.string "Tutti quegli oggetti e accessori che
+"
+	.string "hai sempre sognato…p"
+	.string "Potresti finalmente avere l'occasione
+"
+	.string "di trovarli!p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextLilycove_Ending::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "This is the news you've all been\n"
-	.string "waiting for!\p"
-	.string "LILYCOVE DEPARTMENT STORE's clear-out\n"
-	.string "sale has finally arrived!\p"
-	.string "All the thingamajigs and doodads that\n"
-	.string "you've always dreamt about…\p"
-	.string "You may be in for fateful encounters\n"
-	.string "with them all!\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "Ecco la notizia che tutti aspettavate!p"
+	.string "La grande svendita dei MAGAZZINI di
+"
+	.string "PORTOVECCHIO è finalmente iniziata!p"
+	.string "Tutti quegli oggetti e accessori che
+"
+	.string "hai sempre sognato…p"
+	.string "Potresti finalmente avere l'occasione
+"
+	.string "di trovarli!p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextBlendMaster_Upcoming::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "We have big news for everyone\n"
-	.string "involved in the making of {POKEBLOCK}S.\p"
-	.string "The legendary BLEND MASTER will be\n"
-	.string "appearing in LILYCOVE CITY with just\l"
-	.string "a mere {STR_VAR_1}-day wait to go!\p"
-	.string "The BLEND MASTER is said to be\n"
-	.string "the best in all HOENN when it comes to\l"
-	.string "spinning a BERRY BLENDER.\p"
-	.string "Those people who want to make great\n"
-	.string "{POKEBLOCK}S or see the MASTER in action\l"
-	.string "are urged to save their BERRIES.\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "Una grande notizia per tutti gli
+"
+	.string "appassionati di {POKEBLOCK}!p"
+	.string "Il leggendario MAESTRO FRULLATO
+"
+	.string "arriverà a PORTOVECCHIO tra appenal"
+	.string "{STR_VAR_1} giorni!p"
+	.string "Si dice che sia il migliore di tutta
+"
+	.string "HOENN nell'uso del FRULLABACCHE.p"
+	.string "Chi desidera preparare ottime
+"
+	.string "{POKEBLOCK} o vedere il MAESTROl"
+	.string "all'opera farebbe bene a conservare
+"
+	.string "le proprie BACCHE.p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextBlendMaster_Ongoing::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "We have big news for everyone\n"
-	.string "involved in the making of {POKEBLOCK}S.\p"
-	.string "The legendary BLEND MASTER has\n"
-	.string "finally appeared!\p"
-	.string "The BLEND MASTER is spinning\n"
-	.string "the BERRY BLENDER at the LILYCOVE\l"
-	.string "CONTEST HALL.\p"
-	.string "Those people who want to make great\n"
-	.string "{POKEBLOCK}S or see the MASTER in action\l"
-	.string "should hurry to LILYCOVE.\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "Una grande notizia per tutti gli
+"
+	.string "appassionati di {POKEBLOCK}!p"
+	.string "Il leggendario MAESTRO FRULLATO
+"
+	.string "è finalmente arrivato!p"
+	.string "Il MAESTRO sta usando il FRULLABACCHE
+"
+	.string "al PALAZZO delle GARE di PORTOVECCHIO.p"
+	.string "Chi desidera preparare ottime
+"
+	.string "{POKEBLOCK} o vedere il MAESTROl"
+	.string "all'opera farebbe bene a raggiungere
+"
+	.string "PORTOVECCHIO al più presto.p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
 
 gPokeNewsTextBlendMaster_Ending::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "It's incredible!\n"
-	.string "Too incredible, even!\p"
-	.string "The BERRY BLENDER is spinning at\n"
-	.string "a dizzying pace!\p"
-	.string "The BLEND MASTER has lived up to\n"
-	.string "his reputation!\p"
-	.string "The BLEND MASTER will soon be\n"
-	.string "leaving LILYCOVE.\p"
-	.string "If you haven't seen the MASTER in\n"
-	.string "action, don't waste this chance!\l"
-	.string "Head to LILYCOVE right now!\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!
+"
+	.string "È l'ora delle NOTIZIE POKéMON.p"
+	.string "È incredibile!
+"
+	.string "Davvero incredibile!p"
+	.string "Il FRULLABACCHE gira a una velocità
+"
+	.string "vertiginosa!p"
+	.string "Il MAESTRO FRULLATO si è dimostrato
+"
+	.string "all'altezza della sua fama!p"
+	.string "Presto il MAESTRO FRULLATO lascerà
+"
+	.string "PORTOVECCHIO.p"
+	.string "Se non l'hai ancora visto all'opera,
+"
+	.string "non perdere questa occasione!l"
+	.string "Raggiungi subito PORTOVECCHIO!p"
+	.string "Per oggi è tutto dalle NOTIZIE POKéMON.$"
