@@ -118,30 +118,30 @@ EcruteakCity_Movement_Silver2:
 	step_end
 
 EcruteakCity_Text_Silver1:
-	.string "THUD!!$"
+	.string "TONF!!$"
 
 EcruteakCity_Text_Silver2:
-	.string "{RIVAL}: How...? How is this\n"
-	.string "possible? How can I lose to mere\l"
-	.string "KIMONO GIRLS...?$"
+	.string "{RIVAL}: Come...? Com'è possibile\n"
+	.string "che sia successo? Come ho potuto perdere contro delle\l"
+	.string "RAGAZZE KIMONO...?$"
 
 EcruteakCity_Text_Silver3:
-	.string "{RIVAL}: You were watching me,\n"
+	.string "{RIVAL}: Mi stavi guardando,\n"
 	.string "{PLAYER}...\p"
-	.string "Yeah, that's right!\p"
-	.string "I never thought defeating five\n"
-	.string "KIMONO GIRLS would be so hard...\p"
-	.string "I got beaten to a pulp...\p"
+	.string "Sì, proprio così!\p"
+	.string "Non avrei mai pensato che sconfiggere cinque\n"
+	.string "RAGAZZE KIMONO sarebbe stato così difficile...\p"
+	.string "Mi hanno ridotto a pezzi...\p"
 	.string "...\p"
-	.string "You must have come here for the\n"
-	.string "same reason, right?\p"
-	.string "Don't get cocky just because you\n"
-	.string "defeated TEAM ROCKET!\p"
-	.string "These KIMONO GIRLS are insanely\n"
-	.string "strong.\p"
-	.string "See if you can defeat them.\p"
-	.string "But I'm not going back, I don't\n"
-	.string "want to see you win.$"
+	.string "Anche tu devi essere venuto qui per lo\n"
+	.string "stesso motivo, vero?\p"
+	.string "Non montarti la testa solo perché hai\n"
+	.string "sconfitto il TEAM ROCKET!\p"
+	.string "Queste RAGAZZE KIMONO sono incredibilmente\n"
+	.string "forti.\p"
+	.string "Vediamo se riesci a sconfiggerle.\p"
+	.string "Ma io non torno indietro: non\n"
+	.string "voglio vederti vincere.$"
 
 EcruteakCity_EventScript_Gramps::
 	lock
@@ -289,96 +289,96 @@ EcruteakCity_Text_Vulpix:
 
 EcruteakCity_Text_UnusedMissingDaughter:
 	.string "Oh, no. Oh, no…\p"
-	.string "My daughter is missing.\p"
-	.string "No… She couldn't have gone to the\n"
-	.string "BURNED TOWER.\p"
-	.string "I told her not to go near it…\p"
-	.string "People seem to disappear there…\p"
-	.string "Oh, what should I do…?$"
+	.string "Mia figlia è scomparsa.\p"
+	.string "No… Non sarà mica andata alla\n"
+	.string "TORRE BRUCIATA.\p"
+	.string "Le avevo detto di starne alla larga…\p"
+	.string "A quanto pare, lì le persone scompaiono…\p"
+	.string "Oh, che cosa devo fare…?$"
 
 EcruteakCity_Text_Gramps1:
-	.string "ECRUTEAK used to have two towers:\n"
-	.string "one each in the east and west.$"
+	.string "Un tempo AMARANTOPOLI aveva due torri:\n"
+	.string "una a est e una a ovest.$"
 
 EcruteakCity_Text_Gramps2:
-	.string "Ah, child. Have you learned to\n"
-	.string "dance like the KIMONO GIRLS?\p"
-	.string "If you go to their DANCE THEATER,\n"
-	.string "an odd old man will give you\l"
-	.string "something nice, I hear.$"
+	.string "Oh, ragazzo. Hai imparato a\n"
+	.string "ballare come le RAGAZZE KIMONO?\p"
+	.string "Se vai al loro TEATRO DANZA,\n"
+	.string "un vecchietto un po' strano ti darà\l"
+	.string "qualcosa di carino, a quanto pare.$"
 
 EcruteakCity_Text_Lass1:
-	.string "I'm going to practice at the DANCE\n"
-	.string "THEATER. Care to join me?$"
+	.string "Vado ad allenarmi al\n"
+	.string "TEATRO DANZA. Vuoi venire con me?$"
 
 EcruteakCity_Text_Lass2:
-	.string "The tower that used to be here…\p"
-	.string "My grandma told me it used to be\n"
-	.string "much taller.\p"
-	.string "I hear there are ghosts in it now.$"
+	.string "La torre che sorgeva qui…\p"
+	.string "Mia nonna mi ha detto che un tempo era\n"
+	.string "molto più alta.\p"
+	.string "Ho sentito che ora è infestata dai fantasmi.$"
 
 EcruteakCity_Text_Lass2_ReleasedBeasts:
-	.string "Three big POKéMON ran off in different\n"
-	.string "directions. What were they?$"
+	.string "Tre grandi POKéMON sono fuggiti in direzioni\n"
+	.string "diverse. Chi erano?$"
 
 EcruteakCity_Text_Fisher:
-	.string "I heard a rumor about OLIVINE\n"
-	.string "LIGHTHOUSE.\p"
-	.string "The POKéMON that serves as the\n"
-	.string "beacon fell ill. Sounds like they\l"
-	.string "are in trouble.$"
+	.string "Ho sentito una voce sul\n"
+	.string "FARO di OLIVINOPOLI.\p"
+	.string "Il POKéMON che fa da\n"
+	.string "faro si è ammalato. Sembra che\l"
+	.string "siano nei guai.$"
 
 EcruteakCity_Text_Fisher_JasmineReturned:
-	.string "The POKéMON at OLIVINE LIGHTHOUSE\n"
-	.string "has been cured.\p"
-	.string "Boats can safely sail out to sea at\n"
-	.string "night again.$"
+	.string "Il POKéMON del FARO di OLIVINOPOLI\n"
+	.string "è guarito.\p"
+	.string "Ora le navi possono tornare a salpare\n"
+	.string "in mare di notte senza pericoli.$"
 
 EcruteakCity_Text_Youngster:
-	.string "I hear POKéMON are rampaging at the\n"
-	.string "LAKE OF RAGE. I'd like to see that.$"
+	.string "Ho sentito che al\n"
+	.string "LAGO D'IRA i POKéMON stanno impazzendo. Vorrei vederlo.$"
 
 EcruteakCity_Text_Gramps3:
-	.string "In the distant past…\p"
-	.string "This tower burned in a fire. Three\n"
-	.string "nameless POKéMON perished in it.\p"
-	.string "A rainbow-colored POKéMON descended\n"
-	.string "from the sky and resurrected them…\p"
-	.string "It's a legend that has been passed\n"
-	.string "down by ECRUTEAK GYM LEADERS.\p"
-	.string "Me?\p"
-	.string "I was a trainer way back when.\n"
+	.string "In un lontano passato…\p"
+	.string "Questa torre fu distrutta da un incendio. Tre\n"
+	.string "POKéMON senza nome vi morirono.\p"
+	.string "Un POKéMON dai colori dell'arcobaleno scese\n"
+	.string "dal cielo e li riportò in vita…\p"
+	.string "È una leggenda tramandata\n"
+	.string "dai CAPIPALESTRA di AMARANTOPOLI.\p"
+	.string "Io?\p"
+	.string "Un tempo ero un Allenatore.\n"
 	.string "Hohoho!$"
 
 EcruteakCity_Text_SageGym:
-	.string "Gym Leader MORTY is not here right\n"
-	.string "now. You may find him at the\l"
-	.string "BURNED TOWER.$"
+	.string "Il CAPOPALESTRA ANGELO non è qui\n"
+	.string "in questo momento. Potresti trovarlo alla\l"
+	.string "TORRE BRUCIATA.$"
 
 EcruteakCity_Text_Sign:
-	.string "ECRUTEAK CITY\n"
-	.string "A Historical City\p"
-	.string "Where the Past Meets the Present$"
+	.string "AMARANTOPOLI\n"
+	.string "Una città ricca di storia\p"
+	.string "Dove il passato incontra il presente$"
 
 EcruteakCity_Text_TinTowerSign:
-	.string "TIN TOWER\p"
-	.string "A legendary POKéMON is said to\n"
-	.string "roost here.$"
+	.string "TORRE CAMPANA\p"
+	.string "Si dice che qui si posi un POKéMON\n"
+	.string "leggendario.$"
 
 EcruteakCity_Text_OfficeSign:
-	.string "Barrier Station to TIN TOWER\p"
-	.string "No Trespassing by the Unworthy.$"
+	.string "Barrier Station to TORRE CAMPANA\p"
+	.string "Vietato l'accesso agli indegni.$"
 
 EcruteakCity_Text_GymSign:
-	.string "ECRUTEAK CITY POKéMON GYM\n"
-	.string "LEADER: MORTY\p"
-	.string "The Mystic Seer of the Future$"
+	.string "AMARANTOPOLI POKéMON GYM\n"
+	.string "CAPOPALESTRA: ANGELO\p"
+	.string "Il mistico veggente del futuro$"
 
 EcruteakCity_Text_DanceTheaterSign:
-	.string "ECRUTEAK DANCE THEATER$"
+	.string "TEATRO DANZA di AMARANTOPOLI$"
 
 EcruteakCity_Text_BurnedTowerSign:
-	.string "BURNED TOWER\p"
-	.string "It was destroyed by a mysterious\n"
-	.string "fire.\p"
-	.string "Please stay away, as it is unsafe.$"
+	.string "TORRE BRUCIATA\p"
+	.string "Fu distrutta da un misterioso\n"
+	.string "incendio.\p"
+	.string "Non avvicinarti: è pericolante.$"
