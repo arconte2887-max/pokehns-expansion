@@ -149,7 +149,7 @@ Route37_Text_Sunny_Sunday:
 
 Route37_Text_Sunny_NotSunday:
 	.string "SUNNY: Oggi non è domenica?\n"
-	.string "Ehm… I forgot!$"
+	.string "Ehm… Me ne sono dimenticata!$"
 
 Route37_Text_Sign:
 	.string "PERCORSO 37\n"
