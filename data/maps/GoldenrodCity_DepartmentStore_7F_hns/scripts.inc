@@ -72,38 +72,38 @@ GoldenrodDeptStore7_EventScript_Bugcatcher::
 	end
 
 GoldenrodDeptStore_Text_RoofPokefanF:
-    .string "Whew, I'm tired.\p"
-    .string "I sometimes come up to the rooftop\n"
-    .string "to take a break from shopping.$"
+    .string "Uff, sono stanco.\p"
+    .string "A volte salgo sul tetto\n"
+    .string "per riposarmi dagli acquisti.$"
 
 GoldenrodDeptStore_Text_RoofFisher:
-    .string "Pardon? Who says an adult can't get\n"
-    .string "into this?\p"
-    .string "I'm going to be back every day to\n"
-    .string "collect all the dolls!$"
+    .string "Come? Chi ha detto che un adulto non può\n"
+    .string "appassionarsi a queste cose?\p"
+    .string "Tornerò ogni giorno per\n"
+    .string "collezionare tutte le bambole!$"
 
 GoldenrodDeptStore_Text_RoofTwin:
-    .string "They have bargain sales here every\n"
-    .string "so often.$"
+    .string "Qui ci sono saldi e occasioni\n"
+    .string "di tanto in tanto.$"
 
 GoldenrodDeptStore_Text_RoofSuperNerdOhWow:
     .string "Oh, wow!$"
 
 GoldenrodDeptStore_Text_RoofSuperNerdQuitBotheringMe:
-    .string "Will you quit bothering me?$"
+    .string "La smetti di disturbarmi?$"
 
 GoldenrodDeptStore_Text_RoofPokefanM:
-    .string "There's something I really want,\n"
-    .string "but I don't have the necessary cash…\p"
-    .string "Maybe I'll sell off the BERRIES I've\n"
-    .string "collected…$"
+    .string "C'è qualcosa che desidero davvero,\n"
+    .string "ma non ho abbastanza soldi…\p"
+    .string "Forse venderò le BACCHE che ho\n"
+    .string "raccolto…$"
 
 GoldenrodDeptStore_Text_RoofTeacher:
-    .string "Oh, everything is so cheap!\p"
-    .string "I bought so much, my PACK's crammed!$"
+    .string "Oh, è tutto così economico!\p"
+    .string "Ho comprato così tanto che la mia BORSA è piena!$"
 
 GoldenrodDeptStore_Text_RoofBugCatcher:
-    .string "My POKéMON always get paralyzed or\n"
-    .string "poisoned when the chips are down…\p"
-    .string "So I came to buy some FULL HEAL.\p"
-    .string "I wonder if there's any left?$"
+    .string "I miei POKéMON vengono sempre paralizzati o\n"
+    .string "avvelenati nei momenti peggiori…\p"
+    .string "Perciò sono venuto a comprare delle CURE TOTALI.\p"
+    .string "Chissà se ne è rimasta qualcuna?$"
