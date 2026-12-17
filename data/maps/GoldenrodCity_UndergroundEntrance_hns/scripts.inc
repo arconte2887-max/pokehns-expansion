@@ -21,13 +21,13 @@ GoldenrodUnderground_EventScript_Teacher::
 	end
 
 GoldenrodUnderground1_Text_SuperNerd:
-	.string "I was challenged to a battle\n"
-	.string "downstairs.\p"
-	.string "It's rough down there. You'd\n"
-	.string "better be careful.$"
+	.string "Mi hanno sfidato a una lotta\n"
+	.string "al piano di sotto.\p"
+	.string "Lì sotto è dura. Faresti\n"
+	.string "meglio a fare attenzione.$"
 
 
 GoldenrodUnderground1_Text_Teacher:
-	.string "There are some shops downstairs…\n"
-	.string "But there are also trainers.\p"
-	.string "I'm scared to go down there.$"
+	.string "Al piano di sotto ci sono alcuni negozi…\n"
+	.string "Ma ci sono anche degli Allenatori.\p"
+	.string "Ho paura di scendere.$"
