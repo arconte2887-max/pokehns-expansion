@@ -3979,120 +3979,118 @@ Route126_Text_PabloRematchDefeat:
 	.string "Niente male! Davvero niente male!$"
 
 Route126_Text_PabloPostRematch:
-	.string "I'm going to train even harder!\n"
-	.string "You're a great motivator!\l"
-	.string "You have to come back again!$"
+	.string "Mi allenerò ancora più duramente!\n"
+	.string "Sei un grande motivatore!\l"
+	.string "Devi tornare a trovarmi!$"
 
 Route126_Text_LeonardoIntro:
-	.string "I couldn't even swim last year,\n"
-	.string "but now I'm a decent SWIMMER.\p"
-	.string "I think I'm capable of anything now.$"
+	.string "L'anno scorso non sapevo nemmeno nuotare,\n"
+	.string "ma ora sono un NUOTATORE discreto.\p"
+	.string "Credo di poter fare qualsiasi cosa!$"
 
 Route126_Text_LeonardoDefeat:
-	.string "Sheesh, getting greedy didn't do\n"
-	.string "a thing for me.$"
+	.string "Accidenti, essere troppo ambizioso\n"
+	.string "non mi è servito a nulla.$"
 
 Route126_Text_LeonardoPostBattle:
-	.string "If you practice at something,\n"
-	.string "you will get better at it.\p"
-	.string "You're young--don't be afraid to\n"
-	.string "try all sorts of things!$"
+	.string "Se ti eserciti in qualcosa,\n"
+	.string "finirai per migliorare.\p"
+	.string "Sei giovane: non aver paura di\n"
+	.string "provare tante cose diverse!$"
 
 Route126_Text_IsobelIntro:
-	.string "If seawater gets up your nose,\n"
-	.string "doesn't it feel terrible?$"
+	.string "Se ti entra acqua di mare nel naso,\n"
+	.string "non è terribile?$"
 
 Route126_Text_IsobelDefeat:
-	.string "Ack! Why, you…\n"
-	.string "Glub!$"
+	.string "Ack! Ma tu…\n"
+	.string "Blub!$"
 
 Route126_Text_IsobelPostBattle:
-	.string "Ooh, I choked on some water!\n"
-	.string "It's bitter! It's salty!!$"
+	.string "Oh, ho ingoiato un po' d'acqua!\n"
+	.string "È amara! È salata!!$"
 
 Route126_Text_SiennaIntro:
-	.string "I'm throwing my whole heart\n"
-	.string "into this!$"
+	.string "Ci metterò tutto il cuore!$"
 
 Route126_Text_SiennaDefeat:
-	.string "You had more heart!$"
+	.string "Tu ci hai messo più cuore!$"
 
 Route126_Text_SiennaPostBattle:
-	.string "I need to cool down now…\n"
-	.string "I think I'll go for a dive.$"
+	.string "Ora devo rinfrescarmi…\n"
+	.string "Credo che farò un'immersione.$"
 
 Route127_Text_CamdenIntro:
-	.string "I can see it in your face.\n"
-	.string "You want to challenge me.$"
+	.string "Lo vedo dalla tua faccia.\n"
+	.string "Vuoi sfidarmi.$"
 
 Route127_Text_CamdenDefeat:
 	.string "Awawawawawa…$"
 
 Route127_Text_CamdenPostBattle:
-	.string "A well-played match leaves me feeling\n"
-	.string "refreshed and serene.$"
+	.string "Una bella lotta mi lascia una\n"
+	.string "sensazione di pace e serenità.$"
 
 Route127_Text_DonnyIntro:
-	.string "Do you have a rival whom you just\n"
-	.string "hate to lose against?$"
+	.string "Hai un rivale contro cui proprio\n"
+	.string "non sopporti di perdere?$"
 
 Route127_Text_DonnyDefeat:
 	.string "Arrrgh!\n"
-	.string "I hate losing!$"
+	.string "Odio perdere!$"
 
 Route127_Text_DonnyPostBattle:
-	.string "If you have a rival, don't you get the\n"
-	.string "feeling that you have to keep getting\l"
-	.string "better?$"
+	.string "Quando hai un rivale, non senti\n"
+	.string "il bisogno di migliorare sempre?$"
 
 Route127_Text_JonahIntro:
-	.string "Through fishing, I have attained a\n"
-	.string "state of becalmed serenity…\p"
-	.string "Please, allow me to demonstrate…$"
+	.string "Con la pesca ho raggiunto uno stato\n"
+	.string "di serena tranquillità…\p"
+	.string "Permettimi di mostrartelo…$"
 
 Route127_Text_JonahDefeat:
-	.string "Though I have lost, my heart remains\n"
-	.string "calm…$"
+	.string "Anche se ho perso, il mio cuore\n"
+	.string "resta calmo…$"
 
 Route127_Text_JonahPostBattle:
-	.string "It matters not that I catch nothing.\n"
-	.string "The line remains in the water…$"
+	.string "Non importa se non pesco nulla.\n"
+	.string "La lenza resta in acqua…$"
 
 Route127_Text_HenryIntro:
-	.string "Whoops! Don't tell me I snagged\n"
-	.string "a SURFING POKéMON?$"
+	.string "Ops! Non dirmi che ho abboccato\n"
+	.string "un POKéMON che fa SURF?$"
 
 Route127_Text_HenryDefeat:
-	.string "I can't keep up!$"
+	.string "Non riesco a starti dietro!$"
 
 Route127_Text_HenryPostBattle:
-	.string "It'd be a handful if I hooked\n"
-	.string "your tough POKéMON!$"
+	.string "Sarebbe un bel problema se abboccassero\n"
+	.string "i tuoi POKéMON così forti!$"
 
 Route127_Text_RogerIntro:
-	.string "Well, hey! This is a match between\n"
-	.string "a POKéMON fan and a fishing buff!$"
+	.string "Ehi, salve! Questa è una sfida tra\n"
+	.string "un fan dei POKéMON e un appassionato di pesca!$"
 
 Route127_Text_RogerDefeat:
-	.string "No! My line's all tangled!\n"
-	.string "The party's over!$"
+	.string "No! La mia lenza si è aggrovigliata!\n"
+	.string "La festa è finita!$"
 
 Route127_Text_RogerPostBattle:
-	.string "My fishing line's doing a dance!\n"
-	.string "The tangle tango! Hahaha, snarl!$"
+	.string "La mia lenza sta ballando!\n"
+	.string "Il tango dei nodi! Ahahaha!$"
 
 Route127_Text_AidanIntro:
-	.string "BIRD POKéMON have excellent vision.\n"
-	.string "They spot prey from great heights.$"
+	.string "I POKéMON VOLANTI hanno una vista eccellente.\n"
+	.string "Avvistano le prede da grandi altezze.$"
 
 Route127_Text_AidanDefeat:
-	.string "Whew… I give up.$"
+	.string "Uff… Mi arrendo.$"
 
 Route127_Text_AidanPostBattle:
-	.string "There're lots of diving spots in\n"
-	.string "the sea around here.\p"
-	.string "You can spot them easily from the sky\n"
-	.string "because of their darker color.$"
+	.string "Qui intorno ci sono molti punti\n"
+	.string "in cui immergersi.\p"
+	.string "Dal cielo si individuano facilmente\n"
+	.string "grazie al colore più scuro.$"
 
 Route127_Text_KojiIntro:
 	.string "Run in your bare feet.\n"
