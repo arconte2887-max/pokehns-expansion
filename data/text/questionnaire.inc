@@ -1,43 +1,44 @@
 Questionnaire_Text_FillOut::
-	.string "There is a questionnaire.\n"
-	.string "Would you like to fill it out?$"
+	.string "C'è un questionario.\n"
+	.string "Vuoi compilarlo?$"
 
 Questionnaire_Text_ThankYou::
-	.string "Thank you for taking the time to\n"
-	.string "fill out our questionnaire.\p"
-	.string "Your feedback will be used for\n"
-	.string "future reference.$"
+	.string "Grazie per aver dedicato del tempo\n"
+	.string "alla compilazione del questionario.\p"
+	.string "Le tue risposte saranno utilizzate\n"
+	.string "come riferimento in futuro.$"
 
 Questionnaire_Text_YouKnowThoseWordsGift::
-	.string "Oh, hello!\n"
-	.string "You know those words?\p"
-	.string "That means you must know about\n"
-	.string "the MYSTERY GIFT.\p"
-	.string "From now on, you should be\n"
-	.string "receiving MYSTERY GIFTS!$"
+	.string "Oh, salve!\n"
+	.string "Conosci quelle parole?$"
+	.string "Questo significa che sai cos'è il\n"
+	.string "DONO SEGRETO.p"
+	.string "D'ora in poi potrai ricevere\n"
+	.string "DONI SEGRETI!$"
 
 Questionnaire_Text_YouCanAccessMysteryGift::
-	.string "Once you save your game, you can\n"
-	.string "access the MYSTERY GIFT.$"
+	.string "Dopo aver salvato la partita, potrai\n"
+	.string "accedere al DONO SEGRETO.$"
 
 Questionnaire_Text_YouKnowThoseWordsEvent::
-	.string "Oh, hello!\n"
-	.string "You know those words?\p"
-	.string "That means you must know about\n"
-	.string "the MYSTERY EVENT.$"
+	.string "Oh, salve!\n"
+	.string "Conosci quelle parole?p"
+	.string "Questo significa che sai cos'è\n"
+	.string "l'EVENTO MISTERIOSO.$"
 
 Questionnaire_Text_YouCanAccessMysteryEvent::
-	.string "Once you save your game, you can\n"
-	.string "access the MYSTERY EVENT.$"
+	.string "Dopo aver salvato la partita, potrai\n"
+	.string "accedere all'EVENTO MISTERIOSO.$"
 
 MysteryGift_Text_TheresATicketForYou::
-	.string "Thank you for using the MYSTERY\n"
-	.string "EVENT System.\p"
-	.string "You must be {PLAYER}.\n"
-	.string "There is a ticket here for you.$"
+	.string "Grazie per aver usato il sistema\n"
+	.string "EVENTO MISTERIOSO.p"
+	.string "Tu devi essere {PLAYER}.
+"
+	.string "C'è un biglietto per te.$"
 
 MysteryGift_Text_TryUsingItAtLilycovePort::
-	.string "It appears to be for use at\n"
-	.string "the LILYCOVE CITY port.\p"
-	.string "Why not give it a try and see what\n"
-	.string "it is about?$"
+	.string "A quanto pare si può usare al porto\n"
+	.string "di PORTOVECCHIO.p"
+	.string "Perché non provi a vedere di cosa\n"
+	.string "si tratta?$
