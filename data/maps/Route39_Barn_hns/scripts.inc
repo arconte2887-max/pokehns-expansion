@@ -141,7 +141,7 @@ Route39_Barn_EventScript_TwinsAfter::
 
 Route39_Text_BarnTwinMoomooIsSick:
 	.string "MUMU sta male…\p"
-	.string "Ha bisogno di tante BACCANCE.$"
+	.string "Ha bisogno di tante BACCARANCE.$"
 
 Route39_Text_BarnTwinFeedingMoomoo:
 	.string "MUMU è completamente guarita!\n"
@@ -174,7 +174,7 @@ Route39_Text_BarnTotallyHealthy:
 	.string "più sana!$"
 
 Route39_Text_BarnNoBerries:
-	.string "{PLAYER} non ha BACCANCE…$"
+	.string "{PLAYER} non ha BACCARANCE…$"
 
 Route39_Text_BarnRefusedBerry:
 	.string "{PLAYER} non ha voluto dare una\n"
