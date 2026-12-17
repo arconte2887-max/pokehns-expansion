@@ -3881,102 +3881,102 @@ Route125_Text_IrisNotEnoughMons:
 	.string "due contro uno!$"
 
 Route125_Text_PresleyIntro:
-	.string "Why would a BIRDKEEPER like me\n"
-	.string "come out to the sea?$"
+	.string "Perché un ALLENATORE di POKéMON VOLANTI\n"
+	.string "come me dovrebbe venire al mare?$"
 
 Route125_Text_PresleyDefeat:
-	.string "Okay.\n"
-	.string "I'll tell you why I'm here.$"
+	.string "Va bene.\n"
+	.string "Ti dirò perché sono qui.$"
 
 Route125_Text_PresleyPostBattle:
-	.string "I put a message in a bottle and put\n"
-	.string "it out to sea.\p"
-	.string "I'm sure that a girl SWIMMER will\n"
-	.string "find it!$"
+	.string "Ho messo un messaggio in una bottiglia\n"
+	.string "e l'ho affidata al mare.\p"
+	.string "Sono sicuro che una NUOTATRICE\n"
+	.string "la troverà!$"
 
 Route125_Text_AuronIntro:
-	.string "Hey! Was it you throwing garbage\n"
-	.string "into the sea?$"
+	.string "Ehi! Sei tu che getti spazzatura\n"
+	.string "in mare?$"
 
 Route125_Text_AuronDefeat:
-	.string "Oh, you weren't throwing trash into\n"
-	.string "the sea.$"
+	.string "Oh, quindi non eri tu a gettare\n"
+	.string "rifiuti in mare.$"
 
 Route125_Text_AuronPostBattle:
-	.string "I found an unsightly bottle bobbing\n"
-	.string "in the waves earlier.\p"
-	.string "It angers me that someone would\n"
-	.string "pollute the sea!$"
+	.string "Poco fa ho trovato una bottiglia\n"
+	.string "orribile che galleggiava tra le onde.\p"
+	.string "Mi fa arrabbiare che qualcuno\n"
+	.string "insozzi il mare!$"
 
 Route126_Text_BarryIntro:
-	.string "Swimming is a full-body workout!\n"
-	.string "You will get fit!$"
+	.string "Nuotare è un allenamento completo!\n"
+	.string "Ti rimetterà in forma!$"
 
 Route126_Text_BarryDefeat:
-	.string "I admit it!\n"
-	.string "You win!$"
+	.string "Lo ammetto!\n"
+	.string "Hai vinto!$"
 
 Route126_Text_BarryPostBattle:
-	.string "Thanks to my daily swimming routine…\n"
-	.string "Look! Feast your eyes on this physique!$"
+	.string "Grazie alla mia nuotata quotidiana…\n"
+	.string "Guarda! Ammira questo fisico!$"
 
 Route126_Text_DeanIntro:
-	.string "This towering white mountain of rock\n"
-	.string "is SOOTOPOLIS CITY.$"
+	.string "Questa enorme montagna bianca di roccia\n"
+	.string "è CENERIDE.$"
 
 Route126_Text_DeanDefeat:
-	.string "I was done in?$"
+	.string "Sono stato sconfitto?$"
 
 Route126_Text_DeanPostBattle:
-	.string "I can't find the entrance to\n"
-	.string "SOOTOPOLIS. Where could it be?$"
+	.string "Non riesco a trovare l'ingresso\n"
+	.string "di CENERIDE. Dove sarà?$"
 
 Route126_Text_NikkiIntro:
 	.string "Ufufufufu!\n"
-	.string "I'm a mermaid!$"
+	.string "Sono una sirena!$"
 
 Route126_Text_NikkiDefeat:
-	.string "My fantasy burst as if it were a bubble!\n"
+	.string "La mia fantasia è esplosa come una bolla!\n"
 	.string "Blub, blub, blub…$"
 
 Route126_Text_NikkiPostBattle:
-	.string "You thrashed me… I want to\n"
-	.string "disappear in a wave of despair…$"
+	.string "Mi hai travolta… Voglio scomparire\n"
+	.string "in un'onda di disperazione…$"
 
 Route126_Text_BrendaIntro:
-	.string "Hello, kiddo!\n"
-	.string "Want a battle with me?$"
+	.string "Salve, giovanotto!\n"
+	.string "Ti va di lottare con me?$"
 
 Route126_Text_BrendaDefeat:
-	.string "Oh, noooooh!$"
+	.string "Oh, noooo!$"
 
 Route126_Text_BrendaPostBattle:
-	.string "I love frolicking with POKéMON in\n"
-	.string "the sea like this!$"
+	.string "Adoro giocare con i POKéMON\n"
+	.string "in mare, così!$"
 
 Route126_Text_PabloIntro:
-	.string "Check out this sculpted body!\n"
-	.string "I'm more cut than a BLACK BELT!$"
+	.string "Guarda che fisico scolpito!\n"
+	.string "Sono più muscoloso di un NINJA!$"
 
 Route126_Text_PabloDefeat:
-	.string "Whoops! Too strong!\n"
-	.string "Not bad! Not bad at all!$"
+	.string "Ops! Sei troppo forte!\n"
+	.string "Niente male! Davvero niente male!$"
 
 Route126_Text_PabloPostBattle:
-	.string "Losing to you stimulated my senses!\n"
-	.string "I'll train myself and POKéMON harder!$"
+	.string "Perdere contro di te ha stimolato i miei sensi!\n"
+	.string "Allenerò ancora più duramente me e i POKéMON!$"
 
 Route126_Text_PabloRegister:
-	.string "Yep, you're not bad at all!\n"
-	.string "I'd like to get to know you more!$"
+	.string "Sì, non sei affatto male!\n"
+	.string "Vorrei conoscerti meglio!$"
 
 Route126_Text_PabloRematchIntro:
-	.string "Check out this beautiful body!\n"
-	.string "I'm more shapely than a SWIMMER!$"
+	.string "Guarda che bel fisico!\n"
+	.string "Sono più formoso di una NUOTATRICE!$"
 
 Route126_Text_PabloRematchDefeat:
-	.string "Whoops! Really too strong!\n"
-	.string "Not bad! Not bad at all!$"
+	.string "Ops! Sei davvero troppo forte!\n"
+	.string "Niente male! Davvero niente male!$"
 
 Route126_Text_PabloPostRematch:
 	.string "I'm going to train even harder!\n"
