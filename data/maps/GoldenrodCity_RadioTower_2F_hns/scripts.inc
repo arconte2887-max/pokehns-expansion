@@ -144,131 +144,131 @@ GoldenrodCity_RadioTower_2F_EventScript_Jigglypuff::
 	end
 
 RadioTower2FBuenaPasswordIsHelpText:
-	.string "BUENA: Huh? Today's password?\n"
+	.string "BUENA: Eh? La password di oggi?\n"
 	.string "HELP, of course!$"
 
 GoldenrodCity_RadioTower_2F_Text_SuperNerd:
-	.string "You can listen to the radio\n"
-	.string "anywhere. Tune in!$"
+	.string "Puoi ascoltare la radio\n"
+	.string "ovunque. Sintonizzati!$"
 
 GoldenrodCity_RadioTower_2F_Text_Policeman:
-	.string "Restricted access beyond this\n"
-	.string "point.$"
+	.string "Accesso riservato oltre questo\n"
+	.string "punto.$"
 
 GoldenrodCity_RadioTower_2F_Text_Teacher:
-	.string "Lullabies on the radio may make\n"
-	.string "POKéMON sleep.$"
+	.string "Le ninne nanne trasmesse alla radio possono far\n"
+	.string "addormentare i POKéMON.$"
 
 GoldenrodCity_RadioTower_2F_Text_TeacherRockets:
-	.string "Why would they want to take over\n"
-	.string "the RADIO TOWER?$"
+	.string "Perché vorrebbero conquistare la\n"
+	.string "TORRE RADIO?$"
 
 GoldenrodCity_RadioTower_2F_Text_Jigglypuff:
 	.string "JIGGLYPUFF: Jiggly…$"
 
 GoldenrodCity_RadioTower_2F_Text_BlackBelt1:
-	.string "Sorry. Authorized personnel only\n"
-	.string "beyond this point.\p"
-	.string "It wasn't that way before.\p"
-	.string "There's something wrong with the\n"
-	.string "DIRECTOR…$"
+	.string "Mi dispiace. Solo il personale autorizzato\n"
+	.string "beyond this punto.\p"
+	.string "Prima non era così.\p"
+	.string "C'è qualcosa che non va nel\n"
+	.string "DIRETTORE…$"
 
 GoldenrodCity_RadioTower_2F_Text_BlackBelt2:
-	.string "Feel free to look around anywhere.\p"
-	.string "The DIRECTOR is nice again, just\n"
-	.string "as he was before.$"
+	.string "Puoi guardarti intorno liberamente.\p"
+	.string "Il DIRETTORE è tornato quello di prima,\n"
+	.string "gentile come un tempo.$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM4Seen:
-	.string "Three years ago, TEAM ROCKET was\n"
-	.string "forced to disband.\p"
-	.string "But we're making a comeback here!$"
+	.string "Tre anni fa, il TEAM ROCKET fu\n"
+	.string "costretto a sciogliersi.\p"
+	.string "Ma qui stiamo preparando il nostro ritorno!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM4Beaten:
-	.string "Gwah! Don't get cute!$"
+	.string "Gwah! Non fare il furbo!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM4After:
-	.string "We won't let you ruin our plans\n"
-	.string "for our comeback!$"
+	.string "Non ti permetteremo di rovinare i nostri piani\n"
+	.string "per tornare in auge!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM5Seen:
-	.string "We're TEAM ROCKET, the exploiters\n"
-	.string "of POKéMON!\p"
-	.string "We love being evil! Scared?$"
+	.string "Siamo il TEAM ROCKET, gli sfruttatori\n"
+	.string "dei POKéMON!\p"
+	.string "Adoriamo essere cattivi! Hai paura?$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM5Beaten:
-	.string "You think you're a hero?$"
+	.string "Ti credi un eroe?$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM5After:
-	.string "We're not always evil. We just do\n"
-	.string "whatever we like.$"
+	.string "Non siamo sempre cattivi. Facciamo semplicemente\n"
+	.string "quello che ci pare.$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM6Seen:
-	.string "Hey, hey! Keep out of our way!$"
+	.string "Ehi, ehi! Non intralciarci!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM6Beaten:
-	.string "Arggh. I give up.$"
+	.string "Argh. Mi arrendo.$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM6After:
-	.string "Our EXECUTIVES are trying to take\n"
-	.string "this place over.\p"
-	.string "They have some big plan. I wonder\n"
-	.string "what that is?$"
+	.string "I nostri DIRIGENTI stanno cercando di conquistare\n"
+	.string "questo posto.\p"
+	.string "Hanno un piano grandioso. Chissà\n"
+	.string "di che cosa si tratta?$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntF2Seen:
-	.string "Hahaha!\p"
-	.string "How boring. It was far too easy\n"
-	.string "to take over this place!\p"
-	.string "Come on, keep me amused!$"
+	.string "Ahahaha!\p"
+	.string "Che noia. È stato fin troppo facile\n"
+	.string "conquistare questo posto!\p"
+	.string "Forza, divertimi!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntF2Beaten:
-	.string "Wh-who are you?$"
+	.string "C-chi sei?$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntF2After:
-	.string "You beat me, and I won't forget\n"
-	.string "it!$"
+	.string "Mi hai sconfitto e non lo dimenticherò\n"
+	.string "!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaShowPromo:
-	.string "BUENA: Tune in to my PASSWORD\n"
-	.string "SHOW!\p"
-	.string "Listen to find out today's\n"
-	.string "password!$"
+	.string "BUENA: Sintonizzati sul mio PROGRAMMA\n"
+	.string "DELLE PASSWORD!\p"
+	.string "Ascolta per scoprire la\n"
+	.string "password di oggi!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword:
-	.string "BUENA: Hi there!\p"
-	.string "So, do you know today's\n"
-	.string "password?\p"
-	.string "OK! Which one is it?$"
+	.string "BUENA: Ciao!\p"
+	.string "Allora, conosci la password\n"
+	.string "di oggi?\p"
+	.string "Bene! Qual è?$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaCorrect:
-	.string "BUENA: You got it!\p"
-	.string "Here, take this {STR_VAR_1}\n"
-	.string "as your prize!$"
+	.string "BUENA: You got !\p"
+	.string "Ecco, prendi questo {STR_VAR_1}\n"
+	.string "come premio!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaWrong:
-	.string "BUENA: Bzzt! Too bad!\p"
-	.string "Try again tomorrow!$"
+	.string "BUENA: Bzz! Peccato!\p"
+	.string "Riprova domani!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaComeBack:
-	.string "BUENA: No guess?\n"
-	.string "Come back when you're ready!$"
+	.string "BUENA: Non hai indovinato?\n"
+	.string "Torna quando sei pronto!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAlreadyPlayed:
-	.string "BUENA: You already guessed\n"
-	.string "today's password!\p"
-	.string "Tune in again tomorrow!$"
+	.string "BUENA: Hai già indovinato\n"
+	.string "today's password di oggi!\p"
+	.string "Riascolta domani!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaBagFull:
-	.string "BUENA: You got it right, but\n"
-	.string "your BAG is full!\p"
-	.string "Make some room and come\n"
-	.string "talk to me again!$"
+	.string "BUENA: Hai indovinato, ma\n"
+	.string "la tua BORSA è piena!\p"
+	.string "Fai spazio e torna\n"
+	.string "a parlarmi!$"
 
 GoldenrodCity_RadioTower_2F_Text_SalesSign:
-	.string "2F SALES$"
+	.string "2° PIANO: VENDITE$"
 
 GoldenrodCity_RadioTower_2F_Text_OakTalkSign:
-	.string "PROF.OAK'S POKéMON TALK\p"
-	.string "The Hottest Show on the Air!$"
+	.string "POKéMON TALK del PROF. OAK\p"
+	.string "Il programma più seguito dell'etere!$"
 
 GoldenrodCity_RadioTower_2F_Text_PokemonRadioSign:
-	.string "Anywhere, Anytime POKéMON Radio$"
+	.string "Radio POKéMON, ovunque e in qualsiasi momento$"
