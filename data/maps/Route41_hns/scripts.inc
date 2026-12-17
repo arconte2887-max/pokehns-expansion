@@ -161,7 +161,7 @@ Route41_Text_SwimmerfKaraSeen:
 	.string "e potrai continuare con energia.$"
 
 Route41_Text_SwimmerfKaraBeaten:
-	.string "Oh! You have more energy than I do.$"
+	.string "Oh! Hai più energia di me.$"
 
 Route41_Text_SwimmerfKaraAfter:
 	.string "Ho sentito dei ruggiti provenire\n"
