@@ -280,7 +280,7 @@ OlivineCity_Gym_Text_JasmineSteelTypeIntro:
 	.string "Ma questa è una cosa diversa.\n"
 	.string "Permettimi di presentarmi.\p"
 	.string "Sono JASMINE, una CAPOPALESTRA.\n"
-	.string "I use the scoperto di recente.\p"
+	.string "Uso il tipo ACCIAIO.\p"
 	.string "…Conosci il tipo ACCIAIO?\p"
 	.string "È un tipo scoperto soltanto di\n"
 	.string "recente.\p"
