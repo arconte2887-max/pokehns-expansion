@@ -2901,17 +2901,17 @@ Route119_Text_FabianDefeat:
 	.string "Dovremo accettare la sconfitta, oh no!$"
 
 Route119_Text_FabianPostBattle:
-	.string "Hit me with another power chord!\n"
-	.string "Leave me alone!\l"
-	.string "Your win you have to atone!$"
+	.string "Suona un altro accordo potente!\n"
+	.string "Lasciami in pace!\l"
+	.string "La tua vittoria dovrai scontare!$"
 
 Route119_Text_DaytonIntro:
 	.string "Hohoho!\n"
-	.string "I like kid TRAINERS!\l"
-	.string "Let's have a good one!$"
+	.string "Mi piacciono i giovani ALLENATORI!\l"
+	.string "Facciamo una bella lotta!$"
 
 Route119_Text_DaytonDefeat:
-	.string "You're pretty amazing!\n"
+	.string "Sei davvero straordinario!\n"
 	.string "Hohoho!$"
 
 Route119_Text_DaytonPostBattle:
