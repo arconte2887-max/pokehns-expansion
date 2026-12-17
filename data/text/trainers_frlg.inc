@@ -62,64 +62,64 @@ Route6_Text_ElijahRematchIntro::
 	.string "Sei migliorato?$"
 
 Route8_Text_AidanRematchIntro::
-	.string "You are good at POKéMON, but how\n"
-	.string "is your chemistry grade?$"
+	.string "Sei bravo con i POKéMON, ma\n"
+	.string "come vai in chimica?$"
 
 Route8_Text_StanRematchIntro::
-	.string "All right!\n"
-	.string "Let's play another game!$"
+	.string "Va bene!\n"
+	.string "Giochiamo ancora!$"
 
 Route8_Text_GlennRematchIntro::
-	.string "You need strategy to win at\n"
-	.string "battling.\p"
-	.string "Are you following my advice?$"
+	.string "Per vincere una lotta serve\n"
+	.string "una strategia.\p"
+	.string "Segui i miei consigli?$"
 
 Route8_Text_PaigeRematchIntro::
-	.string "I've collected many NIDORAN.\n"
-	.string "I don't want them to evolve, but…$"
+	.string "Ho collezionato molti NIDORAN.\n"
+	.string "Non voglio farli evolvere, ma…$"
 
 Route8_Text_LeslieRematchIntro::
-	.string "School is fun, but I still think\n"
-	.string "POKéMON are fun, too.$"
+	.string "La scuola è divertente, ma penso\n"
+	.string "che anche i POKéMON lo siano.$"
 
 Route8_Text_AndreaRematchIntro::
-	.string "MEOWTH and PERSIAN are so cute,\n"
-	.string "meow, meow, meow!$"
+	.string "MEOWTH e PERSIAN sono così carini!\n"
+	.string "Miao, miao, miao!$"
 
 Route8_Text_MeganRematchIntro::
-	.string "We may look silly standing here\n"
-	.string "like this, but I can still battle.$"
+	.string "Potremmo sembrare ridicoli qui\n"
+	.string "in piedi, ma so ancora lottare.$"
 
 Route8_Text_RichRematchIntro::
-	.string "I'm a rambling, gaming dude!\n"
-	.string "I'm on a winning streak!$"
+	.string "Sono un tipo vagabondo e amante\n"
+	.string "dei videogiochi! Sono in serie positiva!$"
 
 Route8_Text_JuliaRematchIntro::
-	.string "What's a cute, round, and fluffy\n"
-	.string "POKéMON?\p"
-	.string "You already know, don't you?$"
+	.string "Qual è il POKéMON carino, rotondo\n"
+	.string "e soffice?\p"
+	.string "Lo sai già, vero?$"
 
 Route8_Text_RicardoRematchIntro::
-	.string "My bike's still acting up, man.$"
+	.string "La mia bici continua a fare i capricci.$"
 
 Route8_Text_JarenRematchIntro::
-	.string "Okay, kid!\n"
-	.string "Don't expect mercy this time!$"
+	.string "Va bene, ragazzino!\n"
+	.string "Stavolta non aspettarti pietà!$"
 
 Route8_Text_EliRematchIntro::
-	.string "ELI: Our twin power became even\n"
-	.string "better!$"
+	.string "ELI: Il nostro potere gemellare\n"
+	.string "è ancora più forte!$"
 
 Route8_Text_AnneRematchIntro::
-	.string "ANNE: Our twin power powered up!$"
+	.string "ANNE: Il nostro potere gemellare è aumentato!$"
 
 Route9_Text_AliciaRematchIntro::
-	.string "We're to battle again?\n"
-	.string "This time, you're mine!$"
+	.string "Lottiamo di nuovo?\n"
+	.string "Stavolta sei mio!$"
 
 Route9_Text_ChrisRematchIntro::
-	.string "I haven't forgotten you were with\n"
-	.string "those good-looking POKéMON.$"
+	.string "Non ho dimenticato che eri con\n"
+	.string "quei POKéMON così belli.$"
 
 Route9_Text_DrewRematchIntro::
 	.string "I'm taking ROCK TUNNEL to go to\n"
