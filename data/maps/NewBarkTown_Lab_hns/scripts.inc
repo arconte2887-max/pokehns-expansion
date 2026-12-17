@@ -755,119 +755,115 @@ NewBarkTown_Lab_Text_ElmDirections1:
 	.string "dovesse succedere qualcosa!$"
 
 NewBarkTown_Lab_Text_ElmDirections1_Register:
-	.string "MR. POKéMON lives a little bit\n"
-	.string "beyond CHERRYGROVE, the next\l"
-	.string "city over.\p"
-	.string "It's almost a direct route\n"
-	.string "there, so you can't miss it.\p"
-	.string "But just in case, here's my\n"
-	.string "phone number. Call me if\l"
-	.string "anything comes up!$"
+	.string "MR. POKéMON vive poco oltre\n"
+	.string "FIORPESCOPOLI, la città vicina.\l"
+	.string "La strada per arrivarci è quasi\l"
+	.string "diretta, quindi non puoi perderti.\p"
+	.string "Ma per sicurezza, ecco il mio\n"
+	.string "numero di telefono. Chiamami se\l"
+	.string "dovesse succedere qualcosa!$"
 
 NewBarkTown_Lab_Text_RegisteredElm:
-	.string "Registered PROF.ELM\n"
-	.string "in the POKéGEAR.$"
-
+	.string "PROF. ELM è stato registrato\n"
+	.string "nel POKéGEAR.$"
 
 NewBarkTown_Lab_Text_ElmLetYourMonBattle:
-	.string "If a wild POKéMON appears,\n"
-	.string "let your POKéMON battle it!$"
+	.string "Se appare un POKéMON selvatico,\n"
+	.string "fallo lottare contro il tuo POKéMON!$"
 
 NewBarkTown_Lab_Text_ElmDirections2:
-	.string "If a wild POKéMON appears, let\n"
-	.string "your POKéMON battle it!\p"
-	.string "If your POKéMON is hurt, you\n"
-	.string "should heal it with the machine\l"
-	.string "to my right, or at the POKéCENTER.\p"
-	.string "I'm counting on you!$"
+	.string "Se appare un POKéMON selvatico,\n"
+	.string "fallo lottare contro il tuo POKéMON!\p"
+	.string "Se il tuo POKéMON viene ferito,\n"
+	.string "curalo con la macchina alla mia\l"
+	.string "destra oppure al CENTRO POKéMON.\p"
+	.string "Conto su di te!$"
 
 NewBarkTown_Lab_Text_GotElmsNumber:
-	.string "{PLAYER} got ELM's phone\n"
-	.string "number.$"
+	.string "{PLAYER} ha ottenuto il numero\n"
+	.string "di telefono di ELM.$"
 
 NewBarkTown_Lab_Text_ElmDescribesMrPokemon:
-	.string "MR. POKéMON goes everywhere and\n"
-	.string "finds rarities.\p"
-	.string "Too bad they're just rare and\n"
-	.string "not very useful…$"
+	.string "MR. POKéMON viaggia ovunque\n"
+	.string "alla ricerca di rarità.\p"
+	.string "Peccato che siano solo rare\n"
+	.string "e non molto utili…$"
 
 NewBarkTown_Lab_Text_ElmPokeBall:
-	.string "It contains a POKéMON caught\n"
-	.string "by PROF.ELM.$"
-
-@THEFT================================================================================
+	.string "Contiene un POKéMON catturato\n"
+	.string "dal PROF. ELM.$"
 
 NewBarkTown_Lab_Text_ElmAfterTheft1:
-	.string "ELM: {PLAYER}, this is terrible…\p"
-	.string "Oh, yes, what was MR. POKéMON's\n"
-	.string "big discovery?$"
+	.string "ELM: {PLAYER}, è terribile…\p"
+	.string "Ah, già! Qual era la grande scoperta\n"
+	.string "di MR. POKéMON?$"
 
 NewBarkTown_Lab_Text_ElmAfterTheft2:
-	.string "{PLAYER} handed the MYSTERY EGG\n"
-	.string "to PROF.ELM.$"
+	.string "{PLAYER} ha consegnato l'UOVO\n"
+	.string "MISTERO al PROF. ELM.$"
 
 NewBarkTown_Lab_Text_ElmAfterTheft3:
-	.string "ELM: This?$"
+	.string "ELM: Questo?$"
 
 NewBarkTown_Lab_Text_ElmAfterTheft4:
-	.string "But… Is it a POKéMON EGG?\p"
-	.string "If it is, it is a great\n"
-	.string "discovery!\p"
-	.string "ELM: What?!?\p"
-	.string "PROF.OAK gave you a POKéDEX?\p"
-	.string "{PLAYER}, is that true?\n"
-	.string "Th-that's incredible!\p"
-	.string "He is superb at seeing the\n"
-	.string "potential of people as trainers.\p"
-	.string "Wow, {PLAYER}. You may have what\n"
-	.string "it takes to become the CHAMPION.\p"
-	.string "You seem to be getting on\n"
-	.string "great with POKéMON too.\p"
-	.string "You should take the POKéMON\n"
-	.string "GYM challenge.\p"
-	.string "The closest GYM would be the\n"
-	.string "one in VIOLET CITY.\p"
-	.string "…{PLAYER}. The road to the\n"
-	.string "championship will be a long one.\p"
-	.string "Before you leave, make sure\n"
-	.string "that you talk to your mom.$"
+	.string "Ma… È un UOVO POKéMON?\p"
+	.string "Se è così, è una scoperta\n"
+	.string "straordinaria!\p"
+	.string "ELM: Cosa?!?\p"
+	.string "Il PROF. OAK ti ha dato un POKéDEX?\p"
+	.string "{PLAYER}, è vero?\n"
+	.string "È… È incredibile!\p"
+	.string "È bravissimo a riconoscere il\n"
+	.string "potenziale delle persone come ALLENATORI.\p"
+	.string "Wow, {PLAYER}. Potresti avere\n"
+	.string "quello che serve per diventare CAMPIONE.\p"
+	.string "Sembra anche che tu vada molto\n"
+	.string "d'accordo con i POKéMON.\p"
+	.string "Dovresti affrontare la sfida delle\n"
+	.string "PALESTRE POKéMON.\p"
+	.string "La PALESTRA più vicina è quella\n"
+	.string "di VIOLAPOLI.\p"
+	.string "…{PLAYER}. La strada verso il\n"
+	.string "titolo di CAMPIONE sarà lunga.\p"
+	.string "Prima di partire, ricordati di\n"
+	.string "parlare con tua madre.$"
 
 NewBarkTown_Lab_Text_ElmStudyingEgg:
-	.string "ELM: Don't give up!\n"
-	.string "I'll call if I learn anything\l"
-	.string "about that EGG!$"
+	.string "ELM: Non arrenderti!\n"
+	.string "Ti chiamerò se scoprirò qualcosa\l"
+	.string "su quell'UOVO!$"
 
 NewBarkTown_Lab_Text_ElmAideHasEgg:
-	.string "ELM: {PLAYER}? Didn't you meet\n"
-	.string "my assistant?\p"
-	.string "He should have met you with\n"
-	.string "the EGG at VIOLET CITY's\p"
-	.string "POKéMON CENTER.\p"
-	.string "You must have just missed him.\n"
-	.string "Try to catch him there.$"
+	.string "ELM: {PLAYER}? Non hai incontrato\n"
+	.string "il mio assistente?\p"
+	.string "Avrebbe dovuto incontrarti con\n"
+	.string "l'UOVO al CENTRO POKéMON di\l"
+	.string "VIOLAPOLI.\p"
+	.string "Devi averlo mancato per poco.\n"
+	.string "Prova a cercarlo lì.$"
 
 NewBarkTown_Lab_Text_ElmWaitingEggHatch:
-	.string "ELM: Hey, has that EGG changed\n"
-	.string "any?$"
+	.string "ELM: Ehi, l'UOVO ha subito\n"
+	.string "qualche cambiamento?$"
 
 NewBarkTown_Lab_Text_ElmThoughtEggHatched:
-	.string "{PLAYER}? I thought the EGG\n"
-	.string "hatched.\p"
-	.string "Where is the POKéMON?$"
+	.string "{PLAYER}? Pensavo che l'UOVO\n"
+	.string "si fosse schiuso.\p"
+	.string "Dov'è il POKéMON?$"
 
 NewBarkTown_Lab_Text_ShowTogepi1:
-	.string "ELM: {PLAYER}, you look great!$"
+	.string "ELM: {PLAYER}, hai un bell'aspetto!$"
 
 NewBarkTown_Lab_Text_ShowTogepi2:
-	.string "What? That POKéMON!?!$"
+	.string "Cosa? Quel POKéMON!?!$"
 
 NewBarkTown_Lab_Text_ShowTogepi3:
-	.string "The EGG hatched! So, POKéMON\n"
-	.string "are born from EGGS…\p"
-	.string "No, perhaps not all POKéMON\n"
-	.string "are.\p"
-	.string "Wow, there's still a lot of\n"
-	.string "research to be done.$"
+	.string "L'UOVO si è schiuso! Quindi i POKéMON\n"
+	.string "nascono dalle UOVA…\p"
+	.string "No, forse non tutti i POKéMON\n"
+	.string "nascono così.\p"
+	.string "Wow, c'è ancora tantissimo\n"
+	.string "da studiare.$"
 
 NewBarkTown_Lab_Text_ElmGiveEverstone1:
 	.string "Thanks, {PLAYER}! You're helping\n"
