@@ -36,44 +36,44 @@ Route33_EventScript_Lass::
 	end
 
 Route33_Text_HikerAnthony2Seen:
-	.string "Sono arrivato dal tunnel,\\n"
-	.string "ma ho ancora un sacco di\\l"
+	.string "Sono arrivato dal tunnel,\n"
+	.string "ma ho ancora un sacco di\l"
 	.string "energie!$"
 
 Route33_Text_HikerAnthony2Beaten:
-	.string "Ehi! Sei molto più\\n"
+	.string "Ehi! Sei molto più\n"
 	.string "in forma di me!$"
 
 Route33_Text_HikerAnthony2After:
-	.string "Noi ESCURSIONISTI diamo il\\n"
+	.string "Noi ESCURSIONISTI diamo il\n"
 	.string "meglio di noi in montagna.$"
 
 Route33_Text_AnthonyRegister:
-	.string "Noi ESCURSIONISTI diamo il\\n"
+	.string "Noi ESCURSIONISTI diamo il\n"
 	.string "meglio di noi in montagna.$"
 
 Route33_Text_AnthonyRematchIntro:
-	.string "Sono arrivato dal tunnel,\\n"
-	.string "ma ho ancora un sacco di\\l"
+	.string "Sono arrivato dal tunnel,\n"
+	.string "ma ho ancora un sacco di\l"
 	.string "energie!$"
 
 Route33_Text_AnthonyRematchDefeat:
-	.string "Ehi! Sei molto più\\n"
+	.string "Ehi! Sei molto più\n"
 	.string "in forma di me!$"
 
 Route33_Text_AnthonyPostRematch:
-	.string "Noi ESCURSIONISTI diamo il\\n"
+	.string "Noi ESCURSIONISTI diamo il\n"
 	.string "meglio di noi in montagna.$"
 
 Route33_Text_HikerAnthonyDunsparce:
-	.string "Ehi, hai trovato un DUNSPARCE?\\p"
-	.string "Ne ho catturato uno anch'io.\\p"
-	.string "Guardalo bene alla luce.\\n"
+	.string "Ehi, hai trovato un DUNSPARCE?\p"
+	.string "Ne ho catturato uno anch'io.\p"
+	.string "Guardalo bene alla luce.\n"
 	.string "Ha una faccia buffa!$"
 
 Route33_Text_Lass:
-	.string "Uff, uff…\\p"
-	.string "Quella grotta era più grande\\n"
-	.string "di quanto pensassi.\\p"
-	.string "Mi sono stancata troppo a cercare\\n"
+	.string "Uff, uff…\p"
+	.string "Quella grotta era più grande\n"
+	.string "di quanto pensassi.\p"
+	.string "Mi sono stancata troppo a cercare\n"
 	.string "MARILL, così sono uscita.$"
