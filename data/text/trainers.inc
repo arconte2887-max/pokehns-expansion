@@ -2163,12 +2163,13 @@ Route116_Text_ClarkIntro:
 	.string "allora passerò direttamente sopra.$"
 
 Route116_Text_ClarkDefeat:
-	.string "Ans… Ans…\n"
-	.string "Perdere mi ha sfinito…$"
+	.string "La montagna non mi ha protetto!$"
 
 Route116_Text_ClarkPostBattle:
-	.string "Non importa se non c'è un tunnel.\n"
-	.string "Per un ESCURSIONISTA, le montagne sono strade!$"
+	.string "Sto scavando una galleria attraverso\n"
+	.string "la montagna per costruire un tunnel.\p"
+	.string "Ma ho perso la voglia di lavorare\n"
+	.string "dopo aver perso contro di te…$"
 
 Route116_Text_JoeyIntro:
 	.string "I miei POKéMON sono fortissimi!\n"
@@ -2183,16 +2184,16 @@ Route116_Text_JoeyPostBattle:
 	.string "Ne ho un'altra!$"
 
 Route116_Text_JoseIntro:
-	.string "I miei POKéMON COLEOTTERO sono forti!\n"
-	.string "Lottiamo!$"
+	.string "Ehi, tu! C'è un POKéMON raro\n"
+	.string "nei dintorni, vero?$"
 
 Route116_Text_JoseDefeat:
-	.string "Ho perso!\n"
-	.string "Credevo di averti in pugno!$"
+	.string "Oh, non ci credo!\n"
+	.string "Hai un POKéMON raro?$"
 
 Route116_Text_JosePostBattle:
-	.string "I POKéMON COLEOTTERO si evolvono\n"
-	.string "rapidamente, quindi diventano forti presto.$"
+	.string "Sei così forte!\n"
+	.string "Sei un ALLENATORE straordinario!$"
 
 Route116_Text_JaniceIntro:
 	.string "Lascia che ti mostri quanto è forte\n"
