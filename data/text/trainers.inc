@@ -2106,61 +2106,61 @@ Route115_Text_KyraDefeat:
 	.string "Gasp, gasp…$"
 
 Route115_Text_KyraPostBattle:
-	.string "I made the mistake of trying to battle\n"
-	.string "while running!\p"
-	.string "I should take a run to calm down…$"
+	.string "Ho commesso l'errore di lottare\n"
+	.string "mentre correvo!\p"
+	.string "Dovrei fare una corsa per calmarmi…$"
 
 Route115_Text_JaidenIntro:
-	.string "Take that!\n"
-	.string "Ultra POKéMON ninja attack!$"
+	.string "Prendi questo!\n"
+	.string "Attacco ninja dei POKéMON supremo!$"
 
 Route115_Text_JaidenDefeat:
-	.string "Waaah!\n"
-	.string "Our strategy failed!$"
+	.string "Uaaah!\n"
+	.string "La nostra strategia è fallita!$"
 
 Route115_Text_JaidenPostBattle:
-	.string "But my POKéMON were ultra,\n"
-	.string "weren't they?$"
+	.string "Ma i miei POKéMON erano super,\n"
+	.string "non è vero?$"
 
 Route115_Text_HeleneIntro:
-	.string "My POKéMON have black belt-level\n"
-	.string "strength!$"
+	.string "I miei POKéMON hanno la forza\n"
+	.string "di una cintura nera!$"
 
 Route115_Text_HeleneDefeat:
-	.string "This is too humiliating!$"
+	.string "È troppo umiliante!$"
 
 Route115_Text_HelenePostBattle:
-	.string "I rarely meet anyone who's better\n"
-	.string "than me…\p"
-	.string "I get it now!\n"
-	.string "You're a GYM LEADER, aren't you?$"
+	.string "Raramente incontro qualcuno più forte\n"
+	.string "di me…\p"
+	.string "Ora ho capito!\n"
+	.string "Sei un CAPOPALESTRA, vero?$"
 
 Route115_Text_AlixIntro:
-	.string "Our eyes met!\n"
-	.string "There's no getting away now!$"
+	.string "I nostri sguardi si sono incrociati!\n"
+	.string "Ormai non puoi più scappare!$"
 
 Route115_Text_AlixDefeat:
 	.string "Gah!\n"
-	.string "Not bad!$"
+	.string "Niente male!$"
 
 Route115_Text_AlixPostBattle:
-	.string "Oh, well.\n"
-	.string "I think I will TELEPORT home.$"
+	.string "Pazienza.\n"
+	.string "Credo che userò TELETRASPORTO per tornare a casa.$"
 
 Route115_Text_MarleneIntro:
-	.string "You've disturbed my meditation…\n"
-	.string "You'll be punished for it.$"
+	.string "Hai disturbato la mia meditazione…\n"
+	.string "Per questo sarai punito.$"
 
 Route115_Text_MarleneDefeat:
-	.string "You've broken my concentration!$"
+	.string "Hai interrotto la mia concentrazione!$"
 
 Route115_Text_MarlenePostBattle:
-	.string "I was meditating with my POKéMON.\n"
-	.string "But this place isn't very peaceful…$"
+	.string "Stavo meditando con i miei POKéMON.\n"
+	.string "Ma qui non c'è molta pace…$"
 
 Route116_Text_ClarkIntro:
-	.string "If the tunnel doesn't go through, then\n"
-	.string "I'll just go over the top.$"
+	.string "Se il tunnel non attraversa la montagna,\n"
+	.string "allora passerò direttamente sopra.$"
 
 Route116_Text_ClarkDefeat:
 	.string "Gasp… Gasp…\n"
