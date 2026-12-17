@@ -3660,29 +3660,29 @@ Route124_Text_ChadDefeat:
 	.string "Sto affondando…$"
 
 Route124_Text_ChadPostBattle:
-	.string "Ho saputo da una fonte affidabile che\n"
-	.string "qui intorno c'è un punto per IMMERSIONE.\p"
+	.string "Ho informazioni attendibili: qui\n"
+	.string "intorno c'è un punto per IMMERSIONE.\p"
 	.string "Mi viene voglia di tornare\n"
-	.string "nelle profondità…$"
+	.string "a esplorare i fondali…$"
 
 Route124_Text_LilaIntro:
 	.string "LILA: Sigh…\p"
-	.string "Eccomi in mare, ma chi c'è con me?\n"
+	.string "Sono in mare, ma chi ho accanto?\n"
 	.string "Il mio fratellino!\p"
-	.string "Lottiamo, così non ci penso più!$"
+	.string "Facciamo una lotta, così non ci penso!$"
 
 Route124_Text_LilaDefeat:
 	.string "LILA: ROY! È colpa tua se abbiamo perso!\n"
-	.string "Dopo facciamo i conti!$"
+	.string "Dopo te la faccio vedere!$"
 
 Route124_Text_LilaPostBattle:
 	.string "LILA: Sigh…\p"
-	.string "Magari accanto a me ci fosse un bel\n"
+	.string "Se solo al mio fianco ci fosse un bel\n"
 	.string "fidanzato invece del mio fratellino…$"
 
 Route124_Text_LilaNotEnoughMons:
 	.string "LILA: Vuoi lottare con noi?\n"
-	.string "Non puoi farlo senza due POKéMON.$"
+	.string "Non se non hai due POKéMON.$"
 
 Route124_Text_RoyIntro:
 	.string "ROY: Mia sorella è fortissima nelle lotte!\p"
@@ -3698,7 +3698,7 @@ Route124_Text_RoyPostBattle:
 	.string "Ecco perché non ha un fidanzato.$"
 
 Route124_Text_LilaRoyRegister:
-	.string "ROY: Lotte ancora con noi?\n"
+	.string "ROY: Lutterai ancora con noi?\n"
 	.string "Ma la prossima volta vacci piano, ok?$"
 
 Route124_Text_RoyNotEnoughMons:
@@ -3707,24 +3707,24 @@ Route124_Text_RoyNotEnoughMons:
 
 Route124_Text_LilaRematchIntro:
 	.string "LILA: Sigh…\p"
-	.string "Eccomi in mare, ma chi c'è con me?\n"
+	.string "Sono in mare, ma chi ho accanto?\n"
 	.string "Il mio fratellino!\p"
-	.string "Oh, ciao! È passato un po' di tempo.\n"
-	.string "Lottiamo, così non ci penso più!$"
+	.string "Oh, ciao! Quanto tempo. Lottiamo,\n"
+	.string "così non ci penso!$"
 
 Route124_Text_LilaRematchDefeat:
 	.string "LILA: ROY!\n"
 	.string "È di nuovo colpa tua se abbiamo perso!\p"
-	.string "Dopo faremo un allenamento speciale!$"
+	.string "Più tardi ci alleneremo insieme!$"
 
 Route124_Text_LilaPostRematch:
 	.string "LILA: Sigh…\p"
 	.string "Se avessi un bel fidanzato, insieme\n"
-	.string "vinceremmo grazie a combinazioni perfette…$"
+	.string "vinceremmo grazie alle nostre combinazioni…$"
 
 Route124_Text_LilaRematchNotEnoughMons:
 	.string "LILA: Vuoi lottare con noi?\n"
-	.string "Non puoi farlo senza due POKéMON.$"
+	.string "Non se non hai due POKéMON.$"
 
 Route124_Text_RoyRematchIntro:
 	.string "ROY: Se perdiamo, mi aspetta una bella\n"
@@ -3737,8 +3737,8 @@ Route124_Text_RoyRematchDefeat:
 Route124_Text_RoyPostRematch:
 	.string "ROY: Mia sorella fa davvero paura\n"
 	.string "quando si arrabbia.\p"
-	.string "Dopo mi costringerà ad allenarmi\n"
-	.string "duramente con i POKéMON…$"
+	.string "Più tardi mi farà allenare duramente\n"
+	.string "con i POKéMON…$"
 
 Route124_Text_RoyRematchNotEnoughMons:
 	.string "ROY: Vuoi lottare con noi?\n"
@@ -3747,12 +3747,12 @@ Route124_Text_RoyRematchNotEnoughMons:
 Route124_Text_DeclanIntro:
 	.string "Eccomi qui, solo soletto, a nuotare\n"
 	.string "in questo mare vasto e meraviglioso.\p"
-	.string "Non c'è altra parola per descriverlo.\n"
-	.string "È patetico!$"
+	.string "Non c'è altro modo per dirlo:\n"
+	.string "sono proprio patetico!$"
 
 Route124_Text_DeclanDefeat:
-	.string "Sono triste.\n"
-	.string "Triste come il cielo…$"
+	.string "Mi sento giù.\n"
+	.string "Giù come il cielo…$"
 
 Route124_Text_DeclanPostBattle:
 	.string "Dovrei attaccare bottone con le\n"
