@@ -18,11 +18,11 @@ OlivineCity_EventScript_PunisherBoy::
 	end
 
 OlivineCity_Text_PunishmentBro:
-	.string "Along the way to CIANWOOD,\n"
-	.string "there are four deserted islands.\p"
-	.string "Bad kids are taken to those\n"
-	.string "islands as punishment!$"
+	.string "Lungo la strada per FIORLISOPOLI,\n"
+	.string "ci sono quattro isole deserte.\p"
+	.string "I bambini cattivi vengono portati su quelle\n"
+	.string "isole per punizione!$"
 
 OlivineCity_Text_PunishmentBoy:
-	.string "Whenever I get in trouble,\n"
-	.string "big bro always scares me.$"
+	.string "Ogni volta che mi metto nei guai,\n"
+	.string "mio fratello maggiore mi spaventa sempre.$"
