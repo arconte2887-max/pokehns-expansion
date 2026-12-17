@@ -2501,11 +2501,12 @@ Route117_Text_AnnaRematchIntro:
 	.string "davanti alla mia allieva, vero?$"
 
 Route117_Text_AnnaRematchDefeat:
-	.string "ANNA: Non sono riuscita a trovare il ritmo.$"
+	.string "ANNA: Non sono riuscita a trovare\n"
+	.string "il ritmo.$"
 
 Route117_Text_AnnaPostRematch:
-	.string "ANNA: I tuoi POKéMON hanno delle\n"
-	.string "ottime combinazioni.\p"
+	.string "ANNA: I tuoi POKéMON hanno una buona\n"
+	.string "intesa.\p"
 	.string "Direi che siete secondi solo a noi!$"
 
 Route117_Text_AnnaRematchNotEnoughMons:
@@ -2513,15 +2514,15 @@ Route117_Text_AnnaRematchNotEnoughMons:
 	.string "porta due POKéMON.$"
 
 Route117_Text_MegRematchIntro:
-	.string "MEG: Farò squadra con la mia maestra\n"
-	.string "e stavolta vinceremo!$"
+	.string "MEG: Farò squadra con la mia\n"
+	.string "compagna più esperta e vinceremo!$"
 
 Route117_Text_MegRematchDefeat:
 	.string "MEG: Sei troppo forte!$"
 
 Route117_Text_MegPostRematch:
 	.string "MEG: Ho lottato insieme alla mia\n"
-	.string "maestra, ma abbiamo perso…\p"
+	.string "compagna più esperta, ma abbiamo perso…\p"
 	.string "Che delusione…$"
 
 Route117_Text_MegRematchNotEnoughMons:
@@ -2530,7 +2531,7 @@ Route117_Text_MegRematchNotEnoughMons:
 	.string "Vogliamo fare una lotta due contro due.$"
 
 Route117_Text_MelinaIntro:
-	.string "Non è bello lottare mentre ammiri\n"
+	.string "Non è bello lottare ammirando\n"
 	.string "i fiori?$"
 
 Route117_Text_MelinaDefeat:
@@ -2542,7 +2543,7 @@ Route117_Text_MelinaPostBattle:
 
 Route117_Text_BrandiIntro:
 	.string "Ti mostrerò il potere nascosto\n"
-	.string "in un POKéMON PSICO!$"
+	.string "nei POKéMON PSICO!$"
 
 Route117_Text_BrandiDefeat:
 	.string "Incredibile!$"
@@ -2553,7 +2554,7 @@ Route117_Text_BrandiPostBattle:
 
 Route117_Text_AishaIntro:
 	.string "Concentrati sulla vittoria.\n"
-	.string "È così che lotto io!$"
+	.string "È così che lotto!$"
 
 Route117_Text_AishaDefeat:
 	.string "Non perdo tempo ad arrabbiarmi\n"
@@ -2565,7 +2566,7 @@ Route117_Text_AishaPostBattle:
 
 Route118_Text_RoseIntro:
 	.string "Il profumo dei fiori ha un potere\n"
-	.string "magico. Purifica corpo e anima.$"
+	.string "magico: purifica corpo e anima.$"
 
 Route118_Text_RoseDefeat:
 	.string "Oh, cielo.\n"
@@ -2573,33 +2574,33 @@ Route118_Text_RoseDefeat:
 
 Route118_Text_RosePostBattle:
 	.string "Fiori, POKéMON…\n"
-	.string "Adoro tutto ciò che profuma bene.\p"
+	.string "Amo tutto ciò che profuma bene.\p"
 	.string "Le cose puzzolenti…\n"
-	.string "No, grazie.$"
+	.string "Quelle le evito.$"
 
 Route118_Text_RoseRegister:
-	.string "Sniff… Che odore: è un POKéNAV!\n"
+	.string "Sniff… Questo odore… È un POKéNAV!\n"
 	.string "Dobbiamo registrarci a vicenda!$"
 
 Route118_Text_RoseRematchIntro:
-	.string "Were you drawn here by the sweet\n"
-	.string "aroma?$"
+	.string "Sei stato attirato qui dal dolce\n"
+	.string "profumo?$"
 
 Route118_Text_RoseRematchDefeat:
-	.string "The power of aroma…\n"
-	.string "It didn't seem to do much.$"
+	.string "Il potere del profumo…\n"
+	.string "Non sembra aver fatto granché.$"
 
 Route118_Text_RosePostRematch:
-	.string "If you use a sweet aroma properly,\n"
-	.string "POKéMON will be attracted by it.$"
+	.string "Se usi correttamente PROFUMINO,\n"
+	.string "i POKéMON ne saranno attratti.$"
 
 Route118_Text_PerryIntro:
-	.string "BIRD POKéMON that FLY elegantly in\n"
-	.string "the sky… They're the best!$"
+	.string "I POKéMON VOLANTI che solcano\n"
+	.string "elegantemente il cielo… Sono i migliori!$"
 
 Route118_Text_PerryDefeat:
-	.string "Urgh…\n"
-	.string "I crashed…$"
+	.string "Ugh…\n"
+	.string "Sono precipitato…$"
 
 Route118_Text_PerryPostBattle:
 	.string "You've got great POKéMON.\n"
