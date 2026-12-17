@@ -42,49 +42,49 @@ GoldenrodCity_BikeShop_EventScript_Bike::
 	end
 
 GoldenrodCity_BikeShop_Text_Clerk2:
-	.string "Riding the BIKE is as simple as\n"
-	.string "pressing a button if you\l"
-	.string "REGISTER it from the BAG.\p"
-	.string "If you need to go faster,\n"
-	.string "you first need to come to a stop!\p"
-	.string "That might seem like strange\n"
-	.string "advice, but you can only change\l"
-	.string "gears on the BIKE while stopped.\p"
-	.string "Press your R button when stopped\n"
-	.string "and the next time you pedal,\l"
-	.string "you will reach greater speeds!$"
+	.string "Andare in BICICLETTA è semplice come\n"
+	.string "premere un pulsante, se la\l"
+	.string "REGISTRI dalla BORSA.\p"
+	.string "Se vuoi andare più veloce,\n"
+	.string "prima devi fermarti!\p"
+	.string "Potrebbe sembrare un consiglio\n"
+	.string "strano, ma puoi cambiare\l"
+	.string "marcia alla BICICLETTA soltanto da fermo.\p"
+	.string "Premi il pulsante R da fermo\n"
+	.string "e alla pedalata successiva\l"
+	.string "raggiungerai una velocità maggiore!$"
 
 GoldenrodCity_BikeShop_Text_ClerkIntro:
-    .string "…sigh… I moved here, but I can't\n"
-    .string "sell my BICYCLES. Why is that?\p"
-    .string "Could you ride a BICYCLE and\n"
-    .string "advertise for me?$"
+    .string "…sigh… Mi sono trasferito qui, ma non riesco a\n"
+    .string "vendere le mie BICICLETTE. Perché?\p"
+    .string "Potresti andare in BICICLETTA e\n"
+    .string "farmi pubblicità?$"
 
 GoldenrodCity_BikeShop_Text_ClerkAgreed:
-    .string "Really? Great!\p"
-    .string "Give me your name and phone number,\n"
-    .string "and I'll loan you a BICYCLE.$"
+    .string "Davvero? Fantastico!\p"
+    .string "Dammi il tuo nome e numero di telefono,\n"
+    .string "e ti presterò una BICICLETTA.$"
 
 GoldenrodCity_BikeShop_Text_BorrowedBicycle:
-    .string "{PLAYER} borrowed a BICYCLE.$"
+    .string "{PLAYER} ha preso in prestito una BICICLETTA.$"
 
 GoldenrodCity_BikeShop_Text_Mainshop:
-	.string "Business has been hard to come\n"
-	.string "by since we moved from KANTO.\l"
-	.string "We appreciate your help!\p"
-	.string "Can you make sure to show off\n"
-	.string "our patented gear-changing tech?\p"
-	.string "It's as simple as pressing R when\n"
-	.string "you are stopped on your BIKE.\p"
-	.string "Beware! You will then go faster!$"
+	.string "Gli affari sono andati male\n"
+	.string "da quando ci siamo trasferiti da KANTO.\l"
+	.string "Apprezziamo il tuo aiuto!\p"
+	.string "Puoi assicurarti di mostrare\n"
+	.string "la nostra tecnologia brevettata per cambiare marcia?\p"
+	.string "Basta premere R quando sei\n"
+	.string "fermo sulla BICICLETTA.\p"
+	.string "Attenzione! Così andrai più veloce!$"
 
 GoldenrodCity_BikeShop_Text_Refused:
-    .string "…sigh… Oh, for the kindness of\n"
-    .string "people…$"
+    .string "…sigh… Ah, la gentilezza delle\n"
+    .string "persone…$"
 
 GoldenrodCity_BikeShop_Text_JustReleasedCompact:
-    .string "Just released!\p"
-    .string "First-rate compact BICYCLES!$"
+    .string "Appena uscite!\p"
+    .string "BICICLETTE compatte di prima qualità!$"
 
 GoldenrodCity_BikeShop_Text_Bicycle:
-    .string "It's a shiny new BICYCLE!$"
+    .string "È una BICICLETTA nuova fiammante!$"
