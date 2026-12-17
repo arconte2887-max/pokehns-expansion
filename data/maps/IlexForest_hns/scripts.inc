@@ -739,28 +739,28 @@ IlexForest_Text_BugCatcherWayneAfter:
 	.string "Un POKéMON che non avevo mai visto\n"
 	.string "è caduto dall'albero quando ho usato\l"
 	.string "BOTTA.\p"
-	.string "I ought to use HEADBUTT in other\n"
-	.string "places too.$"
+	.string "Dovrei usare BOTTA anche in altri\n"
+	.string "luoghi.$"
 
 IlexForest_Text_Kimono_Girl1:
-	.string "KIMONO GIRL, KIMONO GIRL, lost and\n"
-	.string "all alone. Poor girl lost in the\l"
-	.string "dark ILEX FOREST.$"
+	.string "RAGAZZA KIMONO, RAGAZZA KIMONO, persa e\n"
+	.string "tutta sola. Poverina, si è persa nel\l"
+	.string "buio BOSCO DI LECCI.$"
 
 IlexForest_Text_Kimono_Girl2:
-	.string "You remember me from VIOLET CITY?\n"
-	.string "You must be imagining.\p"
-	.string "Anyway, will you show me how to\n"
-	.string "get out of this forest?$"
+	.string "Ti ricordi di me? Ci siamo viste a VIOLAPOLI!\n"
+	.string "Forse ti stai sbagliando.\p"
+	.string "Comunque, mi mostreresti come\n"
+	.string "uscire da questa foresta?$"
 
 IlexForest_Text_Kimono_Girl3:
-	.string "Me oh my... You are lost yourself,\n"
-	.string "aren't you?$"
+	.string "Oh cielo… Ma anche tu ti sei perso,\n"
+	.string "vero?$"
 
 IlexForest_Text_Kimono_Girl4:
-	.string "Wow! Are you going to show me how\n"
-	.string "to get out?\p"
-	.string "You are such a smart POKéMON!$"
+	.string "Wow! Mi farai vedere come\n"
+	.string "uscire da qui?\p"
+	.string "Sei un POKéMON davvero intelligente!$"
 
 IlexForest_Text_Kimono_Girl5:
-	.string "See you.$"
+	.string "Ci vediamo.$"
