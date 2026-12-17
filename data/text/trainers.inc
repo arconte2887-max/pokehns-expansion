@@ -2501,85 +2501,85 @@ Route117_Text_AnnaRematchIntro:
 	.string "davanti alla mia allieva, vero?$"
 
 Route117_Text_AnnaRematchDefeat:
-	.string "ANNA: I couldn't get into the groove.$"
+	.string "ANNA: Non sono riuscita a trovare il ritmo.$"
 
 Route117_Text_AnnaPostRematch:
-	.string "ANNA: Your POKéMON have some good\n"
-	.string "combinations.\p"
-	.string "I'd say you're second only to us!$"
+	.string "ANNA: I tuoi POKéMON hanno delle\n"
+	.string "ottime combinazioni.\p"
+	.string "Direi che siete secondi solo a noi!$"
 
 Route117_Text_AnnaRematchNotEnoughMons:
-	.string "ANNA: If you want to battle us,\n"
-	.string "bring two POKéMON with you.$"
+	.string "ANNA: Se vuoi lottare con noi,\n"
+	.string "porta due POKéMON.$"
 
 Route117_Text_MegRematchIntro:
-	.string "MEG: I'm going to tag up with my\n"
-	.string "senior partner and win this time!$"
+	.string "MEG: Farò squadra con la mia maestra\n"
+	.string "e stavolta vinceremo!$"
 
 Route117_Text_MegRematchDefeat:
-	.string "MEG: Too strong!$"
+	.string "MEG: Sei troppo forte!$"
 
 Route117_Text_MegPostRematch:
-	.string "MEG: I battled together with my\n"
-	.string "senior partner, but we lost…\p"
-	.string "That's so discouraging…$"
+	.string "MEG: Ho lottato insieme alla mia\n"
+	.string "maestra, ma abbiamo perso…\p"
+	.string "Che delusione…$"
 
 Route117_Text_MegRematchNotEnoughMons:
-	.string "MEG: Do you only have one POKéMON?\n"
-	.string "We can't battle with you, then.\p"
-	.string "We want to have a 2-on-2 battle.$"
+	.string "MEG: Hai un solo POKéMON?\n"
+	.string "Allora non possiamo lottare con te.\p"
+	.string "Vogliamo fare una lotta due contro due.$"
 
 Route117_Text_MelinaIntro:
-	.string "Isn't it nice? To battle while looking\n"
-	.string "at pretty flowers?$"
+	.string "Non è bello lottare mentre ammiri\n"
+	.string "i fiori?$"
 
 Route117_Text_MelinaDefeat:
-	.string "Oh, that's quite impressive!$"
+	.string "Oh, è davvero impressionante!$"
 
 Route117_Text_MelinaPostBattle:
-	.string "It feels wonderful to go for a jog\n"
-	.string "while looking at flowers.$"
+	.string "È meraviglioso fare jogging\n"
+	.string "ammirando i fiori.$"
 
 Route117_Text_BrandiIntro:
-	.string "Let me demonstrate the power\n"
-	.string "hidden within a PSYCHIC POKéMON!$"
+	.string "Ti mostrerò il potere nascosto\n"
+	.string "in un POKéMON PSICO!$"
 
 Route117_Text_BrandiDefeat:
-	.string "Astonishing!$"
+	.string "Incredibile!$"
 
 Route117_Text_BrandiPostBattle:
-	.string "PSYCHIC POKéMON are complex.\n"
-	.string "You should try catching some.$"
+	.string "I POKéMON PSICO sono complessi.\n"
+	.string "Dovresti provare a catturarne qualcuno.$"
 
 Route117_Text_AishaIntro:
-	.string "Concentrate on getting the win.\n"
-	.string "That's how I battle!$"
+	.string "Concentrati sulla vittoria.\n"
+	.string "È così che lotto io!$"
 
 Route117_Text_AishaDefeat:
-	.string "I don't waste any time being angry\n"
-	.string "over a loss--I would rather train.$"
+	.string "Non perdo tempo ad arrabbiarmi\n"
+	.string "per una sconfitta: preferisco allenarmi.$"
 
 Route117_Text_AishaPostBattle:
-	.string "I think that if you worry about losing,\n"
-	.string "you're more likely to lose.$"
+	.string "Credo che preoccuparsi di perdere\n"
+	.string "renda più probabile la sconfitta.$"
 
 Route118_Text_RoseIntro:
-	.string "The aroma of flowers has a magical\n"
-	.string "power. It cleanses us body and soul.$"
+	.string "Il profumo dei fiori ha un potere\n"
+	.string "magico. Purifica corpo e anima.$"
 
 Route118_Text_RoseDefeat:
-	.string "Oh, dear me.\n"
-	.string "I seem to have lost.$"
+	.string "Oh, cielo.\n"
+	.string "A quanto pare ho perso.$"
 
 Route118_Text_RosePostBattle:
-	.string "Flowers, POKéMON…\n"
-	.string "I love whatever smells nice.\p"
-	.string "Stinky things…\n"
-	.string "I'll pass.$"
+	.string "Fiori, POKéMON…\n"
+	.string "Adoro tutto ciò che profuma bene.\p"
+	.string "Le cose puzzolenti…\n"
+	.string "No, grazie.$"
 
 Route118_Text_RoseRegister:
-	.string "Sniff… That odor--it's a POKéNAV!\n"
-	.string "We must register each other!$"
+	.string "Sniff… Che odore: è un POKéNAV!\n"
+	.string "Dobbiamo registrarci a vicenda!$"
 
 Route118_Text_RoseRematchIntro:
 	.string "Were you drawn here by the sweet\n"
