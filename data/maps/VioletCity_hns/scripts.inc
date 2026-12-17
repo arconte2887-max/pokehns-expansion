@@ -391,20 +391,20 @@ VioletCity_EventScript_GymSign::
 	end
 
 VioletCity_Text_LiquidJustice:
-	.string "Guarda attentamente!\\p"
-	.string "È facile capire quali POKéMON\\n"
-	.string "puoi catturare in una zona senza\\l"
-	.string "dover correre tutto il giorno\\l"
+	.string "Guarda attentamente!\p"
+	.string "È facile capire quali POKéMON\n"
+	.string "puoi catturare in una zona senza\l"
+	.string "dover correre tutto il giorno\l"
 	.string "nell'erba alta!$"
 
 VioletCity_Text_EarlAsksIfYouBeatFalkner:
-	.string "Salve!\\n"
-	.string "Allenatore tu sei?\\p"
+	.string "Salve!\n"
+	.string "Allenatore tu sei?\p"
 	.string "Il CAPOPALESTRA hai sfidato,\n"
 	.string "e vinto hai?$"
 
 VioletCity_Text_VeryNiceIndeed:
-	.string "Oh, là là!\\n"
+	.string "Oh, là là!\n"
 	.string "Davvero molto bene!$"
 
 VioletCity_Text_FollowEarl:
@@ -412,45 +412,45 @@ VioletCity_Text_FollowEarl:
 	.string "Seguimi!$"
 
 VioletCity_Text_HereTeacherIAm:
-	.string "Ecco, io sono il maestro.\\n"
+	.string "Ecco, io sono il maestro.\n"
 	.string "Bene è che tu studi qui!$"
 
 VioletCity_Text_Lass:
 	.string "Si dice che i fantasmi appaiano\n"
-	.string "nella TORRE SPROUT.\\p"
+	.string "nella TORRE SPROUT.\p"
 	.string "Pare che le mosse di tipo SPETTRO\n"
-	.string "possano aggirare le difese\\p"
+	.string "possano aggirare le difese\p"
 	.string "di POKéMON robusti come ONIX\n"
 	.string "e GEODUDE.$"
 
 VioletCity_Text_Boy:
-	.string "Ehi, sei un ALLENATORE POKéMON?\\p"
+	.string "Ehi, sei un ALLENATORE POKéMON?\p"
 	.string "Se vai all'ACCADEMIA,\n"
 	.string "potresti imparare qualcosa di nuovo!$"
 
 VioletCity_Text_Gramps:
 	.string "FALKNER, della PALESTRA POKéMON\n"
-	.string "di VIOLAPOLI, è un bravo allenatore!\\p"
+	.string "di VIOLAPOLI, è un bravo allenatore!\p"
 	.string "Ha ereditato la PALESTRA da suo padre\n"
 	.string "e sta facendo un ottimo lavoro!$"
 
 VioletCity_Text_Youngster:
 	.string "Ho visto un albero che si muoveva\n"
-	.string "più avanti!\\p"
+	.string "più avanti!\p"
 	.string "Se lo tocchi, si agita e balla!\n"
 	.string "Fantastico!$"
 
 VioletCity_Text_Sign:
-	.string "VIOLAPOLI\\p"
+	.string "VIOLAPOLI\p"
 	.string "La città dai profumi nostalgici$"
 
 VioletCity_Text_GymSign:
-	.string "PALESTRA POKéMON DI VIOLAPOLI\\p"
+	.string "PALESTRA POKéMON DI VIOLAPOLI\p"
 	.string "CAPOPALESTRA: FALKNER, l'elegante\n"
 	.string "maestro dei POKéMON VOLANTI$"
 
 VioletCity_Text_SproutTowerSign:
-	.string "TORRE SPROUT\\p"
+	.string "TORRE SPROUT\p"
 	.string "Scopri la via dei POKéMON$"
 
 VioletCity_Text_EarlsAcademySign:
@@ -470,24 +470,24 @@ VioletCity_Text_ElmName:
 
 VioletCity_Text_Elm_Call:
 	.string "PROF. ELM: Pronto, {PLAYER}? Abbiamo\n"
-	.string "scoperto qualcosa sull'UOVO!\\p"
+	.string "scoperto qualcosa sull'UOVO!\p"
 	.string "Il mio assistente è al CENTRO\n"
-	.string "POKéMON di VIOLAPOLI.\\p"
+	.string "POKéMON di VIOLAPOLI.\p"
 	.string "Potresti parlargli?$"
 
 VioletCity_Text_Kimono_Girl1:
-	.string "Oh, cielo…\\n"
+	.string "Oh, cielo…\n"
 	.string "Quell'UOVO dev'essere…!$"
 
 VioletCity_Text_Kimono_Girl2:
-	.string "Capisco…\\p"
+	.string "Capisco…\p"
 	.string "Quindi è passato da MR. POKéMON\n"
-	.string "al PROF. ELM, e poi dal\\l"
-	.string "PROF. ELM a te.\\p"
+	.string "al PROF. ELM, e poi dal\l"
+	.string "PROF. ELM a te.\p"
 	.string "Ora è tutto chiaro…$"
 
 VioletCity_Text_Kimono_Girl3:
-	.string "Quell'UOVO è davvero molto importante.\\p"
+	.string "Quell'UOVO è davvero molto importante.\p"
 	.string "Ti prego, abbine molta cura\n"
 	.string "da parte mia. Hai capito?$"
 
