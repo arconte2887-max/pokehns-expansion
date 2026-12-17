@@ -393,7 +393,7 @@ AzaleaTown_Text_GrampsAfter:
 	.string "stati semplicemente in giro a bighellonare.$"
 
 AzaleaTown_Text_Teacher:
-	.string "Sei venuto a chiedere a KURT di\n"
+	.string "Sei venuto a chiedere a FRANZ di\n"
 	.string "prepararti delle POKé BALL?\p"
 	.string "Molte persone fanno proprio così.$"
 
@@ -426,12 +426,12 @@ AzaleaTown_Text_Sign:
 	.string "in felice armonia.$"
 
 AzaleaTown_Text_KurtsHouseSign:
-	.string "CASA DI KURT$"
+	.string "CASA DI FRANZ$"
 
 AzaleaTown_Text_GymSign:
 	.string "AZALEPOLI\n"
 	.string "PALESTRA POKéMON\p"
-	.string "CAPOPALESTRA: BUGSY\p"
+	.string "CAPOPALESTRA: RAFFAELLO\p"
 	.string "L'enciclopedia ambulante dei\n"
 	.string "POKéMON COLEOTTERO$"
 
