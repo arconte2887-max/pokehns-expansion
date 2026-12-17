@@ -168,7 +168,7 @@ GoldenrodCity_RadioTower_2F_Text_Jigglypuff:
 
 GoldenrodCity_RadioTower_2F_Text_BlackBelt1:
 	.string "Mi dispiace. Solo il personale autorizzato\n"
-	.string "beyond this punto.\p"
+	.string "può oltrepassare questo punto.\p"
 	.string "Prima non era così.\p"
 	.string "C'è qualcosa che non va nel\n"
 	.string "DIRETTORE…$"
@@ -240,7 +240,7 @@ GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword:
 	.string "Bene! Qual è?$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaCorrect:
-	.string "BUENA: You got !\p"
+	.string "BUENA: Esatto!\p"
 	.string "Ecco, prendi questo {STR_VAR_1}\n"
 	.string "come premio!$"
 
