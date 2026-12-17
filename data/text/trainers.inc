@@ -169,83 +169,83 @@ Route103_Text_AndrewPostBattle:
 	.string "Grrrrr…$"
 
 Route103_Text_MiguelIntro:
-	.string "My POKéMON is delightfully adorable!\n"
-	.string "Don't be shy--I'll show you!$"
+	.string "Il mio POKéMON è adorabilissimo!\n"
+	.string "Non essere timido, te lo mostro!$"
 
 Route103_Text_MiguelDefeated:
-	.string "Oh, my gosh!\n"
-	.string "My darling POKéMON!$"
+	.string "Oh, cielo!\n"
+	.string "Il mio adorato POKéMON!$"
 
 Route103_Text_MiguelPostBattle:
-	.string "My delightful POKéMON looks darling\n"
-	.string "even when it's fainted!$"
+	.string "Il mio adorabile POKéMON è carino\n"
+	.string "anche quando è esausto!$"
 
 Route103_Text_MiguelRegister:
-	.string "I'll get you to come out and look in\n"
-	.string "on my delightful POKéMON again!$"
+	.string "Ti farò venire di nuovo a vedere\n"
+	.string "il mio adorabile POKéMON!$"
 
 Route103_Text_MiguelRematchIntro:
-	.string "Hi, you! My delightfully adorable\n"
-	.string "POKéMON has become more darling!$"
+	.string "Ehi, tu! Il mio adorabile POKéMON\n"
+	.string "è diventato ancora più carino!$"
 
 Route103_Text_MiguelRematchDefeated:
 	.string "Oh!\n"
-	.string "My darling POKéMON!$"
+	.string "Il mio adorato POKéMON!$"
 
 Route103_Text_MiguelRematchPostBattle:
-	.string "The more I spend time with it,\n"
-	.string "the more adorable my POKéMON becomes.$"
+	.string "Più tempo passo con lui,\n"
+	.string "più il mio POKéMON diventa adorabile.$"
 
 Route103_Text_PeteIntro:
-	.string "This sort of distance…\n"
-	.string "You should just swim it!$"
+	.string "Una distanza del genere…\n"
+	.string "Dovresti semplicemente nuotare!$"
 
 Route103_Text_PeteDefeated:
-	.string "Oh, that's good going!$"
+	.string "Oh, niente male!$"
 
 Route103_Text_PetePostBattle:
-	.string "Oh, I understand where you're coming\n"
-	.string "from now.\p"
-	.string "If I had a POKéMON that trusty,\n"
-	.string "I'd want to SURF on it, too!$"
+	.string "Oh, ora capisco cosa intendevi.\p"
+	.string "Se avessi un POKéMON così fidato,\n"
+	.string "vorrei usare SURF anch'io!$"
 
 Route103_Text_IsabelleIntro:
-	.string "Watch where you're going!\n"
-	.string "We're going to crash!$"
+	.string "Guarda dove vai!\n"
+	.string "Ci scontreremo!$"
 
 Route103_Text_IsabelleDefeated:
-	.string "Groan…$"
+	.string "Uff…$"
 
 Route103_Text_IsabellePostBattle:
-	.string "I'm a poor swimmer so I was practicing…\n"
-	.string "Sorry for almost crashing into you.$"
+	.string "Sono una pessima nuotatrice, perciò\n"
+	.string "mi stavo esercitando…\n"
+	.string "Scusa se stavo per scontrarmi con te.$"
 
 Route103_Text_RhettIntro:
-	.string "Whoa!\n"
-	.string "How'd you get into a space this small?$"
+	.string "Wow!\n"
+	.string "Come hai fatto a entrare in uno spazio così piccolo?$"
 
 Route103_Text_RhettDefeated:
-	.string "Whoa!\n"
-	.string "The kid can rock!$"
+	.string "Wow!\n"
+	.string "Quel ragazzino spacca!$"
 
 Route103_Text_RhettPostBattle:
-	.string "Do you like cramped quarters\n"
-	.string "like this?$"
+	.string "Ti piacciono gli spazi angusti\n"
+	.string "come questo?$"
 
 Route103_Text_MarcosIntro:
-	.string "Did my guitar's wailing draw you in?$"
+	.string "Il richiamo della mia chitarra ti ha attirato?$"
 
 Route103_Text_MarcosDefeated:
-	.string "My one-man show is ruined…$"
+	.string "Il mio spettacolo da solista è rovinato…$"
 
 Route103_Text_MarcosPostBattle:
-	.string "I was playing my guitar where few\n"
-	.string "people were around, but a lot of fans\l"
-	.string "have gathered.\p"
-	.string "Heh, maybe I should turn pro.$"
+	.string "Suonavo la chitarra dove c'erano\n"
+	.string "poche persone, ma si sono radunati\l"
+	.string "tantissimi fan.\p"
+	.string "Heh, forse dovrei diventare un professionista.$"
 
 Route104_Text_GinaIntro:
-	.string "GINA: Okay, let's battle with our\n"
+	.string "GINA: Bene, lottiamo con i nostri\n"
 	.string "POKéMON!$"
 
 Route104_Text_GinaDefeat:
