@@ -2,29 +2,29 @@ EcruteakCity_House2_hns_MapScripts::
 	.byte 0
 
 Ecruteak_Text_ItemfinderAdventure:
-	.string "Ah. You're on an adventure with\n"
-	.string "your POKéMON?\p"
-	.string "Well, what's an adventure without\n"
-	.string "treasure hunting?\p"
-	.string "Am I right, or am I right?$"
+	.string "Ah. Sei in viaggio con i tuoi\n"
+	.string "POKéMON?\p"
+	.string "Ma che avventura sarebbe senza una\n"
+	.string "caccia al tesoro?\p"
+	.string "Ho ragione o no?$"
 
 Ecruteak_Text_ItemfinderTrueSpirit:
-	.string "Good! You understand the true\n"
-	.string "spirit of adventure.\p"
-	.string "I like that! Take this with you.$"
+	.string "Bene! Hai capito il vero\n"
+	.string "spirito dell'avventura.\p"
+	.string "Mi piace! Porta questo con te.$"
 
 Ecruteak_Text_ItemfinderExplanation:
-	.string "There are many items lying about\n"
-	.string "that aren't obvious.\p"
-	.string "Use DOWSING MACHINE to check if there\n"
-	.string "is an item on the ground near you.\p"
-	.string "It doesn't show the exact spot,\n"
-	.string "so you'll have to look yourself.\p"
-	.string "Oh yeah--I heard there are items\n"
-	.string "in ECRUTEAK's BURNED TOWER.$"
+	.string "Ci sono molti strumenti sparsi\n"
+	.string "in giro, anche se non si notano.\p"
+	.string "Usa il CERCASPETTRO per controllare se\n"
+	.string "c'è uno strumento per terra vicino a te.\p"
+	.string "Non indica il punto esatto,\n"
+	.string "quindi dovrai cercarlo da solo.\p"
+	.string "Ah, ho sentito che ci sono strumenti\n"
+	.string "nella TORRE BRUCIATA di AMARANTOPOLI.$"
 
 Ecruteak_Text_ItemfinderToEachHisOwn:
-	.string "Oh… To each his own, I suppose…$"
+	.string "Oh… Ognuno ha i suoi gusti, immagino…$"
 
 EcruteakCity_House2_EventScript_ItemFinderMan::
 	lock
@@ -69,30 +69,30 @@ EcruteakCity_House2_EventScript_Book3::
 	end
 
 Ecruteak_Text_ItemFinderMan::
-	.string "ECRUTEAK is a very old city.\n"
-	.string "Many generations passed down\l"
-	.string "their history in books like these.$"
+	.string "AMARANTOPOLI è una città molto antica.\n"
+	.string "Molte generazioni hanno tramandato\l"
+	.string "la loro storia in libri come questi.$"
 
 Ecruteak_Text_HistoryBook:
-	.string "HISTORY OF ECRUTEAK\p"
-	.string "Want to read it?$"
+	.string "STORIA DI AMARANTOPOLI\p"
+	.string "Vuoi leggerlo?$"
 
 Ecruteak_Text_TwoTowers:
-	.string "In ECRUTEAK, there were two towers.\p"
-	.string "Each tower was the roost of\n"
-	.string "powerful flying POKéMON.\p"
-	.string "But one of the towers burned to\n"
-	.string "the ground.\p"
-	.string "The two POKéMON haven't been seen\n"
-	.string "since…\p"
-	.string "Keep reading?$"
+	.string "Ad AMARANTOPOLI c'erano due torri.\p"
+	.string "Ogni torre era il rifugio di\n"
+	.string "potenti POKéMON volanti.\p"
+	.string "Ma una delle due torri bruciò\n"
+	.string "fino alle fondamenta.\p"
+	.string "Da allora, i due POKéMON non sono più stati\n"
+	.string "avvistati…\p"
+	.string "Vuoi continuare a leggere?$"
 
 Ecruteak_Text_ThreeMon:
-	.string "ECRUTEAK was also home to three\n"
-	.string "POKéMON that raced around the town.\p"
-	.string "They were said to have been born\n"
-	.string "of water, lightning and fire.\p"
-	.string "But they could not contain their\n"
-	.string "excessive power.\p"
-	.string "So they say the three ran like the\n"
-	.string "wind off into the grassland.$"
+	.string "AMARANTOPOLI ospitava anche tre\n"
+	.string "POKéMON che correvano per la città.\p"
+	.string "Si diceva che fossero nati\n"
+	.string "dall'acqua, dal fulmine e dal fuoco.\p"
+	.string "Ma non riuscivano a contenere la loro\n"
+	.string "forza smisurata.\p"
+	.string "Così, si racconta che i tre fuggirono come\n"
+	.string "il vento, verso le praterie.$"
