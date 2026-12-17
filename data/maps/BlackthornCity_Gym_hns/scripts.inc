@@ -233,139 +233,139 @@ BlackthornGym_EventScript_ClairAfterLeague::
 	end
 
 BlackthornGym_Text_ClairIntroText:
-    .string "I am CLAIR.\p"
-    .string "The world's best dragon master.\p"
-    .string "I can hold my own against even the\n"
-    .string "POKéMON LEAGUE's ELITE FOUR.\p"
-    .string "Do you still want to take me on?\p"
-    .string "…Fine. Let's do it!\p"
-    .string "As a GYM LEADER, I will use my full\n"
-    .string "power against any opponent!$"
+    .string "Sono SANDRA.\p"
+    .string "La migliore Domadraghi del mondo.\p"
+    .string "Posso competere persino con i\n"
+    .string "SUPERQUATTRO della LEGA POKéMON.\p"
+    .string "Vuoi ancora sfidarmi?\p"
+    .string "…Va bene. Facciamolo!\p"
+    .string "Come CAPOPALESTRA, userò tutta la mia\n"
+    .string "forza contro qualsiasi avversario!$"
 
 BlackthornGym_Text_ClairWinText:
-    .string "I lost?\p"
-    .string "I don't believe it. There must be\n"
-    .string "some mistake…$"
+    .string "Ho perso?\p"
+    .string "Non ci credo. Dev'esserci\n"
+    .string "un errore…$"
 
 BlackthornGym_Text_ClairText_GoToDragonsDen:
-    .string "I won't admit this.\p"
-    .string "I may have lost, but you're still\n"
-    .string "not ready for the POKéMON LEAGUE.\p"
-    .string "I know. You should take the dragon-\n"
-    .string "user challenge.\p"
-    .string "Behind this GYM is a place called\n"
-    .string "DRAGON'S DEN.\p"
-    .string "There is a small shrine at its\n"
-    .string "center. Go there.\p"
-    .string "If you can prove that you've lost\n"
-    .string "your lazy ideals, I will recognize\l"
-    .string "you as a trainer worthy of a GYM\l"
-    .string "BADGE!$"
+    .string "Non lo accetto.\p"
+    .string "Potrei aver perso, ma tu non sei ancora\n"
+    .string "pronto per la LEGA POKéMON.\p"
+    .string "Ho un'idea. Dovresti affrontare la prova\n"
+    .string "del DOMADRAGHI.\p"
+    .string "Dietro questa PALESTRA c'è un luogo chiamato\n"
+    .string "TANA DEL DRAGO.\p"
+    .string "Al centro si trova un piccolo\n"
+    .string "santuario. Raggiungilo.\p"
+    .string "Se riuscirai a dimostrare di aver abbandonato\n"
+    .string "i tuoi ideali pigri, ti riconoscerò\l"
+    .string "come un Allenatore degno di una\l"
+    .string "MEDAGLIA!$"
 
 BlackthornGym_Text_ClairText_TooMuchToExpect:
-    .string "What's the matter?\p"
-    .string "Is it too much to expect of you?$"
+    .string "Che cosa c'è?\p"
+    .string "È troppo per te?$"
 
 BlackthornGym_Text_ClairText_YouKeptMeWaiting:
-    .string "You've kept me waiting!\p"
-    .string "Here! Take this!$"
+    .string "Mi hai fatto aspettare!\p"
+    .string "Tieni! Prendi questo!$"
 
 BlackthornGym_Text_ClairText_DescribeTM:
-    .string "That contains DRAGON CLAW.\p"
-    .string "You can figure out what it does.$"
+    .string "Contiene DRAGARTIGLI.\p"
+    .string "Puoi immaginare che cosa faccia.$"
 
 BlackthornGym_Text_ClairText_League:
-    .string "What's the matter?\p"
-    .string "Aren't you headed to the POKéMON\n"
-    .string "LEAGUE?\p"
-    .string "Don't you know where it is?\p"
-    .string "From here, go to NEW BARK TOWN.\p"
-    .string "Then SURF east. The route there is\n"
-    .string "very tough.\p"
-    .string "Don't you dare lose at the POKéMON\n"
-    .string "LEAGUE!\p"
-    .string "If you do, I'll feel even worse\n"
-    .string "about having lost to you!\p"
-    .string "Give it everything you've got.$"
+    .string "Che cosa c'è?\p"
+    .string "Non stai andando alla\n"
+    .string "LEGA POKéMON?\p"
+    .string "Non sai dov'è?\p"
+    .string "Da qui, vai a BORGO FOGLIANOVA.\p"
+    .string "Poi usa SURF verso est. Il percorso è\n"
+    .string "molto impegnativo.\p"
+    .string "Non osare perdere alla\n"
+    .string "LEGA POKéMON!\p"
+    .string "Se succederà, mi sentirò ancora peggio\n"
+    .string "per aver perso contro di te!\p"
+    .string "Dai il massimo.$"
 
 BlackthornGym_Text_ClairAfterLeague:
-    .string "You did it, huh?\p"
-    .string "You are now the JOHTO CHAMP.$"
+    .string "Ce l'hai fatta, eh?\p"
+    .string "Ora sei il CAMPIONE di JOHTO.$"
 
 BlackthornGym_Text_ClairRematchText:
-    .string "You did it, huh?\p"
-    .string "You are now the JOHTO CHAMP.\p"
-    .string "You've proven your strength but can\n"
-    .string "you handle me again?\p"
-    .string "As a Dragon Master, I won't hold\n"
-    .string "back.\p"
-    .string "Not this time.\p"
-    .string "Want to have a rematch with me?$"
+    .string "Ce l'hai fatta, eh?\p"
+    .string "Ora sei il CAMPIONE di JOHTO.\p"
+    .string "Hai dimostrato la tua forza, ma riuscirai\n"
+    .string "a battermi di nuovo?\p"
+    .string "Come Domadraghi, non mi\n"
+    .string "tratterrò.\p"
+    .string "Non questa volta.\p"
+    .string "Vuoi una rivincita con me?$"
 
 BlackthornGym_Text_ClairRematchDefeatText:
-    .string "I lost?\p"
-    .string "Again?\p"
-    .string "I don't believe it. There must be\n"
-    .string "some mistake…$"
+    .string "Ho perso?\p"
+    .string "Di nuovo?\p"
+    .string "Non ci credo. Dev'esserci\n"
+    .string "un errore…$"
 
 BlackthornGym_Text_CooltrainermCodySeenText:
-    .string "I just got access to use DRAGON-\n"
-    .string "type POKéMON!$"
+    .string "Ho appena ottenuto il permesso di usare POKéMON\n"
+    .string "di tipo DRAGO!$"
 
 BlackthornGym_Text_CooltrainermCodyBeatenText:
-    .string "Rats! If only I had a DRAGONITE!$"
+    .string "Accidenti! Se solo avessi un DRAGONITE!$"
 
 BlackthornGym_Text_CooltrainermCodyAfterBattleText:
-    .string "Members of our dragon-user clan\n"
-    .string "can use dragon POKéMON only after\l"
-    .string "our MASTER allows it.$"
+    .string "I membri del nostro clan di Domadraghi\n"
+    .string "possono usare POKéMON Drago soltanto dopo che il\l"
+    .string "nostro MAESTRO lo ha permesso.$"
 
 BlackthornGym_Text_CooltrainerfFranSeenText:
-    .string "I can't allow a nameless trainer\n"
-    .string "past me!\p"
-    .string "CLAIR would be livid if I did!$"
+    .string "Non posso lasciar passare un Allenatore sconosciuto\n"
+    .string "senza fermarlo!\p"
+    .string "SANDRA si infurierebbe se lo facessi!$"
 
 BlackthornGym_Text_CooltrainerfFranBeatenText:
-    .string "Awww… I lost…$"
+    .string "Uffa… Ho perso…$"
 
 BlackthornGym_Text_CooltrainerfFranAfterBattleText:
-    .string "Uh-oh… CLAIR is going to be mad…$"
+    .string "Oh-oh… SANDRA si arrabbierà…$"
 
 BlackthornGym_Text_CooltrainermPaulSeenText:
-    .string "Your first battle against dragons?\p"
-    .string "I'll show you how tough they are!$"
+    .string "È la tua prima lotta contro i draghi?\p"
+    .string "Ti mostrerò quanto sono forti!$"
 
 BlackthornGym_Text_CooltrainermPaulBeatenText:
-    .string "My dragon POKéMON lost?$"
+    .string "I miei POKéMON Drago hanno perso?$"
 
 BlackthornGym_Text_CooltrainermPaulAfterBattleText:
-    .string "LANCE told you that he'd like to\n"
-    .string "see you again?\p"
-    .string "Not a chance!$"
+    .string "LANCE ti ha detto che vorrebbe\n"
+    .string "rivederti?\p"
+    .string "Neanche per sogno!$"
 
 BlackthornGym_Text_CooltrainermMikeSeenText:
-    .string "My chance of losing? Not even one\n"
-    .string "percent!$"
+    .string "La possibilità che io perda? Nemmeno un\n"
+    .string "percento!$"
 
 BlackthornGym_Text_CooltrainermMikeBeatenText:
-    .string "That's odd.$"
+    .string "Che strano.$"
 
 BlackthornGym_Text_CooltrainermMikeAfterBattleText:
-    .string "I know my short-comings now.\p"
-    .string "Thanks for showing me!$"
+    .string "Ora conosco i miei punti deboli.\p"
+    .string "Grazie per avermelo mostrato!$"
 
 BlackthornGym_Text_CooltrainerfLolaSeenText:
-    .string "Dragons are sacred POKéMON.\p"
-    .string "They are full of life energy.\p"
-    .string "If you're not serious, you won't\n"
-    .string "be able to beat them.$"
+    .string "I draghi sono POKéMON sacri.\p"
+    .string "Sono pieni di energia vitale.\p"
+    .string "Se non fai sul serio, non riuscirai\n"
+    .string "a sconfiggerli.$"
 
 BlackthornGym_Text_CooltrainerfLolaBeatenText:
-    .string "Way to go!$"
+    .string "Ben fatto!$"
 
 BlackthornGym_Text_CooltrainerfLolaAfterBattleText:
-    .string "Dragons are weak against DRAGON-\n"
-    .string "type moves.$"
+    .string "I draghi sono deboli contro le mosse\n"
+    .string "di tipo DRAGO.$"
 
 BlackthornGym_EventScript_GymGuy::
 	lock
@@ -388,34 +388,34 @@ BlackthornGym_EventScript_GymGuy3::
 	end	
 
 BlackthornGym_Text_GuideText:
-    .string "Yo! CHAMP in making!\p"
-    .string "It's been a long journey, but we\n"
-    .string "are almost done! Count on me!\p"
-    .string "While CLAIR looks up to the Dragon\n"
-    .string "Master, LANCE, she's managed to\l"
-    .string "create her own identity with a\l"
-    .string "team consisting of dragons from\l"
-    .string "the sea.\p"
-    .string "Dragons are supposed to be\n"
-    .string "weak against ICE-type moves,\l"
-    .string "but you'll need some DRAGON-type\l"
-	.string "or FAIRY-type moves of your own if\l"
-    .string "you want to win.$"
-    .string "You got this!$"
+    .string "Ehi! Futuro CAMPIONE!\p"
+    .string "È stato un lungo viaggio, ma siamo\n"
+    .string "quasi alla fine! Conta su di me!\p"
+    .string "Anche se SANDRA ammira il Maestro\n"
+    .string "dei Draghi, LANCE, è riuscita a\l"
+    .string "crearsi una propria identità con una\l"
+    .string "squadra composta da draghi provenienti\l"
+    .string "dal mare.\p"
+    .string "Si dice che i draghi siano\n"
+    .string "deboli contro le mosse di tipo GHIACCIO,\l"
+    .string "ma ti serviranno anche mosse di tipo DRAGO\l"
+	.string "o FOLLETTO se vuoi\l"
+    .string "vincere.$"
+    .string "Ce la puoi fare!$"
 
 BlackthornGym_Text_GuideGotoDragonsDen:
-	.string "You were great to beat CLAIR!\p"
-    .string "She can be a bit of a sore loser,\n"
-	.string "though\p"
-    .string "Sounds like you need to head to the\n"
-    .string "DRAGON'S DEN if you want that GYM BADGE!$"
+	.string "Sei stato bravissimo a battere SANDRA!\p"
+    .string "A volte non sa perdere molto bene,\n"
+	.string "però\p"
+    .string "A quanto pare devi andare alla\n"
+    .string "DRAGON'S DEN if you want that GYM MEDAGLIA!$"
 
 BlackthornGym_Text_GuideWinText:
-    .string "You were great to beat CLAIR!\p"
-    .string "All that's left is the POKéMON\n"
-    .string "LEAGUE challenge.\p"
-    .string "You're on the way to becoming the\n"
-    .string "POKéMON CHAMPION!$"
+    .string "Sei stato bravissimo a battere SANDRA!\p"
+    .string "Ora ti resta soltanto la sfida della\n"
+    .string "LEGA POKéMON.\p"
+    .string "Sei sulla strada per diventare il\n"
+    .string "CAMPIONE POKéMON!$"
 
 
 BlackthornGym_EventScript_Statue::
@@ -433,9 +433,9 @@ BlackthornGym_EventScript_Statue2::
 	end
 
 BlackthornGym_Text_GymStatue:
-	.string "BLACKTHORN CITY POKéMON GYM$"
+	.string "PALESTRA POKéMON di EBANOPOLI$"
 
 BlackthornGym_Text_GymStatueCertified:
-	.string "BLACKTHORN CITY POKéMON GYM\p"
-	.string "CLAIR'S CERTIFIED TRAINERS:\n"
+	.string "PALESTRA POKéMON di EBANOPOLI\p"
+	.string "ALLENATORI CERTIFICATI DA SANDRA:\n"
 	.string "{PLAYER}$"
