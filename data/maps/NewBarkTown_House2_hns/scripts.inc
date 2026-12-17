@@ -19,14 +19,15 @@ NewBarkTown_House2_EventScript_ElmsSon::
 	end
 
 NewBarkTown_House2_Text_ElmsWife:
-	.string "Hi, {PLAYER}! My husband's always\n"
-	.string "so busy--I hope he's OK.\p"
-	.string "When he's caught up in his\n"
-	.string "POKéMON research, he even\l"
-	.string "forgets to eat.$"
+	.string "Ciao, {PLAYER}! Mio marito è sempre\n"
+	.string "così impegnato… spero stia bene.\p"
+	.string "Quando si dedica alle sue ricerche\n"
+	.string "sui POKéMON, si dimentica persino\l"
+	.string "di mangiare.$"
 
 NewBarkTown_House2_Text_ElmsSon:
-	.string "When I grow up, I'm going to\n"
-	.string "help my dad!\p"
-	.string "I'm going to be a great\n"
-	.string "POKéMON professor!$"
+	.string "Quando sarò grande, aiuterò\n"
+	.string "il mio papà!\p"
+	.string "Diventerò un grande PROFESSORE\n"
+	.string "POKéMON!$"
+
