@@ -3583,61 +3583,61 @@ Route123_Text_KayleyPostBattle:
 	.string "è il segreto per essere alla moda.$"
 
 Route124_Text_SpencerIntro:
-	.string "Hey, are you lost at sea?\p"
-	.string "If you can beat my POKéMON,\n"
-	.string "I can serve as your pilot.$"
+	.string "Ehi, ti sei perso in mare?\p"
+	.string "Se riuscirai a battere i miei POKéMON,\n"
+	.string "potrò farti da guida.$"
 
 Route124_Text_SpencerDefeat:
-	.string "I lost my bearings in battle!$"
+	.string "Ho perso l'orientamento durante la lotta!$"
 
 Route124_Text_SpencerPostBattle:
-	.string "Many people lose their bearings at sea.\p"
-	.string "If you're that sort, you should refer\n"
-	.string "to the POKéNAV's MAP.$"
+	.string "Molte persone perdono l'orientamento in mare.\p"
+	.string "Se capita anche a te, consulta\n"
+	.string "la Mappa del POKéNAV.$"
 
 Route124_Text_RolandIntro:
-	.string "Hm! You're riding a POKéMON instead\n"
-	.string "of swimming yourself…\p"
-	.string "I am envious!$"
+	.string "Mh! Cavalchi un POKéMON invece\n"
+	.string "di nuotare da solo…\p"
+	.string "Ti invidio!$"
 
 Route124_Text_RolandDefeat:
 	.string "Oh!\n"
-	.string "I can't…$"
+	.string "Non ce la faccio…$"
 
 Route124_Text_RolandPostBattle:
-	.string "I'm getting chilled…\n"
-	.string "I've been in the water too long…\p"
-	.string "I wish I could ride a POKéMON like you…$"
+	.string "Sto gelando…\n"
+	.string "Sono rimasto in acqua troppo a lungo…\p"
+	.string "Vorrei poter cavalcare un POKéMON come te…$"
 
 Route124_Text_JennyIntro:
-	.string "If you just float in the sea like\n"
-	.string "this, POKéMON come around to play.$"
+	.string "Se galleggi semplicemente in mare\n"
+	.string "così, i POKéMON vengono a giocare.$"
 
 Route124_Text_JennyDefeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+	.string "Oh, accidenti.\n"
+	.string "Ho perso.$"
 
 Route124_Text_JennyPostBattle:
-	.string "While swimming, I noticed that some\n"
-	.string "POKéMON attack, and some just watch.\p"
-	.string "I guess POKéMON have personalities\n"
-	.string "of their own.$"
+	.string "Nuotando ho notato che alcuni POKéMON\n"
+	.string "attaccano, mentre altri osservano soltanto.\p"
+	.string "Immagino che anche i POKéMON abbiano\n"
+	.string "una propria personalità.$"
 
 Route124_Text_JennyRegister:
-	.string "It's only on a whim, but maybe I'll get\n"
-	.string "you to register me in your POKéNAV.$"
+	.string "È solo un capriccio, ma forse ti\n"
+	.string "chiederò di registrarmi nel POKéNAV.$"
 
 Route124_Text_JennyRematchIntro:
-	.string "If you just float in the sea like this,\n"
-	.string "TRAINERS challenge you!$"
+	.string "Se galleggi semplicemente in mare,\n"
+	.string "gli ALLENATORI ti sfideranno!$"
 
 Route124_Text_JennyRematchDefeat:
-	.string "That's strange…\n"
-	.string "I lost again…$"
+	.string "Che strano…\n"
+	.string "Ho perso di nuovo…$"
 
 Route124_Text_JennyPostRematch:
-	.string "This has nothing to do with anything,\n"
-	.string "but maybe I'll visit the TRICK HOUSE.$"
+	.string "Non c'entra niente, ma forse andrò\n"
+	.string "a visitare la CASA DEI TRANELLI.$"
 
 Route124_Text_GraceIntro:
 	.string "Mi sto annoiando a nuotare…\n"
