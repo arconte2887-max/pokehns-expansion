@@ -276,7 +276,7 @@ OlivineCity_Gym_EventScript_Jasmine_Defeated::
 
 OlivineCity_Gym_Text_JasmineSteelTypeIntro:
 	.string "…Grazie per il tuo aiuto al\n"
-	.string "LIGHTHOUSE…\p"
+	.string "FARO…\p"
 	.string "Ma questa è una cosa diversa.\n"
 	.string "Permettimi di presentarmi.\p"
 	.string "Sono JASMINE, una CAPOPALESTRA.\n"
