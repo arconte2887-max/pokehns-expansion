@@ -4711,17 +4711,17 @@ Route134_Text_AaronDefeat:
 
 Route134_Text_AaronPostBattle:
 	.string "Torneremo ad allenarci alle\n"
-	.string "CASCATE METEORA.\p"
+	.string "CASCATE METEORO.\p"
 	.string "Se vuoi, dovresti andarci anche tu.\n"
 	.string "Ti renderà sicuramente più forte!$"
 
 Route134_Text_KelvinIntro:
-	.string "L-la nostra barca!\n"
+	.string "La nostra barca!\n"
 	.string "La marea l'ha portata via!$"
 
 Route134_Text_KelvinDefeat:
 	.string "Awawawawah!\n"
-	.string "Ti prego, fermati! Ti prego!$"
+	.string "Ti prego, basta! Ti prego!$"
 
 Route134_Text_KelvinPostBattle:
 	.string "Se non possiamo usare SURF, come\n"
@@ -4735,14 +4735,14 @@ Route134_Text_MarleyIntro:
 
 Route134_Text_MarleyDefeat:
 	.string "Non sapevo che esistesse una tecnica simile!\n"
-	.string "Ci hai sconfitto senza lasciarci scampo.$"
+	.string "Ci hai sconfitto senza pietà.$"
 
 Route134_Text_MarleyPostBattle:
 	.string "Non ho perso la passione per la velocità.\n"
 	.string "Mi impegnerò ancora di più.$"
 
 Route134_Text_ReynaIntro:
-	.string "I miei POKéMON non si lasciano\n"
+	.string "I miei POKéMON non si fanno\n"
 	.string "sconfiggere facilmente!$"
 
 Route134_Text_ReynaDefeat:
@@ -4752,8 +4752,8 @@ Route134_Text_ReynaDefeat:
 Route134_Text_ReynaPostBattle:
 	.string "Ahah!\n"
 	.string "Hai vinto, non c'è dubbio!\p"
-	.string "Mi farò strada di nuovo sfidando\n"
-	.string "gli ALLENATORI che incontrerò!$"
+	.string "Mi farò le ossa sfidando gli\n"
+	.string "ALLENATORI che incontrerò!$"
 
 Route134_Text_HudsonIntro:
 	.string "Senti, hai visto un altro MARINAIO\n"
