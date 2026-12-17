@@ -2691,192 +2691,193 @@ Route119_Text_BrentIntro:
 	.string "Imitiamo tutto ciò che fai!$"
 
 Route119_Text_BrentDefeat:
-	.string "Whoopsie!\n"
-	.string "I lost!$"
+	.string "Ops!\n"
+	.string "Ho perso!$"
 
 Route119_Text_BrentPostBattle:
-	.string "What's so good about mimicry?\p"
+	.string "Che cosa c'è di bello nell'imitare?\p"
 	.string "Fufufu…\n"
-	.string "You'll never understand…$"
+	.string "Non lo capirai mai…$"
 
 Route119_Text_DonaldIntro:
-	.string "So, we finally meet!\n"
-	.string "My BUG POKéMON will keep you company!$"
+	.string "Finalmente ci incontriamo!\n"
+	.string "I miei POKéMON COLEOTTERO ti faranno compagnia!$"
 
 Route119_Text_DonaldDefeat:
-	.string "I wish we'd never met…$"
+	.string "Avrei preferito non averti mai incontrato…$"
 
 Route119_Text_DonaldPostBattle:
-	.string "I want to MIMIC you some more.\n"
-	.string "Can you hurry up and move?$"
+	.string "Voglio imitarti ancora un po'.\n"
+	.string "Puoi sbrigarti a muoverti?$"
 
 Route119_Text_TaylorIntro:
-	.string "If you step forward, we step forward.\p"
-	.string "If you turn right, we turn, too…$"
+	.string "Se fai un passo avanti, lo facciamo anche noi.\p"
+	.string "Se giri a destra, giriamo anche noi…$"
 
 Route119_Text_TaylorDefeat:
-	.string "But if you win, I lose…$"
+	.string "Ma se vinci tu, io perdo…$"
 
 Route119_Text_TaylorPostBattle:
-	.string "I can't MIMIC you winning the match.\n"
-	.string "That's just impossible…\l"
-	.string "It's burning me up…$"
+	.string "Non posso imitarti mentre vinci.\n"
+	.string "È semplicemente impossibile…\l"
+	.string "Mi fa ribollire il sangue…$"
 
 Route119_Text_DougIntro:
-	.string "Yep, you've finally caught me!\n"
-	.string "Or were you trying to avoid me?$"
+	.string "Già, alla fine mi hai raggiunto!\n"
+	.string "O stavi cercando di evitarmi?$"
 
 Route119_Text_DougDefeat:
-	.string "Whoop, that was a great match!$"
+	.string "Ehi, è stato un bell'incontro!$"
 
 Route119_Text_DougPostBattle:
-	.string "We're the MIMIC CIRCLE!\n"
-	.string "I hope you enjoyed our performance.$"
+	.string "Siamo il CIRCOLO DEGLI IMITATORI!\n"
+	.string "Spero che lo spettacolo ti sia piaciuto.$"
 
 Route119_Text_GregIntro:
-	.string "You don't know who I am, do you?\p"
-	.string "But, I also don't know you.\n"
-	.string "So, we'll battle!$"
+	.string "Non sai chi sono, vero?\p"
+	.string "Ma nemmeno io so chi sei tu.\n"
+	.string "Quindi… lottiamo!$"
 
 Route119_Text_GregDefeat:
-	.string "You're pretty strong!$"
+	.string "Sei piuttosto forte!$"
 
 Route119_Text_GregPostBattle:
-	.string "Until you go away somewhere, we'll\n"
-	.string "keep on mimicking your every move.$"
+	.string "Finché non te ne andrai, continueremo\n"
+	.string "a imitare ogni tua mossa.$"
 
 Route119_Text_KentIntro:
-	.string "The MIMIC CIRCLE was formed by people\n"
-	.string "who like to MIMIC.\p"
-	.string "A battle starts the instant we meet!$"
+	.string "Il CIRCOLO DEGLI IMITATORI è nato\n"
+	.string "da persone a cui piace imitare.\p"
+	.string "La lotta comincia appena ci incontriamo!$"
 
 Route119_Text_KentDefeat:
-	.string "I give up!$"
+	.string "Mi arrendo!$"
 
 Route119_Text_KentPostBattle:
-	.string "Won't you join our MIMIC CIRCLE?$"
+	.string "Non vuoi unirti al nostro CIRCOLO\n"
+	.string "DEGLI IMITATORI?$"
 
 Route119_Text_JacksonIntro:
-	.string "Who has the knowledge and\n"
-	.string "the technique for survival?\p"
-	.string "POKéMON RANGERS, that's who!$"
+	.string "Chi possiede le conoscenze e le\n"
+	.string "tecniche per sopravvivere?\p"
+	.string "I RANGER POKéMON, ecco chi!$"
 
 Route119_Text_JacksonDefeat:
-	.string "I didn't have enough POKéMON\n"
-	.string "know-how…$"
+	.string "Non conoscevo abbastanza bene\n"
+	.string "il mondo dei POKéMON…$"
 
 Route119_Text_JacksonPostBattle:
-	.string "To break away from civilization and\n"
-	.string "awaken the wild spirit within!\p"
-	.string "That's our vision.$"
+	.string "Lasciarsi alle spalle la civiltà e\n"
+	.string "risvegliare lo spirito selvaggio!\p"
+	.string "Questa è la nostra visione.$"
 
 Route119_Text_JacksonRegister:
-	.string "I hope you'll give me a rematch without\n"
-	.string "mocking my lack of knowledge.$"
+	.string "Spero che accetterai una rivincita,\n"
+	.string "senza prendermi in giro per la mia ignoranza.$"
 
 Route119_Text_JacksonRematchIntro:
-	.string "I'm going to regain my wild spirit by\n"
-	.string "being together with POKéMON.$"
+	.string "Ritroverò il mio spirito selvaggio\n"
+	.string "vivendo a stretto contatto coi POKéMON.$"
 
 Route119_Text_JacksonRematchDefeat:
-	.string "You've remained strong!$"
+	.string "Sei rimasto forte!$"
 
 Route119_Text_JacksonPostRematch:
-	.string "Believe in your POKéMON.\n"
-	.string "Believe in yourself.\p"
-	.string "The road will reveal itself to you.$"
+	.string "Credi nei tuoi POKéMON.\n"
+	.string "Credi in te stesso.\p"
+	.string "La strada ti si rivelerà.$"
 
 Route119_Text_CatherineIntro:
-	.string "Oh? Look at you.\p"
-	.string "For someone on an adventure,\n"
-	.string "you're traveling awfully light.$"
+	.string "Oh? Ma guarda un po'.\p"
+	.string "Per essere in viaggio all'avventura,\n"
+	.string "hai davvero pochi bagagli.$"
 
 Route119_Text_CatherineDefeat:
-	.string "Accidents happen when you're not\n"
-	.string "prepared!$"
+	.string "Gli incidenti capitano quando non si\n"
+	.string "è preparati!$"
 
 Route119_Text_CatherinePostBattle:
-	.string "You're traveling light but you have\n"
-	.string "everything you need.\p"
-	.string "You're on top of things mentally and\n"
-	.string "physically, too.$"
+	.string "Viaggi leggero, ma hai tutto ciò che\n"
+	.string "ti serve.\p"
+	.string "Sei preparato sia mentalmente\n"
+	.string "che fisicamente.$"
 
 Route119_Text_CatherineRegister:
-	.string "Do you have a POKéNAV?\n"
-	.string "It's a must-have tool for any TRAINER.\p"
-	.string "Oh, you do have one!\n"
-	.string "Let's register each other, then!$"
+	.string "Hai un POKéNAV?\n"
+	.string "È indispensabile per ogni ALLENATORE.\p"
+	.string "Oh, ce l'hai!\n"
+	.string "Allora registriamoci a vicenda!$"
 
 Route119_Text_CatherineRematchIntro:
-	.string "How's your journey with POKéMON\n"
-	.string "going?$"
+	.string "Come procede il tuo viaggio\n"
+	.string "con i POKéMON?$"
 
 Route119_Text_CatherineRematchDefeat:
-	.string "I'm still missing something…$"
+	.string "Mi manca ancora qualcosa…$"
 
 Route119_Text_CatherinePostRematch:
-	.string "In the same way that you, as a TRAINER,\n"
-	.string "rely on your POKéMON, your POKéMON\l"
-	.string "rely on you.$"
+	.string "Proprio come tu, da ALLENATORE,\n"
+	.string "dipendi dai tuoi POKéMON, loro\l"
+	.string "dipendono da te.$"
 
 Route119_Text_HughIntro:
-	.string "The vast sky holds untold promise!\p"
-	.string "Nothing can compare to the sheer\n"
-	.string "exhilaration of flight!$"
+	.string "L'immenso cielo è pieno di promesse!\p"
+	.string "Niente è paragonabile all'emozione\n"
+	.string "travolgente del volo!$"
 
 Route119_Text_HughDefeat:
-	.string "Down and out!$"
+	.string "Sono fuori gioco!$"
 
 Route119_Text_HughPostBattle:
-	.string "My BIRD POKéMON made my dreams of\n"
-	.string "flying come true!$"
+	.string "I miei POKéMON UCCELLO hanno\n"
+	.string "realizzato il mio sogno di volare!$"
 
 Route119_Text_PhilIntro:
-	.string "I'll show you the true potential of me\n"
-	.string "and my BIRD POKéMON!$"
+	.string "Ti mostrerò il vero potenziale mio\n"
+	.string "e dei miei POKéMON UCCELLO!$"
 
 Route119_Text_PhilDefeat:
-	.string "We lacked potential…$"
+	.string "Non eravamo all'altezza…$"
 
 Route119_Text_PhilPostBattle:
-	.string "Ever since I was a little kid, I always\n"
-	.string "admired BIRD POKéMON…$"
+	.string "Fin da quando ero piccolo ho sempre\n"
+	.string "ammirato i POKéMON UCCELLO…$"
 
 Route119_Text_YasuIntro:
-	.string "To lurk in shadows, and live in\n"
-	.string "darkness… That is my destiny.\p"
-	.string "I emerge to challenge you!$"
+	.string "Aggirarsi nell'ombra e vivere\n"
+	.string "nell'oscurità… Questo è il mio destino.\p"
+	.string "Ora emergo per sfidarti!$"
 
 Route119_Text_YasuDefeat:
-	.string "I admit defeat!$"
+	.string "Ammetto la sconfitta!$"
 
 Route119_Text_YasuPostBattle:
-	.string "Those defeated in battle withdraw\n"
-	.string "quietly back into the shadows.\l"
-	.string "That, too, is destiny…$"
+	.string "Chi viene sconfitto in lotta si ritira\n"
+	.string "silenziosamente nell'ombra.\l"
+	.string "Anche questo è destino…$"
 
 Route119_Text_TakashiIntro:
-	.string "If you're not on your guard,\n"
-	.string "you're in for some pain!$"
+	.string "Se abbassi la guardia,\n"
+	.string "te ne pentirai!$"
 
 Route119_Text_TakashiDefeat:
-	.string "You're surprisingly good!$"
+	.string "Sei sorprendentemente bravo!$"
 
 Route119_Text_TakashiPostBattle:
-	.string "My surprise attack ended in\n"
-	.string "failure…$"
+	.string "Il mio attacco a sorpresa è\n"
+	.string "fallito…$"
 
 Route119_Text_HideoIntro:
-	.string "To hide a tree, use a forest!$"
+	.string "Per nascondere un albero, usa una foresta!$"
 
 Route119_Text_HideoDefeat:
-	.string "I bow to your superiority.$"
+	.string "Mi inchino alla tua superiorità.$"
 
 Route119_Text_HideoPostBattle:
-	.string "To hide a tree, use a forest!\n"
-	.string "To hide a POKéMON, use a POKéMON!\p"
-	.string "There is no deep, hidden meaning\n"
-	.string "to that.$"
+	.string "Per nascondere un albero, usa una foresta!\n"
+	.string "Per nascondere un POKéMON, usa un POKéMON!\p"
+	.string "Non c'è nessun significato profondo\n"
+	.string "in queste parole.$"
 
 Route119_Text_ChrisIntro:
 	.string "You spoke to me…\n"
