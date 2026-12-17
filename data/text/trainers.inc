@@ -1580,87 +1580,86 @@ Route112_Text_BryantIntro:
 	.string "nel CAMMINO ARDENTE! Guarda!$"
 
 Route112_Text_BryantDefeat:
-	.string "What a bumpy ride that was!$"
+	.string "Che viaggio movimentato!$"
 
 Route112_Text_BryantPostBattle:
-	.string "I like the way you battle.\n"
-	.string "It has a certain flair to it.$"
+	.string "Mi piace il tuo stile di lotta.\n"
+	.string "Ha un certo fascino.$"
 
 Route112_Text_ShaylaIntro:
-	.string "Oh, aren't you an adorable TRAINER!\n"
-	.string "Please, I need a romantic battle!\l"
-	.string "I'm somewhat decent!$"
+	.string "Oh, che ALLENATORE adorabile!\n"
+	.string "Ti prego, vorrei una lotta romantica!\l"
+	.string "Sono abbastanza brava!$"
 
 Route112_Text_ShaylaDefeat:
-	.string "Oh, how strong you are!\n"
-	.string "You've given me quite a shock!$"
+	.string "Oh, quanto sei forte!\n"
+	.string "Mi hai davvero sorpresa!$"
 
 Route112_Text_ShaylaPostBattle:
-	.string "Are you busy right now?\n"
-	.string "I was thinking that maybe we can have\l"
-	.string "a rematch right now…\l"
-	.string "But it's all right if you're busy.$"
+	.string "Sei impegnato adesso?\n"
+	.string "Pensavo che potessimo fare\l"
+	.string "una rivincita subito…\l"
+	.string "Ma va bene se hai da fare.$"
 
 Route113_Text_JaylenIntro:
-	.string "Can you guess why it's so cool\n"
-	.string "around here?$"
+	.string "Indovini perché qui fa così fresco?$"
 
 Route113_Text_JaylenDefeat:
-	.string "Peeuuw!\n"
-	.string "That stinks!$"
+	.string "Bleah!\n"
+	.string "Che puzza!$"
 
 Route113_Text_JaylenPostBattle:
-	.string "The volcanic ash blocks the sun,\n"
-	.string "so it doesn't get very warm.\p"
-	.string "That's good for me--I can't stand heat!$"
+	.string "La cenere vulcanica blocca il sole,\n"
+	.string "quindi non fa molto caldo.\p"
+	.string "Per me è perfetto: non sopporto il caldo!$"
 
 Route113_Text_DillonIntro:
-	.string "The volcano's eruption is proof that\n"
-	.string "the earth is alive.$"
+	.string "L'eruzione del vulcano dimostra che\n"
+	.string "la Terra è viva.$"
 
 Route113_Text_DillonDefeat:
-	.string "You're some kind of strong!$"
+	.string "Sei davvero forte!$"
 
 Route113_Text_DillonPostBattle:
-	.string "Ouch! Owww! I can't see!\n"
-	.string "I got ashes in my eyelashes!\p"
-	.string "Get it? Ashes and eyelashes?\p"
-	.string "Okay, that was bad, sorry…$"
+	.string "Ahi! Ahia! Non ci vedo!\n"
+	.string "Mi è entrata cenere nelle ciglia!\p"
+	.string "Capito? Cenere e ciglia?\p"
+	.string "Va bene, era una battuta pessima…$"
 
 Route113_Text_MadelineIntro:
-	.string "I use this parasol to ward off this\n"
-	.string "filthy, yucky volcanic ash from\l"
-	.string "my dear NUMEL.$"
+	.string "Uso questo ombrellino per proteggere\n"
+	.string "il mio caro NUMEL dalla fastidiosa\l"
+	.string "cenere vulcanica.$"
 
 Route113_Text_MadelineDefeat:
-	.string "Huff, huff…\n"
-	.string "I am exhausted…$"
+	.string "Uff, uff…\n"
+	.string "Sono esausta…$"
 
 Route113_Text_MadelinePostBattle:
-	.string "You're very good at this.\n"
-	.string "I must say I'm impressed!$"
+	.string "Sei molto bravo.\n"
+	.string "Devo dire che sono impressionata!$"
 
 Route113_Text_MadelineRegister:
-	.string "Here, slide under my parasol.\n"
-	.string "Let me register you in my POKéNAV.$"
+	.string "Vieni sotto il mio ombrellino.\n"
+	.string "Ti registro nel mio POKéNAV.$"
 
 Route113_Text_MadelineRematchIntro:
-	.string "Oh, hello, hasn't it been a while?\n"
-	.string "May I invite you to battle?$"
+	.string "Oh, ciao! Quanto tempo!\n"
+	.string "Posso invitarti a una lotta?$"
 
 Route113_Text_MadelineRematchDefeat:
-	.string "Oh, how super!$"
+	.string "Oh, che meraviglia!$"
 
 Route113_Text_MadelinePostRematch:
-	.string "You've remained very good at this.\n"
-	.string "I must say I'm impressed!$"
+	.string "Sei ancora molto bravo.\n"
+	.string "Devo dire che sono impressionata!$"
 
 Route113_Text_LaoIntro:
-	.string "From out of the ashes I leap! Hiyah!\n"
-	.string "I challenge thee!$"
+	.string "Salto fuori dalla cenere! Hiyah!\n"
+	.string "Ti sfido!$"
 
 Route113_Text_LaoDefeat:
-	.string "With honor I admit defeat!$"
+	.string "Ammetto la sconfitta con onore!$"
 
 Route113_Text_LaoPostBattle:
 	.string "I must refine the art of concealment.\n"
