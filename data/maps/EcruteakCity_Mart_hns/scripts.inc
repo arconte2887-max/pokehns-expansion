@@ -18,12 +18,12 @@ EcruteakCity_Mart_EventScript_Granny::
 	end
 
 EcruteakMart_Text_SuperNerd:
-	.string "My EEVEE evolved into an ESPEON.\p"
-	.string "But my friend's EEVEE turned into\n"
-	.string "an UMBREON.\p"
-	.string "I wonder why? We both were raising\n"
-	.string "our EEVEE in the same way…$"
+	.string "Il mio EEVEE si è evoluto in ESPEON.\p"
+	.string "Ma l'EEVEE del mio amico si è evoluto in\n"
+	.string "UMBREON.\p"
+	.string "Mi chiedo perché. Eppure li abbiamo allevati\n"
+	.string "entrambi nello stesso modo…$"
 
 EcruteakMart_Text_Granny:
-	.string "If you use REVIVE, a POKéMON that's\n"
-	.string "fainted will wake right up.$"
+	.string "Se usi un REVITALIZZANTE, un POKéMON che è\n"
+	.string "andato KO si riprenderà subito.$"
