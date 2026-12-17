@@ -233,14 +233,14 @@ Route36_Movement_SudoWoodo:
 	step_end
 
 Route36_Text_UseSquirtbottle:
-	.string "Usare lo SPRUZZABOTTIGLIE?$"
+	.string "Usare lo ANNAFFIATOIO?$"
 
 Route36_Text_UsedSquirtbottle:
-	.string "{PLAYER} ha usato lo SPRUZZABOTTIGLIE.$"
+	.string "{PLAYER} ha usato lo ANNAFFIATOIO.$"
 
 Route36_Text_SudowoodoAttacked:
 	.string "Allo strano albero non piace\n"
-	.string "lo SPRUZZABOTTIGLIE!\p"
+	.string "lo ANNAFFIATOIO!\p"
 	.string "Lo strano albero attacca!$"
 
 Route36_Text_RockSmashGuy1:
@@ -323,7 +323,7 @@ Route36_Text_Sign:
 	.string "PERCORSO 36$"
 
 Route36_Text_Sign_RuinsNorth:
-	.string "ROVINE DI ALPH\n"
+	.string "ROVINE D'ALFA\n"
 	.string "INGRESSO NORD$"
 
 Route36_Text_Tips1:
