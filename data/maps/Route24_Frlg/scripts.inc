@@ -97,102 +97,102 @@ Route24_Movement_WalkDown::
 	step_end
 
 Route24_Text_JustEarnedFabulousPrize::
-	.string "Congratulations! You beat our\n"
-	.string "five contest TRAINERS!\p"
-	.string "You just earned a fabulous prize!$"
+	.string "Congratulazioni! Hai sconfitto i nostri\n"
+	.string "cinque ALLENATORI della sfida!\p"
+	.string "Hai appena vinto un premio favoloso!$"
 
 Route24_Text_ReceivedNuggetFromMysteryTrainer::
-	.string "{PLAYER} received a NUGGET\n"
-	.string "from the mystery TRAINER!$"
+	.string "{PLAYER} ha ricevuto una PEPITA\n"
+	.string "dall'ALLENATORE misterioso!$"
 
 Route24_Text_YouDontHaveAnyRoom::
-	.string "You don't have any room!$"
+	.string "Non hai spazio a sufficienza!$"
 
 Route24_Text_JoinTeamRocket::
-	.string "By the way, how would you like to\n"
-	.string "join TEAM ROCKET?\p"
-	.string "We're a group of professional\n"
-	.string "criminals specializing in POKéMON!\p"
-	.string "Want to join?\p"
-	.string "Are you sure?\p"
-	.string "Come on, join us!\p"
-	.string "I'm telling you to join!\p"
-	.string "…Okay, you need convincing!\p"
-	.string "I'll make you an offer you can't\n"
-	.string "refuse!$"
+	.string "A proposito, che ne diresti di\n"
+	.string "unirti al TEAM ROCKET?\p"
+	.string "Siamo un gruppo di criminali\n"
+	.string "professionisti specializzati in POKéMON!\p"
+	.string "Vuoi unirti a noi?\p"
+	.string "Ne sei sicuro?\p"
+	.string "Dai, unisciti a noi!\p"
+	.string "Ti sto dicendo di unirti a noi!\p"
+	.string "…D'accordo, devo convincerti!\p"
+	.string "Ti farò un'offerta che non potrai\n"
+	.string "rifiutare!$"
 
 Route24_Text_RocketDefeat::
-	.string "Arrgh!\n"
-	.string "You are good!$"
+	.string "Argh!\n"
+	.string "Sei forte!$"
 
 Route24_Text_YoudBecomeTopRocketLeader::
-	.string "With your ability, you'd become\n"
-	.string "a top leader in TEAM ROCKET.\p"
-	.string "Come on, think of the opportunity!\n"
-	.string "Don't let this chance go to waste.$"
+	.string "Con le tue capacità, diventeresti\n"
+	.string "un capo di spicco del TEAM ROCKET.\p"
+	.string "Dai, pensa a questa opportunità!\n"
+	.string "Non lasciarti sfuggire questa occasione.$"
 
 Route24_Text_ShaneIntro::
-	.string "I saw your feat from the grass!$"
+	.string "Ho visto la tua impresa dall'erba alta!$"
 
 Route24_Text_ShaneDefeat::
-	.string "I thought not!$"
+	.string "Me l'aspettavo!$"
 
 Route24_Text_ShanePostBattle::
-	.string "I hid because the people on the\n"
-	.string "bridge frightened me.$"
+	.string "Mi sono nascosto perché le persone sul\n"
+	.string "ponte mi facevano paura.$"
 
 Route24_Text_EthanIntro::
-	.string "Okay! I'm No. 5!\n"
-	.string "I'll stomp you!$"
+	.string "Bene! Sono il numero 5!\n"
+	.string "Ti straccerò!$"
 
 Route24_Text_EthanDefeat::
-	.string "Whoa!\n"
-	.string "Too much!$"
+	.string "Ehi!\n"
+	.string "È troppo!$"
 
 Route24_Text_EthanPostBattle::
-	.string "I did my best. I have no regrets!$"
+	.string "Ho fatto del mio meglio. Non ho rimpianti!$"
 
 Route24_Text_ReliIntro::
-	.string "I'm No. 4!\n"
-	.string "Getting tired?$"
+	.string "Sono il numero 4!\n"
+	.string "Sei stanco?$"
 
 Route24_Text_ReliDefeat::
-	.string "I lost, too!$"
+	.string "Ho perso anch'io!$"
 
 Route24_Text_ReliPostBattle::
-	.string "I did my best, so I've no regrets!$"
+	.string "Ho fatto del mio meglio, quindi non ho rimpianti!$"
 
 Route24_Text_TimmyIntro::
-	.string "Here's No. 3!\n"
-	.string "I won't be easy!$"
+	.string "Ecco il numero 3!\n"
+	.string "Non sarà facile battermi!$"
 
 Route24_Text_TimmyDefeat::
-	.string "Ow!\n"
-	.string "Stomped flat!$"
+	.string "Ahi!\n"
+	.string "Mi hai schiacciato!$"
 
 Route24_Text_TimmyPostBattle::
 	.string "I did my best. I have no regrets!$"
 
 Route24_Text_AliIntro::
-	.string "I'm second!\n"
-	.string "Now it's serious!$"
+	.string "Sono il numero 2!\n"
+	.string "Adesso si fa sul serio!$"
 
 Route24_Text_AliDefeat::
-	.string "How could I lose?$"
+	.string "Come ho potuto perdere?$"
 
 Route24_Text_AliPostBattle::
 	.string "I did my best. I have no regrets!$"
 
 Route24_Text_CaleIntro::
-	.string "People call this the NUGGET\n"
-	.string "BRIDGE!\p"
-	.string "Beat us five TRAINERS and win\n"
-	.string "a fabulous prize!\p"
-	.string "Think you got what it takes?$"
+	.string "La gente lo chiama PONTE\n"
+	.string "PEPITA!\p"
+	.string "Sconfiggi noi cinque ALLENATORI e vinci\n"
+	.string "un premio favoloso!\p"
+	.string "Pensi di esserne all'altezza?$"
 
 Route24_Text_CaleDefeat::
-	.string "Whoo!\n"
-	.string "Good stuff!$"
+	.string "Urrà!\n"
+	.string "Niente male!$"
 
 Route24_Text_CalePostBattle::
 	.string "I did my best. I have no regrets!$"
