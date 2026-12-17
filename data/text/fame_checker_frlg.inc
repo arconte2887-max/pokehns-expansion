@@ -1100,3 +1100,403 @@ gFameCheckerFlavorTextOriginLocation_Giovanni4::
 gFameCheckerFlavorTextOriginLocation_Giovanni5::
 	.string "MAGAZZINO ROCKET$"
 
+gFameCheckerFlavorTextOriginObjectName_ProfOak0::
+	.string "SIGN$"
+
+gFameCheckerFlavorTextOriginObjectName_ProfOak1::
+	.string "PROF. OAK$"
+
+gFameCheckerFlavorTextOriginObjectName_ProfOak2::
+	.string "AIDE$"
+
+gFameCheckerFlavorTextOriginObjectName_ProfOak3::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_ProfOak4::
+	.string "AGATHA$"
+
+gFameCheckerFlavorTextOriginObjectName_ProfOak5::
+	.string "AIDE$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy0::
+	.string "AIDE$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy1::
+	.string "WOMAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy2::
+	.string "MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy3::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy4::
+	.string "OLD LADY$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy5::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Brock0::
+	.string "SIGN$"
+
+gFameCheckerFlavorTextOriginObjectName_Brock1::
+	.string "BROCK$"
+
+gFameCheckerFlavorTextOriginObjectName_Brock2::
+	.string "YOUNG MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Brock3::
+	.string "BOY$"
+
+gFameCheckerFlavorTextOriginObjectName_Brock4::
+	.string "MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Brock5::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Misty0::
+	.string "SIGN$"
+
+gFameCheckerFlavorTextOriginObjectName_Misty1::
+	.string "MISTY$"
+
+gFameCheckerFlavorTextOriginObjectName_Misty2::
+	.string "LUIS$"
+
+gFameCheckerFlavorTextOriginObjectName_Misty3::
+	.string "YOUNG MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Misty4::
+	.string "DAME$"
+
+gFameCheckerFlavorTextOriginObjectName_Misty5::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge0::
+	.string "SIGN$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge1::
+	.string "LT. SURGE$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge2::
+	.string "TUCKER$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge3::
+	.string "TUCKER$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge4::
+	.string "DWAYNE$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge5::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Erika0::
+	.string "SIGN$"
+
+gFameCheckerFlavorTextOriginObjectName_Erika1::
+	.string "ERIKA$"
+
+gFameCheckerFlavorTextOriginObjectName_Erika2::
+	.string "LOLA$"
+
+gFameCheckerFlavorTextOriginObjectName_Erika3::
+	.string "TAMIA$"
+
+gFameCheckerFlavorTextOriginObjectName_Erika4::
+	.string "ERIKA$"
+
+gFameCheckerFlavorTextOriginObjectName_Erika5::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Koga0::
+	.string "SIGN$"
+
+gFameCheckerFlavorTextOriginObjectName_Koga1::
+	.string "KOGA$"
+
+gFameCheckerFlavorTextOriginObjectName_Koga2::
+	.string "KIRK$"
+
+gFameCheckerFlavorTextOriginObjectName_Koga3::
+	.string "CHARINE$"
+
+gFameCheckerFlavorTextOriginObjectName_Koga4::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Koga5::
+	.string "MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina0::
+	.string "SIGN$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina1::
+	.string "YOUNG MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina2::
+	.string "SABRINA$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina3::
+	.string "SABRINA$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina4::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina5::
+	.string "TYRON$"
+
+gFameCheckerFlavorTextOriginObjectName_Blaine0::
+	.string "SIGN$"
+
+gFameCheckerFlavorTextOriginObjectName_Blaine1::
+	.string "BLAINE$"
+
+gFameCheckerFlavorTextOriginObjectName_Blaine2::
+	.string "DEREK$"
+
+gFameCheckerFlavorTextOriginObjectName_Blaine3::
+	.string "WOMAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Blaine4::
+	.string "PHOTO$"
+
+gFameCheckerFlavorTextOriginObjectName_Blaine5::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Lorelei0::
+	.string "LORELEI$"
+
+gFameCheckerFlavorTextOriginObjectName_Lorelei1::
+	.string "LORELEI$"
+
+gFameCheckerFlavorTextOriginObjectName_Lorelei2::
+	.string "OLD MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Lorelei3::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Lorelei4::
+	.string "LITTLE GIRL$"
+
+gFameCheckerFlavorTextOriginObjectName_Lorelei5::
+	.string "OLD LADY$"
+
+gFameCheckerFlavorTextOriginObjectName_Bruno0::
+	.string "BRUNO$"
+
+gFameCheckerFlavorTextOriginObjectName_Bruno1::
+	.string "BRUNO$"
+
+gFameCheckerFlavorTextOriginObjectName_Bruno2::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Bruno3::
+	.string "CRUSHER$"
+
+gFameCheckerFlavorTextOriginObjectName_Bruno4::
+	.string "WOMAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Bruno5::
+	.string "CRUSHER$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha0::
+	.string "AGATHA$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha1::
+	.string "CRUSHER$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha2::
+	.string "CRUSHER$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha3::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha4::
+	.string "AGATHA$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha5::
+	.string "OLD LADY$"
+
+gFameCheckerFlavorTextOriginObjectName_Lance0::
+	.string "LANCE$"
+
+gFameCheckerFlavorTextOriginObjectName_Lance1::
+	.string "LANCE$"
+
+gFameCheckerFlavorTextOriginObjectName_Lance2::
+	.string "WOMAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Lance3::
+	.string "LITTLE GIRL$"
+
+gFameCheckerFlavorTextOriginObjectName_Lance4::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Lance5::
+	.string "YOUNG MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Bill0::
+	.string "{RIVAL}$"
+
+gFameCheckerFlavorTextOriginObjectName_Bill1::
+	.string "LITTLE BOY$"
+
+gFameCheckerFlavorTextOriginObjectName_Bill2::
+	.string "OLD MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Bill3::
+	.string "CELIO$"
+
+gFameCheckerFlavorTextOriginObjectName_Bill4::
+	.string "CELIO$"
+
+gFameCheckerFlavorTextOriginObjectName_Bill5::
+	.string "CELIO$"
+
+gFameCheckerFlavorTextOriginObjectName_MrFuji0::
+	.string "LITTLE GIRL$"
+
+gFameCheckerFlavorTextOriginObjectName_MrFuji1::
+	.string "TEAM ROCKET$"
+
+gFameCheckerFlavorTextOriginObjectName_MrFuji2::
+	.string "MAGAZINE$"
+
+gFameCheckerFlavorTextOriginObjectName_MrFuji3::
+	.string "MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_MrFuji4::
+	.string "PHOTO$"
+
+gFameCheckerFlavorTextOriginObjectName_MrFuji5::
+	.string "POKéMON JOURNAL$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni0::
+	.string "GIOVANNI$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni1::
+	.string "SCIENTIST$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni2::
+	.string "SCIENTIST$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni3::
+	.string "GIOVANNI$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni4::
+	.string "MAN$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni5::
+	.string "GIDEON$"
+
+PokemonJournal_Text_SpecialFeatureBrock::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature: PEWTER GYM\n"
+	.string "LEADER BROCK!\p"
+	.string "BROCK rarely laughs, but is said to\n"
+	.string "be unable to stop if he starts.$"
+
+PokemonJournal_Text_SpecialFeatureMisty::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature: CERULEAN GYM\n"
+	.string "LEADER MISTY!\p"
+	.string "MISTY is said to worship LORELEI\n"
+	.string "of the ELITE FOUR.$"
+
+PokemonJournal_Text_SpecialFeatureLtSurge::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature: VERMILION GYM\n"
+	.string "LEADER LT. SURGE!\p"
+	.string "LT. SURGE is rumored to have been\n"
+	.string "a pilot while home in America.\p"
+	.string "He used the electricity generated\n"
+	.string "by POKéMON to power his plane.$"
+
+PokemonJournal_Text_SpecialFeatureErika::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature: CELADON GYM\n"
+	.string "LEADER ERIKA!\p"
+	.string "Rumor has it that if you peek into\n"
+	.string "CELADON GYM, you can often\l"
+	.string "see ERIKA snoozing.$"
+
+PokemonJournal_Text_SpecialFeatureKoga::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature: FUCHSIA GYM\n"
+	.string "LEADER KOGA!\p"
+	.string "KOGA is said to have a thorough\n"
+	.string "knowledge of medicine.\p"
+	.string "He even concocts medicine to nurse\n"
+	.string "his POKéMON to health.$"
+
+PokemonJournal_Text_SpecialFeatureSabrina::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature: SAFFRON GYM\n"
+	.string "LEADER SABRINA!\p"
+	.string "People say that SABRINA can\n"
+	.string "communicate with her POKéMON\l"
+	.string "during battle without speaking.$"
+
+PokemonJournal_Text_SpecialFeatureBlaine::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature: CINNABAR GYM\n"
+	.string "LEADER BLAINE!\p"
+	.string "BLAINE is said to remove his dark\n"
+	.string "shades only when he is thinking up\l"
+	.string "new quiz questions.$"
+
+PokemonJournal_Text_SpecialFeatureLorelei::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature:\n"
+	.string "ELITE FOUR's LORELEI!\p"
+	.string "Known for her logical, calculated,\n"
+	.string "and cool battling style, LORELEI\l"
+	.string "has a surprising secret!$"
+
+PokemonJournal_Text_SpecialFeatureBruno::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature:\n"
+	.string "ELITE FOUR's BRUNO!\p"
+	.string "BRUNO apparently joined the ELITE\n"
+	.string "FOUR out of his burning ambition to\l"
+	.string "battle the best TRAINERS.$"
+
+PokemonJournal_Text_SpecialFeatureAgatha::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature:\n"
+	.string "ELITE FOUR's AGATHA!\p"
+	.string "In her youth, AGATHA and PROF.\n"
+	.string "OAK were rivals who vied for\l"
+	.string "supremacy as TRAINERS.$"
+
+PokemonJournal_Text_SpecialFeatureLance::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature:\n"
+	.string "ELITE FOUR's LANCE!\p"
+	.string "LANCE's grandfather is thought to\n"
+	.string "be the elder of a famous clan of\l"
+	.string "dragon masters.$"
+
+PokemonJournal_Text_SpecialFeatureProfOak::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature: PROF. OAK,\n"
+	.string "the POKéMON Researcher!\p"
+	.string "PROF. OAK reportedly lives with his\n"
+	.string "grandchildren DAISY and {RIVAL}.$"
+
+PokemonJournal_Text_SpecialFeatureDaisyOak::
+	.string "This is a POKéMON JOURNAL from\n"
+	.string "years ago…\p"
+	.string "POKéMON JOURNAL\n"
+	.string "CONTEST Special!\p"
+	.string "The Spring POKéMON CONTEST's\n"
+	.string "Grand Champion is DAISY OAK of\l"
+	.string "PALLET TOWN!$"
+
+PokemonJournal_Text_SpecialFeatureMrFuji::
+	.string "POKéMON JOURNAL\p"
+	.string "Special Feature:\n"
+	.string "MR. FUJI of POKéMON HOUSE!\p"
+	.string "Editor: The shy MR. FUJI turned\n"
+	.string "down our interview requests.\p"
+	.string "He is a kindly man who is adored\n"
+	.string "and respected in LAVENDER TOWN.$"
