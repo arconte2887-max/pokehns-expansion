@@ -18,13 +18,13 @@ GoldenrodCity_House2_EventScript_Woman::
 	end
 
 GoldenrodPPSpeechHouse_Text_Man:
-    .string "Once while I was battling, my\n"
-    .string "POKéMON couldn't make any moves.\p"
-    .string "The POWER POINTS, or PP, of its\n"
-    .string "moves were all gone.$"
+    .string "Una volta, durante una lotta, il mio\n"
+    .string "POKéMON non riusciva più a usare mosse.\p"
+    .string "I PUNTI POTENZA, o PP, delle sue mosse\n"
+    .string "erano esauriti.$"
 
 GoldenrodPPSpeechHouse_Text_Lass:
-    .string "Sometimes, a healthy POKéMON may be\n"
-    .string "unable to use its moves.\p"
-    .string "If that happens, heal it at a\n"
-    .string "POKéMON CENTER or use an item.$"
+    .string "A volte, anche un POKéMON in salute può\n"
+    .string "non riuscire a usare le proprie mosse.\p"
+    .string "Se succede, curalo in un\n"
+    .string "CENTRO POKéMON o usa uno strumento.$"
