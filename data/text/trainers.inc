@@ -4495,51 +4495,52 @@ Route132_Text_DanaPostBattle:
 	.string "perderei completamente l'orientamento…$"
 
 Route132_Text_RonaldIntro:
-	.string "Win or lose, you'll never know until\n"
-	.string "you try!$"
+	.string "Che tu vinca o perda, non lo saprai\n"
+	.string "finché non ci proverai!$"
 
 Route132_Text_RonaldDefeat:
-	.string "Waah!\n"
-	.string "I sank in defeat!$"
+	.string "Uaaah!\n"
+	.string "Sono affondato nella sconfitta!$"
 
 Route132_Text_RonaldPostBattle:
-	.string "I never battle when I know I'll win.\n"
-	.string "I like to battle at the razor's edge of\l"
-	.string "victory and defeat!$"
+	.string "Non lotto mai quando so che vincerò.\n"
+	.string "Mi piace affrontare le lotte sul filo\l"
+	.string "tra vittoria e sconfitta!$"
 
 Route132_Text_KiyoIntro:
-	.string "I contemplate POKéMON 24 hours a day.\n"
-	.string "How could you possibly beat me?$"
+	.string "Rifletto sui POKéMON 24 ore al giorno.\n"
+	.string "Come potresti mai battermi?$"
 
 Route132_Text_KiyoDefeat:
-	.string "I lose.\n"
-	.string "I will concede defeat.$"
+	.string "Ho perso.\n"
+	.string "Ammetto la sconfitta.$"
 
 Route132_Text_KiyoPostBattle:
 	.string "Urggh…\n"
-	.string "You're a POKéMON fanatic, aren't you?\p"
-	.string "You must contemplate POKéMON 24 hours\n"
-	.string "a day, don't you?$"
+	.string "Sei un fanatico dei POKéMON, vero?\p"
+	.string "Devi riflettere sui POKéMON 24 ore\n"
+	.string "al giorno, non è così?$"
 
 Route132_Text_MakaylaIntro:
-	.string "I'm always with my husband,\n"
-	.string "but I can win even without him.$"
+	.string "Sto sempre con mio marito,\n"
+	.string "ma posso vincere anche senza di lui.$"
 
 Route132_Text_MakaylaDefeat:
-	.string "Oh, I guess I wasn't good enough.$"
+	.string "Oh, a quanto pare non sono stata\n"
+	.string "abbastanza brava.$"
 
 Route132_Text_MakaylaPostBattle:
-	.string "That young man over there looks just\n"
-	.string "like my husband when he was young.\p"
-	.string "He's making me blush!$"
+	.string "Quel giovane laggiù assomiglia proprio\n"
+	.string "a mio marito quando era giovane.\p"
+	.string "Mi fa arrossire!$"
 
 Route132_Text_JonathanIntro:
-	.string "Someone's been watching me intently.\n"
-	.string "Was it you?$"
+	.string "Qualcuno mi sta osservando attentamente.\n"
+	.string "Sei tu?$"
 
 Route132_Text_JonathanDefeat:
 	.string "Wow!\n"
-	.string "That's pretty strong, all right!$"
+	.string "Sei davvero forte!$"
 
 Route132_Text_JonathanPostBattle:
 	.string "I can't shake this feeling that\n"
