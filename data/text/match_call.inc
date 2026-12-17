@@ -2022,7 +2022,7 @@ MatchCall_Text_Mom1::
 MatchCall_Text_Mom2::
 	.string "MAMMA: Ciao, {PLAYER}!\n"
 	.string "Tuo padre è sempre chiuso nella\l"
-	.string "PALESTRA di FERRUGIPOLI.\p"
+	.string "PALESTRA di PETALIPOLI.\p"
 	.string "Ogni tanto torna a casa,\n"
 	.string "ma riparte per la PALESTRA dopo\l"
 	.string "aver mangiato tutto quello che trova.\p"
@@ -2341,7 +2341,7 @@ MatchCall_Text_May3::
 
 MatchCall_Text_May4::
 	.string "MAY: {PLAYER}{KUN}?\p"
-	.string "La GALLERIA ARDENTE…\n"
+	.string "La TUNNEL MENFERRO…\n"
 	.string "Si chiama così perché collega\l"
 	.string "FERRUGIPOLI e MENTANIA.$"
 
@@ -2465,7 +2465,7 @@ MatchCall_Text_Brendan3::
 
 MatchCall_Text_Brendan4::
 	.string "BRENDAN: Questa voce… {PLAYER}?\p"
-	.string "La GALLERIA ARDENTE si chiama così\n"
+	.string "La TUNNEL MENFERRO si chiama così\n"
 	.string "perché collega FERRUGIPOLI e\l"
 	.string "MENTANIA.\p"
 	.string "Lo sapevi?$"
@@ -2570,7 +2570,7 @@ MatchCall_Text_Wally1::
 MatchCall_Text_Wally2::
 	.string "WALLY: Ciao, {PLAYER}!\p"
 	.string "Da quando è stato aperto il\n"
-	.string "TUNNEL FERRUGIPOLI-MENTANIA,\l"
+	.string "TUNNEL MENFERRO,\l"
 	.string "WANDA è molto felice!$"
 
 MatchCall_Text_Wally3::
@@ -2737,7 +2737,7 @@ MatchCall_Text_Norman8::
 	.string "Che tempismo!\p"
 	.string "Stavolta sarò io a sfidarti\n"
 	.string "in una lotta.\p"
-	.string "Ti aspetto nella PALESTRA di FERRUGIPOLI.\n"
+	.string "Ti aspetto nella PALESTRA di PETALIPOLI.\n"
 	.string "Accetta la mia sfida quando vuoi!$"
 
 MatchCall_Text_Norman9::
@@ -2836,7 +2836,7 @@ MatchCall_Text_MrStone3::
 MatchCall_Text_MrStone4::
 	.string "MR. PIETRA: Oh! {PLAYER}{KUN}!\p"
 	.string "Lo sapevi che la DEVON stava\n"
-	.string "scavando nella GALLERIA ARDENTE?\p"
+	.string "scavando nella TUNNEL MENFERRO?\p"
 	.string "Ma abbiamo fermato i lavori per\n"
 	.string "proteggere i POKéMON della zona.\p"
 	.string "È una decisione ovvia.\p"
