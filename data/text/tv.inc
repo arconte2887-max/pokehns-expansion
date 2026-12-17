@@ -1986,97 +1986,95 @@ TVSecretBaseSecrets_Text_StoppedMoving1::
 	.string "così poco interessante?$"
 
 TVSecretBaseSecrets_Text_StoppedMoving2::
-	.string "The visitor has stopped!\p"
-	.string "The visitor isn't moving at all!\p"
-	.string "Is it fatigue?\n"
-	.string "Has the visitor grown weary?$"
+	.string "Il visitatore si è fermato!\p"
+	.string "Non si muove affatto!\p"
+	.string "È stanco?\n"
+	.string "Si è annoiato?$"
 
 TVSecretBaseSecrets_Text_UsedChair::
-	.string "The visitor sat down on a chair!\n"
-	.string "The visitor is seated!\p"
-	.string "Look at that look of delight!\p"
-	.string "That chair must be very comfortable\n"
-	.string "to get that response!$"
+	.string "Il visitatore si è seduto su una sedia!\n"
+	.string "Ora è comodamente seduto!\p"
+	.string "Guardate che espressione felice!\p"
+	.string "Quella sedia dev'essere molto comoda\n"
+	.string "per provocare una reazione simile!$"
 
 TVSecretBaseSecrets_Text_UsedBalloon::
-	.string "The visitor charged at a balloon!\p"
-	.string "It burst!\n"
-	.string "Oh, my goodness, it popped!\p"
-	.string "The visitor appears startled by\n"
-	.string "the sudden noise!$"
+	.string "Il visitatore è corso verso un palloncino!\p"
+	.string "È scoppiato!\n"
+	.string "Oh, cielo, è esploso!\p"
+	.string "Il visitatore sembra sorpreso\n"
+	.string "dal rumore improvviso!$"
 
 TVSecretBaseSecrets_Text_UsedTent::
-	.string "The visitor entered a TENT!\p"
-	.string "The visitor is running around!\p"
-	.string "Oh, my, the visitor is frolicking!\p"
-	.string "The visitor appears surprised by\n"
-	.string "the TENT's size!$"
+	.string "Il visitatore è entrato in una TENDA!\p"
+	.string "Sta correndo qua e là!\p"
+	.string "Oh, cielo, si sta divertendo un mondo!\p"
+	.string "Sembra sorpreso dalle dimensioni\n"
+	.string "della TENDA!$"
 
 TVSecretBaseSecrets_Text_UsedPlant::
-	.string "The visitor is examining\n"
-	.string "a potted plant!\p"
-	.string "The visitor has surprisingly\n"
-	.string "mature taste!$"
+	.string "Il visitatore sta osservando\n"
+	.string "una pianta in vaso!\p"
+	.string "Ha gusti sorprendentemente raffinati!$"
 
 TVSecretBaseSecrets_Text_UsedGoldShield::
-	.string "The visitor is examining\n"
-	.string "a GOLD SHIELD!\p"
-	.string "The visitor's eyes appear to be\n"
-	.string "lit up with wonder!$"
+	.string "Il visitatore sta osservando\n"
+	.string "uno SCUDO D'ORO!\p"
+	.string "Gli occhi gli brillano\n"
+	.string "dallo stupore!$"
 
 TVSecretBaseSecrets_Text_UsedSilverShield::
-	.string "The visitor is examining\n"
-	.string "a SILVER SHIELD!\p"
-	.string "The visitor appears to be wide-eyed!$"
+	.string "Il visitatore sta osservando\n"
+	.string "uno SCUDO D'ARGENTO!\p"
+	.string "Sembra avere gli occhi spalancati!$"
 
 TVSecretBaseSecrets_Text_UsedGlassOrnament::
-	.string "The visitor is examining\n"
-	.string "a GLASS ORNAMENT!\p"
+	.string "Il visitatore sta osservando\n"
+	.string "un ORNAMENTO DI VETRO!\p"
 	.string "Oh, no!\p"
-	.string "The visitor is touching it!\p"
-	.string "It's getting covered with\n"
-	.string "fingerprints…$"
+	.string "Lo sta toccando!\p"
+	.string "Si sta riempiendo di impronte…$"
 
 TVSecretBaseSecrets_Text_UsedTV::
-	.string "The visitor is watching television!\p"
-	.string "Looks like we have a big fan of TV!$"
+	.string "Il visitatore sta guardando la TV!\p"
+	.string "Sembra proprio un grande appassionato!$"
 
 TVSecretBaseSecrets_Text_UsedMudBall::
-	.string "The visitor stomped on a MUD BALL!\p"
-	.string "The visitor looks delighted!$"
+	.string "Il visitatore ha calpestato\n"
+	.string "una PALLA DI FANGO!\p"
+	.string "Sembra felicissimo!$"
 
 TVSecretBaseSecrets_Text_UsedBag::
 	.string "…Oh?\p"
-	.string "The visitor is reaching for their own\n"
-	.string "BAG and rummaging about in it!\p"
-	.string "The visitor pulled out\n"
-	.string "one {STR_VAR_2}!\p"
-	.string "Look at the visitor smile while\n"
-	.string "holding up the {STR_VAR_2}!\p"
-	.string "It's like a TV commercial!$"
+	.string "Il visitatore sta cercando qualcosa\n"
+	.string "nella propria BORSA!\p"
+	.string "Ha tirato fuori\n"
+	.string "un {STR_VAR_2}!\p"
+	.string "Guardate come sorride mentre mostra\n"
+	.string "il {STR_VAR_2}!\p"
+	.string "Sembra una pubblicità televisiva!$"
 
 TVSecretBaseSecrets_Text_UsedCushion::
-	.string "The visitor grabs a cushion and…$"
+	.string "Il visitatore afferra un cuscino e…$"
 
 TVSecretBaseSecrets_Text_HitCushion::
-	.string "…begins hitting it!\p"
-	.string "Is the visitor under a lot of stress?$"
+	.string "…comincia a prenderlo a pugni!\p"
+	.string "Il visitatore è molto stressato?$"
 
 TVSecretBaseSecrets_Text_HuggedCushion::
-	.string "…hugs it tight!\p"
-	.string "Could the visitor be feeling happy\n"
-	.string "about something?$"
+	.string "…lo stringe forte!\p"
+	.string "Forse il visitatore è felice\n"
+	.string "per qualcosa?$"
 
 TVSecretBaseSecrets_Text_BattledWon::
-	.string "The visitor is chatting with\n"
+	.string "Il visitatore sta parlando con\n"
 	.string "{STR_VAR_1}!\p"
-	.string "It looks like they're going to\n"
-	.string "have a battle!\p"
-	.string "And…\p"
-	.string "It's the visitor!\n"
-	.string "The visitor won an away match!\p"
-	.string "The visitor is doing\n"
-	.string "a victory dance!$"
+	.string "Sembra che stiano per lottare!\p"
+	.string "E…\p"
+	.string "È il visitatore!\n"
+	.string "Ha vinto una lotta in trasferta!\p"
+	.string "Sta facendo una danza\n"
+	.string "della vittoria!$"
 
 TVSecretBaseSecrets_Text_BattledLost::
 	.string "The visitor is chatting with\n"
