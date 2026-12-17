@@ -55,112 +55,112 @@ VioletCity_Gym_EventScript_Falkner_Defeated::
 	end
 
 VioletGym_Text_Falkner_Intro:
-	.string "Sono VALERIO, il CAPOPALESTRA\\n"
-	.string "di VIOLAPOLI!\\p"
-	.string "Si dice che si possano spezzare\\n"
-	.string "le ali dei POKéMON VOLANTI\\p"
-	.string "con una scarica elettrica…\\n"
-	.string "Non tollererò simili insulti ai\\l"
-	.string "POKéMON UCCELLO!\\p"
-	.string "Ti mostrerò la vera forza dei\\n"
+	.string "Sono VALERIO, il CAPOPALESTRA\n"
+	.string "di VIOLAPOLI!\p"
+	.string "Si dice che si possano spezzare\n"
+	.string "le ali dei POKéMON VOLANTI\p"
+	.string "con una scarica elettrica…\n"
+	.string "Non tollererò simili insulti ai\l"
+	.string "POKéMON UCCELLO!\p"
+	.string "Ti mostrerò la vera forza dei\n"
 	.string "magnifici POKéMON UCCELLO!$"
 
 VioletGym_Text_Falkner_WinLoss:
-	.string "…Accidenti! I POKéMON UCCELLO\\n"
-	.string "tanto cari a mio padre…\\p"
-	.string "Va bene. Prendi questa.\\p"
-	.string "È la MEDAGLIA ufficiale della\\n"
+	.string "…Accidenti! I POKéMON UCCELLO\n"
+	.string "tanto cari a mio padre…\p"
+	.string "Va bene. Prendi questa.\p"
+	.string "È la MEDAGLIA ufficiale della\n"
 	.string "LEGA POKéMON: la MEDAGLIA ZEFIRO.$"
 
 VioletGym_Text_ReceivedZephyrBadge:
 	.string "{PLAYER} ha ricevuto la MEDAGLIA ZEFIRO.$"
 
 VioletGym_Text_Falkner_BadgeExplain:
-	.string "La MEDAGLIA ZEFIRO aumenta\\n"
-	.string "l'ATTACCO dei POKéMON.\\p"
-	.string "Inoltre permette ai POKéMON che\\n"
-	.string "la conoscono di usare FLASH\\l"
-	.string "in qualsiasi momento.\\p"
+	.string "La MEDAGLIA ZEFIRO aumenta\n"
+	.string "l'ATTACCO dei POKéMON.\p"
+	.string "Inoltre permette ai POKéMON che\n"
+	.string "la conoscono di usare FLASH\l"
+	.string "in qualsiasi momento.\p"
 	.string "Ecco, prendi anche questo.$"
 
 VioletGym_Text_Falkner_TMExplain:
-	.string "Usando una MT, un POKéMON impara\\n"
-	.string "subito una nuova mossa.\\p"
-	.string "Questa MT contiene TRESPÒLO.\\p"
-	.string "Ripristina i PS fino a metà dei\\n"
-	.string "PS massimi del tuo POKéMON.\\p"
-	.string "In altre parole, cura il tuo\\n"
+	.string "Usando una MT, un POKéMON impara\n"
+	.string "subito una nuova mossa.\p"
+	.string "Questa MT contiene TRESPOLO.\p"
+	.string "Ripristina i PS fino a metà dei\n"
+	.string "PS massimi del tuo POKéMON.\p"
+	.string "In altre parole, cura il tuo\n"
 	.string "POKéMON.$"
 
 VioletGym_Text_Falkner_AfterFight:
-	.string "Più avanti troverai altre PALESTRE\\n"
-	.string "POKéMON nelle città e nei paesi.\\p"
-	.string "Dovresti mettere alla prova le tue\\n"
-	.string "abilità in quelle PALESTRE.\\p"
-	.string "Mi allenerò ancora più duramente\\n"
-	.string "per diventare il miglior maestro\\l"
+	.string "Più avanti troverai altre PALESTRE\n"
+	.string "POKéMON nelle città e nei paesi.\p"
+	.string "Dovresti mettere alla prova le tue\n"
+	.string "abilità in quelle PALESTRE.\p"
+	.string "Mi allenerò ancora più duramente\n"
+	.string "per diventare il miglior maestro\l"
 	.string "dei POKéMON UCCELLO!$"
 
 VioletGym_Text_Falkner_Rematch:
-	.string "Congratulazioni per aver sconfitto\\n"
-	.string "i SUPERQUATTRO!\\p"
-	.string "Ho allenato i miei POKéMON VOLANTI\\n"
-	.string "ancora più duramente.\\p"
-	.string "Pensi di poter affrontare di nuovo\\n"
+	.string "Congratulazioni per aver sconfitto\n"
+	.string "i SUPERQUATTRO!\p"
+	.string "Ho allenato i miei POKéMON VOLANTI\n"
+	.string "ancora più duramente.\p"
+	.string "Pensi di poter affrontare di nuovo\n"
 	.string "la forza dei cieli?$"
 
 VioletGym_Text_Falkner_RematchLoss:
-	.string "Wow… Mi hai battuto di nuovo.\\p"
-	.string "Mi allenerò ancora più duramente\\n"
-	.string "per diventare il miglior maestro\\l"
+	.string "Wow… Mi hai battuto di nuovo.\p"
+	.string "Mi allenerò ancora più duramente\n"
+	.string "per diventare il miglior maestro\l"
 	.string "dei POKéMON UCCELLO!$"
 
 VioletGym_Text_BirdKeeperRod_Seen:
-	.string "La parola d'ordine è coraggio!\\p"
-	.string "Qui ci alleniamo giorno e notte\\n"
-	.string "per diventare maestri dei POKéMON\\l"
-	.string "UCCELLO.\\p"
+	.string "La parola d'ordine è coraggio!\p"
+	.string "Qui ci alleniamo giorno e notte\n"
+	.string "per diventare maestri dei POKéMON\l"
+	.string "UCCELLO.\p"
 	.string "Forza!$"
 
 VioletGym_Text_BirdKeeperRod_Beaten:
 	.string "Gaaah!$"
 
 VioletGym_Text_BirdKeeperRod_After:
-	.string "Le abilità di VALERIO sono vere!\\p"
-	.string "Non montarti la testa solo perché\\n"
+	.string "Le abilità di VALERIO sono vere!\p"
+	.string "Non montarti la testa solo perché\n"
 	.string "mi hai battuto!$"
 
 VioletGym_Text_BirdKeeperAbe_Seen:
-	.string "Vediamo se sei abbastanza bravo\\n"
+	.string "Vediamo se sei abbastanza bravo\n"
 	.string "da affrontare VALERIO!$"
 
 VioletGym_Text_BirdKeeperAbe_Beaten:
 	.string "Non può essere vero!$"
 
 VioletGym_Text_BirdKeeperAbe_After:
-	.string "È patetico perdere contro un\\n"
+	.string "È patetico perdere contro un\n"
 	.string "ALLENATORE alle prime armi…$"
 
 VioletGym_Text_GymGuide_Intro:
-	.string "Ehi! Come va? Non sono un ALLENATORE,\\n"
-	.string "ma posso darti qualche consiglio!\\p"
-	.string "Fidati! Se ci credi, il sogno di\\n"
-	.string "diventare CAMPIONE può avverarsi.\\p"
-	.string "Ci credi? Allora ascolta.\\p"
-	.string "Il POKéMON più forte di VALERIO è\\n"
-	.string "un gufo robusto che adora le BACCHE.\\p"
-	.string "Non è il più potente, ma riesce\\n"
-	.string "a incassare molti colpi.\\p"
-	.string "Puoi danneggiarlo con mosse di tipo\\n"
-	.string "ELETTRO e ROCCIA, ma attento a\\l"
-	.string "FANGOSBERLA!\\p"
-	.string "Se vuoi altri consigli, visita\\n"
-	.string "l'ACCADEMIA POKéMON.\\p"
+	.string "Ehi! Come va? Non sono un ALLENATORE,\n"
+	.string "ma posso darti qualche consiglio!\p"
+	.string "Fidati! Se ci credi, il sogno di\n"
+	.string "diventare CAMPIONE può avverarsi.\p"
+	.string "Ci credi? Allora ascolta.\p"
+	.string "Il POKéMON più forte di VALERIO è\n"
+	.string "un gufo robusto che adora le BACCHE.\p"
+	.string "Non è il più potente, ma riesce\n"
+	.string "a incassare molti colpi.\p"
+	.string "Puoi danneggiarlo con mosse di tipo\n"
+	.string "ELETTRO e ROCCIA, ma attento a\l"
+	.string "FANGOSBERLA!\p"
+	.string "Se vuoi altri consigli, visita\n"
+	.string "l'ACCADEMIA POKéMON.\p"
 	.string "Gli studenti lì se ne intendono!$"
 
 VioletGym_Text_GymGuide_Win:
 	.string "Bella lotta! Continua così,\n"
-	.string "e diventerai CAMPIONE in men che\\l"
+	.string "e diventerai CAMPIONE in men che\l"
 	.string "non si dica!$"
 
 VioletCity_Gym_EventScript_Statue::
