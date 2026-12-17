@@ -370,7 +370,7 @@ EcruteakCity_Text_OfficeSign:
 	.string "Vietato l'accesso agli indegni.$"
 
 EcruteakCity_Text_GymSign:
-	.string "AMARANTOPOLI POKéMON GYM\n"
+	.string "PALESTRA POKéMON di AMARANTOPOLI\n"
 	.string "CAPOPALESTRA: ANGELO\p"
 	.string "Il mistico veggente del futuro$"
 
