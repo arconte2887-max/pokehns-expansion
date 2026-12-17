@@ -357,232 +357,233 @@ Route32_Movement_SlowpokeRight::
 	step_end
 
 Route32_Text_CooltrainerM_WhatsTheHurry:
-	.string "Wait up!\n"
-	.string "What's the hurry?$"
+	.string "Aspetta!\\n"
+	.string "Dove vai così di fretta?$"
 
 Route32_Text_CooltrainerM_AideIsWaiting:
-	.string "{PLAYER}, right?\n"
-	.string "Some guy wearing glasses\p"
-	.string "was looking for you.\p"
-	.string "See for yourself. He's waiting for\n"
-	.string "you at the POKéMON CENTER.$"
+	.string "{PLAYER}, giusto?\\n"
+	.string "Un tizio con gli occhiali\\p"
+	.string "ti stava cercando.\\p"
+	.string "Guarda tu stesso. Ti aspetta al\\n"
+	.string "CENTRO POKéMON.$"
 
 Route32_Text_CooltrainerM_SproutTower:
-	.string "Have you gone to SPROUT TOWER?\n"
-	.string "If you ever visit VIOLET CITY,\p"
-	.string "they'll expect you to train there.\n"
-	.string "That's basic for trainers.\p"
-	.string "Go to SPROUT TOWER!$"
+	.string "Sei stato alla TORRE SPROUT?\\n"
+	.string "Se passi da VIOLAPOLI,\\p"
+	.string "ti aspetteranno lì per allenarti.\\n"
+	.string "È una tappa fondamentale per ogni\\l"
+	.string "ALLENATORE.\\p"
+	.string "Vai alla TORRE SPROUT!$"
 
 Route32_Text_CooltrainerM_VioletGym:
-	.string "Have you gone to the POKéMON GYM?\n"
-	.string "You can test your POKéMON and\p"
-	.string "yourself there.\n"
-	.string "It's a rite of passage for all\p"
-	.string "trainers!$"
+	.string "Sei stato alla PALESTRA POKéMON?\\n"
+	.string "Lì puoi mettere alla prova i tuoi\\n"
+	.string "POKéMON e te stesso.\\p"
+	.string "È un rito di passaggio per tutti\\l"
+	.string "gli ALLENATORI!$"
 
 Route32_Text_CooltrainerM_HaveThisSeed:
-	.string "You have some good POKéMON there.\n"
-	.string "It must be from the training you\p"
-	.string "gave them around VIOLET CITY.\n"
-	.string "The training at the GYM must have\p"
-	.string "been especially helpful. As a\n"
-	.string "souvenir of VIOLET CITY, take this.\p"
-	.string "It increases the power of GRASS-\n"
-	.string "type moves.$"
+	.string "Hai dei bei POKéMON.\\n"
+	.string "Dev'essere merito dell'allenamento\\p"
+	.string "che hai fatto fare loro a VIOLAPOLI.\\n"
+	.string "La PALESTRA deve averti aiutato\\p"
+	.string "molto. Come ricordo di VIOLAPOLI,\\n"
+	.string "accetta questo.\\p"
+	.string "Aumenta la potenza delle mosse\\n"
+	.string "di tipo ERBA.$"
 
 Route32_Text_CooltrainerM_Experiences:
-	.string "Your experiences in VIOLET CITY\n"
-	.string "should be useful for your journey.$"
+	.string "Le esperienze che hai vissuto a\\n"
+	.string "VIOLAPOLI ti saranno utili nel viaggio.$"
 
 Route32_Text_SlowpokeTailOffer:
-	.string "How would you like to have this\n"
-	.string "tasty, nutritious SLOWPOKETAIL?\p"
-	.string "For you right now, just\n"
-	.string "¥1,000,000!\p"
-	.string "You'll want this!$"
+	.string "Ti piacerebbe avere questa gustosa\\n"
+	.string "e nutriente CODA SLOWPOKE?\\p"
+	.string "Per te, solo\\n"
+	.string "1.000.000 di yen!\\p"
+	.string "La vuoi, vero?$"
 
 Route32_Text_ThoughtKidsLoaded:
-	.string "Tch! I thought kids\n"
-	.string "these days were loaded…$"
+	.string "Tsk! Pensavo che i ragazzi\\n"
+	.string "di oggi avessero un sacco di soldi…$"
 
 Route32_Text_RefusedSlowpokeTail:
-	.string "You don't want it?\n"
-	.string "Then scram. Shoo!$"
+	.string "Non la vuoi?\\n"
+	.string "Allora sparisci. Sciò!$"
 
 Route32_Text_FisherJustin_Seen:
-	.string "Whoa!\p"
-	.string "You made me lose that fish!$"
+	.string "Ehi!\\p"
+	.string "Mi hai fatto perdere quel pesce!$"
 
 Route32_Text_FisherJustin_Beaten:
-	.string "Sploosh!$"
+	.string "Splash!$"
 
 Route32_Text_FisherJustin_After:
-	.string "Calm, collected… The essence of\n"
-	.string "fishing and POKéMON is the same.$"
+	.string "Calma e sangue freddo… L'essenza\\n"
+	.string "della pesca e dei POKéMON è la stessa.$"
 
 Route32_Text_FisherRalph1_Seen:
-	.string "I'm really good at both\n"
-	.string "fishing and POKéMON.\p"
-	.string "I'm not about to lose to any kid!$"
+	.string "Sono bravo sia a pescare sia\\n"
+	.string "ad allenare i POKéMON.\\p"
+	.string "Non perderò certo contro un ragazzino!$"
 
 Route32_Text_FisherRalph1_Beaten:
-	.string "Tch! I tried to rush\n"
-	.string "things…$"
+	.string "Tsk! Ho cercato di fare\\n"
+	.string "troppo in fretta…$"
 
 Route32_Text_FisherRalph1_After:
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "La pesca è una passione\\n"
+	.string "che dura tutta la vita.\\p"
+	.string "I POKéMON sono amici per sempre!$"
 
 Route32_Text_RalphRegister:
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "La pesca è una passione\\n"
+	.string "che dura tutta la vita.\\p"
+	.string "I POKéMON sono amici per sempre!$"
 
 Route32_Text_RalphRematchIntro:
-	.string "I'm really good at both\n"
-	.string "fishing and POKéMON.\p"
-	.string "I'm not about to lose to any kid!$"
+	.string "Sono bravo sia a pescare sia\\n"
+	.string "ad allenare i POKéMON.\\p"
+	.string "Non perderò certo contro un ragazzino!$"
 
 Route32_Text_RalphRematchDefeat:
-	.string "Tch! I tried to rush\n"
-	.string "things…$"
+	.string "Tsk! Ho cercato di fare\\n"
+	.string "troppo in fretta…$"
 
 Route32_Text_RalphPostRematch:
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "La pesca è una passione\\n"
+	.string "che dura tutta la vita.\\p"
+	.string "I POKéMON sono amici per sempre!$"
 
 Route32_Text_FisherHenry_Seen:
-	.string "My POKéMON? Freshly caught!$"
+	.string "I miei POKéMON? Appena pescati!$"
 
 Route32_Text_FisherHenry_Beaten:
-	.string "SPLASH?$"
+	.string "Splash?$"
 
 Route32_Text_FisherHenry_After:
-	.string "Freshly caught POKéMON are\n"
-	.string "no match for properly raised ones.$"
+	.string "I POKéMON appena catturati non\\n"
+	.string "possono competere con quelli allevati bene.$"
 
 Route32_Text_YoungsterAlbert_Seen:
-	.string "I haven't seen you around before.\n"
-	.string "So you think you are pretty tough?$"
+	.string "Non ti avevo mai visto prima.\n"
+	.string "Credi di essere così forte?$"
 
 Route32_Text_YoungsterAlbert_Beaten:
-	.string "You're strong!$"
+	.string "Sei forte!$"
 
 Route32_Text_YoungsterAlbert_After:
-	.string "I'm going to try to be the\n"
-	.string "best with my favorites.\p"
-	.string "I'm not using the same tough\n"
-	.string "POKéMON as everyone else.$"
+	.string "Cercherò di diventare il migliore\\n"
+	.string "usando i miei POKéMON preferiti.\\p"
+	.string "Non userò gli stessi POKéMON forti\\n"
+	.string "che usano tutti gli altri.$"
 
 Route32_Text_YoungsterGordon_Seen:
-	.string "I found some good POKéMON\n"
-	.string "in the grass!\p"
-	.string "I think they'll do it for me!$"
+	.string "Ho trovato dei bei POKéMON\\n"
+	.string "nell'erba alta!\\p"
+	.string "Credo proprio che faranno al caso mio!$"
 
 Route32_Text_YoungsterGordon_Beaten:
-	.string "Darn. I thought I could win.$"
+	.string "Accidenti. Pensavo di poter vincere.$"
 
 Route32_Text_YoungsterGordon_After:
-	.string "The grass is full of\n"
-	.string "clingy things.$"
+	.string "L'erba alta è piena di\\n"
+	.string "cose appiccicose.$"
 
 Route32_Text_CamperRoland_Seen:
-	.string "That glance… It's intriguing.$"
+	.string "Quello sguardo… È intrigante.$"
 
 Route32_Text_CamperRoland_Beaten:
-	.string "Hmmm. This is disappointing.$"
+	.string "Mhmm. Che delusione.$"
 
 Route32_Text_CamperRoland_After:
-	.string "If you don't want to battle,\n"
-	.string "just avoid eye contact.$"
+	.string "Se non vuoi lottare,\n"
+	.string "basta evitare il contatto visivo.$"
 
 Route32_Text_PicnickerLiz1_Seen:
-	.string "Uh-huh. Yeah, and you know…\p"
-	.string "Pardon? Battle? I'm on the phone.\n"
-	.string "Oh, all right. But make it fast.$"
+	.string "Certo. Sì, e sai…\\p"
+	.string "Come? Una lotta? Sono al telefono.\\n"
+	.string "Oh, va bene. Ma facciamo in fretta.$"
 
 Route32_Text_PicnickerLiz1_Beaten:
-	.string "Oh! I've got to relieve\n"
-	.string "my anger!$"
+	.string "Oh! Devo sfogare\\n"
+	.string "la mia rabbia!$"
 
 Route32_Text_PicnickerLiz1_After:
-	.string "I was having a nice chat too.$"
+	.string "Stavo facendo una bella chiacchierata.$"
 
 Route32_Text_LizRegister:
-	.string "I was having a nice chat too.$"
+	.string "Stavo facendo una bella chiacchierata.$"
 
 Route32_Text_LizRematchIntro:
-	.string "Uh-huh. Yeah, and you know…\p"
-	.string "Pardon? Battle? I'm on the phone.\n"
-	.string "Oh, all right. But make it fast.$"
+	.string "Certo. Sì, e sai…\\p"
+	.string "Come? Una lotta? Sono al telefono.\\n"
+	.string "Oh, va bene. Ma facciamo in fretta.$"
 
 Route32_Text_LizRematchDefeat:
-	.string "Oh! I've got to relieve\n"
-	.string "my anger!$"
+	.string "Oh! Devo sfogare\\n"
+	.string "la mia rabbia!$"
 
 Route32_Text_LizPostRematch:
-	.string "I was having a nice chat too.$"
+	.string "Stavo facendo una bella chiacchierata.$"
 
 Route32_Text_BirdKeeperPeter_Seen:
-	.string "That BADGE! It's from VIOLET CITY!\n"
-	.string "You beat FALKNER?$"
+	.string "Quella MEDAGLIA! È di VIOLAPOLI!\\n"
+	.string "Hai battuto VALERIO?$"
 
 Route32_Text_BirdKeeperPeter_Beaten:
-	.string "I know what my weaknesses are.$"
+	.string "Conosco i miei punti deboli.$"
 
 Route32_Text_BirdKeeperPeter_After:
-	.string "I should train again at the\n"
-	.string "GYM in VIOLET CITY.$"
+	.string "Dovrei allenarmi di nuovo nella\\n"
+	.string "PALESTRA di VIOLAPOLI.$"
 
 Route32_Text_RoarIntro:
-	.string "WROOOOAR! PEOPLE RUN WHEN I\n"
-	.string "ROAR! BUT YOU CAME LOOKING!\p"
-	.string "THAT PLEASES ME! NOW TAKE THIS!$"
+	.string "ROOOAR! QUANDO RUGGISCO, LA GENTE\\n"
+	.string "SCAPPA! MA TU SEI VENUTO A CERCARMI!\\p"
+	.string "QUESTO MI FA PIACERE! ORA PRENDI QUESTO!$"
 
 Route32_Text_RoarOutro:
-	.string "WROOOOAR! IT'S ROAR!\p"
-	.string "EVEN POKéMON RUN FROM A GOOD\n"
-	.string "ROAR!$"
+	.string "ROOOAR! È BOATO!\\p"
+	.string "ANCHE I POKéMON SCAPPANO DAVANTI\\n"
+	.string "A UN BEL RUGGITO!$"
 
 Route32_Text_MeetFrieda:
-	.string "FRIEDA: Yahoo!\p"
-	.string "I'm FRIEDA of the WEEKDAY FAMILY!\n"
-	.string "Nice to meet you!\p"
-	.string "If you can guess my favorite day,\n"
-	.string "I'll give you a reward.$"
+	.string "FRIEDA: Evviva!\\p"
+	.string "Sono FRIEDA della FAMIGLIA DEI GIORNI!\\n"
+	.string "Piacere di conoscerti!\\p"
+	.string "Se indovini il mio giorno preferito,\\n"
+	.string "ti darò una ricompensa.$"
 
 Route32_Text_FriedaGivesGift:
-	.string "Here's a POISON BARB for you!$"
+	.string "Ecco un VELENACULEO per te!$"
 
 Route32_Text_FriedaGaveGift:
-	.string "FRIEDA: Give it to a POKéMON\n"
-	.string "that has POISON-type moves.\p"
-	.string "Oh!\p"
-	.string "It's wicked!\p"
-	.string "You'll be shocked how good it\n"
-	.string "makes poison moves!$"
+	.string "FRIEDA: Dallo a un POKéMON\\n"
+	.string "che conosce mosse di tipo VELENO.\\p"
+	.string "Oh!\\p"
+	.string "È micidiale!\\p"
+	.string "Resterai sorpreso da quanto\\n"
+	.string "potenzia le mosse di tipo VELENO!$"
 
 Route32_Text_FriedaFriday:
-	.string "FRIEDA: Hiya! What day do\n"
-	.string "you like?\p"
-	.string "I love Friday. No doubt about\n"
-	.string "it!\p"
-	.string "Don't you think it's great too?$"
+	.string "FRIEDA: Ehilà! Qual è il giorno\\n"
+	.string "che preferisci?\\p"
+	.string "Io adoro il venerdì. Senza dubbio!\\p"
+	.string "Non trovi che sia fantastico?$"
 
 Route32_Text_FriedaNope:
-	.string "FRIEDA: Not that one!$"
+	.string "FRIEDA: Non è quello!$"
 
 Route32_Text_Sign1:
-	.string "ROUTE 32\p"
-	.string "VIOLET CITY - AZALEA TOWN$"
+	.string "PERCORSO 32\\p"
+	.string "VIOLAPOLI - AZALOPOLI$"
 
 Route32_Text_Sign2:
-	.string "RUINS OF ALPH\n"
-	.string "EAST ENTRANCE$"
+	.string "ROVINE D'ALFA\\n"
+	.string "INGRESSO EST$"
 
 Route32_Text_Sign3:
-	.string "UNION CAVE\n"
-	.string "AHEAD$"
+	.string "GROTTA UNION\\n"
+	.string "PIÙ AVANTI$"
+
