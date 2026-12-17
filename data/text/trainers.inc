@@ -2917,85 +2917,85 @@ Route119_Text_DaytonDefeat:
 
 Route119_Text_DaytonPostBattle:
 	.string "Hohoho!\n"
-	.string "I'll try emulating the pep of kid\l"
-	.string "TRAINERS like you!$"
+	.string "Cercherò di imitare l'energia dei\l"
+	.string "giovani ALLENATORI come te!$"
 
 Route119_Text_RachelIntro:
-	.string "Wherever and whenever I may be,\n"
-	.string "I always have my parasol in hand.$"
+	.string "Ovunque mi trovi e in qualsiasi momento,\n"
+	.string "ho sempre il mio ombrellino con me.$"
 
 Route119_Text_RachelDefeat:
-	.string "Oh, but…\n"
-	.string "That's not fair.$"
+	.string "Oh, ma…\n"
+	.string "Non è giusto.$"
 
 Route119_Text_RachelPostBattle:
-	.string "You're asking if my parasol is heavy?\n"
-	.string "Your BAG is filled with more junk than\l"
-	.string "I ever carry around.$"
+	.string "Mi chiedi se il mio ombrellino è pesante?\n"
+	.string "La tua BORSA è piena di più cianfrusaglie\l"
+	.string "di quante ne porti io!$"
 
 Route120_Text_ColinIntro:
-	.string "Do you have any moves that can strike\n"
-	.string "a flying POKéMON?$"
+	.string "Hai mosse in grado di colpire\n"
+	.string "un POKéMON volante?$"
 
 Route120_Text_ColinDefeat:
-	.string "You soared above me!$"
+	.string "Hai volato più in alto di me!$"
 
 Route120_Text_ColinPostBattle:
-	.string "The move FLY is convenient,\n"
-	.string "don't you think?\p"
-	.string "While the POKéMON is flying,\n"
-	.string "almost no moves can strike it.$"
+	.string "La mossa VOLO è comoda,\n"
+	.string "non credi?\p"
+	.string "Mentre il POKéMON è in volo,\n"
+	.string "quasi nessuna mossa può colpirlo.$"
 
 Route120_Text_RobertIntro:
-	.string "My POKéMON is strong!\n"
-	.string "How about yours?$"
+	.string "Il mio POKéMON è forte!\n"
+	.string "E il tuo?$"
 
 Route120_Text_RobertDefeat:
-	.string "Your POKéMON were stronger…$"
+	.string "I tuoi POKéMON erano più forti…$"
 
 Route120_Text_RobertPostBattle:
-	.string "A POKéMON that grows steadily is one\n"
-	.string "you can count on.$"
+	.string "Un POKéMON che cresce con costanza\n"
+	.string "è un compagno su cui puoi contare.$"
 
 Route120_Text_RobertRegister:
-	.string "You can be counted on to get better.\n"
-	.string "I'd like to register you in my POKéNAV!$"
+	.string "Sono certo che continuerai a migliorare.\n"
+	.string "Vorrei registrarti nel mio POKéNAV!$"
 
 Route120_Text_RobertRematchIntro:
-	.string "A POKéMON that grows steadily is one\n"
-	.string "you can count on.$"
+	.string "Un POKéMON che cresce con costanza\n"
+	.string "è un compagno su cui puoi contare.$"
 
 Route120_Text_RobertRematchDefeat:
-	.string "Your POKéMON are seriously strong.$"
+	.string "I tuoi POKéMON sono davvero forti.$"
 
 Route120_Text_RobertPostRematch:
-	.string "My POKéMON are growing stronger.\n"
-	.string "I have to grow stronger, too.$"
+	.string "I miei POKéMON stanno diventando più forti.\n"
+	.string "Devo migliorare anch'io.$"
 
 Route120_Text_LorenzoIntro:
-	.string "I'll check your POKéMON and see if\n"
-	.string "they're fit for the outdoors.$"
+	.string "Controllerò i tuoi POKéMON per vedere\n"
+	.string "se sono adatti alla vita all'aria aperta.$"
 
 Route120_Text_LorenzoDefeat:
-	.string "With POKéMON that strong, you're in\n"
-	.string "no danger of needing rescue!$"
+	.string "Con POKéMON così forti, non rischi\n"
+	.string "certo di dover essere soccorso!$"
 
 Route120_Text_LorenzoPostBattle:
-	.string "To travel wherever your heart desires\n"
-	.string "with POKéMON…\l"
-	.string "That's the joy of being a TRAINER.$"
+	.string "Viaggiare dove ti porta il cuore\n"
+	.string "insieme ai POKéMON…\l"
+	.string "È questa la gioia di essere ALLENATORE.$"
 
 Route120_Text_JennaIntro:
-	.string "How's your physical fitness?\n"
-	.string "If you're not fit, you could have a\l"
-	.string "rough time in critical situations.$"
+	.string "Come sei messo fisicamente?\n"
+	.string "Se non sei in forma, potresti avere\l"
+	.string "problemi nelle situazioni difficili.$"
 
 Route120_Text_JennaDefeat:
-	.string "I'm totally fit, but…$"
+	.string "Sono in perfetta forma, ma…$"
 
 Route120_Text_JennaPostBattle:
-	.string "Fitness training is in my routine.\n"
-	.string "I always run with my POKéMON.$"
+	.string "L'allenamento fisico fa parte della mia routine.\n"
+	.string "Corro sempre insieme ai miei POKéMON.$"
 
 Route120_Text_JeffreyIntro:
 	.string "… … … … … …\n"
