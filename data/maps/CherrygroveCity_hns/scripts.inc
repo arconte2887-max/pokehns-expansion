@@ -376,12 +376,12 @@ CherrygroveCity_Text_MysticWaterGuyAfter:
 	.string "Back to fishing for me, then.$"
 
 CherrygroveCity_Text_CitySign:
-	.string "CHERRYGROVE CITY\p"
+	.string "FIORPESCOPOLI\p"
 	.string "The City of Cute, Fragrant\n"
 	.string "Flowers$"
 
 CherrygroveCity_Text_GuideGentsHouseSign:
-	.string "GUIDE GENT'S HOUSE$"
+	.string "CASA DELLA GUIDA$"
 
 CherryGroveCity_Text_Staryu:
 	.string "STARYU: Yuuuuuuuu.$"
