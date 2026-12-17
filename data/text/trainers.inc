@@ -3881,8 +3881,8 @@ Route125_Text_IrisNotEnoughMons:
 	.string "due contro uno!$"
 
 Route125_Text_PresleyIntro:
-	.string "Perché un ALLENATORE di POKéMON VOLANTI\n"
-	.string "come me dovrebbe venire al mare?$"
+	.string "Perché un AVICOLTORE come me\n"
+	.string "dovrebbe venire al mare?$"
 
 Route125_Text_PresleyDefeat:
 	.string "Va bene.\n"
@@ -3895,30 +3895,30 @@ Route125_Text_PresleyPostBattle:
 	.string "la troverà!$"
 
 Route125_Text_AuronIntro:
-	.string "Ehi! Sei tu che getti spazzatura\n"
+	.string "Ehi! Sei stato tu a gettare rifiuti\n"
 	.string "in mare?$"
 
 Route125_Text_AuronDefeat:
 	.string "Oh, quindi non eri tu a gettare\n"
-	.string "rifiuti in mare.$"
+	.string "spazzatura in mare.$"
 
 Route125_Text_AuronPostBattle:
-	.string "Poco fa ho trovato una bottiglia\n"
-	.string "orribile che galleggiava tra le onde.\p"
+	.string "Prima ho trovato una bottiglia\n"
+	.string "disgustosa che galleggiava tra le onde.\p"
 	.string "Mi fa arrabbiare che qualcuno\n"
-	.string "insozzi il mare!$"
+	.string "inquinì il mare!$"
 
 Route126_Text_BarryIntro:
-	.string "Nuotare è un allenamento completo!\n"
-	.string "Ti rimetterà in forma!$"
+	.string "Nuotare fa lavorare tutto il corpo!\n"
+	.string "Ti manterrà in forma!$"
 
 Route126_Text_BarryDefeat:
 	.string "Lo ammetto!\n"
 	.string "Hai vinto!$"
 
 Route126_Text_BarryPostBattle:
-	.string "Grazie alla mia nuotata quotidiana…\n"
-	.string "Guarda! Ammira questo fisico!$"
+	.string "Grazie ai miei allenamenti quotidiani\n"
+	.string "di nuoto… Guarda che fisico!$"
 
 Route126_Text_DeanIntro:
 	.string "Questa enorme montagna bianca di roccia\n"
