@@ -267,8 +267,7 @@ Route36_Text_OddTree:
 Route36_Text_Lass1:
 	.string "Fai attenzione di notte su questo percorso!\p"
 	.string "Ho visto un POKéMON che somigliava a\n"
-	.string "GROWLITHE, ma emanava un'aura inquietante\l"
-	.string ".$"
+	.string "GROWLITHE, ma emanava un'aura inquietante.$"
 
 Route36_Text_Lass2_ClearedSudowoodo:
 	.string "Quello strano albero è scomparso\n"
