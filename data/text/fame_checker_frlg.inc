@@ -1143,19 +1143,19 @@ gFameCheckerFlavorTextOriginObjectName_Brock1::
 	.string "BROCK$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock2::
-	.string "YOUNG MAN$"
+	.string "GIOVANE$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock3::
-	.string "BOY$"
+	.string "RAGAZZO$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock4::
-	.string "MAN$"
+	.string "UOMO$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock5::
-	.string "POKéMON JOURNAL$"
+	.string "RIVISTA POKéMON$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty0::
-	.string "SIGN$"
+	.string "CARTELLO$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty1::
 	.string "MISTY$"
@@ -1164,16 +1164,16 @@ gFameCheckerFlavorTextOriginObjectName_Misty2::
 	.string "LUIS$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty3::
-	.string "YOUNG MAN$"
+	.string "GIOVANE$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty4::
-	.string "DAME$"
+	.string "SIGNORA$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty5::
-	.string "POKéMON JOURNAL$"
+	.string "RIVISTA POKéMON$"
 
 gFameCheckerFlavorTextOriginObjectName_LtSurge0::
-	.string "SIGN$"
+	.string "CARTELLO$"
 
 gFameCheckerFlavorTextOriginObjectName_LtSurge1::
 	.string "LT. SURGE$"
@@ -1188,10 +1188,10 @@ gFameCheckerFlavorTextOriginObjectName_LtSurge4::
 	.string "DWAYNE$"
 
 gFameCheckerFlavorTextOriginObjectName_LtSurge5::
-	.string "POKéMON JOURNAL$"
+	.string "RIVISTA POKéMON$"
 
 gFameCheckerFlavorTextOriginObjectName_Erika0::
-	.string "SIGN$"
+	.string "CARTELLO$"
 
 gFameCheckerFlavorTextOriginObjectName_Erika1::
 	.string "ERIKA$"
