@@ -669,7 +669,7 @@ AzaleaTown_Gym_Text_GymStatueCertified:
 AzaleaTown_Gym_Text_BugsyIntro:
 	.string "Sono BUGSY!\p"
 	.string "Non perdo mai quando si tratta\n"
-	.string di POKéMON COLEOTTERO.\p"
+	.string "di POKéMON COLEOTTERO.\p"
 	.string "Le mie ricerche mi renderanno\n"
 	.string "un'autorità sui POKéMON COLEOTTERO!\p"
 	.string "Ti mostrerò tutto ciò che ho\n"
