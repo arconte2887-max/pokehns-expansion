@@ -163,39 +163,39 @@ Route29_Text_OldMan1:
 
 Route29_Text_OldMan2:
 	.string "Ti ho visto qui un paio di volte.\n"
-	.string "Quanti POKéMON hai catturato?\\p"
+	.string "Quanti POKéMON hai catturato?\p"
 	.string "Vuoi che ti spieghi come si catturano\n"
 	.string "i POKéMON?$"
 
 Route29_Text_OldManExplanation:
 	.string "Se prima li indebolisci,\n"
-	.string "i POKéMON sono più facili da catturare.\\p"
+	.string "i POKéMON sono più facili da catturare.\p"
 	.string "Poi lancia una BALL prendendola\n"
-	.string "dalla tua BORSA! Va bene qualsiasi BALL.\\p"
+	.string "dalla tua BORSA! Va bene qualsiasi BALL.\p"
 	.string "Se vuoi saperne di più,\n"
-	.string "vai all'ACCADEMIA di VIOLAPOLI!\\p"
+	.string "vai all'ACCADEMIA di VIOLAPOLI!\p"
 	.string "Gli studenti lì sanno molte cose\n"
 	.string "sui POKéMON.$"
 
 Route29_Text_OldManDeclined:
-	.string "Oh, va bene.\\p"
+	.string "Oh, va bene.\p"
 	.string "Esplora ogni percorso per trovare\n"
-	.string "POKéMON di tipi diversi.\\p"
+	.string "POKéMON di tipi diversi.\p"
 	.string "Anche il tuo POKéDEX ti mostra dove\n"
-	.string "puoi trovarli!\\p"
+	.string "puoi trovarli!\p"
 	.string "Se vuoi saperne di più,\n"
-	.string "vai all'ACCADEMIA di VIOLAPOLI!\\p"
+	.string "vai all'ACCADEMIA di VIOLAPOLI!\p"
 	.string "Gli studenti lì sanno molte cose\n"
 	.string "sui POKéMON.$"
 
 Route29_Text_Youngster:
-	.string "Ehi. Come stanno i tuoi POKéMON?\\p"
+	.string "Ehi. Come stanno i tuoi POKéMON?\p"
 	.string "Se sono deboli e non sono pronti\n"
 	.string "a lottare, evita l'erba alta.$"
 
 Route29_Text_Lass:
-	.string "Vedi quei dislivelli?\\n"
-	.string "Fa paura saltare giù da lì.\\p"
+	.string "Vedi quei dislivelli?\n"
+	.string "Fa paura saltare giù da lì.\p"
 	.string "Ma puoi raggiungere BORGO FOGLIANOVA\n"
 	.string "senza attraversare l'erba alta.$"
 
@@ -213,8 +213,8 @@ Route29_Text_Boy_WaitingForNight:
 
 Route29_Text_MeetTuscany:
 	.string "TUSCANY: Credo proprio che questa\n"
-	.string "sia la prima volta che ci incontriamo.\\p"
-	.string "Sono TUSCANY della FAMIGLIA DEI GIORNI.\\p"
+	.string "sia la prima volta che ci incontriamo.\p"
+	.string "Sono TUSCANY della FAMIGLIA DEI GIORNI.\p"
 	.string "Se indovini qual è il mio giorno\n"
 	.string "preferito, ti darò una ricompensa.$"
 
@@ -223,22 +223,22 @@ Route29_Text_TuscanyNope:
 
 Route29_Text_TuscanyGivesGift:
 	.string "Esatto! Per presentarci,\n"
-	.string "accetta questo regalo: una SCIARPA\\l"
+	.string "accetta questo regalo: una SCIARPA\l"
 	.string "SETA.$"
 
 Route29_Text_TuscanyGaveGift:
 	.string "TUSCANY: Non trovi che sia\n"
-	.string "adorabile?\\p"
-	.string "Potenzia le mosse di tipo NORMALE.\\p"
+	.string "adorabile?\p"
+	.string "Potenzia le mosse di tipo NORMALE.\p"
 	.string "Sono certa che ti sarà utile.$"
 
 Route29_Text_TuscanyTuesday:
 	.string "TUSCANY: Hai conosciuto MONICA,\n"
-	.string "mia sorella maggiore?\\p"
-	.string "O mio fratello minore, WESLEY?\\p"
+	.string "mia sorella maggiore?\p"
+	.string "O mio fratello minore, WESLEY?\p"
 	.string "Sono la terza di sette fratelli.$"
 
 Route29_Text_Sign1:
-	.string "PERCORSO 29\\p"
+	.string "PERCORSO 29\p"
 	.string "FIORPESCOPOLI - BORGO FOGLIANOVA$"
 
