@@ -4552,82 +4552,83 @@ Route132_Text_PaxtonIntro:
 	.string "Chissà se riuscirò a vincere da solo.$"
 
 Route132_Text_PaxtonDefeat:
-	.string "Ah, vedo che alla fine non sono riuscito\n"
-	.string "a cavarmela da solo.$"
+	.string "Ah, capisco. Alla fine non sono\n"
+	.string "riuscito a vincere da solo.$"
 
 Route132_Text_PaxtonPostBattle:
-	.string "Mia moglie dev'essermi venuta a cercare.\n"
+	.string "Mia moglie mi starà cercando.\n"
 	.string "È meglio che vada subito a trovarla.$"
 
 Route132_Text_DarcyIntro:
 	.string "Mi piaceva allenarmi qui da solo.\n"
-	.string "Che seccatura, tutta questa gente!$"
+	.string "Che fastidio, tutta questa gente!$"
 
 Route132_Text_DarcyDefeat:
-	.string "Okay! I won't complain about other\n"
-	.string "people being here.$"
+	.string "Va bene! Non mi lamenterò più\n"
+	.string "della presenza degli altri.$"
 
 Route132_Text_DarcyPostBattle:
-	.string "I suppose I can partner up with that\n"
-	.string "old man and challenge that other team.$"
+	.string "Potrei fare squadra con quel vecchietto\n"
+	.string "e sfidare l'altro gruppo.$"
 
 Route133_Text_FranklinIntro:
-	.string "Did the currents carry you here, too?\n"
-	.string "This must have been fated.\l"
-	.string "Let's battle!$"
+	.string "Anche tu sei stato trascinato qui\n"
+	.string "dalle correnti?\n"
+	.string "Dev'essere destino.\l"
+	.string "Lottiamo!$"
 
 Route133_Text_FranklinDefeat:
-	.string "Strong!\n"
-	.string "Too much so!$"
+	.string "Forte!\n"
+	.string "Fin troppo!$"
 
 Route133_Text_FranklinPostBattle:
-	.string "It's just my luck that a tough TRAINER\n"
-	.string "like you would drift here…\l"
-	.string "I must be cursed…$"
+	.string "Che sfortuna: un ALLENATORE forte\n"
+	.string "come te è finito proprio qui…\l"
+	.string "Devo essere maledetto…$"
 
 Route133_Text_DebraIntro:
-	.string "I've led a life of woe and misery…\n"
-	.string "I've been cast away, and this is where\l"
-	.string "I've drifted…$"
+	.string "Ho vissuto una vita di dolore e miseria…\n"
+	.string "Sono stata abbandonata e sono finita\l"
+	.string "alla deriva proprio qui…$"
 
 Route133_Text_DebraDefeat:
-	.string "Another loss…$"
+	.string "Un'altra sconfitta…$"
 
 Route133_Text_DebraPostBattle:
-	.string "A life adrift…\n"
-	.string "I don't want it anymore!$"
+	.string "Una vita alla deriva…\n"
+	.string "Non la voglio più!$"
 
 Route133_Text_LindaIntro:
-	.string "Welcome!\n"
-	.string "I've been expecting you!$"
+	.string "Benvenuto!\n"
+	.string "Ti stavo aspettando!$"
 
 Route133_Text_LindaDefeat:
-	.string "No! Please!$"
+	.string "No! Ti prego!$"
 
 Route133_Text_LindaPostBattle:
-	.string "A strong child TRAINER…\n"
-	.string "That's so annoying!$"
+	.string "Un giovane ALLENATORE così forte…\n"
+	.string "Che seccatura!$"
 
 Route133_Text_WarrenIntro:
-	.string "I want to win like everyone else, but I\n"
-	.string "won't raise POKéMON like everyone else.$"
+	.string "Voglio vincere come tutti gli altri,\n"
+	.string "ma non alleverò i POKéMON come loro.$"
 
 Route133_Text_WarrenDefeat:
-	.string "Darn it!\n"
-	.string "My way is still too slack!$"
+	.string "Accidenti!\n"
+	.string "Il mio metodo è ancora troppo blando!$"
 
 Route133_Text_WarrenPostBattle:
-	.string "It's way more fun to do things the way\n"
-	.string "I want than to be like everybody else.\l"
-	.string "I mean, that's obvious!$"
+	.string "È molto più divertente fare le cose\n"
+	.string "a modo mio che imitare gli altri.\l"
+	.string "Mi sembra ovvio!$"
 
 Route133_Text_BeckIntro:
-	.string "I came all the way out here with my\n"
-	.string "BIRD POKéMON.$"
+	.string "Sono venuto fin qui insieme ai miei\n"
+	.string "POKéMON UCCELLO.$"
 
 Route133_Text_BeckDefeat:
-	.string "You…\n"
-	.string "You're stunningly cool!$"
+	.string "Tu…\n"
+	.string "Sei incredibilmente forte!$"
 
 Route133_Text_BeckPostBattle:
 	.string "I'd like to go back to FORTREE,\n"
