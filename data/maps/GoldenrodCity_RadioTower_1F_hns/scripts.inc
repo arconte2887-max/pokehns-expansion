@@ -46,19 +46,19 @@ RadioTower1F_EventScript_Whitney::
 	end
 
 RadioTower1F_Text_Whitney1::
-	.string "WHITNEY: Hi!\p"
-	.string "My name is WHITNEY!\p"
-	.string "I heard about the QUIZ to win a\n"
-	.string "RADIO CARD, so I came here to get\l"
-	.string "one...\p"
-	.string "But this QUIZ is so hard!$"
+	.string "CHIARA: Ciao!\p"
+	.string "Mi chiamo CHIARA!\p"
+	.string "Ho sentito parlare del QUIZ per vincere una\n"
+	.string "SCHEDA RADIO, così sono venuta a prenderne\l"
+	.string "una...\p"
+	.string "Ma questo QUIZ è così difficile!$"
 
 RadioTower1F_Text_Whitney2::
-	.string "WHITNEY: Wow, you did it!\p"
-	.string "I thought the answer to the third\n"
-	.string "question was surely apricorns!\l"
-	.string "Oops!\p"
-	.string "It's time to go back to the GYM!$"
+	.string "CHIARA: Wow, ce l'hai fatta!\p"
+	.string "Pensavo che la risposta alla terza\n"
+	.string "domanda fosse sicuramente le GHIocCOCCHE!\l"
+	.string "Ops!\p"
+	.string "È ora di tornare in PALESTRA!$"
 
 RadioTower1F_EventScript_Reception::
 	lock
@@ -164,105 +164,105 @@ GoldenrodCity_RadioTower_1F_EventScript_Sign::
 	end
 
 RadioTower1F_Text_ReceptionistWelcome:
-    .string "Welcome!$"
+    .string "Benvenuto!$"
 
 RadioTower1F_Text_ReceptionistNoTours:
-    .string "Hello. I'm sorry, but we're not\n"
-    .string "offering any tours today.$"
+    .string "Salve. Mi dispiace, ma oggi non\n"
+    .string "offriamo visite guidate.$"
 
 RadioTower1F_Text_RadioCardWomanOfferQuiz:
-    .string "We have a special QUIZ campaign on\n"
-    .string "right now.\p"
-    .string "Answer five questions correctly to\n"
-    .string "win a POKéGEAR RADIO CARD.\p"
-    .string "You and your POKéMON can use it to\n"
-    .string "play music anytime, anywhere.\p"
-    .string "Would you like to take the QUIZ?$"
+    .string "Al momento abbiamo una promozione speciale con un QUIZ.\n"
+    .string "\p"
+    .string "Rispondi correttamente a cinque domande per\n"
+    .string "vincere una SCHEDA RADIO per il POKéGEAR.\p"
+    .string "Tu e i tuoi POKéMON potrete usarla per\n"
+    .string "ascoltare la radio ovunque e in qualsiasi momento.\p"
+    .string "Vuoi partecipare al QUIZ?$"
 
 RadioTower1F_Text_QuizQuestion1:
-    .string "Question 1:\p"
-    .string "Is there a POKéMON that appears only\n"
-    .string "in the daytime?$"
+    .string "Domanda 1:\p"
+    .string "Esiste un POKéMON che appare soltanto\n"
+    .string "di giorno?$"
 
 RadioTower1F_Text_QuizQuestion2:
-    .string "Correct!\n"
-    .string "Question 2:\p"
-    .string "Is this statement correct?\p"
-    .string "You can't buy a BERRY at a MART.$"
+    .string "Esatto!\n"
+    .string "Domanda 2:\p"
+    .string "Questa affermazione è corretta?\p"
+    .string "Non puoi comprare BACCHE in un NEGOZIO.$"
 
 RadioTower1F_Text_QuizQuestion3:
-    .string "Bull's-eye!\n"
-    .string "Question 3:\p"
-    .string "KURT, the POKéBALL creator, uses\n"
-	.string "apricorns as ingredients?$"
+    .string "Centro!\n"
+    .string "Domanda 3:\p"
+    .string "FRANZ, il creatore delle POKé BALL, usa\n"
+	.string "le GHIocCOCCHE come ingredienti?$"
 
 RadioTower1F_Text_QuizQuestion4:
-    .string "So far so good!\n"
-    .string "Question 4:\p"
-    .string "Is FALKNER the VIOLET GYM LEADER\n"
-    .string "who uses bird POKéMON?$"
+    .string "Fin qui tutto bene!\n"
+    .string "Domanda 4:\p"
+    .string "VALERIO è il CAPOPALESTRA di VIOLAPOLI\n"
+    .string "che usa POKéMON uccello?$"
 
 RadioTower1F_Text_QuizQuestion5:
-    .string "Wow! Right again!\n"
-    .string "Here's the final question:\p"
-    .string "Do GOLDENROD GAME CORNER's slots\n"
-    .string "have CHARMANDER on their reels?$"
+    .string "Wow! Ancora giusto!\n"
+    .string "Ecco l'ultima domanda:\p"
+    .string "Le slot machine della SALA GIOCHI di FIORDOROPOLI\n"
+    .string "hanno CHARMANDER sui rulli?$"
 
 RadioTower1F_Text_QuizWin:
-    .string "Bingo! You got it!\n"
-    .string "Congratulations!\p"
-    .string "Here's your prize, a RADIO CARD!$"
+    .string "Bingo! Esatto!\n"
+    .string "Congratulazioni!\p"
+    .string "Ecco il tuo premio: una SCHEDA RADIO!$"
 
 RadioTower1F_Text_PokegearRadio:
-    .string "{PLAYER}'s POKéGEAR can now double as\n"
-    .string "a RADIO!$"
+    .string "Ora il POKéGEAR di {PLAYER} può funzionare anche da\n"
+    .string "RADIO!$"
 
 RadioTower1F_Text_TuneIn:
-    .string "Please tune in to our RADIO shows.$"
+    .string "Sintonizzati sui nostri programmi radiofonici.$"
 
 RadioTower1F_Text_WrongAnswer:
-    .string "Oh, dear.\n"
-    .string "Sorry, but you got it wrong.\p"
-    .string "Please try again!$"
+    .string "Oh, cielo.\n"
+    .string "Mi dispiace, ma hai sbagliato.\p"
+    .string "Riprova!$"
 
 RadioTower1F_Text_DeclineQuiz:
-    .string "Oh. I see. Please see me if you\n"
-    .string "change your mind.$"
+    .string "Oh, capisco. Vieni a parlarmi se\n"
+    .string "cambi idea.$"
 
 RadioTower1F_Text_Lass:
-    .string "BEN is a fabulous DJ.\p"
-    .string "His sweet voice makes me melt!$"
+    .string "BEN è un DJ fantastico.\p"
+    .string "La sua voce dolce mi fa sciogliere!$"
 
 RadioTower1F_Text_Youngster:
-    .string "I love MARY, from POKéMON TALK.\p"
-    .string "I only know what she sounds like,\n"
-    .string "though.$"
+    .string "Adoro MARY, la conduttrice di POKéMON TALK.\p"
+    .string "Conosco soltanto la sua voce,\n"
+    .string "però.$"
 
 RadioTower1F_Text_GruntM3Seen:
-    .string "We've finally taken over the\n"
-    .string "RADIO TOWER!\p"
-    .string "Now everyone will get to experience\n"
-    .string "the true terror of TEAM ROCKET!\p"
-    .string "We'll show you how scary we are!$"
+    .string "Finalmente abbiamo conquistato la\n"
+    .string "TORRE RADIO!\p"
+    .string "Ora tutti potranno conoscere\n"
+    .string "il vero terrore del TEAM ROCKET!\p"
+    .string "Ti mostreremo quanto sappiamo essere spaventosi!$"
 
 RadioTower1F_Text_GruntM3Beaten:
-    .string "Too strong! I'm sorry boss…$"
+    .string "Sei troppo forte! Mi dispiace, capo…$"
 
 RadioTower1F_Text_GruntM3After:
-    .string "You're too strong.\p"
-    .string "Our plan could be ruined. I must\n"
-    .string "warn the others…$"
+    .string "Sei troppo forte.\p"
+    .string "Il nostro piano potrebbe fallire. Devo\n"
+    .string "avvertire gli altri…$"
 
 RadioTower1F_Text_Directory:
-    .string "1F RECEPTION\n"
-    .string "2F SALES\p"
-    .string "3F PERSONNEL\n"
-    .string "4F PRODUCTION\p"
-    .string "5F DIRECTOR'S OFFICE$"
+    .string "1° PIANO: RECEPTION\n"
+    .string "2° PIANO: VENDITE\p"
+    .string "3° PIANO: PERSONALE\n"
+    .string "4° PIANO: PRODUZIONE\p"
+    .string "5° PIANO: UFFICIO DEL DIRETTORE$"
 
 RadioTower1F_Text_GotRadio:
-	.string "{PLAYER} got the RADIO CARD\n"
-	.string "for the POKéGEAR!$"
+	.string "{PLAYER} ha ottenuto la SCHEDA RADIO\n"
+	.string "per il POKéGEAR!$"
 
 GoldenrodCity_RadioTower_1F_EventScript_LotteryClerk::
 	lock
@@ -368,79 +368,79 @@ GoldenrodCity_RadioTower_1F_EventScript_GivePrizeFromEarlier::
 	end
 
 GoldenrodCity_RadioTower_1F_Text_LotteryCornerDrawTicket:
-	.string "This is the POKéMON LOTTERY CORNER.\p"
-	.string "If the LOTO TICKET's number matches\n"
-	.string "the ID number of any of your POKéMON,\l"
-	.string "you will receive a fabulous gift.\p"
-	.string "Would you like to draw a POKéMON\n"
-	.string "LOTO TICKET?$"
+	.string "Questo è l'ANGOLO DELLA LOTTERIA POKéMON.\p"
+	.string "Se il numero del BIGLIETTO LOTTO corrisponde\n"
+	.string "al numero ID di uno dei tuoi POKéMON,\l"
+	.string "riceverai un premio favoloso.\p"
+	.string "Vuoi estrarre un BIGLIETTO LOTTO\n"
+	.string "POKéMON?$"
 
 GoldenrodCity_RadioTower_1F_Text_ComeBackTomorrow:
-	.string "Please come back tomorrow.$"
+	.string "Torna domani.$"
 
 GoldenrodCity_RadioTower_1F_Text_PleaseVisitAgain:
-	.string "Please do visit again.$"
+	.string "Torna a trovarci.$"
 
 GoldenrodCity_RadioTower_1F_Text_PleasePickTicket:
-	.string "Please pick a LOTO TICKET.\n"
+	.string "Scegli un BIGLIETTO LOTTO.\n"
 	.string "…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
 
 GoldenrodCity_RadioTower_1F_Text_TicketNumberIsXPleaseWait:
-	.string "The LOTO TICKET number is {STR_VAR_1}.\p"
-	.string "I need to run a check on this number\n"
-	.string "to see if it matches any of your\l"
-	.string "POKéMON's ID numbers. Please wait.$"
+	.string "Il numero del BIGLIETTO LOTTO è {STR_VAR_1}.\p"
+	.string "Devo controllare questo numero\n"
+	.string "per vedere se corrisponde a uno dei numeri ID\l"
+	.string "dei tuoi POKéMON. Attendi, per favore.$"
 
 GoldenrodCity_RadioTower_1F_Text_TicketMatchesPartyMon:
-	.string "Congratulations!\p"
-	.string "The ID number of your team's\n"
-	.string "{STR_VAR_1} matches your\l"
-	.string "LOTO TICKET's number!$"
+	.string "Congratulazioni!\p"
+	.string "Il numero ID del tuo {STR_VAR_1} in squadra\n"
+	.string "corrisponde al numero del tuo\l"
+	.string "BIGLIETTO LOTTO!$"
 
 GoldenrodCity_RadioTower_1F_Text_TicketMatchesPCMon:
-	.string "Congratulations!\p"
-	.string "The ID number of your PC-boxed\n"
-	.string "{STR_VAR_1} matches your\l"
-	.string "LOTO TICKET's number!$"
+	.string "Congratulazioni!\p"
+	.string "Il numero ID del tuo {STR_VAR_1} nel BOX\n"
+	.string "corrisponde al numero del tuo\l"
+	.string "BIGLIETTO LOTTO!$"
 
 GoldenrodCity_RadioTower_1F_Text_NoNumbersMatched:
-	.string "I'm sorry.\n"
-	.string "None of the numbers matched.$"
+	.string "Mi dispiace.\n"
+	.string "Nessun numero corrisponde.$"
 
 GoldenrodCity_RadioTower_1F_Text_TwoDigitsMatched:
-	.string "Two digits matched, so you win the\n"
-	.string "third prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "Due cifre corrispondono: hai vinto il\n"
+	.string "terzo premio!\l"
+	.string "Hai vinto {STR_VAR_1}!$"
 
 GoldenrodCity_RadioTower_1F_Text_ThreeDigitsMatched:
-	.string "Three digits matched, so you win the\n"
-	.string "second prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "Tre cifre corrispondono: hai vinto il\n"
+	.string "secondo premio!\l"
+	.string "Hai vinto {STR_VAR_1}!$"
 
 GoldenrodCity_RadioTower_1F_Text_FourDigitsMatched:
-	.string "Four digits matched, so you win the\n"
-	.string "first prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "Quattro cifre corrispondono: hai vinto il\n"
+	.string "primo premio!\l"
+	.string "Hai vinto {STR_VAR_1}!$"
 
 GoldenrodCity_RadioTower_1F_Text_AllFiveDigitsMatched:
-	.string "Oh, my goodness, all five digits\n"
-	.string "matched!\p"
-	.string "You've won the jackpot prize!\n"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "Oh, cielo, tutte e cinque le cifre\n"
+	.string "corrispondono!\p"
+	.string "Hai vinto il premio massimo!\n"
+	.string "Hai vinto {STR_VAR_1}!$"
 
 GoldenrodCity_RadioTower_1F_Text_NoRoomForThis:
 	.string "Oh?\n"
-	.string "You seem to have no room for this.\p"
-	.string "Please make room in your BAG and\n"
-	.string "let me know.$"
+	.string "Sembra che tu non abbia spazio per questo.\p"
+	.string "Fai spazio nella BORSA e\n"
+	.string "fammi sapere.$"
 
 GoldenrodCity_RadioTower_1F_Text_PrizeWeveBeenHolding:
 	.string "{PLAYER}?\n"
-	.string "Yes, I've been expecting you.\p"
-	.string "This is the prize we've been holding\n"
-	.string "for you.$"
+	.string "Sì, ti stavo aspettando.\p"
+	.string "Questo è il premio che abbiamo tenuto da parte\n"
+	.string "per te.$"
 
 GoldenrodCity_RadioTower_1F_Text_PleaseVisitAgain2:
-	.string "Please do visit again.$"
+	.string "Torna a trovarci.$"
 
 
