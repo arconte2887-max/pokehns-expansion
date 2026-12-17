@@ -33,18 +33,18 @@ OlivineCity_Text_BaobaName:
 
 OlivineCity_Text_Baoba:
 	.string "{PLAYER}!\p"
-	.string "This is WARDEN BAOBA.\p"
-	.string "Sorry to have kept you waiting.\n"
-	.string "We've finally opened the\l"
-	.string "SAFARI ZONE!\p"
-	.string "Do you know where it is?\p"
-	.string "You know the GATE inside the cavern\n"
-	.string "in CIANWOOD CITY?\p"
-	.string "If you go through there and walk for\n"
-	.string "a short while, you should soon see\l"
-	.string "the SAFARI ZONE!\p"
-	.string "We're a little out of the way, but\n"
-	.string "please come visit!$"
+	.string "Sono il GUARDIANO BAOBA.\p"
+	.string "Scusa per averti fatto aspettare.\n"
+	.string "Finalmente abbiamo aperto la\l"
+	.string "ZONA SAFARI!\p"
+	.string "Sai dove si trova?\p"
+	.string "Conosci il CANCELLO nella grotta\n"
+	.string "di FIORLISOPOLI?\p"
+	.string "Se lo attraversi e cammini per\n"
+	.string "un po', dovresti presto vedere\l"
+	.string "the ZONA SAFARI!\p"
+	.string "Siamo un po' fuori mano, ma\n"
+	.string "vieni a trovarci!$"
 
 OlivineCity_EventScript_CityTrigger:: @FLAGHEAP
 	setflag FLAG_HIDE_OLIVINE_CITY_GYM_JASMINE
@@ -53,7 +53,7 @@ OlivineCity_EventScript_CityTrigger:: @FLAGHEAP
 	clearflag FLAG_SAFARI_ZONE_WEST_EXPANSION
 	clearflag FLAG_SAFARI_ZONE_EAST_EXPANSION
 	clearflag FLAG_HIDE_BATTLEFRONTIER_ENGINEER
-	clearflag FLAG_HIDE_LIGHTHOUSE_JASMINE
+	clearflag FLAG_HIDE_SCINTILLANTE_JASMINE
 	clearflag FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL
 	setvar VAR_GETFLY, 0
 	
@@ -156,23 +156,23 @@ OlivineCity_Movement_SilverLeave:
 	step_end
 
 OlivineCity_Text_SilverEncounter:
-	.string "You again?\n"
-	.string "There's no need to be alert.\p"
-	.string "I don't bother with wimps\n"
-	.string "like you.\p"
-	.string "Speaking of weaklings, the\n"
-	.string "city's GYM LEADER isn't here,\l"
-	.string "and is supposedly taking care\l"
-	.string "of a sick POKéMON at the\l"
-	.string "LIGHTHOUSE.\p"
-	.string "Humph! Boo-hoo!\n"
-	.string "Just let sick POKéMON go!\p"
-	.string "A POKéMON that can't battle\n"
-	.string "is worthless!\p"
-	.string "Why don't you go train at the\n"
-	.string "LIGHTHOUSE?\p"
-	.string "Who knows? It may make you a\n"
-	.string "bit of a better Trainer!$"
+	.string "Ancora tu?\n"
+	.string "Non c'è bisogno di stare in guardia.\p"
+	.string "Non mi occupo di smidollati\n"
+	.string "come te.\p"
+	.string "A proposito di deboli, il\n"
+	.string "CAPOPALESTRA della città non è qui\l"
+	.string "e a quanto pare si sta prendendo cura\l"
+	.string "di un POKéMON malato al\l"
+	.string "FARO.\p"
+	.string "Bah! Poverino!\n"
+	.string "Lascia perdere i POKéMON malati!\p"
+	.string "Un POKéMON che non può lottare\n"
+	.string "non vale nulla!\p"
+	.string "Perché non vai ad allenarti al\n"
+	.string "FARO?\p"
+	.string "Chissà? Potrebbe renderti un\n"
+	.string "Allenatore un po' migliore!$"
 
 OlivineCity_EventScript_Sailor1::
 	lock
@@ -261,79 +261,79 @@ OlivineCity_EventScript_EonTicketWomanAfter::
 	end
 
 OlivineCity_Text_CafeSign:
-	.string "OLIVINE CAFE\n"
-	.string "WHERE STRONG SAILORS ENJOY\l"
-	.string "HEARTY MEALS OF STRENGTH$"
+	.string "CAFFÈ di OLIVINOPOLI\n"
+	.string "DOVE I MARINAI PIÙ FORTI GUSTANO\l"
+	.string "PIATTI ROBUSTI E RICCHI DI ENERGIA$"
 
 OlivineCity_Text_EonTicketWoman1:
-	.string "My name is MARY!\p"
-	.string "Just kidding, but I love MARY's\n"
-	.string "radio show!$"
+	.string "Mi chiamo MARY!\p"
+	.string "Scherzavo, ma adoro il programma radiofonico di MARY!\n"
+	.string "$"
 
 OlivineCity_Text_EonTicketWoman2:
-	.string "You must be {PLAYER}!!!\p"
-	.string "Oh my goodness! The champion!\p"
-	.string "I heard about you on MARY's\n"
-	.string "radio show!\p"
-	.string "Here, take this!$"
+	.string "Tu devi essere {PLAYER}!!!\p"
+	.string "Oh, cielo! Il campione!\p"
+	.string "Ho sentito parlare di te nel programma radiofonico di MARY!\n"
+	.string "\p"
+	.string "Tieni, prendi questo!$"
 
 OlivineCity_Text_EonTicketWoman3:
-	.string "I can't believe I met the\n"
-	.string "champion!!!$"
+	.string "Non posso credere di aver incontrato il\n"
+	.string "campione!!!$"
 
 OlivineCity_Text_Sailor1:
-	.string "Dark roads are dangerous\n"
-	.string "at night.\p"
-	.string "But in the pitch-black of\n"
-	.string "night, the sea is even more\l"
-	.string "treacherous!\p"
-	.string "Without the beacon of the\n"
-	.string "LIGHTHOUSE to guide it,\l"
-	.string "no ship can sail.$"
+	.string "Le strade buie sono pericolose\n"
+	.string "di notte.\p"
+	.string "Ma nel buio più totale della\n"
+	.string "notte, il mare è ancora più\l"
+	.string "insidioso!\p"
+	.string "Senza la luce del\n"
+	.string "FARO a guidarle,\l"
+	.string "nessuna nave può salpare.$"
 
 OlivineCity_Text_YoungsterPokegear:
-	.string "That thing you have--\n"
-	.string "it's a POKéGEAR, right?\l"
-	.string "Wow, that's cool.$"
+	.string "Quello che hai...\n"
+	.string "è un POKéGEAR, vero?\l"
+	.string "Wow, che bello.$"
 
 OlivineCity_Text_YoungsterPokedex:
-	.string "Wow, you have a POKéDEX!\p"
-	.string "That is just so awesome.$"
+	.string "Wow, hai un POKéDEX!\p"
+	.string "È davvero fantastico.$"
 
 OlivineCity_Text_Sailor2:
-	.string "The league has JASMINE\n"
-	.string "pegged as the sixth\l"
-	.string "strongest GYM LEADER!\p"
-	.string "Hah! That's a load of crud.\p"
-	.string "There's no way PRYCE could\n"
-	.string "hurt JASMINE's STEEL-type\l"
-	.string "POKéMON!\p"
-	.string "Bureaucracy if you ask me.\p"
-	.string "She's something to be feared,\n"
-	.string "that's for sure!$"
+	.string "La Lega considera JASMINE\n"
+	.string "la sesta CAPOPALESTRA\l"
+	.string "più forte!\p"
+	.string "Ah! Ma che sciocchezze.\p"
+	.string "Non c'è modo che PRYCE possa\n"
+	.string "ferire i POKéMON di tipo ACCIAIO\l"
+	.string "di JASMINE!\p"
+	.string "È tutta burocrazia, secondo me.\p"
+	.string "Lei è davvero temibile,\n"
+	.string "su questo non c'è dubbio!$"
 
 OlivineCity_Text_Sign:
-	.string "OLIVINE CITY\p"
-	.string "The Port Closest to Foreign Lands$"
+	.string "OLIVINOPOLI\p"
+	.string "Il porto più vicino alle terre straniere$"
 
 OlivineCity_Text_PortSign:
-	.string "OLIVINE PORT\n"
-	.string "FAST SHIP PIER$"
+	.string "PORTO di OLIVINOPOLI\n"
+	.string "MOLO DELLA NAVE VELOCE$"
 
 OlivineCity_Text_GymSign:
-	.string "OLIVINE CITY POKéMON GYM\n"
-	.string "LEADER: JASMINE\p"
-	.string "The Steel-Clad Defense Girl$"
+	.string "OLIVINOPOLI POKéMON GYM\n"
+	.string "CAPOPALESTRA: JASMINE\p"
+	.string "La ragazza dalla difesa d'acciaio$"
 
 OlivineCity_Text_LighthouseSign:
-	.string "OLIVINE LIGHTHOUSE\n"
-	.string "Also known as the GLITTER\l"
-	.string "LIGHTHOUSE$"
+	.string "FARO di OLIVINOPOLI\n"
+	.string "Conosciuto anche come FARO\l"
+	.string "SCINTILLANTE$"
 
 OlivineCity_Text_BattleTowerSign:
-	.string "TRAINER HILL and\n"
-	.string "BATTLE TENTS AHEAD.\p"
-	.string "Opening Now!$"
+	.string "MONTE ALLENAMENTO e\n"
+	.string "TENDE LOTTA PIÙ AVANTI.\p"
+	.string "Aperto da oggi!$"
 
 OlivineCity_Text_Machoke:
 	.string "MACHOKE: CHO!$"
