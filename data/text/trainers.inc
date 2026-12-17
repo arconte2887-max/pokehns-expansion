@@ -3332,28 +3332,28 @@ Route123_Text_WendyIntro:
 	.string "Sarò io a metterti alla prova!$"
 
 Route123_Text_WendyDefeat:
-	.string "Hai superato la prova a pieni voti!$"
+	.string "Hai superato la prova brillantemente!$"
 
 Route123_Text_WendyPostBattle:
-	.string "Hai battuto persino me…\n"
+	.string "Sei riuscito persino a battere me…\n"
 	.string "La tua forza è straordinaria!$"
 
 Route123_Text_BraxtonIntro:
 	.string "Sembra che tu abbia una bella collezione\n"
-	.string "di MEDAGLIE.\p"
+	.string "di MEDAGLIE delle PALESTRE.\p"
 	.string "Vediamo se sei davvero degno di\n"
 	.string "quelle MEDAGLIE!$"
 
 Route123_Text_BraxtonDefeat:
-	.string "Oh, sei davvero degno, eccome!$"
+	.string "Oh, sei davvero degno, non c'è dubbio!$"
 
 Route123_Text_BraxtonPostBattle:
-	.string "In quella lotta hai reso onore alle\n"
-	.string "tue MEDAGLIE!$"
+	.string "In quella lotta hai reso onore\n"
+	.string "alle tue MEDAGLIE!$"
 
 Route123_Text_VioletIntro:
-	.string "Dicono che i bei momenti siano pieni\n"
-	.string "di profumi piacevoli.$"
+	.string "Si dice che i momenti più belli\n"
+	.string "siano pieni di profumi piacevoli.$"
 
 Route123_Text_VioletDefeat:
 	.string "Oh…\n"
@@ -3361,7 +3361,7 @@ Route123_Text_VioletDefeat:
 
 Route123_Text_VioletPostBattle:
 	.string "Il giardino del MAESTRO DELLE BACCHE\n"
-	.string "è pieno di profumi inebrianti.$"
+	.string "è pieno di fragranze rigeneranti.$"
 
 Route123_Text_CameronIntro:
 	.string "Essere un sensitivo richiede forza di volontà.\p"
