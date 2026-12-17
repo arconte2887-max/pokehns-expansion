@@ -42,7 +42,7 @@ OlivineCity_Text_Baoba:
 	.string "di FIORLISOPOLI?\p"
 	.string "Se lo attraversi e cammini per\n"
 	.string "un po', dovresti presto vedere\l"
-	.string "the ZONA SAFARI!\p"
+	.string "la ZONA SAFARI!\p"
 	.string "Siamo un po' fuori mano, ma\n"
 	.string "vieni a trovarci!$"
 
@@ -321,7 +321,7 @@ OlivineCity_Text_PortSign:
 	.string "MOLO DELLA NAVE VELOCE$"
 
 OlivineCity_Text_GymSign:
-	.string "OLIVINOPOLI POKéMON GYM\n"
+	.string "PALESTRA POKéMON di OLIVINOPOLI\n"
 	.string "CAPOPALESTRA: JASMINE\p"
 	.string "La ragazza dalla difesa d'acciaio$"
 
