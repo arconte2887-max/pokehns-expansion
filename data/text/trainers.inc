@@ -2163,87 +2163,87 @@ Route116_Text_ClarkIntro:
 	.string "allora passerò direttamente sopra.$"
 
 Route116_Text_ClarkDefeat:
-	.string "Gasp… Gasp…\n"
-	.string "Losing made me tired…$"
+	.string "Ans… Ans…\n"
+	.string "Perdere mi ha sfinito…$"
 
 Route116_Text_ClarkPostBattle:
-	.string "It's no big deal if there's no tunnel.\n"
-	.string "To a HIKER, mountains are roads!$"
+	.string "Non importa se non c'è un tunnel.\n"
+	.string "Per un ESCURSIONISTA, le montagne sono strade!$"
 
 Route116_Text_JoeyIntro:
-	.string "My POKéMON rule!\n"
-	.string "Check them out!$"
+	.string "I miei POKéMON sono fortissimi!\n"
+	.string "Guarda un po'!$"
 
 Route116_Text_JoeyDefeat:
-	.string "Ouch! A scrape!\n"
-	.string "I have to put on a bandage!$"
+	.string "Ahi! Mi sono sbucciato!\n"
+	.string "Devo mettere un cerotto!$"
 
 Route116_Text_JoeyPostBattle:
-	.string "Bandages are signs of toughness!\n"
-	.string "I've got another one!$"
+	.string "Le fasciature sono un segno di forza!\n"
+	.string "Ne ho un'altra!$"
 
 Route116_Text_JoseIntro:
-	.string "My BUG POKéMON are tough!\n"
-	.string "Let's battle!$"
+	.string "I miei POKéMON COLEOTTERO sono forti!\n"
+	.string "Lottiamo!$"
 
 Route116_Text_JoseDefeat:
-	.string "I lost!\n"
-	.string "I thought I had you!$"
+	.string "Ho perso!\n"
+	.string "Credevo di averti in pugno!$"
 
 Route116_Text_JosePostBattle:
-	.string "BUG POKéMON evolve quickly.\n"
-	.string "So they get strong quickly, too.$"
+	.string "I POKéMON COLEOTTERO si evolvono\n"
+	.string "rapidamente, quindi diventano forti presto.$"
 
 Route116_Text_JaniceIntro:
-	.string "Let me teach you how strong my\n"
-	.string "adorable POKéMON is!$"
+	.string "Lascia che ti mostri quanto è forte\n"
+	.string "il mio adorabile POKéMON!$"
 
 Route116_Text_JaniceDefeat:
-	.string "You're a notch above me…$"
+	.string "Sei un gradino sopra di me…$"
 
 Route116_Text_JanicePostBattle:
-	.string "POKéMON that possess cuteness and\n"
-	.string "power, that's ideal, I think.$"
+	.string "Credo che l'ideale sia un POKéMON\n"
+	.string "che unisca bellezza e forza.$"
 
 Route116_Text_JerryIntro:
-	.string "We learn all sorts of things at the\n"
-	.string "TRAINER'S SCHOOL.\p"
-	.string "I want to test things out for real!$"
+	.string "Alla SCUOLA ALLENATORI impariamo\n"
+	.string "un sacco di cose.\p"
+	.string "Voglio metterle alla prova sul serio!$"
 
 Route116_Text_JerryDefeat:
-	.string "I slacked off in school…\n"
-	.string "That's why I lost.$"
+	.string "Ho battuto la fiacca a scuola…\n"
+	.string "Ecco perché ho perso.$"
 
 Route116_Text_JerryPostBattle:
-	.string "I'll have to redo some courses at\n"
-	.string "the TRAINER'S SCHOOL.\l"
-	.string "If I don't, ROXANNE will be steamed.$"
+	.string "Dovrò ripetere alcuni corsi alla\n"
+	.string "SCUOLA ALLENATORI.\l"
+	.string "Altrimenti ROXANNE si arrabbierà.$"
 
 Route116_Text_JerryRegister1:
-	.string "I learned at the TRAINER'S SCHOOL\n"
-	.string "that a POKéNAV can register TRAINERS.\p"
-	.string "I don't really get what that means,\n"
-	.string "so can I just try it?$"
+	.string "Alla SCUOLA ALLENATORI ho imparato\n"
+	.string "che il POKéNAV può registrare ALLENATORI.\p"
+	.string "Non ho capito bene cosa significhi,\n"
+	.string "posso provare?$"
 
 Route116_Text_JerryRegister2:
-	.string "I learned at the TRAINER'S SCHOOL\n"
-	.string "that a POKéNAV can register TRAINERS.\p"
-	.string "I don't really get what that means,\n"
-	.string "so can I just try it?$"
+	.string "Alla SCUOLA ALLENATORI ho imparato\n"
+	.string "che il POKéNAV può registrare ALLENATORI.\p"
+	.string "Non ho capito bene cosa significhi,\n"
+	.string "posso provare?$"
 
 Route116_Text_JerryRematchIntro:
-	.string "I've been studying seriously at the\n"
-	.string "TRAINER'S SCHOOL.\l"
-	.string "I won't lose like I did last time.$"
+	.string "Ho studiato seriamente alla\n"
+	.string "SCUOLA ALLENATORI.\l"
+	.string "Non perderò come l'altra volta.$"
 
 Route116_Text_JerryRematchDefeat:
-	.string "Hunh?\n"
-	.string "I studied diligently.$"
+	.string "Eh?\n"
+	.string "Ho studiato con impegno.$"
 
 Route116_Text_JerryPostRematch:
-	.string "I'll have to redo some courses at\n"
-	.string "the TRAINER'S SCHOOL.\l"
-	.string "If I don't, ROXANNE will be steamed.$"
+	.string "Dovrò ripetere alcuni corsi alla\n"
+	.string "SCUOLA ALLENATORI.\l"
+	.string "Altrimenti ROXANNE si arrabbierà.$"
 
 Route116_Text_KarenIntro:
 	.string "I study at school, and I study on\n"
