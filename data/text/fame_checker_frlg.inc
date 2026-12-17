@@ -849,13 +849,13 @@ gFameCheckerFlavorTextOriginLocation_Daisy5::
 	.string "QUARTISOLA$"
 
 gFameCheckerFlavorTextOriginLocation_Brock0::
-	.string "PLUMBÉOPOLI$"
+	.string "PLUMBEOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_Brock1::
-	.string "PALESTRA DI PLUMBÉOPOLI$"
+	.string "PALESTRA DI PLUMBEOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_Brock2::
-	.string "PLUMBÉOPOLI$"
+	.string "PLUMBEOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_Brock3::
 	.string "PERCORSO 4$"
@@ -864,7 +864,7 @@ gFameCheckerFlavorTextOriginLocation_Brock4::
 	.string "MONTE LUNA$"
 
 gFameCheckerFlavorTextOriginLocation_Brock5::
-	.string "MUSEO DI PLUMBÉOPOLI$"
+	.string "MUSEO DI PLUMBEOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_Misty0::
 	.string "CELESTOPOLI$"
@@ -885,22 +885,22 @@ gFameCheckerFlavorTextOriginLocation_Misty5::
 	.string "CELESTOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge0::
-	.string "ARCIOPOLI$"
+	.string "ARANCIOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge1::
-	.string "PALESTRA DI ARCIOPOLI$"
+	.string "PALESTRA DI ARANCIOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge2::
-	.string "PALESTRA DI ARCIOPOLI$"
+	.string "PALESTRA DI ARANCIOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge3::
-	.string "PALESTRA DI ARCIOPOLI$"
+	.string "PALESTRA DI ARANCIOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge4::
-	.string "PALESTRA DI ARCIOPOLI$"
+	.string "PALESTRA DI ARANCIOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge5::
-	.string "ARCIOPOLI$"
+	.string "ARANCIOPOLI$"
 
 gFameCheckerFlavorTextOriginLocation_Erika0::
 	.string "AZZURROPOLI$"
@@ -1101,7 +1101,7 @@ gFameCheckerFlavorTextOriginLocation_Giovanni5::
 	.string "MAGAZZINO ROCKET$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak0::
-	.string "SIGN$"
+	.string "CARTELLO$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak1::
 	.string "PROF. OAK$"
@@ -1122,22 +1122,22 @@ gFameCheckerFlavorTextOriginObjectName_Daisy0::
 	.string "AIDE$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy1::
-	.string "WOMAN$"
+	.string "DONNA$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy2::
-	.string "MAN$"
+	.string "UOMO$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy3::
 	.string "POKéMON JOURNAL$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy4::
-	.string "OLD LADY$"
+	.string "ANZIANA$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy5::
 	.string "POKéMON JOURNAL$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock0::
-	.string "SIGN$"
+	.string "CARTELLO$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock1::
 	.string "BROCK$"
@@ -1391,7 +1391,7 @@ gFameCheckerFlavorTextOriginObjectName_Giovanni5::
 PokemonJournal_Text_SpecialFeatureBrock::
 	.string "RIVISTA POKéMON\p"
 	.string "Edizione speciale: BROCK,\n"
-	.string "CAPOPALESTRA di PLUMBÉOPOLI!\p"
+	.string "CAPOPALESTRA di PLUMBEOPOLI!\p"
 	.string "BROCK ride raramente, ma pare che\n"
 	.string "quando comincia non riesca più a\l"
 	.string "smettere.$"
@@ -1406,7 +1406,7 @@ PokemonJournal_Text_SpecialFeatureMisty::
 PokemonJournal_Text_SpecialFeatureLtSurge::
 	.string "RIVISTA POKéMON\p"
 	.string "Edizione speciale: LT. SURGE,\n"
-	.string "CAPOPALESTRA di ARCIOPOLI!\p"
+	.string "CAPOPALESTRA di ARANCIOPOLI!\p"
 	.string "Si dice che LT. SURGE fosse un\n"
 	.string "pilota quando viveva in America.\p"
 	.string "Usava l'elettricità generata dai\n"
