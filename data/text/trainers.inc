@@ -3978,29 +3978,29 @@ Route126_Text_PabloRematchDefeat:
 	.string "Ops! Sei davvero troppo forte!\n"
 	.string "Niente male! Davvero niente male!$"
 
-Route126_Text_PabloPostRematch:
+Route126_Text_PabloPostRematch::
 	.string "Mi allenerò ancora più duramente!\n"
 	.string "Sei un grande motivatore!\l"
 	.string "Devi tornare a trovarmi!$"
 
-Route126_Text_LeonardoIntro:
+Route126_Text_LeonardoIntro::
 	.string "L'anno scorso non sapevo nemmeno\n"
 	.string "nuotare, ma ora sono un NUOTATORE\l"
 	.string "discreto.\p"
 	.string "Credo di poter fare qualsiasi cosa.$"
 
-Route126_Text_LeonardoDefeat:
+Route126_Text_LeonardoDefeat::
 	.string "Accidenti, essere troppo ambizioso\n"
-	.string "non mi ha aiutato affatto.$"
+	.string "non mi ha aiutato.$"
 
-Route126_Text_LeonardoPostBattle:
+Route126_Text_LeonardoPostBattle::
 	.string "Se ti eserciti in qualcosa,\n"
-	.string "prima o poi migliorerai.\p"
-	.string "Sei giovane: non aver paura di provare\n"
-	.string "ogni sorta di attività!$"
+	.string "diventerai sempre più bravo.\p"
+	.string "Sei giovane: non aver paura di\n"
+	.string "provare tante cose diverse!$"
 
-Route126_Text_IsobelIntro:
-	.string "Se ti entra acqua di mare nel naso,\n"
+Route126_Text_IsobelIntro::
+	.string "Quando ti entra acqua di mare nel naso,\n"
 	.string "non è terribile?$"
 
 Route126_Text_IsobelDefeat:
