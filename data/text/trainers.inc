@@ -4415,40 +4415,40 @@ Route131_Text_ReliDefeat:
 	.string "RELI: Non siamo riusciti a vincere\n"
 	.string "nemmeno lavorando insieme…$"
 
-Route131_Text_ReliPostBattle:
-	.string "RELI: Gli abitanti di PACIFIDLOG vivono\n"
+Route131_Text_ReliPostBattle::
+	.string "RELI: Gli abitanti di OROCEA vivono\n"
 	.string "in armonia con il mare e i POKéMON\l"
-	.string "fin dal giorno in cui nascono.$"
+	.string "fin dalla nascita.$"
 
-Route131_Text_ReliNotEnoughMons:
+Route131_Text_ReliNotEnoughMons::
 	.string "RELI: Non hai due POKéMON?\n"
-	.string "Allora non possiamo divertirci a lottare.$"
+	.string "Allora non possiamo lottare.$"
 
-Route131_Text_IanIntro:
-	.string "IAN: Sto dando il massimo insieme\n"
+Route131_Text_IanIntro::
+	.string "IAN: Ce la metto tutta insieme\n"
 	.string "a mia sorella!$"
 
-Route131_Text_IanDefeat:
-	.string "IAN: Mi sono impegnato al massimo con\n"
-	.string "mia sorella, ma non siamo riusciti a vincere…$"
+Route131_Text_IanDefeat::
+	.string "IAN: Mi sono impegnato con mia sorella,\n"
+	.string "ma non siamo riusciti a vincere…$"
 
-Route131_Text_IanPostBattle:
-	.string "IAN: You know how PACIFIDLOG is\n"
-	.string "a floating town?\p"
-	.string "So, wherever there is the sea,\n"
-	.string "that's a part of PACIFIDLOG!$"
+Route131_Text_IanPostBattle::
+	.string "IAN: Sai che OROCEA è una città\n"
+	.string "galleggiante?\p"
+	.string "Quindi, ovunque ci sia il mare,\n"
+	.string "quella è una parte di OROCEA!$"
 
-Route131_Text_IanNotEnoughMons:
-	.string "IAN: If you have two POKéMON,\n"
-	.string "we'll take you on!$"
+Route131_Text_IanNotEnoughMons::
+	.string "IAN: Se hai due POKéMON,\n"
+	.string "accetteremo la tua sfida!$"
 
-Route131_Text_TaliaIntro:
-	.string "If you can beat me, I'll give you some\n"
-	.string "great information!$"
+Route131_Text_TaliaIntro::
+	.string "Se riuscirai a battermi, ti darò\n"
+	.string "un'informazione molto utile!$"
 
-Route131_Text_TaliaDefeat:
+Route131_Text_TaliaDefeat::
 	.string "Oh?\n"
-	.string "Did I lose?$"
+	.string "Ho perso?$"
 
 Route131_Text_TaliaPostBattle:
 	.string "There is an odd place nearby.\n"
