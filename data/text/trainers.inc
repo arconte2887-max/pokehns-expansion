@@ -1915,87 +1915,88 @@ Route114_Text_NolanPostBattle:
 	.string "a rinunciare né alla pesca né ai POKéMON.$"
 
 Route114_Text_TyraIntro:
-	.string "TYRA: Well, sure.\n"
-	.string "I'm in the mood for it.\l"
-	.string "I'll teach you a little about POKéMON.$"
+	.string "TYRA: Certo.\n"
+	.string "Sono dell'umore giusto.\l"
+	.string "Ti insegnerò qualcosa sui POKéMON.$"
 
 Route114_Text_TyraDefeat:
-	.string "TYRA: What an amazing battle style!$"
+	.string "TYRA: Che stile di lotta incredibile!$"
 
 Route114_Text_TyraPostBattle:
-	.string "TYRA: I was teaching my junior IVY\n"
-	.string "about POKéMON.$"
+	.string "TYRA: Stavo insegnando qualcosa\n"
+	.string "sui POKéMON alla mia allieva IVY.$"
 
 Route114_Text_TyraNotEnoughMons:
-	.string "TYRA: Giggle…\n"
-	.string "If you want to battle with us, just one\l"
-	.string "POKéMON isn't enough!$"
+	.string "TYRA: Ihih…\n"
+	.string "Se vuoi lottare con noi, un solo\l"
+	.string "POKéMON non basta!$"
 
 Route114_Text_IvyIntro:
-	.string "IVY: Who taught you about POKéMON?$"
+	.string "IVY: Chi ti ha insegnato tutto\n"
+	.string "sui POKéMON?$"
 
 Route114_Text_IvyDefeat:
-	.string "IVY: What an amazing battle style!$"
+	.string "IVY: Che stile di lotta incredibile!$"
 
 Route114_Text_IvyPostBattle:
-	.string "IVY: I started training POKéMON\n"
-	.string "because TYRA, my student mentor,\l"
-	.string "taught me!$"
+	.string "IVY: Ho iniziato ad allenare POKéMON\n"
+	.string "perché TYRA, la mia mentore,\l"
+	.string "mi ha insegnato tutto!$"
 
 Route114_Text_IvyNotEnoughMons:
-	.string "IVY: Do you only have one POKéMON?\n"
-	.string "I think it must feel lonesome.$"
+	.string "IVY: Hai un solo POKéMON?\n"
+	.string "Immagino che si senta solo.$"
 
 Route114_Text_KaiIntro:
-	.string "I landed a big one!\n"
-	.string "A huge one, I tell you!$"
+	.string "Ne ho pescato uno enorme!\n"
+	.string "Davvero gigantesco!$"
 
 Route114_Text_KaiDefeat:
-	.string "What was that about?\n"
-	.string "Did mine lose in size?$"
+	.string "Che è successo?\n"
+	.string "Il mio era più piccolo?$"
 
 Route114_Text_KaiPostBattle:
-	.string "Okay!\n"
-	.string "I'll just fish me a bigger one!$"
+	.string "Bene!\n"
+	.string "Ne pescherò uno ancora più grande!$"
 
 Route114_Text_CharlotteIntro:
-	.string "Me!\n"
-	.string "I'm not just a pretty face!$"
+	.string "Io!\n"
+	.string "Non sono solo un bel visino!$"
 
 Route114_Text_CharlotteDefeat:
-	.string "That wasn't cute in the least!$"
+	.string "Non è stato affatto carino!$"
 
 Route114_Text_CharlottePostBattle:
-	.string "I don't want a POKéMON that's\n"
-	.string "just cute.\p"
-	.string "I adore cute ones that have a quirk\n"
-	.string "or two!$"
+	.string "Non voglio un POKéMON che sia\n"
+	.string "solo carino.\p"
+	.string "Adoro quelli adorabili che hanno\n"
+	.string "anche qualche particolarità!$"
 
 Route114_Text_AngelinaIntro:
-	.string "Have you made your POKéMON evolve\n"
-	.string "very much?$"
+	.string "Hai fatto evolvere spesso i tuoi\n"
+	.string "POKéMON?$"
 
 Route114_Text_AngelinaDefeat:
-	.string "Oh, I see.\n"
-	.string "That's good to know.$"
+	.string "Oh, capisco.\n"
+	.string "È interessante.$"
 
 Route114_Text_AngelinaPostBattle:
-	.string "Some POKéMON change so much when\n"
-	.string "they evolve, it's startling!$"
+	.string "Alcuni POKéMON cambiano così tanto\n"
+	.string "quando si evolvono da sorprendere!$"
 
 Route115_Text_TimothyIntro:
 	.string "Hm…\n"
-	.string "You seem rather capable…\l"
-	.string "Let me keep you company!$"
+	.string "Sembri piuttosto capace…\l"
+	.string "Lascia che ti faccia compagnia!$"
 
 Route115_Text_TimothyDefeat:
-	.string "You're much stronger than\n"
-	.string "I'd imagined!$"
+	.string "Sei molto più forte di quanto\n"
+	.string "immaginassi!$"
 
 Route115_Text_TimothyPostBattle:
-	.string "There is no such thing as a born genius.\n"
-	.string "It all depends on effort!\l"
-	.string "That is what I believe…$"
+	.string "Non esistono geni nati tali.\n"
+	.string "Tutto dipende dall'impegno!\l"
+	.string "È ciò in cui credo…$"
 
 Route115_Text_TimothyRegister:
 	.string "Hmm… A loss this thorough has been\n"
