@@ -124,7 +124,7 @@ MortyText_ShadowBallSpeech:
 	.string "Usala se ti è utile.$"
 
 MortyFightDoneText:
-	.string "I see...\p"
+	.string "Capisco...\p"
 	.string "Il tuo viaggio ti ha portato in\n"
 	.string "luoghi lontani.\p"
 	.string "Hai visto più cose di quante io\n"
@@ -133,7 +133,7 @@ MortyFightDoneText:
 
 MortyRematchText:
 	.string "Ah, il CAMPIONE di JOHTO!\n"
-	.string "Good of you to come.\p"
+	.string "Sono lieto che tu sia venuto.\p"
 	.string "Hai dimostrato forza e abilità,\n"
 	.string "ma sei migliorato da quando abbiamo\l"
 	.string "lottato l'ultima volta?\p"
