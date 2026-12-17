@@ -27,21 +27,21 @@ OlivineCity_House1_EventScript_TradeCompleted::
 	end
 
 OlivineCity_House1_Text_YouWillTradeWontYou:
-	.string "I collect POKéMON!\n"
-	.string "Do you have a {STR_VAR_1}?\p"
-	.string "Want to trade it for my\n"
+	.string "Colleziono POKéMON!\n"
+	.string "Hai un {STR_VAR_1}?\p"
+	.string "Vuoi scambiarlo con il mio\n"
 	.string "{STR_VAR_2}?$"
 
 OlivineCity_House1_Text_MonYouTakeCare:
-	.string "Yay! I got myself {STR_VAR_1}!\p"
-	.string "{STR_VAR_2}, you take care!$"
+	.string "Evviva! Ho ottenuto {STR_VAR_1}!\p"
+	.string "{STR_VAR_2}, abbi cura di te!$"
 
 OlivineCity_House1_Text_ThisIsntAMon:
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "Ehm, no, non credo.\n"
+	.string "Quello non è un {STR_VAR_1}.$"
 
 OlivineCity_House1_Text_YouWontTradeMe:
-	.string "You don't want to trade? Aww...$"
+	.string "Non vuoi scambiare? Uffa...$"
 
 OlivineCity_House1_Text_After:
-	.string "Hi, how's my old VOLTORB doing?$"
+	.string "Ciao, come sta il mio vecchio VOLTORB?$"
