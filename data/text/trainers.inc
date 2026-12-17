@@ -4304,116 +4304,116 @@ Route129_Text_TishaPostBattle:
 	.string "con calma.$"
 
 Route129_Text_ClarenceIntro:
-	.string "Surfing isn't as easy as it seems,\n"
-	.string "isn't that right?$"
+	.string "Fare SURF non è facile come sembra,\n"
+	.string "non è vero?$"
 
 Route129_Text_ClarenceDefeat:
-	.string "Winning sure isn't easy.$"
+	.string "Vincere non è affatto facile.$"
 
 Route129_Text_ClarencePostBattle:
-	.string "You have your sights on the POKéMON\n"
-	.string "LEAGUE? Keep at it!$"
+	.string "Punti alla LEGA POKéMON?\n"
+	.string "Continua così!$"
 
 Route130_Text_RodneyIntro:
-	.string "What a surprise! I didn't expect to\n"
-	.string "see a TRAINER out in the sea.\p"
-	.string "I think we should battle!$"
+	.string "Che sorpresa! Non mi aspettavo di\n"
+	.string "vedere un ALLENATORE in mare.\p"
+	.string "Direi che dovremmo lottare!$"
 
 Route130_Text_RodneyDefeat:
-	.string "This kid's awfully tough…$"
+	.string "Questo ragazzino è davvero forte…$"
 
 Route130_Text_RodneyPostBattle:
-	.string "Your eyes have that look of someone\n"
-	.string "who's experienced harsh challenges\l"
-	.string "and won. It suits you well!$"
+	.string "Hai lo sguardo di chi ha affrontato\n"
+	.string "sfide difficili e ne è uscito vincitore.\l"
+	.string "Ti dona molto!$"
 
 Route130_Text_KatieIntro:
-	.string "In the deep blue sea,\n"
-	.string "my shattered blue heart finds\l"
-	.string "comfort among waves.$"
+	.string "Nel profondo mare blu,\n"
+	.string "il mio cuore spezzato trova\l"
+	.string "conforto tra le onde.$"
 
 Route130_Text_KatieDefeat:
-	.string "Like the vast blue sea,\n"
-	.string "the world of POKéMON spans\l"
-	.string "depths beyond belief.$"
+	.string "Come il vasto mare blu,\n"
+	.string "il mondo dei POKéMON nasconde\l"
+	.string "profondità incredibili.$"
 
 Route130_Text_KatiePostBattle:
-	.string "The world's children dream\n"
-	.string "of one day becoming\l"
-	.string "the POKéMON CHAMPION.$"
+	.string "I bambini di tutto il mondo sognano\n"
+	.string "di diventare un giorno\l"
+	.string "CAMPIONI POKéMON.$"
 
 Route130_Text_SantiagoIntro:
-	.string "Floating on the open sea like this…\n"
-	.string "It's peaceful.$"
+	.string "Galleggiare così in mare aperto…\n"
+	.string "È rilassante.$"
 
 Route130_Text_SantiagoDefeat:
-	.string "I needed to be a little less peaceful!$"
+	.string "Avrei dovuto essere un po' meno rilassato!$"
 
 Route130_Text_SantiagoPostBattle:
-	.string "Swimming and battling like this…\n"
-	.string "I'm one happy guy…$"
+	.string "Nuotare e lottare in questo modo…\n"
+	.string "Sono un uomo felice…$"
 
 Route131_Text_RichardIntro:
-	.string "The sea is teeming with POKéMON.\n"
-	.string "It's not easy swimming, I tell you.$"
+	.string "Il mare pullula di POKéMON.\n"
+	.string "Ti assicuro che nuotare non è facile.$"
 
 Route131_Text_RichardDefeat:
-	.string "POKéMON raised by TRAINERS are\n"
-	.string "seriously tough…$"
+	.string "I POKéMON allevati dagli ALLENATORI\n"
+	.string "sono davvero forti…$"
 
 Route131_Text_RichardPostBattle:
-	.string "Gasp… Gasp…\n"
-	.string "I'm wiped out…\p"
-	.string "The going's easy. It's the leaving\n"
-	.string "that's the hard part.\p"
-	.string "Will I have any energy left to make\n"
-	.string "the return trip?$"
+	.string "Ans… ans…\n"
+	.string "Sono esausto…\p"
+	.string "La parte facile è andare avanti.\n"
+	.string "Quella difficile è tornare indietro.\p"
+	.string "Mi resteranno le energie per il viaggio\n"
+	.string "di ritorno?$"
 
 Route131_Text_HermanIntro:
-	.string "The sea… The sea… The sea…\n"
-	.string "The sea as far as these eyes can see!\l"
-	.string "I'm sick and tired of the sea!$"
+	.string "Il mare… Il mare… Il mare…\n"
+	.string "Mare a perdita d'occhio!\l"
+	.string "Sono stufo marcio del mare!$"
 
 Route131_Text_HermanDefeat:
 	.string "Bleah!$"
 
 Route131_Text_HermanPostBattle:
-	.string "Bored I am by the sea, but swim I must.\p"
-	.string "I'm a born swimmer!\n"
-	.string "That's what I am.$"
+	.string "Il mare mi annoia, ma devo nuotare.\p"
+	.string "Sono nato per nuotare!\n"
+	.string "Ecco cosa sono.$"
 
 Route131_Text_SusieIntro:
-	.string "Hi, sweetie, wait!\n"
-	.string "We should battle, you and I!$"
+	.string "Ehi, tesoro, aspetta!\n"
+	.string "Dovremmo lottare, tu e io!$"
 
 Route131_Text_SusieDefeat:
-	.string "You're tough in spite of the way\n"
-	.string "you look!$"
+	.string "Sei forte, nonostante il tuo aspetto!$"
 
 Route131_Text_SusiePostBattle:
-	.string "Did you see a guy over there who whines\n"
-	.string "that he's bored of the sea?\p"
-	.string "That's all talk.\n"
-	.string "He's hopelessly in love with the sea!$"
+	.string "Hai visto quel tipo laggiù che si lamenta\n"
+	.string "di essere stufo del mare?\p"
+	.string "Sono solo parole.\n"
+	.string "È innamorato del mare fino al collo!$"
 
 Route131_Text_KaraIntro:
-	.string "Why do men love bathing suits so much?\p"
-	.string "They all ogle me!$"
+	.string "Perché agli uomini piacciono tanto\n"
+	.string "i costumi da bagno?\p"
+	.string "Mi fissano tutti!$"
 
 Route131_Text_KaraDefeat:
-	.string "I'm out of my depth!$"
+	.string "Sono fuori dalla mia portata!$"
 
 Route131_Text_KaraPostBattle:
-	.string "Maybe it's not my bathing suit that\n"
-	.string "makes men look. It must be my beauty!$"
+	.string "Forse non è il costume da bagno a\n"
+	.string "farli guardare. Dev'essere la mia bellezza!$"
 
 Route131_Text_ReliIntro:
-	.string "RELI: We'll work together as siblings\n"
-	.string "to take you on!$"
+	.string "RELI: Lavoreremo insieme come fratelli\n"
+	.string "per affrontarti!$"
 
 Route131_Text_ReliDefeat:
-	.string "RELI: We couldn't win even though we\n"
-	.string "worked together…$"
+	.string "RELI: Non siamo riusciti a vincere\n"
+	.string "nemmeno lavorando insieme…$"
 
 Route131_Text_ReliPostBattle:
 	.string "RELI: The people of PACIFIDLOG are\n"
