@@ -182,27 +182,27 @@ GoldenrodCity_DepartmentStoreBasement_Movement_Boulder3:
 
 
 GoldenrodDeptStore_Text_BlackBeltMove:
-	.string "MACHOKE, help us move that boulder!$"
+	.string "MACHOKE, aiutaci a spostare quel masso!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt1:
-    .string "Hey, kid! You're holding us up!\p"
-    .string "Our policy is to work behind the\n"
-    .string "scenes where no one can see us!$"
+    .string "Ehi, ragazzo! Ci stai rallentando!\p"
+    .string "La nostra regola è lavorare dietro le\n"
+    .string "quinte, dove nessuno può vederci!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt2:
-    .string "I lose my passion for work if\n"
-    .string "someone's watching.\p"
-    .string "Come on, kid, scoot!$"
+    .string "Perdo la voglia di lavorare se\n"
+    .string "qualcuno mi guarda.\p"
+    .string "Forza, ragazzo, spostati!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt3:
     .string "Oohah! Oohah!\p"
-    .string "What do you need kid?\l"
-    .string "I'm working here!$"
+    .string "Che cosa ti serve, ragazzo?\l"
+    .string "Sto lavorando!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt3After:
     .string "Oohah! Oohah!\p"
-    .string "The stuff on the ground's junk.\p"
-    .string "Take it if you want it!$"
+    .string "La roba per terra è spazzatura.\p"
+    .string "Prendila, se la vuoi!$"
 
 GoldenrodDeptStore_Text_B1FMachoke:
     .string "MACHOKE: Maaacho!$"
