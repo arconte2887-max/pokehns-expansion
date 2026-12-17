@@ -35,17 +35,17 @@ VioletCity_House1_EventScript_TradeCompleted::
 	end
 
 VioletCity_House1_Text_YouWillTradeWontYou:
-	.string "Colleziono POKéMON!\\n"
-	.string "Hai un {STR_VAR_1}?\\p"
+	.string "Colleziono POKéMON!\n"
+	.string "Hai un {STR_VAR_1}?\p"
 	.string "Ti andrebbe di scambiarlo con il mio\n"
 	.string "{STR_VAR_2}?$"
 
 VioletCity_House1_Text_MonYouTakeCare:
-	.string "Evviva! Ora ho {STR_VAR_1}!\\p"
+	.string "Evviva! Ora ho {STR_VAR_1}!\p"
 	.string "{STR_VAR_2}, abbi cura di te!$"
 
 VioletCity_House1_Text_ThisIsntAMon:
-	.string "Eh, no, non credo proprio.\\n"
+	.string "Eh, no, non credo proprio.\n"
 	.string "Quello non è un {STR_VAR_1}.$"
 
 VioletCity_House1_Text_YouWontTradeMe:
@@ -56,7 +56,7 @@ VioletCity_House1_Text_After:
 
 VioletCity_House1_Text_PokefanM:
 	.string "Un POKéMON ottenuto tramite scambio\n"
-	.string "cresce più in fretta.\\p"
+	.string "cresce più in fretta.\p"
 	.string "Ma se non hai la MEDAGLIA giusta,\n"
 	.string "potrebbe disobbedirti.$"
 
