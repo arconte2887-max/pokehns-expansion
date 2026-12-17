@@ -297,7 +297,7 @@ Route39_Text_PokefanMDerekAfter:
 	.string "Non ho intenzione di ascoltare le tue\n"
 	.string "vanterie!\p"
 	.string "Noi POKé FAN abbiamo una regola:\n"
-	.string "of not listening to vanterie!$"
+	.string "non ascoltiamo chi si vanta!$"
 
 Route39_EventScript_Ruth::
 	trainerbattle_single TRAINER_RUTH_HNS, Route39_Text_PokefanFRuthSeen, Route39_Text_PokefanFRuthBeaten
@@ -328,14 +328,14 @@ Route39_Text_PsychicNormanSeen:
 
 Route39_Text_PsychicNormanBeaten:
 	.string "Oh, i tuoi POKéMON hanno\n"
-	.string "del potenziale.$"
+	.string "."
 
 Route39_Text_PsychicNormanAfter:
 	.string "Sai che i POKéMON hanno\n"
 	.string "abilità diverse?\p"
 	.string "Anche le persone sono così.\n"
-	.string "Ognuno ha un potenziale\l"
-	.string "del potenziale.$"
+	.string "Ognuno ha un potenziale diverso\l"
+	.string "."
 
 Route39_EventScript_Jamie::
 	trainerbattle_single TRAINER_JAMIE_HNS, Route39_Text_PokefanFJaimeSeen, Route39_Text_PokefanFJaimeBeaten
@@ -402,7 +402,7 @@ Route39_Text_DerekRegister:
 	.string "Non ho intenzione di ascoltare le tue\n"
 	.string "vanterie!\p"
 	.string "Noi POKé FAN abbiamo una regola:\n"
-	.string "of not listening to vanterie!$"
+	.string "non ascoltiamo chi si vanta!$"
 
 Route39_Text_DerekHasItem:
 	.string "Ehi! Stavo mostrando il mio\n"
