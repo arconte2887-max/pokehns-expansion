@@ -16,11 +16,11 @@ GoldenrodDeptStore6_EventScript_Whitney::
 	end
 
 GoldenrodDeptStore6_Text_Whitney:
-	.string "{PLAYER}! Fancy seeing you here!\p"
-	.string "I'm picking up something for\n"
-	.string "my MILTANK.\p"
-	.string "If you want another battle, come to\n"
-	.string "the FIGHTING DOJO!$"
+	.string "{PLAYER}! Che sorpresa trovarti qui!\p"
+	.string "Sto comprando qualcosa per\n"
+	.string "la mia MILTANK.\p"
+	.string "Se vuoi un'altra lotta, vieni al\n"
+	.string "DOJO KARATE!$"
 
 GoldenrodCity_DepartmentStore_6F_EventScript_Jose::
 	lock
@@ -48,24 +48,24 @@ GoldenrodCity_DepartmentStore_6F_EventScript_TradeCompleted::
 	end
 
 GoldenrodCity_DepartmentStore_6F_Text_YouWillTradeWontYou:
-	.string "I collect POKéMON!\n"
-	.string "Do you have a {STR_VAR_1}?\p"
-	.string "Want to trade it for my\n"
+	.string "Colleziono POKéMON!\n"
+	.string "Hai un {STR_VAR_1}?\p"
+	.string "Vuoi scambiarlo con il mio\n"
 	.string "{STR_VAR_2}?$"
 
 GoldenrodCity_DepartmentStore_6F_Text_MonYouTakeCare:
-	.string "Yay! I got myself {STR_VAR_1}!\p"
-	.string "{STR_VAR_2}, you take care!$"
+	.string "Evviva! Ho ottenuto {STR_VAR_1}!\p"
+	.string "{STR_VAR_2}, abbi cura di te!$"
 
 GoldenrodCity_DepartmentStore_6F_Text_ThisIsntAMon:
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "Ehm, no, non credo.\n"
+	.string "Quello non è un {STR_VAR_1}.$"
 
 GoldenrodCity_DepartmentStore_6F_Text_YouWontTradeMe:
-	.string "You don't want to trade? Aww...$"
+	.string "Non vuoi scambiare? Uffa...$"
 
 GoldenrodCity_DepartmentStore_6F_Text_After:
-	.string "Hi, how's my old MACHOP doing?$"
+	.string "Ciao, come sta il mio vecchio MACHOP?$"
 
 
 GoldenrodDeptStore6_EventScript_Lass::
@@ -93,19 +93,19 @@ GoldenrodDeptStore6_EventScript_Sign::
 	end
 
 GoldenrodDeptStore_Text_6FLass:
-    .string "Do you listen to LUCKY CHANNEL?\p"
-    .string "They say if you want to win,\n"
-	.string "you should trade POKéMON with as\l"
-    .string "many people as possible to get\l"
-    .string "different ID numbers.\p"
-	.string "However, trading isn't as widely\n"
-	.string "available as it once was.$"
+    .string "Ascolti il CANALE FORTUNA?\p"
+    .string "Si dice che, se vuoi vincere,\n"
+	.string "dovresti scambiare POKéMON con quante\l"
+    .string "più persone possibile per ottenere\l"
+    .string "numeri ID diversi.\p"
+	.string "Tuttavia, gli scambi non sono più\n"
+	.string "diffusi come un tempo.$"
 
 GoldenrodDeptStore_Text_6FSuperNerd:
-    .string "If you're tired, try the vending\n"
-    .string "machine's drinks.\p"
-    .string "Your POKéMON will love them too.$"
+    .string "Se sei stanco, prova le bevande del\n"
+    .string "distributore automatico.\p"
+    .string "Piaceranno anche ai tuoi POKéMON.$"
 
 GoldenrodDeptStore_Text_6FDirectory:
-    .string "Take a Break from Shopping!\p"
-    .string "6F TRANQUIL SQUARE$"
+    .string "Fai una pausa dagli acquisti!\p"
+    .string "6° PIANO: PIAZZETTA RELAX$"
