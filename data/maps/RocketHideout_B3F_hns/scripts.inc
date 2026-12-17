@@ -274,7 +274,7 @@ RocketHideout_B3F_Text_B3FLockedDoorNeedsPassword:
 
 RocketHideout_B3F_Text_B3FLockedDoorOpenSesame:
     .string "La porta è chiusa…\p"
-    .string "{PLAYER} entered the two password.\p"
+    .string "{PLAYER} ha inserito le due password.\p"
     .string "La porta si è aperta!$"
 
 RocketHideout_B3F_Text_Rival:
@@ -572,7 +572,7 @@ RocketHideout_B3F_Text_PetrelDisbelief:
     .string "...Eh?\n"
     .string "Non ho per niente la voce\l"
     .string "di GIOVANNI?\p"
-    .string "I don't even look like di GIOVANNI?\n"
+    .string "Non assomiglio nemmeno a GIOVANNI?\n"
     .string "Com'è possibile? Ho lavorato così duramente\l"
     .string "per imitarlo!$"
 
@@ -657,7 +657,7 @@ RocketHideout_B3F_Text_GruntM28Seen:
     .string "stanza del capo!$"
 
 RocketHideout_B3F_Text_GruntM28Beaten:
-    .string "Ih ih ih! You're good!$"
+    .string "Ih ih ih! Sei bravo!$"
 
 RocketHideout_B3F_Text_GruntM28After:
     .string "Ih ih ih!\p"
@@ -671,7 +671,7 @@ RocketHideout_B3F_Text_ScientistRossSeen:
     .string "punito.$"
 
 RocketHideout_B3F_Text_ScientistRossBeaten:
-    .string "A mere tactical error cost $"
+    .string "Mi è costato caro un semplice errore tattico…"
 
 RocketHideout_B3F_Text_ScientistRossAfter:
     .string "Un segnale radio che fa impazzire\n"
