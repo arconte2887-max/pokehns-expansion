@@ -591,88 +591,88 @@ Route106_Text_KylaDefeated:
 	.string "Per caso hai lottato senza impegnarti?$"
 
 Route106_Text_KylaPostBattle:
-	.string "Drifting along with the waves…\n"
-	.string "I love it! Why don't you give it a try?$"
+	.string "Lasciarsi trasportare dalle onde…\n"
+	.string "Lo adoro! Perché non provi anche tu?$"
 
 Route107_Text_DarrinIntro:
-	.string "Yawn…\p"
-	.string "I must have drifted off to sleep while\n"
-	.string "I was drifting in the waves.$"
+	.string "Sbadiglio…\p"
+	.string "Devo essermi addormentato mentre\n"
+	.string "mi lasciavo cullare dalle onde.$"
 
 Route107_Text_DarrinDefeated:
-	.string "Ahaha, I lost…\n"
-	.string "I'll take a snooze, I think…$"
+	.string "Ahaha, ho perso…\n"
+	.string "Credo che farò un pisolino…$"
 
 Route107_Text_DarrinPostBattle:
-	.string "Floating and being rocked by\n"
-	.string "the waves--it's like sleeping in\l"
-	.string "a plush, comfy bed.$"
+	.string "Galleggiare e farsi cullare dalle\n"
+	.string "onde è come dormire in un letto\l"
+	.string "morbido e comodo.$"
 
 Route107_Text_TonyIntro:
-	.string "The sea is like my backyard.\n"
-	.string "Let's battle!$"
+	.string "Il mare è come il mio cortile.\n"
+	.string "Lottiamo!$"
 
 Route107_Text_TonyDefeated:
-	.string "I lost on my home field…\n"
-	.string "I'm in shock!$"
+	.string "Ho perso sul mio terreno…\n"
+	.string "Sono sconvolto!$"
 
 Route107_Text_TonyPostBattle:
-	.string "I swim the seas with a heart full of\n"
-	.string "dreams…\p"
-	.string "It's a song!\n"
-	.string "Anyways, I'm swimming some more.$"
+	.string "Nuoto nei mari con il cuore pieno\n"
+	.string "di sogni…\p"
+	.string "Sembra una canzone!\n"
+	.string "Comunque, continuerò a nuotare.$"
 
 Route107_Text_TonyRegister:
-	.string "You've shocked me to the bone!\n"
-	.string "Well, so you won't forget me…$"
+	.string "Mi hai sconvolto fin nel profondo!\n"
+	.string "Così non ti dimenticherai di me…$"
 
 Route107_Text_TonyRematchIntro:
-	.string "Swimming in the big, wide sea,\n"
-	.string "my POKéMON has grown stronger!$"
+	.string "Nuotando nel vasto mare,\n"
+	.string "i miei POKéMON sono diventati più forti!$"
 
 Route107_Text_TonyRematchDefeated:
-	.string "What a shock!\p"
-	.string "My POKéMON has gotten stronger, but\n"
-	.string "I stayed weak as a TRAINER!$"
+	.string "Che shock!\p"
+	.string "I miei POKéMON sono più forti, ma\n"
+	.string "io sono rimasto un debole ALLENATORE!$"
 
 Route107_Text_TonyRematchPostBattle:
-	.string "What you learn in battle makes you\n"
-	.string "a stronger TRAINER.\l"
-	.string "The waves taught me that.$"
+	.string "Ciò che impari nelle lotte ti rende\n"
+	.string "un ALLENATORE più forte.\l"
+	.string "Me lo hanno insegnato le onde.$"
 
 Route107_Text_DeniseIntro:
-	.string "Do you know a little town called\n"
-	.string "DEWFORD?$"
+	.string "Conosci una cittadina chiamata\n"
+	.string "BLURUVIA?$"
 
 Route107_Text_DeniseDefeated:
-	.string "I hate this!$"
+	.string "Odio tutto questo!$"
 
 Route107_Text_DenisePostBattle:
-	.string "A weird saying is getting really\n"
-	.string "trendy at DEWFORD HALL.$"
+	.string "Un'espressione strana sta diventando\n"
+	.string "molto popolare alla SALA di BLURUVIA.$"
 
 Route107_Text_BethIntro:
-	.string "Did you want to battle me?\n"
-	.string "Sure, I'll go with you!$"
+	.string "Volevi lottare con me?\n"
+	.string "Va bene, accetto!$"
 
 Route107_Text_BethDefeated:
-	.string "I wasn't good enough for you.$"
+	.string "Non sono stata alla tua altezza.$"
 
 Route107_Text_BethPostBattle:
-	.string "I think you're going to keep getting\n"
-	.string "better. I'll go for it, too!$"
+	.string "Credo che continuerai a migliorare.\n"
+	.string "Mi impegnerò anch'io!$"
 
 Route107_Text_LisaIntro:
-	.string "LISA: We challenge you as a sister\n"
-	.string "and brother!$"
+	.string "LISA: Ti sfidiamo come fratello\n"
+	.string "e sorella!$"
 
 Route107_Text_LisaDefeated:
-	.string "LISA: Awesome.\n"
-	.string "You're in a different class of tough.$"
+	.string "LISA: Fantastico.\n"
+	.string "Sei di un'altra categoria!$"
 
 Route107_Text_LisaPostBattle:
-	.string "LISA: Do you have any friends who\n"
-	.string "would go to the beach with you?$"
+	.string "LISA: Hai amici che verrebbero\n"
+	.string "in spiaggia con te?$"
 
 Route107_Text_LisaNotEnoughPokemon:
 	.string "LISA: If you want to battle with us,\n"
