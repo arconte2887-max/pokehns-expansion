@@ -17,18 +17,18 @@ Route30_House_EventScript_BaldMan2::
 	end
 
 Route30_BerryHouse_Text_MonEatBerries:
-	.string "When you follow that path up north,\n"
-	.string "you will see MR. POKéMON’s house.\p"
-	.string "But before you go, allow me to\n"
-	.string "tell you about BERRIES!\p"
-	.string "POKéMON get healthier by eating\n"
-	.string "BERRIES.\p"
-	.string "They can even eat BERRIES\n"
-	.string "they're holding in battle.\p"
-	.string "BERRIES can also be turned into\n"
-	.string "BALLS by KURT in AZALEA TOWN.\p"
-	.string "Here. I'll share one with you!$"
+	.string "Se segui il sentiero verso nord,\n"
+	.string "troverai la casa di MR. POKéMON.\p"
+	.string "Ma prima che tu vada, lascia che ti\n"
+	.string "parli delle BACCHE!\p"
+	.string "I POKéMON recuperano energie mangiando\n"
+	.string "BACCHE.\p"
+	.string "Possono mangiare le BACCHE anche\n"
+	.string "durante la lotta, se le tengono.\p"
+	.string "Le BACCHE possono anche essere trasformate in\n"
+	.string "BALL da FRANZ ad AZALINA.\p"
+	.string "Tieni, te ne regalo una!$"
 
 Route30_BerryHouse_Text_CheckTrees:
-	.string "Check trees for BERRIES.\n"
-	.string "They grow back after a few hours.$"
+	.string "Cerca le BACCHE sugli alberi.\n"
+	.string "Ricrescono dopo qualche ora.$"
