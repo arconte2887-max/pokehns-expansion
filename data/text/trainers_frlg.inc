@@ -442,64 +442,64 @@ Route17_Text_RaulRematchIntro::
 	.string "in fretta lottando contro i ragazzini.$"
 
 Route17_Text_IsaiahRematchIntro::
-	.string "I'm mighty proud of my bod, kiddo.\n"
-	.string "Come on!$"
+	.string "Sono molto fiero del mio fisico, ragazzo.\n"
+	.string "Dai, fatti sotto!$"
 
 Route17_Text_VirgilRematchIntro::
-	.string "You out for a stroll?$"
+	.string "Sei uscito a fare una passeggiata?$"
 
 Route17_Text_BillyRematchIntro::
-	.string "We're BIKERS!\n"
-	.string "We rule the roads, man!$"
+	.string "Siamo CENTAURI!\n"
+	.string "La strada è nostra, amico!$"
 
 Route17_Text_NikolasRematchIntro::
-	.string "VOLTORB's going to seriously\n"
-	.string "electrify you today!$"
+	.string "Oggi VOLTORB ti darà una bella\n"
+	.string "scossa!$"
 
 Route17_Text_ZeekRematchIntro::
-	.string "I leveled up my POKéMON, but it\n"
-	.string "absolutely won't evolve. Why?$"
+	.string "Ho fatto salire di livello il mio\n"
+	.string "POKéMON, ma non vuole evolversi. Perché?$"
 
 Route17_Text_JamalRematchIntro::
-	.string "Gaah! I really need to exercise\n"
-	.string "and seriously trim some flab!$"
+	.string "Gaah! Dovrei proprio fare esercizio\n"
+	.string "e perdere un po' di ciccia!$"
 
 Route17_Text_CoreyRematchIntro::
-	.string "Be a rebel!$"
+	.string "Sii ribelle!$"
 
 Route17_Text_JaxonRematchIntro::
-	.string "Yep, that's a nice BIKE!\n"
-	.string "How's it handle?$"
+	.string "Già, bella BICI!\n"
+	.string "Come si guida?$"
 
 Route17_Text_WilliamRematchIntro::
-	.string "Get lost, kid!\n"
-	.string "I'm bushed!$"
+	.string "Sparisci, ragazzino!\n"
+	.string "Sono esausto!$"
 
 Route18_Text_WiltonRematchIntro::
-	.string "I've been checking every grassy\n"
-	.string "area for new POKéMON.\p"
-	.string "But it's not always easy…$"
+	.string "Sto controllando ogni zona erbosa\n"
+	.string "in cerca di nuovi POKéMON.\p"
+	.string "Ma non è sempre facile…$"
 
 Route18_Text_RamiroRematchIntro::
 	.string "Koorukukukoo!\n"
-	.string "Is my birdcall getting better?$"
+	.string "Il mio richiamo per uccelli sta migliorando?$"
 
 Route18_Text_JacobRematchIntro::
-	.string "I warned you before, this is my\n"
-	.string "turf!\p"
-	.string "I don't want you coming around.$"
+	.string "Te l'avevo già detto: questo è\n"
+	.string "il mio territorio!\p"
+	.string "Non voglio che tu venga qui.$"
 
 Route19_Text_RichardRematchIntro::
-	.string "I'm almost warmed up to go\n"
-	.string "out for a swim.$"
+	.string "Mi sto quasi scaldando per andare\n"
+	.string "a fare una nuotata.$"
 
 Route19_Text_ReeceRematchIntro::
-	.string "Wait! Slow down!\n"
-	.string "What if you have a heart attack?$"
+	.string "Aspetta! Rallenta!\n"
+	.string "E se ti venisse un infarto?$"
 
 Route19_Text_MatthewRematchIntro::
-	.string "I love swimming!\n"
-	.string "I guess you're the surfing type.$"
+	.string "Adoro nuotare!\n"
+	.string "Tu invece sembri il tipo da surf.$"
 
 Route19_Text_DouglasRematchIntro::
 	.string "What's beyond the horizon?\n"
