@@ -131,12 +131,12 @@ Route39_Text_FarmerFHealedMiltank:
 	.string "Ecco qualcosa per ringraziarti.$"
 
 Route39_Text_FarmerFSnatchSpeech:
-	.string "Questa è la MT SCARICA.\p"
+	.string "Questa è la MT SCIPPO.\p"
 	.string "È una mossa astuta che permette\n"
 	.string "a un POKéMON di rubare la mossa del nemico\l"
 	.string "proprio prima che venga usata.\p"
 	.string "Se più POKéMON usano\n"
-	.string "SCARICA, soltanto il più lento\l"
+	.string "SCIPPO, soltanto il più lento\l"
 	.string "riuscirà a rubare la mossa.\p"
 	.string "Usala con astuzia, caro. Il tempismo\n"
 	.string "è tutto.$"
