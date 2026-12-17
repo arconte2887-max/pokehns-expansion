@@ -148,8 +148,7 @@ Route35_Text_PicnickerKimBeaten:
 	.string "Oh. Non sono riuscita a vincere…$"
 
 Route35_Text_PicnickerKimAfter:
-	.string "Le MEDAGLIE della PALESTRA sono belle. Le colleziono.\n"
-	.string "$"
+	.string "Le MEDAGLIE della PALESTRA sono belle. Le colleziono.$"
 
 Route35_Text_BirdKeeperBryanSeen:
 	.string "Che tipo di BALL usi?$"
