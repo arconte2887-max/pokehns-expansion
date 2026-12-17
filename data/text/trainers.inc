@@ -4643,12 +4643,12 @@ Route133_Text_MollieDefeat:
 	.string "ma una sconfitta fa sempre male.$"
 
 Route133_Text_MolliePostBattle:
-	.string "Continua così, giovanotto. Potrai\n"
-	.string "diventare come me e mio marito.$"
+	.string "Continua così, giovanotto.\n"
+	.string "Così diventerai come me e mio marito.$"
 
 Route133_Text_ConorIntro:
-	.string "I giovani seguono troppo volentieri\n"
-	.string "la corrente. Non hanno una direzione.$"
+	.string "I giovani si lasciano trascinare\n"
+	.string "troppo dalla corrente. Non hanno una meta.$"
 
 Route133_Text_ConorDefeat:
 	.string "Hai uno scopo ben preciso.$"
@@ -4658,15 +4658,15 @@ Route133_Text_ConorPostBattle:
 	.string "Non perdere la tua strada crescendo.$"
 
 Route134_Text_JackIntro:
-	.string "Anche i POKéMON capaci di nuotare\n"
+	.string "Anche i POKéMON che sanno nuotare\n"
 	.string "vengono trascinati dalle forti correnti.$"
 
 Route134_Text_JackDefeat:
 	.string "Aiyeeeeh!$"
 
 Route134_Text_JackPostBattle:
-	.string "Credo che i POKéMON amino le forti\n"
-	.string "correnti che scorrono da queste parti.$"
+	.string "Credo che ai POKéMON piacciano\n"
+	.string "le forti correnti di queste parti.$"
 
 Route134_Text_LaurelIntro:
 	.string "I miei LUVDISC cercano una lotta\n"
@@ -4677,18 +4677,18 @@ Route134_Text_LaurelDefeat:
 
 Route134_Text_LaurelPostBattle:
 	.string "C'è un collezionista che cerca\n"
-	.string "le SQUAME di LUVDISC.$"
+	.string "le SQUAME dei LUVDISC.$"
 
 Route134_Text_AlexIntro:
-	.string "Bene! Basta riposare, squadra!\n"
-	.string "È ora di lottare!$"
+	.string "Bene, ragazzi! Basta riposare!\n"
+	.string "È ora di una lotta!$"
 
 Route134_Text_AlexDefeat:
 	.string "Sono di nuovo esausto…$"
 
 Route134_Text_AlexPostBattle:
-	.string "I miei POKéMON VOLANTI si stancano\n"
-	.string "in fretta dopo un lungo volo…$"
+	.string "I miei POKéMON UCCELLO si stancano\n"
+	.string "facilmente dopo un lungo volo…$"
 
 Route134_Text_HitoshiIntro:
 	.string "Sei un ALLENATORE POKéMON.\n"
@@ -4703,8 +4703,8 @@ Route134_Text_HitoshiPostBattle:
 	.string "ho perso. Mi vergogno profondamente…$"
 
 Route134_Text_AaronIntro:
-	.string "The savage tide in this area serves to\n"
-	.string "make us stronger than ever.$"
+	.string "Le correnti impetuose di questa zona\n"
+	.string "ci rendono più forti che mai.$"
 
 Route134_Text_AaronDefeat:
 	.string "I willingly concede defeat.$"
