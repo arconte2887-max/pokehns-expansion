@@ -97,46 +97,46 @@ EcruteakCity_PokemonCenter_Movement_BillBot:
 
 
 EcruteakCity_PokemonCenter1F_Text_Bill1:
-	.string "Hi, I'm BILL. And who are you?\p"
-	.string "Hmm, {PLAYER}, huh?\n"
-	.string "You've come at the right time.$"
+	.string "Ciao, sono BILL. E tu chi sei?\p"
+	.string "Mmh, {PLAYER}, eh?\n"
+	.string "Sei arrivato al momento giusto.$"
 
 EcruteakCity_PokemonCenter1F_Text_Bill2:
-	.string "I just finished adjustments on my\n"
-	.string "POKéMON STORAGE SYSTEM.\p"
-	.string "You know that PC you use to store\n"
-	.string "all your POKéMON?\p"
-	.string "I developed that myself!\p"
-	.string "Now that I've installed this one,\n"
-	.string "my PC is running at all\l"
-	.string "POKéMON CENTERS in JOHTO and KANTO.\p"
-	.string "I have to hurry on back to\n"
-	.string "GOLDENROD and see my folks. Feel\l"
-	.string "free to visit anytime!\p"
-	.string "Buh-bye!$"
+	.string "Ho appena finito di aggiornare il mio\n"
+	.string "SISTEMA DI ARCHIVIAZIONE POKéMON.\p"
+	.string "Conosci quel PC che usi per conservare\n"
+	.string "tutti i tuoi POKéMON?\p"
+	.string "L'ho progettato io!\p"
+	.string "Ora che ho installato questo sistema,\n"
+	.string "il mio PC è attivo in tutti i\l"
+	.string "CENTRI POKéMON di JOHTO e KANTO.\p"
+	.string "Devo tornare in fretta a\n"
+	.string "FIORDOROPOLI a trovare i miei. Passa\l"
+	.string "a trovarmi quando vuoi!\p"
+	.string "Ciao ciao!$"
 
 EcruteakCity_PokemonCenter1F_Text_PokefanM:
-	.string "The way the KIMONO GIRLS dance is\n"
-	.string "marvelous.\p"
-	.string "Just like the way they use their\n"
+	.string "Il modo in cui ballano le RAGAZZE KIMONO è\n"
+	.string "meraviglioso.\p"
+	.string "Proprio come il modo in cui usano i loro\n"
 	.string "POKéMON.$"
 
 EcruteakCity_PokemonCenter1F_Text_PokefanM_Mobile:
-	.string "You must be hoping to battle more\n"
-	.string "people, right?\p"
-	.string "There's apparently some place where\n"
-	.string "trainers gather.\p"
-	.string "Where, you ask?\p"
-	.string "It's a little past OLIVINE CITY.$"
+	.string "Immagino che tu voglia affrontare altri\n"
+	.string "Allenatori, vero?\p"
+	.string "A quanto pare, c'è un posto dove\n"
+	.string "si radunano gli Allenatori.\p"
+	.string "Dove, chiedi?\p"
+	.string "Poco dopo OLIVINOPOLI.$"
 
 EcruteakCity_PokemonCenter1F_Text_CooltrainerF:
-	.string "MORTY, the GYM LEADER, is soooo\n"
-	.string "cool.\p"
-	.string "His POKéMON are really tough too.$"
+	.string "ANGELO, il CAPOPALESTRA, è davvero\n"
+	.string "forte.\p"
+	.string "Anche i suoi POKéMON sono fortissimi.$"
 
 EcruteakCity_PokemonCenter1F_Text_GymGuide:
-	.string "LAKE OF RAGE…\p"
-	.string "The appearance of a GYARADOS\n"
-	.string "swarm…\p"
-	.string "I smell a conspiracy. I know it!$"
+	.string "LAGO D'IRA…\p"
+	.string "L'apparizione di uno sciame di\n"
+	.string "GYARADOS…\p"
+	.string "Sento odore di complotto. Ne sono certo!$"
 
