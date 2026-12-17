@@ -99,157 +99,157 @@ Route38_EventScript_Item_LaxIncense::
 	end
 
 Route38_Text_BirdKeeperTobySeen:
-	.string "Fly high into the sky,\n"
-	.string "my beloved bird POKéMON!$"
+	.string "Vola in alto nel cielo,\n"
+	.string "mio adorato POKéMON volatile!$"
 
 Route38_Text_BirdKeeperTobyBeaten:
-	.string "I feel like just flying\n"
-	.string "away now.$"
+	.string "Mi viene voglia di volare\n"
+	.string "via, proprio adesso.$"
 
 Route38_Text_BirdKeeperTobyAfter:
-	.string "I plan to train in CIANWOOD CITY\n"
-	.string "to teach my POKéMON how to FLY.$"
+	.string "Ho intenzione di allenarmi a FIORLISOPOLI\n"
+	.string "per insegnare ai miei POKéMON la mossa VOLO.$"
 
 Route38_Text_SchoolboyChad1Seen:
-	.string "Let me try something\n"
-	.string "I learned today.$"
+	.string "Lascia che provi qualcosa\n"
+	.string "che ho imparato oggi.$"
 
 Route38_Text_SchoolboyChad1Beaten:
-	.string "I didn't study enough,\n"
-	.string "I guess.$"
+	.string "A quanto pare\n"
+	.string "non ho studiato abbastanza.$"
 
 Route38_Text_SchoolboyChadAfter:
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "Devo sostenere così tanti\n"
+	.string "esami che non ho molto\l"
+	.string "tempo da dedicare ai POKéMON.\p"
+	.string "Perciò, quando posso giocare,\n"
+	.string "mi concentro davvero.$"
 
 Route38_Text_ChadRegister:
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "Devo sostenere così tanti\n"
+	.string "esami che non ho molto\l"
+	.string "tempo da dedicare ai POKéMON.\p"
+	.string "Perciò, quando posso giocare,\n"
+	.string "mi concentro davvero.$"
 
 Route38_Text_ChadRematchIntro:
-	.string "Let me try something\n"
-	.string "I learned today.$"
+	.string "Lascia che provi qualcosa\n"
+	.string "che ho imparato oggi.$"
 
 Route38_Text_ChadRematchDefeat:
-	.string "I didn't study enough,\n"
-	.string "I guess.$"
+	.string "A quanto pare\n"
+	.string "non ho studiato abbastanza.$"
 
 Route38_Text_ChadPostRematch:
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "Devo sostenere così tanti\n"
+	.string "esami che non ho molto\l"
+	.string "tempo da dedicare ai POKéMON.\p"
+	.string "Perciò, quando posso giocare,\n"
+	.string "mi concentro davvero.$"
 
 Route38_Text_LassDana1Seen:
-	.string "You seem to be good at\n"
+	.string "Sembri piuttosto bravo con i\n"
 	.string "POKéMON.\p"
-	.string "If you are, how about\n"
-	.string "giving me some advice?$"
+	.string "Se è così, perché non mi\n"
+	.string "dai qualche consiglio?$"
 
 Route38_Text_LassDana1Beaten:
-	.string "I see. So you can battle\n"
-	.string "that way.$"
+	.string "Capisco. Quindi puoi lottare\n"
+	.string "in questo modo.$"
 
 Route38_Text_LassDanaAfter:
-	.string "I know something good!\p"
-	.string "MOOMOO FARM's milk is\n"
-	.string "famous for its flavor.$"
+	.string "Conosco una cosa fantastica!\p"
+	.string "Il latte della FATTORIA MUMU è\n"
+	.string "famoso per il suo sapore.$"
 
 Route38_Text_BeautyValerieSeen:
-	.string "Hi! Aren't you a cute\n"
-	.string "trainer!\p"
-	.string "May I see your POKéMON?$"
+	.string "Ciao! Ma che Allenatore\n"
+	.string "carino!\p"
+	.string "Posso vedere i tuoi POKéMON?$"
 
 Route38_Text_BeautyValerieBeaten:
-	.string "I'm glad I got to see\n"
-	.string "your POKéMON!$"
+	.string "Sono felice di aver potuto vedere\n"
+	.string "i tuoi POKéMON!$"
 
 Route38_Text_BeautyValerieAfter:
-	.string "When I see POKéMON, it\n"
-	.string "seems to soothe my nerves.$"
+	.string "Quando vedo i POKéMON,\n"
+	.string "mi sento più tranquilla.$"
 
 Route38_Text_SailorHarrySeen:
-	.string "I've been overseas, so I\n"
-	.string "know about all sorts of\l"
+	.string "Ho viaggiato all'estero, quindi\n"
+	.string "conosco ogni genere di\l"
 	.string "POKéMON!$"
 
 Route38_Text_SailorHarryBeaten:
-	.string "Your skill is world class!$"
+	.string "La tua abilità è di livello mondiale!$"
 
 Route38_Text_SailorHarryAfter:
-	.string "All kinds of people around\n"
-	.string "the world live happily with\l"
+	.string "In tutto il mondo, persone di ogni tipo\n"
+	.string "vivono felici insieme ai\l"
 	.string "POKéMON.$"
 
 Route38_Text_BeautyOliviaSeen:
-	.string "Don't you think my POKéMON\n"
-	.string "and I are beautiful?$"
+	.string "Non trovi che io e i miei POKéMON\n"
+	.string "siamo bellissimi?$"
 
 Route38_Text_BeautyOliviaBeaten:
-	.string "We drink MOOMOO MILK every\n"
-	.string "day.$"
+	.string "Beviamo LATTE MUMU ogni\n"
+	.string "giorno.$"
 
 Route38_Text_BeautyOliviaAfter:
-	.string "MOOMOO MILK is good for\n"
-	.string "beauty and health,\p"
-	.string "but inconveniently, they\n"
-	.string "only sell one bottle at a time.$"
+	.string "Il LATTE MUMU fa bene\n"
+	.string "alla bellezza e alla salute,\p"
+	.string "ma purtroppo\n"
+	.string "ne vendono una bottiglia alla volta.$"
 
 Route38_Text_Sign:
-	.string "ROUTE 38\p"
-	.string "OLIVINE CITY - ECRUTEAK CITY$"
+	.string "PERCORSO 38\p"
+	.string "OLIVINOPOLI - AMARANTOPOLI$"
 
 Route38_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "If a POKéMON is trying to\n"
-	.string "evolve, you can stop it.\p"
-	.string "Press the B Button during\n"
-	.string "evolution to cancel it.\p"
-	.string "That startles the POKéMON\n"
-	.string "and stops its evolution.$"
+	.string "CONSIGLI PER ALLENATORI\p"
+	.string "Se un POKéMON sta cercando di\n"
+	.string "evolversi, puoi fermarlo.\p"
+	.string "Premi il pulsante B durante\n"
+	.string "l'evoluzione per annullarla.\p"
+	.string "Così facendo sorprenderai il POKéMON\n"
+	.string "e ne bloccherai l'evoluzione.$"
 
 
 Route38_Text_WaterSign:
-	.string "NO SWIMMING OR FISHING.\n"
-	.string "WATER FOR FARMING ONLY.\p"
-	.string "-ECRUTEAK COUNCIL$"
+	.string "VIETATO NUOTARE O PESCARE.\n"
+	.string "ACQUA RISERVATA ALL'IRRIGAZIONE.\p"
+	.string "-COMUNE DI AMARANTOPOLI$"
 
 Route38_Text_DanaRegister:
-	.string "I know something good!\p"
-	.string "MOOMOO FARM's milk is\n"
-	.string "famous for its flavor.$"
+	.string "Conosco una cosa fantastica!\p"
+	.string "Il latte della FATTORIA MUMU è\n"
+	.string "famoso per il suo sapore.$"
 
 Route38_Text_DanaRematchIntro:
-	.string "You seem to be good at\n"
+	.string "Sembri piuttosto bravo con i\n"
 	.string "POKéMON.\p"
-	.string "If you are, how about\n"
-	.string "giving me some advice?$"
+	.string "Se è così, perché non mi\n"
+	.string "dai qualche consiglio?$"
 
 Route38_Text_DanaRematchDefeat:
-	.string "I see. So you can battle\n"
-	.string "that way.$"
+	.string "Capisco. Quindi puoi lottare\n"
+	.string "in questo modo.$"
 
 Route38_Text_DanaPostRematch:
-	.string "I know something good!\p"
-	.string "MOOMOO FARM's milk is\n"
-	.string "famous for its flavor.$"
+	.string "Conosco una cosa fantastica!\p"
+	.string "Il latte della FATTORIA MUMU è\n"
+	.string "famoso per il suo sapore.$"
 
 Route38_Text_DanaHasItem:
-	.string "Hey! I found something\n"
-	.string "interesting!\p"
-	.string "Here, you can have it!$"
+	.string "Ehi! Ho trovato qualcosa\n"
+	.string "di interessante!\p"
+	.string "Tieni, puoi averlo!$"
 
 Route38_Text_DanaGaveItem:
-	.string "I'll let you know if I find\n"
-	.string "anything else!$"
+	.string "Ti farò sapere se troverò\n"
+	.string "qualcos'altro!$"
 
 Route38_Text_DanaNoRoom:
-	.string "Hmm, your BAG is full.\p"
-	.string "Come back when you have room.$"
+	.string "Mmh, la tua BORSA è piena.\p"
+	.string "Torna quando avrai fatto spazio.$"
