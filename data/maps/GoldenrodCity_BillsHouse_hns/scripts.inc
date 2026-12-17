@@ -60,71 +60,71 @@ GoldenrodCity_BillsHouse_EventScript_Bill_Refused::
 	end
 
 BillHouse_Text_TakeThisEevee:
-    .string "BILL: Hi, {PLAYER}! Do us a favor and\n"
-    .string "take this EEVEE.\p"
-    .string "It was left in our care while\n"
-    .string "I was away working on my system.\p"
-    .string "Someone has to take care of it,\n"
-    .string "but I don't like being outside.\p"
-    .string "Can I count on you to play with it,\n"
+    .string "BILL: Ciao, {PLAYER}! Facci un favore e\n"
+    .string "prendi questo EEVEE.\p"
+    .string "Ce l'hanno affidato mentre\n"
+    .string "ero via per lavorare al mio sistema.\p"
+    .string "Qualcuno deve prendersene cura,\n"
+    .string "ma non mi piace stare all'aperto.\p"
+    .string "Posso contare su di te perché ci giochi,\n"
     .string "{PLAYER}?$"
 
 BillHouse_Text_CountingOnYou:
-    .string "BILL: I knew you'd come through!\p"
-    .string "Way to go! You're the real deal!\p"
-    .string "OK, I'm counting on you.\p"
-    .string "Take good care of it!$"
+    .string "BILL: Sapevo che non mi avresti deluso!\p"
+    .string "Ben fatto! Sei davvero in gamba!\p"
+    .string "Bene, conto su di te.\p"
+    .string "Abbine cura!$"
 
 BillHouse_Text_ReceivedEevee:
-    .string "{PLAYER} received EEVEE!$"
+    .string "{PLAYER} ha ricevuto EEVEE!$"
 
 BillHouse_Text_EeveeMayEvolve:
-    .string "BILL: PROF.ELM claims EEVEE may\n"
-    .string "evolve in new and unknown ways.$"
+    .string "BILL: Il PROF. ELM sostiene che EEVEE potrebbe\n"
+    .string "evolversi in modi nuovi e sconosciuti.$"
 
 BillHouse_Text_PartyFull:
-    .string "Whoa, wait. You can't carry any\n"
-    .string "more POKéMON.$"
+    .string "Ehi, aspetta. Non puoi portare con te altri\n"
+    .string "POKéMON.$"
 
 BillHouse_Text_NoEevee:
-    .string "Oh… Now what to do?$"
+    .string "Oh… E adesso che faccio?$"
 
 BillHouse_Text_PopWontWork:
-    .string "BILL: My pop, he won't work. All he\n"
-    .string "does is goof off all day long.\p"
-    .string "He's getting to be a real headache…$"
+    .string "BILL: Mio padre non lavora. Non fa altro che\n"
+    .string "perdere tempo tutto il giorno.\p"
+    .string "Sta diventando un vero problema…$"
 
 BillHouse_Text_MomBeforeEcruteak:
-    .string "Oh, you collect POKéMON? My son\n"
-    .string "BILL is an expert.\p"
-    .string "He just got called to the POKéMON\n"
-    .string "CENTER in ECRUTEAK CITY.\p"
-    .string "My husband went off to the GAME\n"
-    .string "CORNER without being called…$"
+    .string "Oh, collezioni POKéMON? Mio figlio\n"
+    .string "BILL è un esperto.\p"
+    .string "L'hanno appena chiamato al CENTRO POKéMON\n"
+    .string "di AMARANTOPOLI.\p"
+    .string "Mio marito è andato alla SALA\n"
+    .string "GIOCHI senza che nessuno lo chiamasse…$"
 
 BillHouse_Text_MomAfterEcruteak:
-    .string "My husband was once known as a\n"
-    .string "POKéMANIAC.\p"
-    .string "BILL must have taken after his\n"
-    .string "father.$"
+    .string "Un tempo mio marito era conosciuto come\n"
+    .string "POKéMANIACO.\p"
+    .string "BILL deve aver preso da suo\n"
+    .string "padre.$"
 
 BillHouse_Text_SisterUsefulNumber:
-    .string "Are you a TRAINER?\p"
-    .string "I've got a useful phone number\n"
-    .string "for you.$"
+    .string "Sei un ALLENATORE?\p"
+    .string "Ho un numero di telefono utile\n"
+    .string "per te.$"
 
 BillHouse_Text_RecordedBillsNumber:
-    .string "{PLAYER} recorded BILL's number.$"
+    .string "{PLAYER} ha registrato il numero di BILL.$"
 
 BillHouse_Text_SisterRefusedNumber:
-    .string "My brother made the PC POKéMON\n"
-    .string "storage system.\p"
-    .string "I was going to give you BILL's\n"
-    .string "number…$"
+    .string "Mio fratello ha creato il sistema PC per\n"
+    .string "archiviare i POKéMON.\p"
+    .string "Volevo darti il numero di BILL…\n"
+    .string "$"
 
 BillHouse_Text_SisterPhoneFull:
-    .string "You can't record any more numbers.$"
+    .string "Non puoi registrare altri numeri.$"
 
 BillHouse_Text_SisterStorageSystem:
-    .string "My big brother BILL made the PC\n"
-    .string "POKéMON storage system.$"
+    .string "Mio fratello maggiore BILL ha creato il sistema PC per\n"
+    .string "POKéMON archiviare i POKéMON.$"
