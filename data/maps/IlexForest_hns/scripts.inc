@@ -650,95 +650,95 @@ IlexForest_Movement_Kurt2:
 	step_end
 
 IlexForest_Text_ApprenticeIntro:
-	.string "Oh, man… My boss is going to be\n"
-	.string "steaming…\p"
-	.string "The FARFETCH'D that CUTS trees\n"
-	.string "for charcoal took off on me.\p"
-	.string "I can't go looking for it here\n"
-	.string "in the ILEX FOREST.\p"
-	.string "It's too big, dark and scary\n"
-	.string "for me…$"
+	.string "Accidenti… Il mio capo andrà su tutte le furie!\n"
+	.string "\p"
+	.string "Il FARFETCH'D che TAGLIA gli alberi\n"
+	.string "per ricavare la carbonella è scappato.\p"
+	.string "Non posso cercarlo qui\n"
+	.string "nel BOSCO DI LECCI.\p"
+	.string "È troppo grande, buio e spaventoso\n"
+	.string "per me…$"
 
 IlexForest_Text_ApprenticeAfter:
-	.string "Wow! Thanks a whole bunch!\p"
-	.string "My boss' POKéMON won't obey me\n"
-	.string "because I don't have a BADGE.$"
+	.string "Wow! Grazie mille!\p"
+	.string "I POKéMON del mio capo non mi obbediscono\n"
+	.string "perché non ho una MEDAGLIA.$"
 
 IlexForest_Text_ItsTheMissingPokemon:
-	.string "It's the missing POKéMON!$"
+	.string "È il POKéMON scomparso!$"
 
 IlexForest_Text_Kwaaaa:
 	.string "FARFETCH'D: Kwaa!$"
 
 IlexForest_Text_CharcoalMasterIntro:
-	.string "Ah! My FARFETCH'D!\p"
-	.string "You found it for us, kid?\p"
-	.string "Without it, we wouldn't be able\n"
-	.string "to CUT trees for charcoal.\p"
-	.string "Thanks, kid!\p"
-	.string "Now, how can I thank you…\p"
-	.string "I know! Here, take this.$"
+	.string "Ah! Il mio FARFETCH'D!\p"
+	.string "Sei stato tu a ritrovarlo, ragazzo?\p"
+	.string "Senza di lui non potremmo\n"
+	.string "TAGLIARE gli alberi per fare carbonella.\p"
+	.string "Grazie, ragazzo!\p"
+	.string "E adesso, come posso ringraziarti…\p"
+	.string "Ci sono! Tieni, prendi questo.$"
 
 IlexForest_Text_CharcoalMasterOutro:
-	.string "That's the CUT HM.\n"
-	.string "Teach that to a POKéMON to clear\l"
-	.string "small trees.\p"
-	.string "Of course, you have to have the\n"
-	.string "GYM BADGE from AZALEA to use it.$"
+	.string "Questa è la MN TAGLIO.\n"
+	.string "Insegnala a un POKéMON per tagliare\l"
+	.string "gli alberelli.\p"
+	.string "Naturalmente, per usarla devi avere\n"
+	.string "la MEDAGLIA della PALESTRA di AZALINA.$"
 
 IlexForest_Text_CharcoalMasterTalkAfter:
-	.string "Do you want to apprentice as a\n"
-	.string "charcoal maker with me?\p"
-	.string "You'll be first-rate in ten years!$"
+	.string "Vuoi diventare mio apprendista\n"
+	.string "nella produzione di carbonella?\p"
+	.string "Tra dieci anni sarai un maestro!$"
 
 IlexForest_Text_Lass:
-	.string "Did something happen to the\n"
-	.string "forest's guardian?$"
+	.string "È successo qualcosa al\n"
+	.string "protettore della foresta?$"
 
 IlexForest_Text_Signpost:
-	.string "ILEX FOREST is so overgrown with\n"
-	.string "trees that you can't see the sky.\p"
-	.string "Please watch out for items that may\n"
-	.string "have been dropped.$"
+	.string "Il BOSCO DI LECCI è così fitto di alberi\n"
+	.string "che non si riesce a vedere il cielo.\p"
+	.string "Fai attenzione agli oggetti che potrebbero\n"
+	.string "essere stati lasciati a terra.$"
 
 IlexForest_Text_Shrine:
-	.string "ILEX FOREST SHRINE…\p"
-	.string "It's in honor of the forest's\n"
-	.string "protector…$"
+	.string "SANTUARIO DEL BOSCO DI LECCI…\p"
+	.string "È dedicato al\n"
+	.string "protettore della foresta…$"
 
 IlexForest_Text_ShrineCelebiEvent:
-	.string "ILEX FOREST SHRINE…\p"
-	.string "It's in honor of the forest's\n"
-	.string "protector…\p"
-	.string "Oh? What is this?\p"
-	.string "It's a hole.\n"
-	.string "It looks like the GS BALL would fit\l"
-	.string "inside it.\p"
-	.string "Want to put the GS BALL here?$"
+	.string "SANTUARIO DEL BOSCO DI LECCI…\p"
+	.string "È dedicato al\n"
+	.string "protettore della foresta…\p"
+	.string "Oh? Che cos'è?\p"
+	.string "È un foro.\n"
+	.string "Sembra che la GS BALL possa entrare\l"
+	.string "qui dentro.\p"
+	.string "Vuoi inserire qui la GS BALL?$"
 
 IlexForest_Text_InsertGSBall:
-	.string "{PLAYER} put in the GS BALL.$"
+	.string "{PLAYER} ha inserito la GS BALL.$"
 
 IlexForest_Text_KurtCaughtCelebi:
-	.string "Whew, wasn't that something!\p"
-	.string "{PLAYER}, that was fantastic. Thanks!\p"
-	.string "The legends about that SHRINE were\n"
-	.string "real after all.\p"
-	.string "I feel inspired by what I just saw.\p"
-	.string "It motivates me to make better BALLS!\p"
-	.string "I'm going!$"
+	.string "Uff, che esperienza incredibile!\p"
+	.string "{PLAYER}, è stato fantastico. Grazie!\p"
+	.string "Le leggende su quel SANTUARIO erano\n"
+	.string "vere, dopotutto.\p"
+	.string "Quello che ho appena visto mi ha ispirato.\p"
+	.string "Ora voglio creare BALL ancora migliori!\p"
+	.string "Vado!$"
 
 IlexForest_Text_BugCatcherWayneSeen:
-	.string "Don't sneak up on me like that!\p"
-	.string "You frightened a POKéMON away!$"
+	.string "Non spuntarmi alle spalle in quel modo!\p"
+	.string "Hai spaventato un POKéMON facendolo scappare!$"
 
 IlexForest_Text_BugCatcherWayneBeaten:
-	.string "I hadn't seen that POKéMON before…$"
+	.string "Non avevo mai visto quel POKéMON…$"
 
 IlexForest_Text_BugCatcherWayneAfter:
-	.string "A POKéMON I've never seen before\n"
-	.string "fell out of the tree when I used\l"
-	.string "HEADBUTT.\p"
+	.string "Un POKéMON che non avevo mai visto\n"
+	.string "è caduto dall'albero quando ho usato\l"
+	.string "BOTTA.\p"
 	.string "I ought to use HEADBUTT in other\n"
 	.string "places too.$"
 
