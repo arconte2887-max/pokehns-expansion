@@ -22,6 +22,6 @@ Gate_Route31_VioletCity_Text_Policeman:
 
 Gate_Route31_VioletCity_Text_CooltrainerF:
 	.string "Ho visto un POKéMON adorabile\n"
-	.string "laggiù.\\p"
+	.string "laggiù.\p"
 	.string "Assomigliava molto a PIKACHU!$"
 
