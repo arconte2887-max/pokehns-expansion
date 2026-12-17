@@ -382,128 +382,88 @@ gTVFanClubText06::
 	.string "in conversations lately.$"
 
 gTVFanClubText07::
-	.string "If I had to score this letter,\n"
-	.string "I'd give it {STR_VAR_3} points.\p"
-	.string "Next time, I'll be expecting an even\n"
-	.string "better letter, {STR_VAR_1}!\p"
-	.string "A-whoops, will you look at the time?\n"
-	.string "Time to say good-bye until next time!$"
-
-SlateportCity_OceanicMuseum_1F_Text_InterviewRequest:
-	.string "Oh?\n"
-	.string "Do you perhaps like POKéMON?\p"
-	.string "I'm on assignment with the TV network.\p"
-	.string "I'm gathering stories on POKéMON and\n"
-	.string "TRAINERS that occurred recently.\p"
-	.string "If you don't mind, could you tell me\n"
-	.string "something about yourself?$"
-
-SlateportCity_OceanicMuseum_1F_Text_InterviewRequestShort:
-	.string "I'm gathering stories on POKéMON and\n"
-	.string "TRAINERS that occurred recently.\p"
-	.string "If you don't mind, could you tell me\n"
-	.string "something about yourself?$"
-
-SlateportCity_OceanicMuseum_1F_Text_TellMeExperienceInvolvingPokemon:
-	.string "Oh, you will?\n"
-	.string "Thank you!\p"
-	.string "Then, please, tell me anything of\n"
-	.string "interest that you experienced recently\l"
-	.string "involving POKéMON.$"
-
-SlateportCity_OceanicMuseum_1F_Text_LetMeKnowIfYouHaveStory:
-	.string "Oh, I see…\p"
-	.string "Well, if you do have an interesting\n"
-	.string "story to tell, please let me know.$"
-
-SlateportCity_OceanicMuseum_1F_Text_ThatsAllForInterview:
-	.string "Oh, what an uplifting story!\p"
-	.string "I'll be sure to get your story told\n"
-	.string "on television.\p"
-	.string "It should be aired sometime, I think,\n"
-	.string "so please look forward to it.$"
-
-SlateportCity_OceanicMuseum_1F_Text_BetterWriteUpStory:
-	.string "Hmmm…\n"
-	.string "I've got a good story for a TV program.\p"
-	.string "I'd better write it up in a hurry!$"
+	.string "Se dovessi dare un voto a questa lettera,\n"
+	.string "le darei {STR_VAR_3} punti.\p"
+	.string "La prossima volta mi aspetto una lettera\n"
+	.string "ancora migliore, {STR_VAR_1}!\p"
+	.string "Oh-oh, ma guarda che ora è!\n"
+	.string "È il momento di salutarci!$"
 
 gTVRecentHappeningsText00::
-	.string "Hello, it's time for RECENT HAPPENINGS.\p"
-	.string "For POKéMON TRAINERS, every day\n"
-	.string "is a storybook tale.\p"
-	.string "What we want to do is to introduce you\n"
-	.string "to some of these POKéMON tales.\p"
-	.string "Today, we bring you the story\n"
-	.string "of the TRAINER {STR_VAR_1}.\p"
-	.string "What did {STR_VAR_1} experience recently?\n"
-	.string "Let's find out.\p"
-	.string "Let's see…$"
+	.string "Salve, è il momento di NOTIZIE RECENTI.\p"
+	.string "Per gli ALLENATORI POKéMON, ogni giorno\n"
+	.string "è una storia da raccontare.\p"
+	.string "Vogliamo presentarvi alcune di queste\n"
+	.string "avventure nel mondo dei POKéMON.\p"
+	.string "Oggi vi raccontiamo la storia\n"
+	.string "dell'ALLENATORE {STR_VAR_1}.\p"
+	.string "Che cosa gli è successo di recente?\n"
+	.string "Scopriamolo insieme.\p"
+	.string "Vediamo…$"
 
 gTVRecentHappeningsText01::
-	.string "Wasn't that enlightening?\p"
-	.string "The story gives you a clear idea of what\n"
-	.string "{STR_VAR_1} has experienced recently.\l"
-	.string "It's as if we were there as witnesses!$"
+	.string "Non è stato interessante?\p"
+	.string "La storia ci dà un'idea chiara di ciò\n"
+	.string "che è successo di recente a {STR_VAR_1}.\l"
+	.string "È come se fossimo stati testimoni!$"
 
 gTVRecentHappeningsText02::
-	.string "“{STR_VAR_3}.” That\n"
-	.string "accents the tale and gives it depth.$"
+	.string "«{STR_VAR_3}».\n"
+	.string "Questa frase dà profondità al racconto.$"
 
 gTVRecentHappeningsText03::
-	.string "“{STR_VAR_3}.”\n"
-	.string "That gives the tale a sense of place.\l"
-	.string "It lets us envision the tale's setting.$"
+	.string "«{STR_VAR_3}».\n"
+	.string "Questa frase dà al racconto un luogo\l"
+	.string "e ci permette di immaginare l'ambientazione.$"
 
 gTVRecentHappeningsText04::
-	.string "The “{STR_VAR_3}”\n"
-	.string "section of the tale is very expressive.$"
+	.string "La parte «{STR_VAR_3}»\n"
+	.string "del racconto è molto espressiva.$"
 
 gTVRecentHappeningsText05::
-	.string "{STR_VAR_1} has recounted a wonderful\n"
-	.string "tale involving POKéMON.\p"
-	.string "And now {STR_VAR_1}'s tale is indelibly\n"
-	.string "etched into your soul, too.\p"
-	.string "That's it for today.\n"
-	.string "Please tune in next time.$"
+	.string "{STR_VAR_1} ha raccontato una splendida\n"
+	.string "storia sui POKéMON.\p"
+	.string "E ora anche il suo racconto è impresso\n"
+	.string "indelebilmente nella vostra memoria.\p"
+	.string "Per oggi è tutto.\n"
+	.string "Alla prossima puntata!$"
 
 gTVMassOutbreakText00::
-	.string "Greetings!\n"
-	.string "It's time for POKéMON NEWS.\p"
-	.string "We've just received word of a very\n"
-	.string "rare occurrence.\p"
-	.string "There have been reports of a mass\n"
-	.string "outbreak of {STR_VAR_2} in the vicinity\l"
-	.string "of {STR_VAR_1}.\p"
-	.string "{STR_VAR_2}, as you're probably aware,\n"
-	.string "is known as a POKéMON that's rare\l"
-	.string "and hard to find.\p"
-	.string "It sounds like a rare opportunity to\n"
-	.string "see the mystifying outbreak of\l"
-	.string "{STR_VAR_2} in the wild.\p"
-	.string "That's the news on POKéMON NEWS.$"
+	.string "Salve!\n"
+	.string "È il momento di NOTIZIE POKéMON.\p"
+	.string "Abbiamo appena ricevuto notizia\n"
+	.string "di un evento davvero raro.\p"
+	.string "Sono state segnalate comparse in massa\n"
+	.string "di {STR_VAR_2} nei pressi di\l"
+	.string "{STR_VAR_1}.\p"
+	.string "{STR_VAR_2}, come probabilmente saprete,\n"
+	.string "è un POKéMON raro e difficile\l"
+	.string "da trovare.\p"
+	.string "Sembra un'occasione unica per assistere\n"
+	.string "a questa misteriosa comparsa in natura.\p"
+	.string "Queste erano le NOTIZIE POKéMON.$"
 
 gTV3CheersForPokeblocksText00::
-	.string "MC: We hope you're in good cheer,\n"
-	.string "“3 CHEERS FOR {POKEBLOCK}S” is here!\p"
-	.string "Today, we examine the {POKEBLOCK} blended\n"
-	.string "by {STR_VAR_1} and associates.\p"
-	.string "Without any delay, let me feed it\n"
-	.string "to my gourmet POKéMON GULPIN.\p"
+	.string "CONDUTTORE: Speriamo siate di buon umore,\n"
+	.string "è arrivato «VIVA LE POKéMELLE»!\p"
+	.string "Oggi esaminiamo la POKéMELLA preparata\n"
+	.string "da {STR_VAR_1} e dai suoi collaboratori.\p"
+	.string "Senza perdere tempo, la darò in pasto\n"
+	.string "al mio POKéMON buongustaio, GULPIN.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 gTV3CheersForPokeblocksText01::
 	.string "GULPIN: Gubi! Gubii!\p"
-	.string "MC: And the verdict is very {STR_VAR_1}!\n"
-	.string "GULPIN says it tastes “{STR_VAR_2}!”\p"
-	.string "Thank you so much, {STR_VAR_3}!$"
+	.string "CONDUTTORE: Il verdetto è {STR_VAR_1}!\n"
+	.string "GULPIN dice che il sapore è «{STR_VAR_2}»!\p"
+	.string "Grazie infinite, {STR_VAR_3}!$"
 
 gTV3CheersForPokeblocksText02::
-	.string "{STR_VAR_1}'s blending performance\n"
-	.string "left something to be desired.\p"
-	.string "If this TRAINER could blend better,\n"
-	.string "the {POKEBLOCK} would be much tastier.$"
+	.string "La preparazione di {STR_VAR_1}\n"
+	.string "ha lasciato un po' a desiderare.\p"
+	.string "Se questo ALLENATORE migliorasse,\n"
+	.string "la POKéMELLA sarebbe molto più gustosa.$"
 
 gTV3CheersForPokeblocksText03::
 	.string "GULPIN: Gubi! Gubii!\p"
