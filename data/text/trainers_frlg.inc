@@ -381,65 +381,65 @@ Route15_Text_OliviaRematchIntro::
 	.string "Non è cambiato nulla.$"
 
 Route15_Text_ErnestRematchIntro::
-	.string "Hey, kid! C'mon!\n"
-	.string "I got these off some loser!$"
+	.string "Ehi, ragazzo! Dai!\n"
+	.string "Li ho presi a un perdente!$"
 
 Route15_Text_AlexRematchIntro::
-	.string "Fork over all your cash when you\n"
-	.string "lose to me, kid!$"
+	.string "Quando perderai contro di me,\n"
+	.string "consegnami tutti i tuoi soldi!$"
 
 Route15_Text_CeliaRematchIntro::
-	.string "What's cool and happening?\n"
-	.string "Trading POKéMON, of course.$"
+	.string "Che cosa va di moda?\n"
+	.string "Gli scambi di POKéMON, naturalmente.$"
 
 Route15_Text_YazminRematchIntro::
-	.string "Want to play with my POKéMON\n"
-	.string "again?$"
+	.string "Vuoi giocare ancora con i miei\n"
+	.string "POKéMON?$"
 
 Route15_Text_MyaRematchIntro::
-	.string "MYA: Hi, we keep meeting,\n"
-	.string "don't we?\p"
-	.string "Help me train my little brother\n"
-	.string "again?$"
+	.string "MYA: Ciao, continuiamo a incontrarci,\n"
+	.string "vero?\p"
+	.string "Mi aiuti ancora ad allenare\n"
+	.string "il mio fratellino?$"
 
 Route15_Text_RonRematchIntro::
-	.string "RON: My sister's gotten more\n"
-	.string "powerful…$"
+	.string "RON: Mia sorella è diventata\n"
+	.string "più forte…$"
 
 Route16_Text_LaoRematchIntro::
-	.string "What do you want?$"
+	.string "Che cosa vuoi?$"
 
 Route16_Text_KojiRematchIntro::
-	.string "Nice BIKE!\n"
-	.string "Hand it over quick!$"
+	.string "Bella BICI!\n"
+	.string "Dammela subito!$"
 
 Route16_Text_LukeRematchIntro::
-	.string "Come out and play, little mouse.\n"
-	.string "I'll treat you right!$"
+	.string "Vieni fuori a giocare, topolino.\n"
+	.string "Ti tratterò bene!$"
 
 Route16_Text_HideoRematchIntro::
-	.string "Hey, wait a second!\n"
-	.string "Don't call me and then run away!$"
+	.string "Ehi, aspetta un momento!\n"
+	.string "Non chiamarmi per poi scappare!$"
 
 Route16_Text_CamronRematchIntro::
-	.string "I'm feeling hungry and mean!\n"
-	.string "I really need a punching bag!$"
+	.string "Ho fame e sono di cattivo umore!\n"
+	.string "Mi serve proprio un sacco da boxe!$"
 
 Route16_Text_RubenRematchIntro::
-	.string "Hey, there!\n"
-	.string "We'll have ourselves a good time!$"
+	.string "Ehi, tu!\n"
+	.string "Ci divertiremo un mondo!$"
 
 Route16_Text_JedRematchIntro::
-	.string "JED: Are you here to see our\n"
-	.string "love, which knows no bounds?$"
+	.string "JED: Sei qui per ammirare il nostro\n"
+	.string "amore senza confini?$"
 
 Route16_Text_LeaRematchIntro::
-	.string "LEA: Sometimes, the intensity of\n"
-	.string "our love scares me.$"
+	.string "LEA: A volte l'intensità del nostro\n"
+	.string "amore mi spaventa.$"
 
 Route17_Text_RaulRematchIntro::
-	.string "I told you, there's no getting rich\n"
-	.string "quick in battling kids.$"
+	.string "Te l'ho detto, non si diventa ricchi\n"
+	.string "in fretta lottando contro i ragazzini.$"
 
 Route17_Text_IsaiahRematchIntro::
 	.string "I'm mighty proud of my bod, kiddo.\n"
