@@ -2603,26 +2603,26 @@ Route118_Text_PerryDefeat:
 	.string "Mi sono schiantato…$"
 
 Route118_Text_PerryPostBattle:
-	.string "Hai degli ottimi POKéMON.\n"
-	.string "Devo allenare meglio i miei.$"
+	.string "Hai dei POKéMON formidabili.\n"
+	.string "Dovrò allenare meglio i miei.$"
 
 Route118_Text_ChesterIntro:
-	.string "Prendete il volo!\n"
-	.string "Miei POKéMON UCCELLO!$"
+	.string "Spiccate il volo!\n"
+	.string "Miei POKéMON VOLANTI!$"
 
 Route118_Text_ChesterDefeat:
-	.string "Sono davvero volati via…$"
+	.string "In effetti hanno spiccato il volo…$"
 
 Route118_Text_ChesterPostBattle:
 	.string "Se diventassero più forti, potrebbero\n"
 	.string "volare più liberamente…$"
 
 Route118_Text_BarnyIntro:
-	.string "Sono un PESCATORE, ma anche un ALLENATORE.\n"
-	.string "Alleno i POKéMON che catturo.$"
+	.string "Sono un PESCATORE, ma anche un\n"
+	.string "ALLENATORE. Alleno i POKéMON che pesco.$"
 
 Route118_Text_BarnyDefeat:
-	.string "Credevo di allenarmi abbastanza…$"
+	.string "Pensavo di allenarmi abbastanza bene…$"
 
 Route118_Text_BarnyPostBattle:
 	.string "Non sono riuscito a vincere allenando\n"
@@ -2630,56 +2630,58 @@ Route118_Text_BarnyPostBattle:
 	.string "Forse non mi sono impegnato abbastanza?$"
 
 Route118_Text_WadeIntro:
-	.string "Per i PESCATORI l'attrezzatura è fondamentale.\p"
-	.string "Ma per gli ALLENATORI gli ingredienti\n"
-	.string "essenziali sono POKéMON e cuore!$"
+	.string "Per i PESCATORI l'attrezzatura è\n"
+	.string "fondamentale.\p"
+	.string "Ma per gli ALLENATORI contano i\n"
+	.string "POKéMON e il cuore, naturalmente!$"
 
 Route118_Text_WadeDefeat:
-	.string "Sono stato battuto nello spirito?$"
+	.string "Sono stato sconfitto nello spirito?$"
 
 Route118_Text_WadePostBattle:
-	.string "A pensarci bene, la pesca è una lotta\n"
+	.string "A pensarci bene, pescare è una lotta\n"
 	.string "tra un PESCATORE e un POKéMON.$"
 
 Route118_Text_DaltonIntro:
-	.string "Lascia che la mia melodia scuota la tua anima!$"
+	.string "Lascia che la mia melodia scuota\n"
+	.string "la tua anima!$"
 
 Route118_Text_DaltonDefeat:
 	.string "La-lalala…$"
 
 Route118_Text_DaltonPostBattle:
-	.string "Una chitarra elettrica non deve essere\n"
-	.string "sempre rumorosa…\p"
+	.string "Una chitarra elettrica non deve per\n"
+	.string "forza fare rumore…\p"
 	.string "Può anche suonare una melodia capace\n"
 	.string "di toccare il cuore…$"
 
 Route118_Text_DaltonRegister:
 	.string "Quando comporrò melodie migliori,\n"
-	.string "dovrai venire ad ascoltarle!$"
+	.string "dovrai venire ad ascoltarle, va bene?$"
 
 Route118_Text_DaltonRematchIntro:
-	.string "Una melodia dei miei POKéMON e mia…\n"
-	.string "Lasciate che raggiunga la tua anima.$"
+	.string "Una melodia composta da me e dai miei\n"
+	.string "POKéMON… Lasciateci raggiungere la tua anima.$"
 
 Route118_Text_DaltonRematchDefeat:
 	.string "La-lalala…$"
 
 Route118_Text_DaltonPostRematch:
-	.string "When I play, my emotions should reach\n"
-	.string "you through my electric guitar…$"
+	.string "Quando suono, le mie emozioni devono\n"
+	.string "raggiungerti attraverso la chitarra.$"
 
 Route118_Text_DeandreIntro:
-	.string "Go, go, go!\n"
-	.string "POKéMON 1, 2, and 3!$"
+	.string "Forza, forza, forza!\n"
+	.string "POKéMON 1, 2 e 3!$"
 
 Route118_Text_DeandreDefeat:
-	.string "Come in, POKéMON! Are you okay?\n"
-	.string "POKéMON 1, 2, and 3?!$"
+	.string "Rientrate, POKéMON! State bene?\n"
+	.string "POKéMON 1, 2 e 3?!$"
 
 Route118_Text_DeandrePostBattle:
-	.string "Isn't it cool that I have a POKéMON\n"
-	.string "battle team?\p"
-	.string "You can copy me--I don't mind!$"
+	.string "Non è fantastico avere una squadra\n"
+	.string "per le lotte POKéMON?\p"
+	.string "Puoi imitarmi, non mi dispiace!$"
 
 Route119_Text_BrentIntro:
 	.string "We're the MIMIC CIRCLE!\n"
