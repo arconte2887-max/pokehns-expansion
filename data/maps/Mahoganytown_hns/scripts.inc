@@ -248,72 +248,72 @@ MahoganyTown_Movement_PlayerMerchant2:
 	step_end
 
 MahoganyTown_Text_RageCandyBarMerchantTryOne:
-	.string "Hiya, kid!\p"
-	.string "I see you're new in MAHOGANY TOWN.\p"
-	.string "Since you're new, you should try a\n"
-	.string "yummy RAGECANDYBAR!\p"
-	.string "Right now, it can be yours for just\n"
-	.string "¥300! Want one?$"
+	.string "Ehilà, ragazzo!\p"
+	.string "Vedo che sei nuovo a MOGANIA.\p"
+	.string "Visto che sei nuovo, dovresti assaggiare una\n"
+	.string "deliziosa CARAMELLA FURIOSA!\p"
+	.string "Per ora puoi averla per soli\n"
+	.string "¥300! Ne vuoi una?$"
 
 MahoganyTown_Text_RageCandyBarMerchantSavorIt:
-    .string "Good! Savor it!$"
+    .string "Bene! Gustatela!$"
 
 MahoganyTown_Text_RageCandyBarMerchantNotEnoughMoney:
-    .string "You don't have enough money.$"
+    .string "Non hai abbastanza denaro.$"
 
 MahoganyTown_Text_RageCandyBarMerchantRefused:
-    .string "Oh, fine then…$"
+    .string "Oh, va bene…$"
 
 MahoganyTown_Text_RageCandyBarMerchantSoldOut:
-    .string "RAGECANDYBAR's sold out.\p"
-    .string "I'm packing up. Don't bother me,\n"
-    .string "kiddo.$"
+    .string "Le CARAMELLE FURIOSE sono esaurite.\p"
+    .string "Sto chiudendo. Non disturbarmi,\n"
+    .string "ragazzino.$"
 
 MahoganyTown_Text_Gramps:
-    .string "Are you off to see the GYARADOS\n"
-    .string "rampage at the LAKE?$"
+    .string "Vai a vedere i GYARADOS impazziti\n"
+    .string "al LAGO?$"
 
 MahoganyTown_Text_GrampsClearedRocketHideout:
-    .string "MAGIKARP have returned to LAKE\n"
-    .string "OF RAGE.\p"
-    .string "That should be good news for the\n"
-    .string "anglers there.$"
+    .string "I MAGIKARP sono tornati al\n"
+    .string "LAGO D'IRA.\p"
+    .string "Questa dovrebbe essere una buona notizia per i\n"
+    .string "pescatori del posto.$"
 
 MahoganyTown_Text_Fisher:
-    .string "Since you came this far, take the\n"
-    .string "time to do some sightseeing.\p"
-    .string "You should head north and check\n"
-    .string "out LAKE OF RAGE right now.$"
+    .string "Già che sei arrivato fin qui, prenditi\n"
+    .string "un po' di tempo per visitare i dintorni.\p"
+    .string "Dovresti andare a nord e dare un'occhiata\n"
+    .string "subito al LAGO D'IRA.$"
 
 MahoganyTown_Text_Lass:
-    .string "Visit Grandma's shop. She sells\n"
-    .string "stuff that nobody else has.$"
+    .string "Vai al negozio della nonna. Vende\n"
+    .string "oggetti che nessun altro ha.$"
 
 MahoganyTown_Text_Sign:
-    .string "MAHOGANY TOWN\p"
-    .string "Welcome to the Home of the Ninja$"
+    .string "MOGANIA\p"
+    .string "Benvenuto nella patria dei ninja$"
 
 MahoganyTown_Text_RagecandybarSign:
-    .string "While visiting MAHOGANY TOWN, try\n"
-    .string "a RAGECANDYBAR!$"
+    .string "While visiting MOGANIA, try\n"
+    .string "una CARAMELLA FURIOSA!$"
 
 MahoganyTown_Text_GymSign:
-    .string "MAHOGANY TOWN POKéMON GYM\p"
-    .string "LEADER: PRYCE\p"
-    .string "The Teacher of Winter's Harshness$"
+    .string "MOGANIA POKéMON GYM\p"
+    .string "CAPOPALESTRA: ALFREDO\p"
+    .string "Il maestro della durezza dell'inverno$"
 
 ElmPhoneRadioTowerRocketTakeoverText:
-	.string "PROF.ELM: {PLAYER}, how are\n"
-	.string "things going?\p"
-	.string "I called because something weird\n"
-	.string "is happening with the radio\l"
-	.string "broadcasts.\p"
-	.string "They were talking about TEAM\n"
+	.string "PROF. ELM: {PLAYER}, come\n"
+	.string "va?\p"
+	.string "Ti ho chiamato perché sta succedendo qualcosa di strano\n"
+	.string "con le trasmissioni\l"
+	.string "radio.\p"
+	.string "Stavano parlando del TEAM\n"
 	.string "ROCKET.\p"
-	.string "{PLAYER}, do you know anything\n"
-	.string "about it?\p"
-	.string "Maybe TEAM ROCKET has returned.\n"
-	.string "No, that just can't be true.\p"
-	.string "Sorry to bug you.\n"
-	.string "Take care!$"
+	.string "{PLAYER}, ne sai qualcosa\n"
+	.string "a riguardo?\p"
+	.string "Forse il TEAM ROCKET è tornato.\n"
+	.string "No, non può essere vero.\p"
+	.string "Scusa per il disturbo.\n"
+	.string "Stammi bene!$"
 
