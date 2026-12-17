@@ -505,7 +505,7 @@ GoldenrodCity_GameCorner_PrizeRoom_Text_TM24:
 	.string "FULMINE{CLEAR_TO 0x58}4.000 M.$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_TM35:
-	.string "LANCIAMFIAMME{CLEAR_TO 0x58}4.000 M.$"
+	.string "LANCIAFIAMME{CLEAR_TO 0x58}4.000 M.$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_Cancel:
 	.string "ESCI$"
@@ -808,7 +808,7 @@ GoldenrodCity_GameCorner_Text_VF_OptQuit:
 	.string "ESCI$"
 
 GoldenrodCity_GameCorner_Text_VF_OptHowToPlay:
-	.string "HOW TO GIOCA$"
+	.string "COME GIOCARE$"
 
 GoldenrodCity_GameCorner_Text_VF_OptHint:
 	.string "SUGGERIMENTO$"
@@ -862,7 +862,7 @@ GoldenrodCity_GameCorner_Text_VF_HowToPlay:
 	.string "Un 2 per x2 e un 3 per x3.\p"
 	.string "Ma se scopri un VOLTORB, la partita finisce.\n"
 	.string "Perdi tutte le monete raccolte in quel turno!\p"
-	.string "ESCI the game at any time to keep\n"
+	.string "ESCI dal gioco in qualsiasi momento per conservare\n"
 	.string "le monete che hai trovato finora.\p"
 	.string "Trova tutte le carte x2 e x3 nascoste per completare\n"
 	.string "il gioco e passare al livello successivo!$"
