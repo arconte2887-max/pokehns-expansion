@@ -83,6 +83,6 @@ NewBarkTown_PlayersHouse_2F_EventScript_TurnOffPlayerPC::
 	end
 
 NewBarkTown_PlayersHouse_2F_Text_NES:
-    .string "{PLAYER} played with the NES.\p"
+    .string "{PLAYER} ha giocato con il NES.\p"
     .string "…Okay!\n"
-    .string "It's time to go!$"
+    .string "È ora di andare!$"
