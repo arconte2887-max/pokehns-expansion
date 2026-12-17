@@ -3827,8 +3827,8 @@ Route125_Text_ErnestDefeat:
 Route125_Text_ErnestPostBattle:
 	.string "La marea sale e scende all'interno\n"
 	.string "della GROTTA ONDOSA.\p"
-	.string "By the way, it's about six hours from\n"
-	.string "high tide to low tide. Did you know?$"
+	.string "A proposito, tra alta e bassa marea\n"
+	.string "passano circa sei ore. Lo sapevi?$"
 
 Route125_Text_ErnestRegister:
 	.string "Registrami nel tuo POKéNAV\n"
@@ -4014,8 +4014,7 @@ Route126_Text_IsobelPostBattle:
 	.string "È amara! È salata!!$"
 
 Route126_Text_SiennaIntro:
-	.string "I'm throwing my whole heart\n"
-	.string "into this!$"
+	.string "Darò tutta me stessa in questa lotta!$"
 
 Route126_Text_SiennaDefeat:
 	.string "Hai avuto più determinazione!$"
@@ -4397,9 +4396,9 @@ Route131_Text_SusieDefeat:
 
 Route131_Text_SusiePostBattle:
 	.string "Hai visto quel tipo laggiù che si lamenta\n"
-	.string "that he's bored of the sea?\p"
-	.string "That's all talk.\n"
-	.string "He's hopelessly in love with the sea!$"
+	.string "di essere stufo del mare?\p"
+	.string "Sono solo chiacchiere.\n"
+	.string "È innamorato del mare senza speranza!$"
 
 Route131_Text_KaraIntro:
 	.string "Perché gli uomini amano tanto i costumi da bagno?\p"
