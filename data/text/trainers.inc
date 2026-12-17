@@ -81,92 +81,91 @@ Route103_Text_DaisyPostBattle:
 	.string "mentale basata sulle fragranze.$"
 
 Route103_Text_AmyIntro:
-	.string "AMY: I'm AMY.\n"
-	.string "And this is my little sister LIV.\l"
-	.string "We battle together!$"
+	.string "AMY: Sono AMY.\n"
+	.string "E questa è la mia sorellina LIV.\l"
+	.string "Lottiamo insieme!$"
 
 Route103_Text_AmyDefeated:
-	.string "AMY: Uh-oh, we lost.$"
+	.string "AMY: Oh no, abbiamo perso.$"
 
 Route103_Text_AmyPostBattle:
-	.string "AMY: You have to think about all\n"
-	.string "kinds of things when you're battling\l"
-	.string "against two TRAINERS.$"
+	.string "AMY: Quando lotti contro due\n"
+	.string "ALLENATORI devi pensare a tante cose.$"
 
 Route103_Text_AmyNotEnoughPokemon:
-	.string "AMY: Uh-oh, you have only one\n"
-	.string "POKéMON with you.\l"
-	.string "You can't battle us like that.$"
+	.string "AMY: Oh no, hai con te un solo\n"
+	.string "POKéMON.\l"
+	.string "Non puoi lottare contro di noi così.$"
 
 Route103_Text_LivIntro:
-	.string "LIV: We battle together as one\n"
-	.string "team.$"
+	.string "LIV: Lottiamo insieme come\n"
+	.string "un'unica squadra.$"
 
 Route103_Text_LivDefeated:
-	.string "LIV: Oh, we lost, big sister…$"
+	.string "LIV: Oh, abbiamo perso, sorellona…$"
 
 Route103_Text_LivPostBattle:
-	.string "LIV: We work perfectly together,\n"
-	.string "me and my big sister…\p"
-	.string "But we still lost…$"
+	.string "LIV: Io e la mia sorellona lavoriamo\n"
+	.string "perfettamente insieme…\p"
+	.string "Eppure abbiamo perso…$"
 
 Route103_Text_AmyLivRegister:
-	.string "LIV: Really, we're a lot better…\n"
-	.string "It's true! We'll show you next time!$"
+	.string "LIV: In realtà siamo molto più forti…\n"
+	.string "È vero! La prossima volta te lo mostreremo!$"
 
 Route103_Text_LivNotEnoughPokemon:
-	.string "LIV: If you want to battle us,\n"
-	.string "you have to have two POKéMON!\l"
-	.string "It's not fair if you don't!$"
+	.string "LIV: Se vuoi lottare contro di noi,\n"
+	.string "devi avere due POKéMON!\l"
+	.string "Non è giusto altrimenti!$"
 
 Route103_Text_AmyRematchIntro:
-	.string "AMY: I'm AMY.\n"
-	.string "And this is my little sister LIV.\l"
-	.string "We battle together!$"
+	.string "AMY: Sono AMY.\n"
+	.string "E questa è la mia sorellina LIV.\l"
+	.string "Lottiamo insieme!$"
 
 Route103_Text_AmyRematchDefeated:
-	.string "AMY: Aww, boo!\n"
-	.string "We couldn't win again…$"
+	.string "AMY: Uffa!\n"
+	.string "Abbiamo perso di nuovo…$"
 
 Route103_Text_AmyRematchPostBattle:
-	.string "AMY: You have to think about all\n"
-	.string "kinds of things when you're battling\l"
-	.string "against two TRAINERS.$"
+	.string "AMY: Quando lotti contro due\n"
+	.string "ALLENATORI devi pensare a tante cose.$"
 
 Route103_Text_AmyRematchNotEnoughPokemon:
-	.string "AMY: Uh-oh, you have only one\n"
-	.string "POKéMON with you.\l"
-	.string "You can't battle us like that.$"
+	.string "AMY: Oh no, hai con te un solo\n"
+	.string "POKéMON.\l"
+	.string "Non puoi lottare contro di noi così.$"
 
 Route103_Text_LivRematchIntro:
-	.string "LIV: We battle together as one\n"
-	.string "team.$"
+	.string "LIV: Lottiamo insieme come\n"
+	.string "un'unica squadra.$"
 
 Route103_Text_LivRematchDefeated:
-	.string "LIV: Awww, we lost again…\n"
-	.string "Big sister…$"
+	.string "LIV: Uffa, abbiamo perso ancora…\n"
+	.string "Sorellona…$"
 
 Route103_Text_LivRematchPostBattle:
-	.string "LIV: We work perfectly together,\n"
-	.string "me and my big sister…\p"
-	.string "But why did we lose again?$"
+	.string "LIV: Io e la mia sorellona lavoriamo\n"
+	.string "perfettamente insieme…\p"
+	.string "Ma perché abbiamo perso ancora?$"
 
 Route103_Text_LivRematchNotEnoughPokemon:
-	.string "LIV: If you want to battle us, you\n"
-	.string "have to have two POKéMON!\l"
-	.string "It's not fair if you don't!$"
+	.string "LIV: Se vuoi lottare contro di noi,\n"
+	.string "devi avere due POKéMON!\l"
+	.string "Non è giusto altrimenti!$"
 
 Route103_Text_AndrewIntro:
-	.string "Gah! My fishing line's all snarled up!\n"
-	.string "I'm getting frustrated and mean!\l"
-	.string "That's it! Battle me!$"
+	.string "Accidenti! La mia lenza si è tutta\n"
+	.string "ingarbugliata!\n"
+	.string "Sono frustrato e di pessimo umore!\l"
+	.string "Basta! Lotta con me!$"
 
 Route103_Text_AndrewDefeated:
-	.string "Gah! Lost it!\n"
-	.string "I'm even more annoyed now!$"
+	.string "Accidenti! Ho perso!\n"
+	.string "Ora sono ancora più irritato!$"
 
 Route103_Text_AndrewPostBattle:
-	.string "Gah, I'm still boiling mad…\n"
+	.string "Accidenti, sono ancora furioso…\n"
 	.string "Grrrrr…$"
 
 Route103_Text_MiguelIntro:
