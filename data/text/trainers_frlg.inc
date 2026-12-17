@@ -254,64 +254,64 @@ Route12_Text_AndrewRematchIntro::
 	.string "batterai!$"
 
 Route12_Text_JesRematchIntro::
-	.string "JES: I'll win here today and\n"
-	.string "propose to my GIA.$"
+	.string "JES: Oggi vincerò e\n"
+	.string "chiederò a GIA di sposarmi.$"
 
 Route12_Text_GiaRematchIntro::
-	.string "GIA: Hey, JES…\n"
-	.string "I've been waiting a long time now.\p"
-	.string "If we win today, I'll marry you!$"
+	.string "GIA: Ehi, JES…\n"
+	.string "È da tanto che ti aspetto.\p"
+	.string "Se oggi vinciamo, ti sposerò!$"
 
 Route13_Text_SebastianRematchIntro::
-	.string "My bird POKéMON remember you!$"
+	.string "I miei POKéMON UCCELLO si ricordano di te!$"
 
 Route13_Text_SusieRematchIntro::
-	.string "I want to be the best TRAINER \n"
-	.string "while I'm a kid!$"
+	.string "Voglio diventare la migliore ALLENATRICE\n"
+	.string "finché sono ancora una ragazzina!$"
 
 Route13_Text_ValerieRematchIntro::
 	.string "Wow!\n"
-	.string "You got more cool BADGES!$"
+	.string "Hai ottenuto altre MEDAGLIE fantastiche!$"
 
 Route13_Text_GwenRematchIntro::
-	.string "My cutely grown POKéMON wish to\n"
-	.string "become reacquainted with you.$"
+	.string "I miei POKéMON, cresciuti con tanto\n"
+	.string "amore, desiderano rivederti.$"
 
 Route13_Text_AlmaRematchIntro::
-	.string "I cleaned out my savings and\n"
-	.string "bought more CARBOS.$"
+	.string "Ho svuotato i miei risparmi e\n"
+	.string "comprato altri CARBURANTI.$"
 
 Route13_Text_PerryRematchIntro::
-	.string "I'm not going to lose this time.\n"
-	.string "The wind's blowing my way!$"
+	.string "Stavolta non perderò.\n"
+	.string "Il vento soffia a mio favore!$"
 
 Route13_Text_LolaRematchIntro::
-	.string "Oh, you're back?\p"
-	.string "Sure, I'll play again with you,\n"
-	.string "sweetie.$"
+	.string "Oh, sei tornato?\p"
+	.string "Certo, giocherò ancora con te,\n"
+	.string "tesoro.$"
 
 Route13_Text_SheilaRematchIntro::
-	.string "Can't you forget that you battled\n"
-	.string "with me?$"
+	.string "Non riesci a dimenticare che\n"
+	.string "hai lottato con me?$"
 
 Route13_Text_JaredRematchIntro::
-	.string "What're you starin' at?$"
+	.string "Che hai da guardare?$"
 
 Route13_Text_RobertRematchIntro::
-	.string "I always go with bird POKéMON.\n"
-	.string "I've dedicated myself to them.$"
+	.string "Scelgo sempre POKéMON UCCELLO.\n"
+	.string "Mi sono dedicato completamente a loro.$"
 
 Route14_Text_CarterRematchIntro::
-	.string "I used TMs to teach good moves\n"
-	.string "to my POKéMON.$"
+	.string "Ho usato le MT per insegnare\n"
+	.string "mosse potenti ai miei POKéMON.$"
 
 Route14_Text_MitchRematchIntro::
-	.string "My bird POKéMON should be ready\n"
-	.string "for battle this time.$"
+	.string "I miei POKéMON UCCELLO dovrebbero\n"
+	.string "essere pronti a lottare stavolta.$"
 
 Route14_Text_BeckRematchIntro::
-	.string "Are you using TMs on POKéMON?\n"
-	.string "Just holding them is useless.$"
+	.string "Usi le MT sui tuoi POKéMON?\n"
+	.string "Tenerle senza usarle è inutile.$"
 
 Route14_Text_MarlonRematchIntro::
 	.string "Have you taught your bird POKéMON\n"
