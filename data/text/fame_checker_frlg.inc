@@ -229,6 +229,7 @@ gFameCheckerFlavorText_Erika5:: @ 0x81AE247
 gFameCheckerFlavorText_Koga0:: @ 0x81AE2B6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Di cosa si occupa questa persona?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}CAPOPALESTRA di FUC-\n"
+	.string "SIAPOLI\n"
 	.string "KOGA\l"
 	.string "Il maestro ninja del veleno!$"
 
