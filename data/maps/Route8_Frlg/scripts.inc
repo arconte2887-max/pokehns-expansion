@@ -6,164 +6,164 @@ Route8_EventScript_UndergroundPathSign::
 	end
 
 Route8_Text_AidanIntro::
-	.string "You look good at POKéMON, but how\n"
-	.string "is your chemistry grade?$"
+	.string "Te la cavi bene con i POKéMON, ma come\n"
+	.string "vai in chimica?$"
 
 Route8_Text_AidanDefeat::
-	.string "Ow!\n"
-	.string "Meltdown!$"
+	.string "Ahi!\n"
+	.string "Che disastro!$"
 
 Route8_Text_AidanPostBattle::
-	.string "I am better at school than this!$"
+	.string "A scuola sono più bravo che in questo!$"
 
 Route8_Text_StanIntro::
-	.string "All right!\n"
-	.string "Let's play a game!$"
+	.string "Bene!\n"
+	.string "Facciamo una partita!$"
 
 Route8_Text_StanDefeat::
-	.string "Drat!\n"
-	.string "Came up short!$"
+	.string "Accidenti!\n"
+	.string "Non ce l'ho fatta!$"
 
 Route8_Text_StanPostBattle::
-	.string "Things didn't work today.$"
+	.string "Oggi non è andata bene.$"
 
 Route8_Text_GlennIntro::
-	.string "You should be informed.\n"
-	.string "You need strategy to win at this!$"
+	.string "Devi sapere una cosa.\n"
+	.string "Per vincere serve una strategia!$"
 
 Route8_Text_GlennDefeat::
-	.string "It's not logical!$"
+	.string "Non è logico!$"
 
 Route8_Text_GlennPostBattle::
-	.string "Go with GRIMER first…and…\n"
-	.string "…and…then…$"
+	.string "Comincia con GRIMER e poi…\n"
+	.string "…e… dopo…$"
 
 Route8_Text_PaigeIntro::
-	.string "I like NIDORAN, so I collect them!$"
+	.string "Mi piace NIDORAN, quindi li colleziono!$"
 
 Route8_Text_PaigeDefeat::
-	.string "Why?\n"
-	.string "Why??$"
+	.string "Perché?\n"
+	.string "Perché??$"
 
 Route8_Text_PaigePostBattle::
-	.string "When POKéMON grow up, they get\n"
-	.string "ugly! They shouldn't evolve.$"
+	.string "Quando i POKéMON crescono diventano\n"
+	.string "brutti! Non dovrebbero evolversi.$"
 
 Route8_Text_LeslieIntro::
-	.string "School is fun, but so are POKéMON.$"
+	.string "La scuola è divertente, ma anche i POKéMON.$"
 
 Route8_Text_LeslieDefeat::
-	.string "You made it clear to me that\n"
-	.string "I should stick with school.$"
+	.string "Mi hai fatto capire chiaramente che\n"
+	.string "farei meglio a dedicarmi alla scuola.$"
 
 Route8_Text_LesliePostBattle::
-	.string "I was planning on getting some\n"
-	.string "fresh air for a change, but…\p"
-	.string "We're stuck here because of the\n"
-	.string "gates at SAFFRON.$"
+	.string "Pensavo di uscire a prendere un po'\n"
+	.string "d'aria fresca, ma…\p"
+	.string "Siamo bloccati qui a causa dei cancelli\n"
+	.string "di ZAFFERANOPOLI.$"
 
 Route8_Text_AndreaIntro::
-	.string "MEOWTH is so cute, meow, meow,\n"
-	.string "meow!$"
+	.string "MEOWTH è così carino, miao, miao,\n"
+	.string "miao!$"
 
 Route8_Text_AndreaDefeat::
-	.string "Meeeeyow!$"
+	.string "Miaooo!$"
 
 Route8_Text_AndreaPostBattle::
-	.string "I think PIDGEY and RATTATA are\n"
-	.string "cute, too!$"
+	.string "Anche PIDGEY e RATTATA sono\n"
+	.string "carini!$"
 
 Route8_Text_MeganIntro::
-	.string "We must look silly standing here\n"
-	.string "like this.$"
+	.string "Dobbiamo sembrare ridicoli a stare qui\n"
+	.string "così.$"
 
 Route8_Text_MeganDefeat::
-	.string "Look what you did to my poor, cute\n"
+	.string "Guarda cosa hai fatto ai miei poveri e adorabili\n"
 	.string "POKéMON!$"
 
 Route8_Text_MeganPostBattle::
-	.string "SAFFRON's gatekeeper won't let us\n"
-	.string "go through.\p"
-	.string "I know he's doing his job, but I\n"
-	.string "think he's mean.$"
+	.string "Il guardiano di ZAFFERANOPOLI non ci lascia\n"
+	.string "passare.\p"
+	.string "So che sta facendo il suo lavoro, ma\n"
+	.string "credo che sia crudele.$"
 
 Route8_Text_RichIntro::
-	.string "I'm a rambling, gaming dude!$"
+	.string "Sono un tipo che parla e gioca senza sosta!$"
 
 Route8_Text_RichDefeat::
-	.string "Missed the big chance!$"
+	.string "Ho perso una grande occasione!$"
 
 Route8_Text_RichPostBattle::
-	.string "Playing games and POKéMON are like\n"
-	.string "eating peanuts! I just can't stop!$"
+	.string "Giocare ai videogiochi e ai POKéMON è come\n"
+	.string "mangiare noccioline! Non riesco a smettere!$"
 
 Route8_Text_JuliaIntro::
-	.string "What's a cute, round, and fluffy\n"
-	.string "POKéMON?$"
+	.string "Qual è quel POKéMON carino, tondo e\n"
+	.string "soffice?$"
 
 Route8_Text_JuliaDefeat::
-	.string "Stop!\p"
-	.string "Don't be so mean to my CLEFAIRY!$"
+	.string "Basta!\p"
+	.string "Non essere così cattivo con il mio CLEFAIRY!$"
 
 Route8_Text_JuliaPostBattle::
-	.string "I read that CLEFAIRY evolves when\n"
-	.string "it's exposed to a MOON STONE.\p"
-	.string "I read that in a POKéMON JOURNAL.\n"
-	.string "I wonder if it's true?$"
+	.string "Ho letto che CLEFAIRY si evolve quando\n"
+	.string "viene esposto a una PIETRALUNARE.\p"
+	.string "L'ho letto su una RIVISTA POKéMON.\n"
+	.string "Chissà se è vero?$"
 
 Route8_Text_UndergroundPathSign::
-	.string "UNDERGROUND PATH\n"
-	.string "CELADON CITY - LAVENDER TOWN$"
+	.string "PASSAGGIO SOTTERRANEO\n"
+	.string "AZZURROPOLI - LAVANDONIA$"
 
 Route8_Text_EliIntro::
-	.string "ELI: Twin power is fantastic.\n"
-	.string "Did you know?$"
+	.string "ELI: La forza dei gemelli è fantastica.\n"
+	.string "Lo sapevi?$"
 
 Route8_Text_EliDefeat::
-	.string "ELI: But…\n"
-	.string "We used our twin power…$"
+	.string "ELI: Ma…\n"
+	.string "Abbiamo usato il nostro potere gemellare…$"
 
 Route8_Text_EliPostBattle::
-	.string "ELI: I caught my POKéMON with\n"
+	.string "ELI: Ho catturato i miei POKéMON con\n"
 	.string "ANNE!$"
 
 Route8_Text_EliNotEnoughMons::
-	.string "ELI: We can't battle if you don't\n"
-	.string "have two POKéMON.$"
+	.string "ELI: Non possiamo lottare se non hai\n"
+	.string "due POKéMON.$"
 
 Route8_Text_AnneIntro::
-	.string "ANNE: We'll shock you with our twin\n"
-	.string "power!$"
+	.string "ANNE: Ti lasceremo a bocca aperta con il nostro\n"
+	.string "potere gemellare!$"
 
 Route8_Text_AnneDefeat::
-	.string "ANNE: Our twin power…$"
+	.string "ANNE: Il nostro potere gemellare…$"
 
 Route8_Text_AnnePostBattle::
-	.string "ANNE: I'm raising POKéMON with\n"
+	.string "ANNE: Allevo POKéMON insieme a\n"
 	.string "ELI.$"
 
 Route8_Text_AnneNotEnoughMons::
-	.string "ANNE: Hi, hi! Let's battle!\n"
-	.string "But bring two POKéMON.$"
+	.string "ANNE: Ehilà! Lottiamo!\n"
+	.string "Però porta due POKéMON.$"
 
 Route8_Text_RicardoIntro::
-	.string "My bike's acting up, man.$"
+	.string "La mia bici fa i capricci, amico.$"
 
 Route8_Text_RicardoDefeat::
-	.string "Aww, man.\n"
-	.string "I'm not into this.$"
+	.string "Accidenti, amico.\n"
+	.string "Non mi va proprio.$"
 
 Route8_Text_RicardoPostBattle::
-	.string "I got grass caught up in my\n"
-	.string "spokes, man.$"
+	.string "Mi si è impigliata dell'erba nei\n"
+	.string "raggi, amico.$"
 
 Route8_Text_JarenIntro::
-	.string "Clear the way, or I'll run you\n"
-	.string "down!$"
+	.string "Spostati o ti investirò\n"
+	.string "con la bici!$"
 
 Route8_Text_JarenDefeat::
-	.string "You for real, kid?$"
+	.string "Dici sul serio, ragazzino?$"
 
 Route8_Text_JarenPostBattle::
-	.string "Don't think you're all special and\n"
-	.string "all just because of this.$"
+	.string "Non credere di essere chissà chi\n"
+	.string "solo per questo.$"
