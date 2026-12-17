@@ -103,7 +103,7 @@ EcruteakTinTowerEntrance_Text_SageWithBadge:
 EcruteakTinTowerEntrance_Text_SageNoClearBell:
 	.string "È accaduto un evento straordinario.\p"
 	.string "Mi perdoni, ma devo chiederle\n"
-	.string "you andartene.\p"
+	.string "di andartene.\p"
 	.string "…Ciò che placa l'anima…\p"
 	.string "I TRE SAGGI dicono cose\n"
 	.string "davvero difficili da comprendere…$"
@@ -111,7 +111,7 @@ EcruteakTinTowerEntrance_Text_SageNoClearBell:
 EcruteakTinTowerEntrance_Text_SageHearsClearBell1:
 	.string "È accaduto un evento straordinario.\p"
 	.string "Mi perdoni, ma devo chiederle\n"
-	.string "you andartene.\p"
+	.string "di andartene.\p"
 	.string "..............................$"
 EcruteakTinTowerEntrance_Text_SageHearsClearBell2:
 	.string "Ah!\p"
