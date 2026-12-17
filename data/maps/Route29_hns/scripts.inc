@@ -34,7 +34,7 @@ Route29_Trigger_Monview::
 	end
 
 Route29_Text_PressAorB:
-	.string "Press A or B to stop viewing.$"
+	.string "Premi A o B per interrompere la visualizzazione.$"
 
 Route29_EventScript_OldMan::
 	lock
