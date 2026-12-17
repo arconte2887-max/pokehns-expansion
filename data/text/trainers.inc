@@ -4200,23 +4200,24 @@ Route128_Text_AlexaDefeat:
 	.string "Come può essere successo?!$"
 
 Route128_Text_AlexaPostBattle:
-	.string "Dopo tutta la fatica fatta per arrivare\n"
-	.string "fin qui, non mi arrenderò per una sconfitta.$"
+	.string "Dopo tutto quello che ho fatto per\n"
+	.string "arrivare fin qui, non mi arrenderò\l"
+	.string "per una sola sconfitta.$"
 
 Route128_Text_RubenIntro:
-	.string "Non esiste ALLENATORE più forte di me!$"
+	.string "Non esiste un ALLENATORE più forte di me!$"
 
 Route128_Text_RubenDefeat:
 	.string "Non è possibile!$"
 
 Route128_Text_RubenPostBattle:
-	.string "Probabilmente non esiste ALLENATORE\n"
+	.string "Probabilmente non esiste un ALLENATORE\n"
 	.string "più forte di te!$"
 
 Route128_Text_WayneIntro:
-	.string "Voglio visitare l'ALTOPIANO BLU, così\n"
-	.string "ho catturato un POKéMON che conosce\l"
-	.string "CASCATA per superare le cascate.$"
+	.string "Voglio visitare CENERIDE, quindi ho\n"
+	.string "catturato un POKéMON che conosce\l"
+	.string "la mossa CASCATA per risalire le cascate.$"
 
 Route128_Text_WayneDefeat:
 	.string "Sono rimasto a bocca asciutta!$"
@@ -4224,7 +4225,8 @@ Route128_Text_WayneDefeat:
 Route128_Text_WaynePostBattle:
 	.string "Uffa!\p"
 	.string "Il mio POKéMON conosce CASCATA, ma\n"
-	.string "non ho la MEDAGLIA della PALESTRA di IRIDOPOLI!$"
+	.string "non ho la MEDAGLIA della PALESTRA\l"
+	.string "di CENERIDE!$"
 
 Route128_Text_HarrisonIntro:
 	.string "Sembri davvero forte.\n"
@@ -4232,12 +4234,12 @@ Route128_Text_HarrisonIntro:
 
 Route128_Text_HarrisonDefeat:
 	.string "Ahi!\n"
-	.string "Era impossibile vincere.$"
+	.string "Immagino fosse impossibile vincere.$"
 
 Route128_Text_HarrisonPostBattle:
-	.string "Intorno all'ALTOPIANO BLU ci sono\n"
+	.string "Nei dintorni di CENERIDE ci sono\n"
 	.string "tantissimi ALLENATORI forti.\p"
-	.string "Forse non sono ancora alla loro altezza?$"
+	.string "Forse sono fuori dalla mia portata?$"
 
 Route128_Text_CarleeIntro:
 	.string "Qui il sole sembra più forte.$"
