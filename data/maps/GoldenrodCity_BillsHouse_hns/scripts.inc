@@ -126,5 +126,5 @@ BillHouse_Text_SisterPhoneFull:
     .string "Non puoi registrare altri numeri.$"
 
 BillHouse_Text_SisterStorageSystem:
-    .string "Mio fratello maggiore BILL ha creato il sistema PC per\n"
-    .string "per archiviare i POKéMON.$"
+    .string "Il sistema PC per archiviare i POKéMON è stato creato\n"
+    .string "da mio fratello maggiore BILL.$"
