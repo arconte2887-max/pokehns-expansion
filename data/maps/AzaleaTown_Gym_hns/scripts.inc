@@ -659,15 +659,15 @@ AzaleaTown_Gym_EventScript_Statue2::
 	end
 
 AzaleaTown_Gym_Text_GymStatue:
-	.string "PALESTRA POKéMON di AZALEA$"
+	.string "PALESTRA POKéMON di AZALINA$"
 
 AzaleaTown_Gym_Text_GymStatueCertified:
-	.string "PALESTRA POKéMON di AZALEA\p"
-	.string "ALLENATORI CERTIFICATI DA BUGSY:\n"
+	.string "PALESTRA POKéMON di AZALINA\p"
+	.string "ALLENATORI CERTIFICATI DA RAFFAELLO:\n"
 	.string "{PLAYER}$"
 
 AzaleaTown_Gym_Text_BugsyIntro:
-	.string "Sono BUGSY!\p"
+	.string "Sono RAFFAELLO!\p"
 	.string "Non perdo mai quando si tratta\n"
 	.string "di POKéMON COLEOTTERO.\p"
 	.string "Le mie ricerche mi renderanno\n"
@@ -770,7 +770,7 @@ AzaleaTown_Gym_Text_TwinsAmyMay1Beaten:
 
 AzaleaTown_Gym_Text_TwinsAmyMay1After:
 	.string "AMY: Sei davvero forte!\p"
-	.string "Ma BUGSY lo è ancora di più!\n"
+	.string "Ma RAFFAELLO lo è ancora di più!\n"
 	.string "Il TAGLIO del suo SCYTHER\l"
 	.string "mette quasi sempre a segno\n"
 	.string "un brutto colpo!$"
@@ -778,7 +778,7 @@ AzaleaTown_Gym_Text_TwinsAmyMay1After:
 AzaleaTown_Gym_Text_TwinsAmyMay2Seen:
 	.string "MAY: Vuoi vedere il CAPOPALESTRA?\n"
 	.string "Buona fortuna!\p"
-	.string "BUGSY è fortissimo!\n"
+	.string "RAFFAELLO è fortissimo!\n"
 	.string "Il TAGLIO del suo SCYTHER\l"
 	.string "sembra sempre infliggere\n"
 	.string "un brutto colpo!$"
@@ -791,16 +791,16 @@ AzaleaTown_Gym_Text_TwinsAmyMay2After:
 	.string "MAY: I nostri POKéMON COLEOTTERO\n"
 	.string "hanno perso!\n"
 	.string "Oh, che peccato.\p"
-	.string "Ma quelli di BUGSY non perderanno!\p"
+	.string "Ma quelli di RAFFAELLO non perderanno!\p"
 	.string "Il suo PINECO mette facilmente KO\n"
 	.string "i POKéMON di tipo ROCCIA!$"
 
 AzaleaTown_Gym_Text_GymGuide:
 	.string "Ehi, sfidante!\p"
-	.string "BUGSY è giovane, ma conosce davvero\n"
+	.string "RAFFAELLO è giovane, ma conosce davvero\n"
 	.string "bene i POKéMON COLEOTTERO.\p"
 	.string "Sarà dura senza i miei consigli.\p"
-	.string "Vediamo… Il POKéMON bozzolo di BUGSY\n"
+	.string "Vediamo… Il POKéMON bozzolo di RAFFAELLO\n"
 	.string "conosce una mossa che compensa la sua\l"
 	.string "debolezza al tipo ROCCIA.\p"
 	.string "E non dimenticare quei fastidiosi\n"
