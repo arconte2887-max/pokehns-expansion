@@ -239,9 +239,9 @@ MoveTutor_Text_ExplosionTaught:
 MoveTutor_Text_HeadbuttTeach:
 	.string "Che sto facendo?\p"
 	.string "Sto scuotendo gli alberi con\n"
-	.string "CUORURTO.\p"
+	.string "BOTTINTSTA.\p"
 	.string "Credi che anche il tuo POKéMON\n"
-	.string "vorrebbe usare CUORURTO?\p"
+	.string "vorrebbe usare BOTTINTSTA?\p"
 	.string "Se vuoi, posso insegnargli questa\n"
 	.string "mossa. È divertente!$"
 
@@ -254,5 +254,5 @@ MoveTutor_Text_HeadbuttDeclined:
 	.string "Facciamo a testate!$"
 
 MoveTutor_Text_HeadbuttTaught:
-	.string "Scuoti gli alberi con CUORURTO.\n"
+	.string "Scuoti gli alberi con BOTTINTSTA.\n"
 	.string "A volte cadono POKéMON addormentati.$
