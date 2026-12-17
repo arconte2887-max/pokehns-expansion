@@ -27,15 +27,15 @@ GoldenrodDeptStore3_EventScript_Rocker::
 	end
 
 GoldenrodDeptStore_Text_3FSuperNerd:
-    .string "I, I, I'm really impatient!\p"
-    .string "I use X SPEED in battle to speed up\n"
-    .string "my POKéMON.$"
+    .string "I-io sono davvero impaziente!\p"
+    .string "Uso VELOCITÀ X in lotta per aumentare\n"
+    .string "la velocità dei miei POKéMON.$"
 
 GoldenrodDeptStore_Text_3FRocker:
-    .string "Hey! When you battle, do you use X\n"
-    .string "SPECIAL?\p"
-    .string "It's awesome. It really jacks up\n"
-    .string "SPECIAL ATTACK!$"
+    .string "Ehi! Quando lotti, usi lo\n"
+    .string "SPECIAL X?\p"
+    .string "È fantastico. Aumenta moltissimo\n"
+    .string "l'ATTACCO SPECIALE!$"
 
 GoldenrodDeptStore3_EventScript_Clerk::
 	lock
@@ -59,5 +59,5 @@ GoldenrodDeptStore3_Pokemart:
 	pokemartlistend
 
 GoldenrodDeptStore_Text_3FDirectory:
-    .string "For Victory Seekers\p"
-    .string "3F BATTLE COLLECTION$"
+    .string "Per chi cerca la vittoria\p"
+    .string "3° PIANO: COLLEZIONE LOTTA$"
