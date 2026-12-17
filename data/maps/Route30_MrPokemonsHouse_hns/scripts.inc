@@ -225,18 +225,18 @@ MrPokemonHouse_Text_GetDex:
 
 MrPokemonHouse_Text_OakParting:
 	.string "Incontra tanti tipi di POKéMON e\n"
-	.string "completa il POKéDEX!\\p"
-	.string "Ma mi sono trattenuto troppo a lungo.\\p"
+	.string "completa il POKéDEX!\p"
+	.string "Ma mi sono trattenuto troppo a lungo.\p"
 	.string "Devo andare a FIORDOROPOLI per\n"
-	.string "la mia consueta trasmissione radio.\\p"
+	.string "la mia consueta trasmissione radio.\p"
 	.string "{PLAYER}, conto su di te!$"
 
 MrPokemonHouse_Text_GimmeTheScale:
 	.string "Mh? Quella SQUAMA! Che cos'è?\n"
-	.string "Un GYARADOS ROSSO?\\p"
-	.string "È rarissimo! Io… la voglio…\\p"
+	.string "Un GYARADOS ROSSO?\p"
+	.string "È rarissimo! Io… la voglio…\p"
 	.string "{PLAYER}, ti andrebbe di\n"
-	.string "scambiarla?\\p"
+	.string "scambiarla?\p"
 	.string "Posso offrirti questo CONDIVISORE ESP\n"
 	.string "che ho ricevuto dal PROF. OAK.$"
 
