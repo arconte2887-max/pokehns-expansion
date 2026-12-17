@@ -45,9 +45,9 @@ LakeOfRage_EventScript_Pryce::
 
 LakeOfRage_Text_Pryce:
     .string "{PLAYER}.\p"
-	.string "Even here, the cold keeps me sharp.\p"
-	.string "If you wish to battle again, come\n"
-	.string "to the FIGHTING DOJO.$"
+	.string "Anche qui, il freddo mi mantiene vigile.\p"
+	.string "Se vuoi lottare ancora, vieni\n"
+	.string "al DOJO KARATE.$"
 
 LakeOfRage_EventScript_Gramps::
 	goto_if_ge VAR_MAHOGANY_TOWN_STATE, 14, LakeOfRage_EventScript_Gramps2
@@ -242,121 +242,121 @@ LakeOfRage_Text_Dragonite:
 	.string "DRAGONITE: Gyafooha!$"
 
 LakeOfRage_Text_LanceForcedToEvolve:
-    .string "This lake is full of GYARADOS\n"
-    .string "but nothing else…\p"
-    .string "So the MAGIKARP are being forced\n"
-    .string "to evolve…$"
+    .string "Questo lago è pieno di GYARADOS,\n"
+    .string "ma non c'è nient'altro…\p"
+    .string "Quindi i MAGIKARP vengono costretti\n"
+    .string "a evolversi…$"
 
 LakeOfRage_Text_LanceIntro1:
-    .string "Did you come here because of\n"
-    .string "the rumors?\p"
-    .string "You're {PLAYER}? I'm LANCE, a\n"
-    .string "trainer like you.$"
+    .string "Sei venuto qui a causa delle\n"
+    .string "voci che circolano?\p"
+    .string "Tu sei {PLAYER}? Io sono LANCE, un\n"
+    .string "Allenatore come te.$"
 
 LakeOfRage_Text_LanceIntro2:
-    .string "This man here informed me of\n"
-    .string "some rumors.\p"
-    .string "So we came to investigate…$"
+    .string "Quest'uomo mi ha informato di\n"
+    .string "alcune voci.\p"
+    .string "Così siamo venuti a indagare…$"
 
 LakeOfRage_Text_LanceIntro3:
-    .string "I saw the way you battled\n"
-    .string "earlier, {PLAYER}.\p"
-    .string "I can tell that you're a trainer\n"
-    .string "with considerable skill.\p"
-    .string "If you don't mind, could you help\n"
-    .string "us investigate?$"
+    .string "Ho visto come hai lottato\n"
+    .string "prima, {PLAYER}.\p"
+    .string "Capisco che sei un Allenatore\n"
+    .string "di notevole abilità.\p"
+    .string "Se non ti dispiace, potresti aiutarci\n"
+    .string "a indagare?$"
 
 LakeOfRage_Text_LanceRadioSignal:
-    .string "LANCE: Excellent!\p"
-    .string "It seems that the LAKE's MAGIKARP\n"
-    .string "are being forced to evolve.\p"
-    .string "A mysterious radio broadcast\n"
-    .string "coming from MAHOGANY is the cause.\p"
-    .string "We'll be waiting for you,\n"
+    .string "LANCE: Eccellente!\p"
+    .string "Sembra che i MAGIKARP del LAGO\n"
+    .string "vengano costretti a evolversi.\p"
+    .string "La causa è una misteriosa trasmissione radio\n"
+    .string "proveniente da MOGANIA.\p"
+    .string "Ti aspetteremo, \n"
     .string "{PLAYER}.$"
 
 LakeOfRage_Text_LanceRefused:
-    .string "Oh… Well, if you change your mind,\n"
-    .string "please help us.$"
+    .string "Oh… Beh, se cambi idea,\n"
+    .string "aiutaci, per favore.$"
 
 LakeOfRage_Text_LanceAskHelp:
-    .string "LANCE: Hm? Are you going to help\n"
-    .string "us?$"
+    .string "LANCE: Mh? Vuoi aiutarci\n"
+    .string "?$"
 
 LakeOfRage_Text_GyaradosCry:
     .string "GYARADOS: Gyashaa!$"
 
 LakeOfRage_Text_Gramps:
-    .string "The GYARADOS are angry!\p"
-    .string "It's a bad omen!$"
+    .string "I GYARADOS sono furiosi!\p"
+    .string "È un cattivo presagio!$"
 
 LakeOfRage_Text_GrampsCleared:
-    .string "Hahah! The MAGIKARP are biting!$"
+    .string "Ahah! I MAGIKARP abboccano!$"
 
 LakeOfRage_Text_SuperNerd:
-    .string "I heard this lake was made by\n"
-    .string "rampaging GYARADOS.\p"
-    .string "I wonder if there is any\n"
-    .string "connection to their mass outbreak\l"
-    .string "now?$"
+    .string "Ho sentito che questo lago è stato creato da\n"
+    .string "GYARADOS impazziti.\p"
+    .string "Mi chiedo se ci sia qualche\n"
+    .string "legame con la loro comparsa in massa\l"
+    .string "di adesso.$"
 
 LakeOfRage_Text_CooltrainerF:
-    .string "Did my eyes deceive me? I saw a\n"
-    .string "red GYARADOS in the LAKE…\p"
-    .string "But I thought GYARADOS were\n"
-    .string "usually blue?$"
+    .string "I miei occhi mi hanno ingannato? Ho visto un\n"
+    .string "GYARADOS rosso nel LAGO…\p"
+    .string "Ma pensavo che i GYARADOS fossero\n"
+    .string "di solito blu.$"
 
 
 LakeOfRage_Text_FisherAndreSeen:
-    .string "Let me battle with the POKéMON I\n"
-    .string "just caught!$"
+    .string "Fammi lottare con il POKéMON che ho\n"
+    .string "appena catturato!$"
 
 LakeOfRage_Text_FisherAndreBeaten:
-    .string "I might be an expert angler, but\n"
-    .string "I stink as a POKéMON trainer…$"
+    .string "Forse sono un pescatore esperto, ma\n"
+    .string "come Allenatore di POKéMON sono un disastro…$"
 
 LakeOfRage_Text_FisherAndreAfter:
-    .string "I won't lose as an angler! I catch\n"
-    .string "POKéMON all day.$"
+    .string "Come pescatore non perderò! Catturo\n"
+    .string "POKéMON tutto il giorno.$"
 
 
 LakeOfRage_Text_FisherRaymondSeen:
-    .string "No matter what I do, all I catch\n"
-    .string "are the same POKéMON…$"
+    .string "Qualunque cosa faccia, continuo a catturare\n"
+    .string "sempre gli stessi POKéMON…$"
 
 LakeOfRage_Text_FisherRaymondBeaten:
-    .string "My line's all tangled up…$"
+    .string "La mia lenza si è tutta aggrovigliata…$"
 
 LakeOfRage_Text_FisherRaymondAfter:
-    .string "Why can't I catch any good\n"
-    .string "POKéMON?$"
+    .string "Perché non riesco a catturare dei\n"
+    .string "bei POKéMON?$"
 
 LakeOfRage_Text_CooltrainermAaronSeen:
-    .string "If a trainer spots another trainer,\n"
-    .string "he has to make a challenge.\p"
-    .string "That is our destiny.$"
+    .string "Se un Allenatore ne incontra un altro,\n"
+    .string "deve sfidarlo.\p"
+    .string "È il nostro destino.$"
 
 LakeOfRage_Text_CooltrainermAaronBeaten:
-    .string "Whew… Good battle.$"
+    .string "Uff… Bella lotta.$"
 
 LakeOfRage_Text_CooltrainermAaronAfter:
-    .string "POKéMON and their trainer become\n"
-    .string "powerful through constant battling.$"
+    .string "I POKéMON e i loro Allenatori diventano\n"
+    .string "più forti lottando continuamente.$"
 
 LakeOfRage_Text_CooltrainerfLoisSeen:
-    .string "What happened to the red\n"
-    .string "GYARADOS?\p"
-    .string "It's gone?\p"
-    .string "Oh, darn. I came here for\n"
-    .string "nothing?\p"
-    .string "I know--let's battle!$"
+    .string "Che fine ha fatto il\n"
+    .string "GYARADOS rosso?\p"
+    .string "È sparito?\p"
+    .string "Oh, accidenti. Sono venuto fin qui\n"
+    .string "per niente?\p"
+    .string "Ho un'idea: lottiamo!$"
 
 LakeOfRage_Text_CooltrainerfLoisBeaten:
-    .string "Good going!$"
+    .string "Ben fatto!$"
 
 LakeOfRage_Text_CooltrainerfLoisAfter:
-    .string "Come to think of it, I've seen a\n"
-    .string "pink BUTTERFREE.$"
+    .string "A pensarci bene, ho visto un\n"
+    .string "BUTTERFREE rosa.$"
 
 
 
@@ -405,26 +405,26 @@ LakeOfRage_EventScript_WesleyCompleted::
 	end
 
 LakeOfRage_Text_MeetWesley:
-    .string "WESLEY: Well, how do you do?\p"
-    .string "I'm a member of the WEEKDAY family!\n"
-	.string "Can you guess my favorite day?$"
+    .string "WESLEY: Salve, come va?\p"
+    .string "Faccio parte della FAMIGLIA DEI GIORNI!\n"
+	.string "Sai indovinare qual è il mio giorno preferito?$"
 
 LakeOfRage_Text_WesleyGivesGift:
-    .string "Pleased to meet you. Please take a\n"
-    .string "souvenir.$"
+    .string "Piacere di conoscerti. Accetta questo\n"
+    .string "ricordino.$"
 
 LakeOfRage_Text_WesleyGaveGift:
-    .string "WESLEY: BLACK BELT beefs up the\n"
-    .string "power of fighting moves.$"
+    .string "WESLEY: La CINTURANERA aumenta la\n"
+    .string "potenza delle mosse di tipo LOTTA.$"
 
 LakeOfRage_Text_WesleyWednesday:
-    .string "WESLEY: Since you found me, you\n"
-    .string "must have met my brothers and\l"
-    .string "sisters.\p"
-    .string "Or did you just get lucky?$"
+    .string "WESLEY: Visto che mi hai trovato,\n"
+    .string "devi aver incontrato i miei fratelli e le mie\l"
+    .string "sorelle.\p"
+    .string "O sei stato semplicemente fortunato?$"
 
 LakeOfRage_Text_WesleyNotWednesday:
-    .string "WESLEY: Not exactly...$"
+    .string "WESLEY: Non proprio...$"
 
 LakeOfRage_EventScript_Sign1::
 	msgbox LakeOfRage_Text_Sign, MSGBOX_SIGN
@@ -435,8 +435,8 @@ LakeOfRage_EventScript_Sign2::
 	end
 
 LakeOfRage_Text_Sign:
-    .string "LAKE OF RAGE,\n"
-    .string "also known as GYARADOS LAKE.$"
+    .string "LAGO D'IRA,\n"
+    .string "conosciuto anche come LAGO GYARADOS.$"
 
 LakeOfRage_Text_FishingGuruSign:
-    .string "FISHING GURU'S HOUSE$"
+    .string "CASA DEL GURU DELLA PESCA$"
