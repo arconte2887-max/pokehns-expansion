@@ -194,7 +194,7 @@ gOakSpeech_Text_WelcomeToTheWorld::
 	.string "Benvenuto nel mondo dei POKéMON!\p"
 	.string "Mi chiamo OAK.\p"
 	.string "Tutti mi chiamano affettuosamente\n"
-	.string "PROFESSOR POKéMON.\p$"
+	.string "PROFESSORE POKéMON.\p$"
 
 gOakSpeech_Text_ThisWorld::
 	.string "Questo mondo…$"
