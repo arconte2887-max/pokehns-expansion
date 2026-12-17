@@ -118,7 +118,7 @@ EmbeddedTower_Text_OldManIntro:
 	.string "verso il cielo: si estendeva anche in profondità\l"
 	.string "sotto terra!\p"
 	.string "Si dice persino che arrivasse fino\n"
-	.string "the bottom of come l'oceano!\p"
+	.string "fino al fondale dell'oceano!\p"
 	.string "In breve, un tempo le rovine collegavano\n"
 	.string "il cielo, la terra e il mare\l"
 	.string "tra loro...\p"
