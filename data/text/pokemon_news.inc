@@ -4,7 +4,7 @@ gPokeNewsTextSlateport_Upcoming::
 	.string "È l'ora delle NOTIZIE POKéMON.p"
 	.string "Il personaggio più popolare di PORTO
 "
-	.string "SELCEP OLI, il GURU DELL'ENERGIA,l"
+	.string "SELCEPOLI, il GURU DELL'ENERGIA,l"
 	.string "torna a far parlare di sé!p"
 	.string "Ha promesso che «si darà da fare alla
 "
