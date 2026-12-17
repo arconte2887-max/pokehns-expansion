@@ -2379,96 +2379,95 @@ ContestLiveUpdates_Text_VeryExcitingAppeal::
 
 ContestLiveUpdates_Text_VeryCool::
 	.string "{STR_VAR_2}!\n"
-	.string "You're the last word in cool!$"
+	.string "Sei il massimo dello stile!$"
 
 ContestLiveUpdates_Text_VeryBeautiful::
 	.string "{STR_VAR_2}!\n"
-	.string "You're the most beautiful!$"
+	.string "Sei la bellezza in persona!$"
 
 ContestLiveUpdates_Text_VeryCute::
 	.string "{STR_VAR_2}!\n"
-	.string "You're simply the cutest!$"
+	.string "Sei semplicemente adorabile!$"
 
 ContestLiveUpdates_Text_VerySmart::
 	.string "{STR_VAR_2}!\n"
-	.string "You're the smartest among the smart!$"
+	.string "Sei il più intelligente tra tutti!$"
 
 ContestLiveUpdates_Text_VeryTough::
 	.string "{STR_VAR_2}!\n"
-	.string "You're the toughest of the tough!$"
+	.string "Sei il più grintoso di tutti!$"
 
 ContestLiveUpdates_Text_TookBreak::
-	.string "Spectator: Even when the {STR_VAR_2}\n"
-	.string "took a break from making appeals,\l"
-	.string "I couldn't take my eyes off it.\p"
-	.string "I'm captivated by that {STR_VAR_2}.$"
+	.string "Spettatore: Anche quando {STR_VAR_2}\n"
+	.string "si è fermato un momento dagli appelli,\l"
+	.string "non riuscivo a distogliere lo sguardo.\p"
+	.string "Sono affascinato da {STR_VAR_2}.$"
 
 ContestLiveUpdates_Text_GotStartled::
-	.string "Spectator: When the {STR_VAR_2} was\n"
-	.string "startled by another POKéMON's appeal,\l"
-	.string "I was close to tears.\p"
-	.string "{STR_VAR_2}, you were resilient!\n"
-	.string "Way to go!$"
+	.string "Spettatore: Quando {STR_VAR_2} è stato\n"
+	.string "sorpreso dall'appello di un altro POKéMON,\l"
+	.string "mi sono quasi commosso.\p"
+	.string "{STR_VAR_2}, hai resistito alla grande!\n"
+	.string "Ben fatto!$"
 
 ContestLiveUpdates_Text_MoveWonderful::
-	.string "Spectator: Oh…\n"
-	.string "That {STR_VAR_2}'s {STR_VAR_3}!\l"
-	.string "{STR_VAR_2}'s {STR_VAR_3}!\l"
-	.string "{STR_VAR_2}'s {STR_VAR_3}!\l"
-	.string "How could it be so wonderful?$"
+	.string "Spettatore: Oh…\n"
+	.string "Quel {STR_VAR_3} di {STR_VAR_2}!\l"
+	.string "Il {STR_VAR_3} di {STR_VAR_2}!\l"
+	.string "Ancora il {STR_VAR_3} di {STR_VAR_2}!\l"
+	.string "Come può essere così meraviglioso?$"
 
 ContestLiveUpdates_Text_TalkAboutAnotherMon::
-	.string "MC: Well, there you have it. This place\n"
-	.string "is full of the {STR_VAR_1}'s fans!\p"
-	.string "I should also mention that another\n"
-	.string "POKéMON, {STR_VAR_2}'s {STR_VAR_3}, \l"
-	.string "caught my eye.\p"
-	.string "{STR_VAR_2}'s {STR_VAR_3}…$"
+	.string "CONDUTTORE: Bene, eccoci qui. Questo posto\n"
+	.string "è pieno di fan di {STR_VAR_1}!\p"
+	.string "Devo anche dire che un altro POKéMON,\n"
+	.string "{STR_VAR_3} di {STR_VAR_2}, ha attirato\l"
+	.string "la mia attenzione.\p"
+	.string "{STR_VAR_3} di {STR_VAR_2}…$"
 
 ContestLiveUpdates_Text_FailedToAppeal::
-	.string "It failed to make a single appeal during\n"
-	.string "secondary judging out of nervousness.\p"
-	.string "Next time, I would like to see this\n"
-	.string "{STR_VAR_1} make even one appeal.$"
+	.string "Per il nervosismo, non è riuscito a fare\n"
+	.string "nemmeno un appello nella valutazione finale.\p"
+	.string "La prossima volta vorrei vedere questo\n"
+	.string "{STR_VAR_1} fare almeno un appello.$"
 
 ContestLiveUpdates_Text_LastInBothRounds::
-	.string "It came dead last in both primary\n"
-	.string "and secondary judging.\p"
-	.string "I hope that {STR_VAR_1} will retrain this\n"
-	.string "{STR_VAR_2} and erase the shame of\l"
-	.string "this undisputed last-place finish.$"
+	.string "È arrivato ultimo sia nella valutazione\n"
+	.string "preliminare che in quella finale.\p"
+	.string "Spero che {STR_VAR_1} alleni di nuovo\n"
+	.string "questo {STR_VAR_2} e riscatti la vergogna\l"
+	.string "di essere arrivato ultimo.$"
 
 ContestLiveUpdates_Text_NotExcitingEnough::
-	.string "It failed to take advantage of\n"
-	.string "the audience's excitement and make\l"
-	.string "an appropriate appeal.\p"
-	.string "We hope {STR_VAR_1} will learn how to get\n"
-	.string "a feel for the audience and whip their\l"
-	.string "excitement to a fever pitch next time.$"
+	.string "Non è riuscito a sfruttare l'entusiasmo\n"
+	.string "del pubblico per fare un appello adeguato.\p"
+	.string "Speriamo che {STR_VAR_1} impari a capire\n"
+	.string "il pubblico e ad accenderne l'entusiasmo\l"
+	.string "la prossima volta.$"
 
 ContestLiveUpdates_Text_LostAfterWinningRound1::
-	.string "While finishing first in the primary\n"
-	.string "judging, its appeals in the secondary\l"
-	.string "judging failed to click.\p"
-	.string "It suffered a humiliating come-from-\n"
-	.string "behind loss.\p"
-	.string "I'm sure {STR_VAR_1} is studying how to\n"
-	.string "make more effective appeals now.$"
+	.string "Dopo essere arrivato primo nella\n"
+	.string "valutazione preliminare, i suoi appelli\l"
+	.string "nella valutazione finale non hanno convinto.\p"
+	.string "Ha subito una sconfitta umiliante\n"
+	.string "dopo essere stato in vantaggio.\p"
+	.string "Sono certo che {STR_VAR_1} stia studiando\n"
+	.string "come rendere più efficaci gli appelli.$"
 
 ContestLiveUpdates_Text_NeverExciting::
-	.string "The audience never got excited by its\n"
-	.string "appeals during the secondary judging.\p"
-	.string "We hope it will stop worrying about\n"
-	.string "other POKéMON and learn to pitch\l"
-	.string "its appeals to the audience more.$"
+	.string "Durante la valutazione finale, i suoi\n"
+	.string "appelli non hanno mai entusiasmato il pubblico.\p"
+	.string "Speriamo che smetta di preoccuparsi\n"
+	.string "degli altri POKéMON e impari a rivolgere\l"
+	.string "i propri appelli al pubblico.$"
 
 ContestLiveUpdates_Text_LostBySmallMargin::
-	.string "It lost to {STR_VAR_1}'s {STR_VAR_2}\n"
-	.string "by only a small margin.\p"
-	.string "It must be heartbreaking to come\n"
-	.string "so close to victory only to fail.\p"
-	.string "I wouldn't be surprised if {STR_VAR_3}\n"
-	.string "were weeping over this outcome.$"
+	.string "Ha perso contro {STR_VAR_2} di {STR_VAR_1}\n"
+	.string "per un soffio.\p"
+	.string "Dev'essere straziante arrivare così\n"
+	.string "vicino alla vittoria e poi fallire.\p"
+	.string "Non mi stupirei se {STR_VAR_3}\n"
+	.string "stesse piangendo per il risultato.$"
 
 ContestLiveUpdates_Text_RepeatedAppeals::
 	.string "It disappointed the JUDGE by\n"
