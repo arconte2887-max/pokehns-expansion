@@ -334,8 +334,7 @@ Route39_Text_PsychicNormanAfter:
 	.string "Sai che i POKéMON hanno\n"
 	.string "abilità diverse?\p"
 	.string "Anche le persone sono così.\n"
-	.string "Ognuno ha un potenziale diverso\l"
-	.string "."
+	.string "Ognuno ha un potenziale diverso.$
 
 Route39_EventScript_Jamie::
 	trainerbattle_single TRAINER_JAMIE_HNS, Route39_Text_PokefanFJaimeSeen, Route39_Text_PokefanFJaimeBeaten
