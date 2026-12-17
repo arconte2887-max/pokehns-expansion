@@ -105,168 +105,168 @@ Route45_EventScript_Item_Nugget::
 	end
 
 Route45_Text_HikerErikSeen:
-    .string "Be prepared for anything!\p"
-    .string "Let me see if your POKéMON have\n"
-    .string "been raised properly!$"
+    .string "Preparati a tutto!\p"
+    .string "Vediamo se i tuoi POKéMON sono stati\n"
+    .string "allevati come si deve!$"
 
 Route45_Text_HikerErikBeaten:
-    .string "Oh, I lost that!$"
+    .string "Oh, ho perso!$"
 
 Route45_Text_HikerErikAfter:
-    .string "I'll head back to BLACKTHORN's\n"
-    .string "ICE PATH and train some more.$"
+    .string "Tornerò alla VIA GELATA di\n"
+    .string "EBANOPOLI per allenarmi ancora.$"
 
 Route45_Text_HikerMichaelSeen:
-    .string "Yo! You're spunky! But you know\n"
-    .string "what?\p"
-    .string "When it comes to sheer\n"
-    .string "spunkiness, I'm the man!$"
+    .string "Ehi! Hai grinta! Ma sai una cosa?\n"
+    .string "\p"
+    .string "Quanto a pura\n"
+    .string "grinta, sono il migliore!$"
 
 Route45_Text_HikerMichaelBeaten:
-    .string "My POKéMON weren't spunky enough!$"
+    .string "Ai miei POKéMON è mancata la grinta!$"
 
 Route45_Text_HikerMichaelAfter:
-    .string "Boy, do I love HP UP! Mmmm, yum!\p"
-    .string "I keep drinking my POKéMON's!\p"
-    .string "I can't help it!$"
+    .string "Quanto adoro il PS-SU! Mmmm, che bontà!\p"
+    .string "Continuo a bere quelli dei miei POKéMON!\p"
+    .string "Non riesco a farne a meno!$"
 
 Route45_Text_HikerParrySeen:
-    .string "My POKéMON are power packed!$"
+    .string "I miei POKéMON sono pieni di energia!$"
 
 Route45_Text_HikerParryBeaten:
-    .string "Wahahah! I'm the big loser!$"
+    .string "Wahahah! Sono il grande perdente!$"
 
 Route45_Text_HikerParryAfter:
-    .string "I'm not much good at thinking,\n"
-    .string "see?\p"
-    .string "So, I just plow ahead with power!$"
+    .string "Non sono molto bravo a ragionare,\n"
+    .string "capisci?\p"
+    .string "Perciò vado avanti a forza bruta!$"
 
 Route45_Text_ParryRegister:
-    .string "I'm not much good at thinking,\n"
-    .string "see?\p"
-    .string "So, I just plow ahead with power!$"
+    .string "Non sono molto bravo a ragionare,\n"
+    .string "capisci?\p"
+    .string "Perciò vado avanti a forza bruta!$"
 
 Route45_Text_ParryRematchIntro:
-    .string "My POKéMON are power packed!$"
+    .string "I miei POKéMON sono pieni di energia!$"
 
 Route45_Text_ParryRematchDefeat:
-    .string "Wahahah! I'm the big loser!$"
+    .string "Wahahah! Sono il grande perdente!$"
 
 Route45_Text_ParryPostRematch:
-    .string "I'm not much good at thinking,\n"
-    .string "see?\p"
-    .string "So, I just plow ahead with power!$"
+    .string "Non sono molto bravo a ragionare,\n"
+    .string "capisci?\p"
+    .string "Perciò vado avanti a forza bruta!$"
 
 Route45_Text_HikerTimothySeen:
-    .string "Why do I climb mountains?\p"
-    .string "Because they're there.\p"
-    .string "Why do I train POKéMON?\p"
-    .string "Because they're there!$"
+    .string "Perché scalo le montagne?\p"
+    .string "Perché sono lì.\p"
+    .string "Perché alleno i POKéMON?\p"
+    .string "Perché sono lì!$"
 
 Route45_Text_HikerTimothyBeaten:
-    .string "Losses… They're there too!$"
+    .string "Anche le sconfitte… sono lì!$"
 
 Route45_Text_HikerTimothyAfter:
-    .string "The best thing to ever happen to\n"
-    .string "me was discovering POKéMON.$"
+    .string "La cosa più bella che mi sia mai capitata\n"
+    .string "è stata scoprire i POKéMON.$"
 
 Route45_Text_HikerParryGivesIron:
-    .string "I just can't find a way to win!\p"
-    .string "Keep it up!\p"
-    .string "Oh, and take this -- it's the\n"
-    .string "gift you couldn't take when we\n"
-    .string "last met.$"
+    .string "Non riesco proprio a trovare un modo per vincere!\p"
+    .string "Continua così!\p"
+    .string "Oh, e prendi questo: è il\n"
+    .string "regalo che non eri riuscito a prendere quando ci\n"
+    .string "siamo incontrati l'ultima volta.$"
 
 Route45_Text_BlackbeltKenjiSeen:
-    .string "I was training here alone.\p"
-    .string "Behold the fruits of my labor!$"
+    .string "Mi stavo allenando qui da solo.\p"
+    .string "Ammira i frutti del mio lavoro!$"
 
 Route45_Text_BlackbeltKenjiBeaten:
     .string "Waaaargh!$"
 
 Route45_Text_BlackbeltKenjiAfter:
-    .string "This calls for extreme measures.\p"
-    .string "I must take to the hills and train\n"
-    .string "in solitude.$"
+    .string "Qui servono misure estreme.\p"
+    .string "Devo ritirarmi tra le montagne e allenarmi\n"
+    .string "in solitudine.$"
 
 Route45_Text_KenjiRegister:
-    .string "This calls for extreme measures.\p"
-    .string "I must take to the hills and train\n"
-    .string "in solitude.$"
+    .string "Qui servono misure estreme.\p"
+    .string "Devo ritirarmi tra le montagne e allenarmi\n"
+    .string "in solitudine.$"
 
 Route45_Text_KenjiRematchIntro:
-    .string "I was training here alone.\p"
-    .string "Behold the fruits of my labor!$"
+    .string "Mi stavo allenando qui da solo.\p"
+    .string "Ammira i frutti del mio lavoro!$"
 
 Route45_Text_KenjiRematchDefeat:
     .string "Waaaargh!$"
 
 Route45_Text_KenjiPostRematch:
-    .string "This calls for extreme measures.\p"
-    .string "I must take to the hills and train\n"
-    .string "in solitude.$"
+    .string "Qui servono misure estreme.\p"
+    .string "Devo ritirarmi tra le montagne e allenarmi\n"
+    .string "in solitudine.$"
 
 Route45_Text_KenjiHasItem:
-    .string "Hey! I'm taking a break from\n"
-    .string "training.\p"
-    .string "I found something good while I\n"
-    .string "was out. Here, take it!$"
+    .string "Ehi! Mi sto concedendo una pausa\n"
+    .string "dall'allenamento.\p"
+    .string "Ho trovato qualcosa di utile mentre\n"
+    .string "ero in giro. Tieni, prendilo!$"
 
 Route45_Text_KenjiGaveItem:
-    .string "Use it well!\p"
-    .string "I need to get back to my\n"
-    .string "training. Oooooaaarrrgh!$"
+    .string "Usalo bene!\p"
+    .string "Devo tornare al mio\n"
+    .string "dall'allenamento. Oooooaaarrrgh!$"
 
 Route45_Text_KenjiNoRoom:
-    .string "Hmm, your BAG is full.\p"
-    .string "Come back when you have room.$"
+    .string "Mmh, la tua BORSA è piena.\p"
+    .string "Torna quando avrai fatto spazio.$"
 
 Route45_Text_BlackbeltKenjiMorning:
-    .string "I'm going to train a bit more\n"
-    .string "before I break for lunch.$"
+    .string "Mi allenerò ancora un po'\n"
+    .string "prima della pausa pranzo.$"
 
 Route45_Text_BlackbeltKenjiNight:
-    .string "We had plenty of rest at lunch, so\p"
-    .string "now we're all ready to go again!\p"
-    .string "We're going to train again!$"
+    .string "A pranzo ci siamo riposati a sufficienza, quindi\p"
+    .string "ora siamo pronti a ricominciare!\p"
+    .string "Ci alleneremo ancora!$"
 
 Route45_Text_CooltrainermRyanSeen:
-    .string "What are your thoughts on\n"
-    .string "raising POKéMON?$"
+    .string "Che cosa ne pensi\n"
+    .string "dell'allevamento dei POKéMON?$"
 
 Route45_Text_CooltrainermRyanBeaten:
-    .string "You've won my respect.$"
+    .string "Ti sei guadagnato il mio rispetto.$"
 
 Route45_Text_CooltrainermRyanAfter:
-    .string "I see you're raising your POKéMON\n"
-    .string "with care.\p"
-    .string "The bond you build will save you\n"
-    .string "in tough situations.$"
+    .string "Vedo che ti prendi cura dei tuoi POKéMON\n"
+    .string "con attenzione.\p"
+    .string "Il legame che costruisci ti sarà d'aiuto\n"
+    .string "nelle situazioni difficili.$"
 
 Route45_Text_CooltrainerfKellySeen:
-    .string "What is your battle strategy?\p"
-    .string "It is foolish to use strong moves\n"
-    .string "indiscriminately.$"
+    .string "Qual è la tua strategia di lotta?\p"
+    .string "È sciocco usare mosse potenti\n"
+    .string "senza criterio.$"
 
 Route45_Text_CooltrainerfKellyBeaten:
-    .string "Fine. I lost.$"
+    .string "Va bene. Ho perso.$"
 
 Route45_Text_CooltrainerfKellyAfter:
-    .string "I'm not in favor of overly\n"
-    .string "powerful moves.\p"
-    .string "I want to win, but I also don't\n"
-    .string "want to harm POKéMON.$"
+    .string "Non approvo le mosse\n"
+    .string "eccessivamente potenti.\p"
+    .string "Voglio vincere, ma non voglio nemmeno\n"
+    .string "fare del male ai POKéMON.$"
 
 Route45_Text_CamperQuentinSeen:
-    .string "I'm really, really tough!$"
+    .string "Sono davvero, davvero forte!$"
 
 Route45_Text_CamperQuentinBeaten:
-    .string "I was tough at the TRAINER HILL…$"
+    .string "Ero forte al MONTE ALLENAMENTO…$"
 
 Route45_Text_CamperQuentinAfter:
-    .string "Have you been to the TRAINER HILL?\p"
-    .string "I never, ever lose there, but…$"
+    .string "Sei mai stato al MONTE ALLENAMENTO?\p"
+    .string "Lì non perdo mai, ma…$"
 
 Route45_Text_Sign:
-    .string "ROUTE 45\n"
-    .string "MOUNTAIN RD. AHEAD$"
+    .string "PERCORSO 45\n"
+    .string "STRADA DI MONTAGNA PIÙ AVANTI$"
