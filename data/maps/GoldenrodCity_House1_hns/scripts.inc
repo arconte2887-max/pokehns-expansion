@@ -136,7 +136,7 @@ GoldenrodCity_NameRatersHouse_Text_NameNoDifferentYetSuperior:
 	.string "Che fortuna per te!$"
 
 GoldenrodCity_NameRatersHouse_Text_MagnificentName:
-	.string "Hmmm… {STR_VAR_1} it is!\p"
+	.string "Mmh… {STR_VAR_1}, dunque!\p"
 	.string "È un soprannome magnifico!\n"
 	.string "È assolutamente impeccabile!\p"
 	.string "Ti conviene custodire con cura il tuo\n"
