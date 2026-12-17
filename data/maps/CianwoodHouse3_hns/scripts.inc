@@ -70,66 +70,66 @@ CianwoodCity_EventScript_KirkReturnedShuckie::
 	end
 
 CianwoodCity_Text_ManiacAskShuckle:
-	.string "I, I'm in shock!\p"
-	.string "A guy about your age with piercing\n"
-	.string "eyes and long hair came in.\p"
-	.string "He scared me into giving him my\n"
-	.string "prized POKéMON!\p"
-	.string "I still have one left, but what if\n"
-	.string "he comes back?\p"
-	.string "You look strong. Could you look\n"
-	.string "after my POKéMON for a while?$"
+	.string "S-sono sconvolto!\p"
+	.string "È entrato un ragazzo più o meno della tua età, con occhi\n"
+	.string "penetranti e capelli lunghi.\p"
+	.string "Mi ha spaventato e mi ha costretto a cedergli il mio\n"
+	.string "POKéMON preferito!\p"
+	.string "Me ne è rimasto ancora uno, ma se\n"
+	.string "dovesse tornare?\p"
+	.string "Sembri forte. Potresti prenderti cura\n"
+	.string "del mio POKéMON per un po'?$"
 
 CianwoodCity_Text_ManiacTakeCareShuckle:
-	.string "Oh, thank you!\p"
-	.string "Take good care of it, please!$"
+	.string "Oh, grazie!\p"
+	.string "Abbine cura, per favore!$"
 
 CianwoodCity_Text_ManiacGotShuckle:
-	.string "{PLAYER} received a POKéMON.$"
+	.string "{PLAYER} ha ricevuto un POKéMON.$"
 
 CianwoodCity_Text_ManiacPartyFull:
-	.string "Your POKéMON party is full.$"
+	.string "La tua squadra POKéMON è al completo.$"
 
 CianwoodCity_Text_ManiacIfHeComesBack:
-	.string "Oh, no… What'll I do if he comes\n"
-	.string "back?$"
+	.string "Oh, no… Che cosa farò se dovesse\n"
+	.string "tornare?$"
 
 CianwoodCity_Text_ManiacHowsdoing:
-	.string "Hi! How's my POKéMON?$"
+	.string "Ciao! Come sta il mio POKéMON?$"
 
 CianwoodCity_Text_ManiacAskReturn:
-	.string "Hi! How's my POKéMON?\p"
-	.string "I think I'm safe now, so may I\n"
-	.string "have it back?$"
+	.string "Ciao! Come sta il mio POKéMON?\p"
+	.string "Credo di essere al sicuro, quindi posso\n"
+	.string "have it tornare?$"
 
 CianwoodCity_Text_ManiacThankYou:
-	.string "Thank you!$"
+	.string "Grazie!$"
 
 CianwoodCity_Text_ManiacShuckleNotThere:
-	.string "Hey, you don't have my POKéMON\n"
-	.string "with you.$"
+	.string "Ehi, non hai con te il mio POKéMON\n"
+	.string ".$"
 
 CianwoodCity_Text_ManiacShuckleLikesYou:
-	.string "My POKéMON has come to like you.\p"
-	.string "All right, you should keep it.\p"
-	.string "But promise to be good to it!$"
+	.string "Il mio POKéMON si è affezionato a te.\p"
+	.string "Va bene, puoi tenerlo.\p"
+	.string "Ma promettimi che lo tratterai bene!$"
 
 CianwoodCity_Text_ManiacRobbed:
-	.string "Huh, something's not right.$"
+	.string "Eh? C'è qualcosa che non va.$"
 
 CianwoodCity_Text_ManiacRobbed2:
-	.string "Oh, no, no… That's the same as\n"
-	.string "being robbed.$"
+	.string "Oh, no, no… Sarebbe come\n"
+	.string "essere derubato.$"
 
 CianwoodCity_Text_ManiacHappinessSpeech:
-	.string "For POKéMON, happiness is being\n"
-	.string "with a person who treats them well.$"
+	.string "Per i POKéMON, la felicità consiste nello stare\n"
+	.string "con una persona che li tratta bene.$"
 
 CianwoodCity_Text_ManiacLastMon:
-	.string "If I take my POKéMON back,\n"
-	.string "what are you going to use\n"
-	.string "in battle?$"
+	.string "Se riprendessi il mio POKéMON,\n"
+	.string "che cosa useresti\n"
+	.string "in lotta?$"
 
 
 CianwoodCity_Text_ManiacReturnedMon:
-	.string "{PLAYER} returned SHUCKIE.$"
+	.string "{PLAYER} ha restituito SHUCKIE.$"
