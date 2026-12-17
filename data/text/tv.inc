@@ -590,89 +590,90 @@ gTVNameRaterText00::
 	.string "This nickname is…$"
 
 gTVNameRaterText01::
-	.string "A nickname that hints at talent in many\n"
-	.string "different ways.\p"
-	.string "I urge this TRAINER to take courage\n"
-	.string "and take on many challenges.$"
+	.string "Un soprannome che suggerisce talento\n"
+	.string "in molti modi diversi.\p"
+	.string "Invito questo ALLENATORE ad avere\n"
+	.string "coraggio e ad affrontare tante sfide.$"
 
 gTVNameRaterText02::
-	.string "A nickname that perfectly complements\n"
-	.string "{STR_VAR_1}, the TRAINER's name.\p"
-	.string "It suggests that you will forge a fine\n"
-	.string "partnership with precise timing.$"
+	.string "Un soprannome che si abbina alla\n"
+	.string "perfezione al nome dell'ALLENATORE,\l"
+	.string "{STR_VAR_1}.\p"
+	.string "Suggerisce che formerete una bella\n"
+	.string "coppia, con un tempismo perfetto.$"
 
 gTVNameRaterText03::
-	.string "A nickname fit for a unique individual\n"
-	.string "of a POKéMON!\p"
-	.string "If raised properly, this POKéMON's\n"
-	.string "uniqueness will bloom excessively!$"
+	.string "Un soprannome adatto a un POKéMON\n"
+	.string "davvero unico!\p"
+	.string "Se allevato bene, questo POKéMON\n"
+	.string "svilupperà ancora di più la sua unicità!$"
 
 gTVNameRaterText04::
-	.string "A nickname that will nurture the caring\n"
-	.string "and compassionate side of POKéMON.\p"
-	.string "If raised properly, this POKéMON will\n"
-	.string "come to exhibit real warmth!$"
+	.string "Un soprannome che favorirà il lato\n"
+	.string "premuroso e compassionevole del POKéMON.\p"
+	.string "Se allevato bene, questo POKéMON\n"
+	.string "dimostrerà un grande calore!$"
 
 gTVNameRaterText05::
-	.string "A very fine nickname that hints at\n"
-	.string "greatness to come.\p"
-	.string "I am intrigued about what the future\n"
-	.string "holds in store for this POKéMON.$"
+	.string "Un ottimo soprannome che lascia\n"
+	.string "presagire un futuro grandioso.\p"
+	.string "Sono curioso di scoprire cosa riserverà\n"
+	.string "il futuro a questo POKéMON.$"
 
 gTVNameRaterText06::
-	.string "A good nickname that should make the\n"
-	.string "POKéMON hale and hearty!\p"
-	.string "That POKéMON should remain fit and\n"
-	.string "robust for a long, long time.$"
+	.string "Un buon soprannome che dovrebbe\n"
+	.string "rendere il POKéMON sano e forte!\p"
+	.string "Questo POKéMON resterà in forma\n"
+	.string "e robusto per molto, molto tempo.$"
 
 gTVNameRaterText07::
-	.string "A good nickname that should make the\n"
-	.string "POKéMON very active!\p"
-	.string "I should think that this POKéMON will be\n"
-	.string "a strong performer in battles.$"
+	.string "Un buon soprannome che dovrebbe\n"
+	.string "rendere il POKéMON molto vivace!\p"
+	.string "Credo che questo POKéMON sarà\n"
+	.string "un ottimo combattente.$"
 
 gTVNameRaterText08::
-	.string "An appealing nickname that should make\n"
-	.string "the POKéMON very charming!\p"
-	.string "I don't doubt that this POKéMON will be\n"
-	.string "quite the charmer in POKéMON CONTESTS.$"
+	.string "Un soprannome accattivante che renderà\n"
+	.string "il POKéMON davvero affascinante!\p"
+	.string "Non ho dubbi che questo POKéMON\n"
+	.string "brillerà nelle GARE POKéMON.$"
 
 gTVNameRaterText09::
-	.string "The nickname {STR_VAR_1} is rooted by\n"
-	.string "the letter “{STR_VAR_3}.”\p"
-	.string "That letter is supported by the first\n"
-	.string "letter “{STR_VAR_2},” which gives it a solid sense\l"
-	.string "of presence as a nickname.$"
+	.string "Il soprannome {STR_VAR_1} si basa\n"
+	.string "sulla lettera «{STR_VAR_3}».\p"
+	.string "Quella lettera è rafforzata dalla\n"
+	.string "iniziale «{STR_VAR_2}», che conferisce al\l"
+	.string "soprannome una presenza notevole.$"
 
 gTVNameRaterText10::
-	.string "The nickname {STR_VAR_1} is very\n"
-	.string "shapely in a pleasing manner.\p"
-	.string "The presence of the letters “{STR_VAR_2}” and\n"
-	.string "“{STR_VAR_3}”--now that is remarkably good!$"
+	.string "Il soprannome {STR_VAR_1} ha una\n"
+	.string "forma davvero armoniosa.\p"
+	.string "La presenza delle lettere «{STR_VAR_2}» e\n"
+	.string "«{STR_VAR_3}» è particolarmente riuscita!$"
 
 gTVNameRaterText11::
-	.string "The nickname {STR_VAR_1}--it has a\n"
-	.string "sublime, flowing feel to it.\p"
-	.string "The flow from the initial letter “{STR_VAR_2}” to\n"
-	.string "“{STR_VAR_3}” is especially wonderful.$"
+	.string "Il soprannome {STR_VAR_1} ha un suono\n"
+	.string "sublime e scorrevole.\p"
+	.string "Il passaggio dall'iniziale «{STR_VAR_2}»\n"
+	.string "a «{STR_VAR_3}» è particolarmente bello.$"
 
 gTVNameRaterText12::
-	.string "Let's examine other examples of fine\n"
-	.string "nicknames, shall we?$"
+	.string "Esaminiamo altri esempi di bei\n"
+	.string "soprannomi, che ne dici?$"
 
 gTVNameRaterText13::
-	.string "Try this example. Take a part of the\n"
-	.string "TRAINER name of {STR_VAR_1}, and end\l"
-	.string "up with the fine nickname {STR_VAR_2}{STR_VAR_3}.$"
+	.string "Prova questo esempio. Prendi una parte\n"
+	.string "del nome dell'ALLENATORE {STR_VAR_1} e\l"
+	.string "otterrai il bel soprannome {STR_VAR_2}{STR_VAR_3}.$"
 
 gTVNameRaterText14::
-	.string "The nickname {STR_VAR_2}{STR_VAR_3} would also work\n"
-	.string "quite well.$"
+	.string "Anche il soprannome {STR_VAR_2}{STR_VAR_3}\n"
+	.string "funzionerebbe piuttosto bene.$"
 
 gTVNameRaterText15::
-	.string "The POKéMON's species name of\n"
-	.string "{STR_VAR_2} could be used as the basis\l"
-	.string "for making the nickname {STR_VAR_1}{STR_VAR_3}.$"
+	.string "Il nome della specie del POKéMON,\n"
+	.string "{STR_VAR_2}, può essere usato come base\l"
+	.string "per creare il soprannome {STR_VAR_1}{STR_VAR_3}.$"
 
 gTVNameRaterText16::
 	.string "{STR_VAR_1}{STR_VAR_3} would also be an effective\n"
