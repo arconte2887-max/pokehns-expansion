@@ -67,42 +67,42 @@ BlackthornCity_MoveDeletersHouse_EventScript_LastMonWithSurf::
 	end
 
 BlackthornCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove:
-	.string "Uh…\n"
-	.string "Oh, yes, I'm the MOVE DELETER.\p"
-	.string "I can make POKéMON forget their moves.\p"
-	.string "Would you like me to do that?$"
+	.string "Ehm…\n"
+	.string "Ah, sì, sono l'ELIMINAMOSSE.\p"
+	.string "Posso far dimenticare le mosse ai POKéMON.\p"
+	.string "Vuoi che lo faccia?$"
 
 BlackthornCity_MoveDeletersHouse_Text_WhichMonShouldForget:
-	.string "Which POKéMON should forget a move?$"
+	.string "A quale POKéMON vuoi far dimenticare una mossa?$"
 
 BlackthornCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten:
-	.string "Which move should be forgotten?$"
+	.string "Quale mossa vuoi fargli dimenticare?$"
 
 BlackthornCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove:
-	.string "{STR_VAR_1} knows only one move\n"
-	.string "so it can't be forgotten…$"
+	.string "{STR_VAR_1} conosce una sola mossa,\n"
+	.string "quindi non può dimenticarla…$"
 
 BlackthornCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten:
-	.string "Hm! {STR_VAR_1}'s {STR_VAR_2}?\n"
-	.string "That move should be forgotten?$"
+	.string "Mmh! {STR_VAR_2} di {STR_VAR_1}?\n"
+	.string "Vuoi fargli dimenticare questa mossa?$"
 
 BlackthornCity_MoveDeletersHouse_Text_MonHasForgottenMove:
-	.string "It worked to perfection!\p"
-	.string "{STR_VAR_1} has forgotten\n"
-	.string "{STR_VAR_2} completely.$"
+	.string "È riuscito perfettamente!\p"
+	.string "{STR_VAR_1} ha dimenticato completamente\n"
+	.string "{STR_VAR_2}.$"
 
 BlackthornCity_MoveDeletersHouse_Text_ComeAgain:
-	.string "Come again if there are moves that\n"
-	.string "need to be forgotten.$"
+	.string "Torna se ci sono altre mosse che\n"
+	.string "vuoi far dimenticare.$"
 
 BlackthornCity_MoveDeletersHouse_Text_EggCantForgetMoves:
-	.string "What?\n"
-	.string "No EGG should know any moves.$"
+	.string "Cosa?\n"
+	.string "Un UOVO non dovrebbe conoscere mosse.$"
 
 BlackthornCity_MoveDeletersHouse_Text_CantForgetSurf:
 	.string "Hm!\p"
-	.string "Your {STR_VAR_1} doesn't seem willing\n"
-	.string "to forget SURF.$"
+	.string "Il tuo {STR_VAR_1} non sembra disposto\n"
+	.string "a dimenticare SURF.$"
 
 BlackthornCity_MoveRelearnersHouse_EventScript_MoveRelearner::
 	lockall
@@ -170,46 +170,46 @@ BlackthornCity_MoveRelearnersHouse_EventScript_Randomizer::
 	end
 
 BlackthornCity_MoveRelearnersHouse_Text_SorryCantHelp:
-	.string "Sorry, I can't help you.$"
+	.string "Mi dispiace, non posso aiutarti.$"
 
 BlackthornCity_MoveRelearnersHouse_Text_ImTheMoveTutor:
-	.string "I'm the MOVE TUTOR.\p"
-	.string "I know all the moves that POKéMON\n"
-	.string "learn--every one of them--and I can\l"
-	.string "teach POKéMON those moves.\p"
-	.string "I can teach a move to a POKéMON\n"
-	.string "of yours if you'd like.\p"
-	.string "I'll do it for a HEART SCALE.\n"
-	.string "I'm collecting those now.$"
+	.string "Sono l'INSEGNAMOSSE.\p"
+	.string "Conosco tutte le mosse che i POKéMON\n"
+	.string "possono imparare, proprio tutte, e posso\l"
+	.string "insegnarle ai POKéMON.\p"
+	.string "Posso insegnare una mossa a un tuo POKéMON\n"
+	.string "se lo desideri.\p"
+	.string "Lo farò in cambio di una SQUAMA CUORE.\n"
+	.string "Al momento ne sto raccogliendo.$"
 
 BlackthornCity_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove:
-	.string "Oh! That's it! That's an honest to\n"
-	.string "goodness HEART SCALE!\p"
-	.string "Let me guess, you want me to teach\n"
-	.string "a move?$"
+	.string "Oh! È proprio lei! Una vera\n"
+	.string "SQUAMA CUORE!\p"
+	.string "Fammi indovinare: vuoi che insegni\n"
+	.string "una mossa?$"
 
 BlackthornCity_MoveRelearnersHouse_Text_TutorWhichMon:
-	.string "Which POKéMON needs tutoring?$"
+	.string "Quale POKéMON ha bisogno di una lezione?$"
 
 BlackthornCity_MoveRelearnersHouse_Text_TeachWhichMove:
-	.string "Which move should I teach?$"
+	.string "Quale mossa devo insegnargli?$"
 
 BlackthornCity_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon:
-	.string "Sorry…\p"
-	.string "It doesn't appear as if I have any move\n"
-	.string "I can teach that POKéMON.$"
+	.string "Mi dispiace…\p"
+	.string "A quanto pare non conosco mosse\n"
+	.string "che possa insegnare a quel POKéMON.$"
 
 BlackthornCity_MoveRelearnersHouse_Text_HandedOverHeartScale:
-	.string "{PLAYER} handed over one HEART SCALE\n"
-	.string "in exchange.$"
+	.string "{PLAYER} ha consegnato una SQUAMA CUORE\n"
+	.string "in cambio.$"
 
 BlackthornCity_MoveRelearnersHouse_Text_ComeBackWithHeartScale:
-	.string "If your POKéMON need to learn a move,\n"
-	.string "come back with a HEART SCALE.$"
+	.string "Se i tuoi POKéMON devono imparare una mossa,\n"
+	.string "torna con una SQUAMA CUORE.$"
 
 BlackthornCity_MoveRelearnersHouse_Text_CantTeachEgg:
-	.string "Hunh? There isn't a single move that\n"
-	.string "I can teach an EGG.$"
+	.string "Eh? Non c'è nemmeno una mossa che\n"
+	.string "possa insegnare a un UOVO.$"
 
 
 
