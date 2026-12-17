@@ -212,7 +212,7 @@ Route30_Text_JoeyRegister:
 	.string "di lottare, come sempre.\p"
 	.string "È l'unico POKéMON che ho.\n"
 	.string "Diventerò un grande ALLENATORE\l"
-	.string "insieme a lui!\\p"
+	.string "insieme a lui!\p"
 	.string "Lottiamo di nuovo qualche volta!$"
 
 Route30_Text_JoeyRematchIntro:
@@ -226,17 +226,17 @@ Route30_Text_JoeyRematchDefeat:
 Route30_Text_JoeyPostRematch:
 	.string "Sto studiando le mosse del mio\n"
 	.string "RATTATA e preparando\l"
-	.string "qualche strategia.\\p"
+	.string "qualche strategia.\p"
 	.string "Quando ne troverò una buona,\n"
 	.string "lottiamo!$"
 
 Route30_Text_YoungsterJoeyGiveHPUp:
 	.string "Ho perso di nuovo…\n"
-	.string "Accidenti, sei forte!\\p"
+	.string "Accidenti, sei forte!\p"
 	.string "Ah, quasi dimenticavo: dovevo\n"
-	.string "darti questo.\\p"
+	.string "darti questo.\p"
 	.string "Usalo per diventare ancora più forte,\n"
-	.string "va bene?\\p"
+	.string "va bene?\p"
 	.string "Anch'io diventerò più forte!$"
 
 Route30_Text_ElmName:
@@ -244,10 +244,10 @@ Route30_Text_ElmName:
 
 Route30_Text_Elm_Disaster:
 	.string "PROF. ELM: P-pronto? {PLAYER}? È\n"
-	.string "successo un disastro!\\p"
-	.string "Ehm, è una cosa terribile!\\p"
+	.string "successo un disastro!\p"
+	.string "Ehm, è una cosa terribile!\p"
 	.string "Che cosa devo fare? È…\n"
-	.string "Oh, no…\\p"
+	.string "Oh, no…\p"
 	.string "Torna subito qui!$"
 
 Route30_Text_Poliwag:
