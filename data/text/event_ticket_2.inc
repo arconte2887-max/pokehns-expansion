@@ -1,79 +1,79 @@
 EventTicket_Text_OldSeaMapTooFar:
-	.string "What's up, youngster?\p"
-	.string "What, it's you who's supposed to have\n"
-	.string "a tattered old map?\p"
-	.string "Let's have a look.\n"
+	.string "Che succede, giovanotto?\p"
+	.string "Come? Sei tu quello che dovrebbe\n"
+	.string "avere una vecchia mappa logora?\p"
+	.string "Fammi dare un'occhiata.\n"
 	.string "… … … … … …\p"
-	.string "Boy, this is quite a ways away.\n"
-	.string "I'm afraid I can't help you…$"
+	.string "Accidenti, è davvero lontano.\n"
+	.string "Temo di non poterti aiutare…$"
 
 EventTicket_Text_BrineyHoldOnASecond:
-	.string "BRINEY: Hold on a second!\p"
-	.string "What's the idea of turning down\n"
-	.string "someone that I owe so much to?$"
+	.string "MR. MARINO: Un momento!\p"
+	.string "Perché rifiutate di aiutare qualcuno\n"
+	.string "a cui devo così tanto?$"
 
 EventTicket_Text_BrineyLetsSail:
-	.string "{PLAYER}{KUN}, I'm terribly sorry.\p"
-	.string "You came to me seeking my help,\n"
-	.string "and we almost turned you away.\p"
-	.string "Well, let me make things right.\p"
-	.string "We'll sail right away, of course!\p"
-	.string "Let's find this island on\n"
-	.string "this OLD SEA MAP!$"
+	.string "{PLAYER}{KUN}, ti chiedo perdono.\p"
+	.string "Sei venuto a chiedere il mio aiuto\n"
+	.string "e stavamo per mandarti via.\p"
+	.string "Rimediamo subito!\p"
+	.string "Salperemo immediatamente, certo!\p"
+	.string "Troviamo quest'isola sulla\n"
+	.string "MAPPA DEL MARE ANTICO!$"
 
 EventTicket_Text_OddTicketGetOnBoard:
-	.string "Is it you who brought that odd\n"
-	.string "ticket?\p"
-	.string "Where you're trying to go is an island\n"
-	.string "that's far, far away.\p"
-	.string "No one knows what awaits there…\p"
-	.string "The very thought excites my blood\n"
-	.string "as a sailing man!\p"
-	.string "Get on board, youngster!$"
+	.string "Sei tu che hai portato quel biglietto\n"
+	.string "così insolito?\p"
+	.string "La tua destinazione è un'isola\n"
+	.string "molto, molto lontana.\p"
+	.string "Nessuno sa cosa ci attenda laggiù…\p"
+	.string "Al solo pensiero mi ribolle il sangue,\n"
+	.string "da uomo di mare quale sono!\p"
+	.string "Sali a bordo, giovanotto!$"
 
 FarawayIsland_Entrance_Text_SailorReturn:
-	.string "CAPT. BRINEY can be so maddeningly\n"
-	.string "fickle…\p"
+	.string "Il CAPITAN MARINO è davvero\n"
+	.string "imprevedibile…\p"
 #if IS_HNS
-	.string "Do you want to return to OLIVINE?$"
+	.string "Vuoi tornare a OLIVINOPOLI?$"
 #else
-	.string "Do you want to return to LILYCOVE?$"
+	.string "Vuoi tornare a PORTOVECCHIO?$"
 #endif
 
 BirthIsland_Harbor_Text_SailorReturn:
-	.string "What an oddly shaped island, eh?\n"
+	.string "Che isola dalla forma curiosa, eh?\n"
 #if IS_HNS
-	.string "Do you want to return to OLIVINE?$"
+	.string "Vuoi tornare a OLIVINOPOLI?$"
 #else
-	.string "Do you want to return to LILYCOVE?$"
+	.string "Vuoi tornare a PORTOVECCHIO?$"
 #endif
 
 EventTicket_Text_OddTicketsWhereTo:
-	.string "Is it you who brought those\n"
-	.string "odd tickets?\p"
-	.string "… … …Hm.\p"
-	.string "These tickets will get you to islands\n"
-	.string "that are far, far away.\p"
-	.string "No one knows what awaits there,\n"
-	.string "or what may happen there.\p"
-	.string "The very thought excites my blood\n"
-	.string "as a sailing man!\p"
-	.string "Get on board, youngster!\n"
-	.string "Where shall we sail first?$"
+	.string "Sei tu che hai portato quei biglietti\n"
+	.string "così insoliti?\p"
+	.string "… … …Mmm.\p"
+	.string "Questi biglietti ti porteranno su\n"
+	.string "isole molto, molto lontane.\p"
+	.string "Nessuno sa cosa ci attenda laggiù\n"
+	.string "o cosa possa accadere.\p"
+	.string "Al solo pensiero mi ribolle il sangue,\n"
+	.string "da uomo di mare quale sono!\p"
+	.string "Sali a bordo, giovanotto!\n"
+	.string "Dove salpiamo per prima cosa?$"
 
 NavelRock_Harbor_Text_SailorReturn:
-	.string "Did… Did you hear that?\n"
-	.string "That low growling from deep in there.\p"
-	.string "Are you sure it's safe?\n"
-	.string "Do you think we should leave?$"
+	.string "Hai… Hai sentito?\n"
+	.string "Quel ringhio profondo che viene da lì?\p"
+	.string "Sei sicuro che sia sicuro?\n"
+	.string "Non sarebbe meglio andarcene?$"
 
 FarawayIsland_Entrance_Text_Sign:
-	.string "The writing is fading as if it was\n"
-	.string "written a long time ago…\p"
-	.string "“…ber, 6th day\n"
-	.string "If any human…sets foot here…\l"
-	.string "again…et it be a kindhearted pers…\l"
-	.string "…ith that hope, I depar…”$"
+	.string "La scritta è sbiadita, come se fosse\n"
+	.string "stata incisa molto tempo fa…\p"
+	.string "«…bre, giorno 6\n"
+	.string "Se un essere umano… metterà piede qui…\l"
+	.string "ancora… sia una persona dal cuore buono…\l"
+	.string "…con questa speranza, parto…»$"
 
 FarawayIsland_Interior_Text_Mew:
-	.string "Myuu…$"
+	.string "Mew…$
