@@ -1154,83 +1154,83 @@ Route110_Text_DaleDefeated:
 	.string "Accidenti!$"
 
 Route110_Text_DalePostBattle:
-	.string "Fishing is all about concentration.\n"
-	.string "You have to focus on the floater.$"
+	.string "La pesca richiede concentrazione.\n"
+	.string "Devi tenere d'occhio il galleggiante.$"
 
 Route110_Text_IsabelIntro:
-	.string "Ahahaha! I would go anywhere to show\n"
-	.string "off my delightful POKéMON.$"
+	.string "Ahahaha! Andrei ovunque pur di mostrare\n"
+	.string "i miei adorabili POKéMON.$"
 
 Route110_Text_IsabelDefeated:
-	.string "Oh, dear, this won't do.$"
+	.string "Oh, cielo, così non va.$"
 
 Route110_Text_IsabelPostBattle:
-	.string "Rather than battling, perhaps I should\n"
-	.string "show off my POKéMON at the FAN CLUB.$"
+	.string "Invece di lottare, forse dovrei\n"
+	.string "mostrare i miei POKéMON al FAN CLUB.$"
 
 Route110_Text_IsabelRegister:
-	.string "That wasn't close to what I could\n"
-	.string "do to show off my POKéMON.\p"
-	.string "I'll have you as my captive audience\n"
-	.string "as often as possible!$"
+	.string "Non hai ancora visto tutto quello\n"
+	.string "che posso mostrare dei miei POKéMON.\p"
+	.string "Ti terrò come spettatore il più\n"
+	.string "spesso possibile!$"
 
 Route110_Text_IsabelRematchIntro:
-	.string "Ahahahaha! I would be happy to show\n"
-	.string "off my POKéMON as often as you like!$"
+	.string "Ahahahaha! Sarò felice di mostrarti\n"
+	.string "i miei POKéMON tutte le volte che vuoi!$"
 
 Route110_Text_IsabelRematchDefeated:
-	.string "Oh, dear, this won't do.$"
+	.string "Oh, cielo, così non va.$"
 
 Route110_Text_IsabelRematchPostBattle:
-	.string "I don't think that I could ever stop\n"
-	.string "from showing off my POKéMON.\p"
-	.string "But I like to battle, too!$"
+	.string "Non credo che riuscirò mai a smettere\n"
+	.string "di mostrare i miei POKéMON.\p"
+	.string "Ma mi piace anche lottare!$"
 
 Route110_Text_TimmyIntro:
-	.string "I found some cool POKéMON in the grass\n"
-	.string "around here!$"
+	.string "Ho trovato dei POKéMON fantastici\n"
+	.string "nell'erba qui intorno!$"
 
 Route110_Text_TimmyDefeated:
-	.string "Being cool isn't enough to win…$"
+	.string "Essere forti non basta per vincere…$"
 
 Route110_Text_TimmyPostBattle:
-	.string "It's hard to battle with POKéMON you\n"
-	.string "just caught.$"
+	.string "È difficile lottare con POKéMON\n"
+	.string "che hai appena catturato.$"
 
 Route110_Text_AlyssaIntro:
-	.string "I fell off CYCLING ROAD…\p"
-	.string "I'll get over my embarrassment by\n"
-	.string "battling with you!$"
+	.string "Sono caduta dalla PISTA CICLABILE…\p"
+	.string "Supererò l'imbarazzo lottando\n"
+	.string "con te!$"
 
 Route110_Text_AlyssaDefeated:
-	.string "Oops!\n"
-	.string "I ended up losing!$"
+	.string "Ops!\n"
+	.string "Alla fine ho perso!$"
 
 Route110_Text_AlyssaPostBattle:
-	.string "Falling… Losing…\n"
-	.string "This is so humiliating for me!$"
+	.string "Cadere… Perdere…\n"
+	.string "È davvero umiliante!$"
 
 Route110_Text_JosephIntro:
-	.string "Okay! Full-throttle time! If you can't\n"
-	.string "groove, you get left behind!$"
+	.string "Bene! È ora di dare tutto!\n"
+	.string "Chi non tiene il ritmo resta indietro!$"
 
 Route110_Text_JosephDefeated:
-	.string "You got into the groove all right…$"
+	.string "Tu hai trovato il ritmo, eccome…$"
 
 Route110_Text_JosephPostBattle:
-	.string "This isn't going to bring me down!\n"
-	.string "Losing has made me a better man!$"
+	.string "Non mi lascerò abbattere!\n"
+	.string "Perdere mi ha reso un uomo migliore!$"
 
 Route110_Text_KalebIntro:
-	.string "When cute POKéMON help each other…\n"
-	.string "You won't see a more adorable sight!$"
+	.string "Quando i POKéMON carini si aiutano…\n"
+	.string "Non c'è spettacolo più adorabile!$"
 
 Route110_Text_KalebDefeated:
-	.string "Have you no compassion or pity?$"
+	.string "Non hai un briciolo di compassione?$"
 
 Route110_Text_KalebPostBattle:
-	.string "Okay, okay, you've done the best you\n"
-	.string "could, my pretties.$"
+	.string "Va bene, va bene, avete fatto del vostro\n"
+	.string "meglio, miei tesori.$"
 
 Route111_Text_DrewIntro:
 	.string "Oh, hey! Those GO-GOGGLES suit you.\n"
