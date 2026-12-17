@@ -60,28 +60,28 @@ Alola_Akala_BattleRaichu_3:
 
 
 Alola_AkalaForest_TrainerBattleBugCatcher1_Text_0:
-	.string "Look at all the cool bugs here on the \nISLES!$"
+	.string "Guarda quanti insetti fantastici\n"
+	.string "ci sono sulle ISOLE!$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher1_Text_1:
-	.string "Ouch, that stung!$"
+	.string "Ahi, che puntura!$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher1_Text_2:
-	.string "The ISLES are far away from other land,\n"
-	.string "so Bug-type POKéMON here must have\l"
-	.string "adapted to the environment.$"
+	.string "Le ISOLE sono lontane dalle altre terre,\n"
+	.string "quindi i POKéMON di tipo COLEOTTERO\l"
+	.string "si sono adattati all'ambiente.$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher2_Text_0:
-	.string "Look at what I caught!$"
+	.string "Guarda cosa ho catturato!$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher2_Text_1:
-	.string "Awh, that bites!$"
+	.string "Ahia, che male!$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher2_Text_2:
-	.string "The climate is a bit different on the\n"
-	.string "ALOLA ISLES…\p"
-	.string "I'm sure that's why there are some\n"
-	.string "unique Bug-type POKéMON here.$"
-
+	.string "Il clima è un po' diverso sulle\n"
+	.string "ISOLE DI ALOLA…\p"
+	.string "Sono sicuro che è per questo che qui\n"
+	.string "vivono POKéMON COLEOTTERO unici.$"
 
 Alola_Akala_BattleRaichu_Text_0:
 	.string "Gaaah!$"
