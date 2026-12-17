@@ -3767,13 +3767,13 @@ Route124_Text_IsabellaDefeat:
 	.string "Ho solo il sudore negli occhi!\n"
 	.string "Non sto piangendo!$"
 
-Route124_Text_IsabellaPostBattle:
+Route124_Text_IsabellaPostBattle::
 	.string "Qui intorno puoi trovare frammenti\n"
 	.string "di vari colori.$"
 
 Route125_Text_NolenIntro:
-	.string "Ho sentito che ti avvicinavi, così\n"
-	.string "mi sono fermato ad aspettarti!$"
+	.string "Ho sentito che ti avvicinavi,\n"
+	.string "così ti ho aspettato!$"
 
 Route125_Text_NolenDefeat:
 	.string "Mi arrendo!$"
@@ -3783,15 +3783,15 @@ Route125_Text_NolenPostBattle:
 	.string "nell'acqua che nell'aria.$"
 
 Route125_Text_StanIntro:
-	.string "Ehi, ciao!\n"
+	.string "Ehi, tu!\n"
 	.string "Guarda che POKéMON fantastici ho!$"
 
 Route125_Text_StanDefeat:
-	.string "Sono finito a fondo…$"
+	.string "Sono finito a gambe all'aria…$"
 
 Route125_Text_StanPostBattle:
-	.string "Il fascino di HORSEA mi ha conquistato,\n"
-	.string "così ho cominciato a nuotare anch'io.$"
+	.string "Sono rimasto incantato dal fascino\n"
+	.string "di HORSEA, così ho iniziato a nuotare anch'io.$"
 
 Route125_Text_TanyaIntro:
 	.string "Sono stanca di nuotare.\n"
@@ -3802,7 +3802,7 @@ Route125_Text_TanyaDefeat:
 
 Route125_Text_TanyaPostBattle:
 	.string "Uff…\n"
-	.string "Da che parte si va per CENERIDE?$"
+	.string "Da che parte si va per ALGHEPOLI?$"
 
 Route125_Text_SharonIntro:
 	.string "Vuoi affrontare i POKéMON di tipo\n"
@@ -3812,25 +3812,24 @@ Route125_Text_SharonDefeat:
 	.string "Ho perso…$"
 
 Route125_Text_SharonPostBattle:
-	.string "La tua forza… Sei davvero in gamba.\n"
-	.string "Sono sbalordita!$"
+	.string "La tua forza… Sei davvero forte.\n"
+	.string "Sono impressionata!$"
 
 Route125_Text_ErnestIntro:
-	.string "Ahoy! Sono un MARINAIO forte e robusto!\n"
+	.string "Ahoy! Sono un MARINAIO robusto e forte!\n"
 	.string "Ho affrontato i mari di tutto il mondo!$"
 
 Route125_Text_ErnestDefeat:
-	.string "Gwrroooar!\n"
+	.string "Grrroooar!\n"
 	.string "Non sono riuscito a vincere!$"
 
 Route125_Text_ErnestPostBattle:
-	.string "La marea sale e scende nella\n"
-	.string "GROTTA ONDOSA.\p"
+	.string "Nella CAVA ONDOSA la marea sale e scende.\p"
 	.string "A proposito, passano circa sei ore\n"
 	.string "dall'alta alla bassa marea. Lo sapevi?$"
 
 Route125_Text_ErnestRegister:
-	.string "Registrami nel tuo POKéNAV\n"
+	.string "Registrami nel tuo POKéNAV,\n"
 	.string "e ti dirò qualcosa di interessante.$"
 
 Route125_Text_ErnestRematchIntro:
