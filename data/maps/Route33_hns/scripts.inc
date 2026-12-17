@@ -36,44 +36,44 @@ Route33_EventScript_Lass::
 	end
 
 Route33_Text_HikerAnthony2Seen:
-	.string "I came through the tunnel,\n"
-	.string "but I still have plenty\l"
-	.string "of energy left.$"
+	.string "Sono arrivato dal tunnel,\\n"
+	.string "ma ho ancora un sacco di\\l"
+	.string "energie!$"
 
 Route33_Text_HikerAnthony2Beaten:
-	.string "Whoa! You've got more zip\n"
-	.string "than me!$"
+	.string "Ehi! Sei molto più\\n"
+	.string "in forma di me!$"
 
 Route33_Text_HikerAnthony2After:
-	.string "We HIKERS are at our best\n"
-	.string "in the mountains.$"
+	.string "Noi ESCURSIONISTI diamo il\\n"
+	.string "meglio di noi in montagna.$"
 
 Route33_Text_AnthonyRegister:
-	.string "We HIKERS are at our best\n"
-	.string "in the mountains.$"
+	.string "Noi ESCURSIONISTI diamo il\\n"
+	.string "meglio di noi in montagna.$"
 
 Route33_Text_AnthonyRematchIntro:
-	.string "I came through the tunnel,\n"
-	.string "but I still have plenty\l"
-	.string "of energy left.$"
+	.string "Sono arrivato dal tunnel,\\n"
+	.string "ma ho ancora un sacco di\\l"
+	.string "energie!$"
 
 Route33_Text_AnthonyRematchDefeat:
-	.string "Whoa! You've got more zip\n"
-	.string "than me!$"
+	.string "Ehi! Sei molto più\\n"
+	.string "in forma di me!$"
 
 Route33_Text_AnthonyPostRematch:
-	.string "We HIKERS are at our best\n"
-	.string "in the mountains.$"
+	.string "Noi ESCURSIONISTI diamo il\\n"
+	.string "meglio di noi in montagna.$"
 
 Route33_Text_HikerAnthonyDunsparce:
-	.string "Hey, did you get a DUNSPARCE?\p"
-	.string "I caught one too.\p"
-	.string "Take a look at it in the light.\n"
-	.string "It's got a funny face!$"
+	.string "Ehi, hai trovato un DUNSPARCE?\\p"
+	.string "Ne ho catturato uno anch'io.\\p"
+	.string "Guardalo bene alla luce.\\n"
+	.string "Ha una faccia buffa!$"
 
 Route33_Text_Lass:
-	.string "Pant, pant…\p"
-	.string "That cave was bigger than\n"
-	.string "I'd expected.\p"
-	.string "I got too tired exploring\n"
-	.string "for MARILL, so I came outside.$"
+	.string "Uff, uff…\\p"
+	.string "Quella grotta era più grande\\n"
+	.string "di quanto pensassi.\\p"
+	.string "Mi sono stancata troppo a cercare\\n"
+	.string "MARILL, così sono uscita.$"
