@@ -2289,93 +2289,93 @@ gTVSafariFanClubText10::
 	.string "Alla prossima, arrivederci!$"
 
 ContestLiveUpdates_Text_Intro::
-	.string "“POKéMON CONTEST LIVE UPDATES!”\p"
-	.string "MC: Thanks for joining us!\p"
-	.string "We're live from the just-ended\n"
-	.string "{STR_VAR_1} site.\p"
-	.string "The hall is still filled with\n"
-	.string "an audience unwilling to leave.\p"
-	.string "Spectator: {STR_VAR_2}!\p"
-	.string "Spectator: {STR_VAR_3}!\p"
-	.string "MC: As you've just heard, the CONTEST\n"
-	.string "was won by the POKéMON {STR_VAR_2}\l"
-	.string "of {STR_VAR_3}.\p"
-	.string "Spectator: {STR_VAR_2}!\n"
-	.string "You're the best!\p"
-	.string "Spectator: {STR_VAR_3}!\n"
-	.string "Way to go!\p"
-	.string "MC: Let's hear what the fans have\n"
-	.string "to say about this CONTEST.$"
+	.string "AGGIORNAMENTI IN DIRETTA DALLE GARE!\p"
+	.string "CONDUTTORE: Grazie per essere con noi!\p"
+	.string "Siamo in diretta dal luogo in cui si è\n"
+	.string "appena svolta la GARA {STR_VAR_1}.\p"
+	.string "La sala è ancora piena di spettatori\n"
+	.string "che non vogliono andarsene.\p"
+	.string "Spettatore: {STR_VAR_2}!\p"
+	.string "Spettatore: {STR_VAR_3}!\p"
+	.string "CONDUTTORE: Come avete appena sentito,\n"
+	.string "la GARA è stata vinta dal POKéMON\l"
+	.string "{STR_VAR_2} di {STR_VAR_3}.\p"
+	.string "Spettatore: {STR_VAR_2}!\n"
+	.string "Sei il migliore!\p"
+	.string "Spettatore: {STR_VAR_3}!\n"
+	.string "Grande!\p"
+	.string "CONDUTTORE: Sentiamo cosa hanno da dire\n"
+	.string "i fan su questa GARA.$"
 
 ContestLiveUpdates_Text_WonBothRounds::
-	.string "Spectator: The {STR_VAR_2} was tops in\n"
-	.string "both primary and secondary judging!\p"
-	.string "That {STR_VAR_2} will keep winning!$"
+	.string "Spettatore: {STR_VAR_2} è stato il migliore\n"
+	.string "sia nella valutazione preliminare\l"
+	.string "che in quella finale!\p"
+	.string "{STR_VAR_2} continuerà a vincere!$"
 
 ContestLiveUpdates_Text_BetterRound2::
-	.string "Spectator: The {STR_VAR_2} didn't do\n"
-	.string "well in the primary judging, but it\l"
-	.string "cleaned up in the secondary judging!\p"
-	.string "It was a miraculous comeback\n"
-	.string "for that {STR_VAR_2}. Yippee!$"
+	.string "Spettatore: {STR_VAR_2} non è andato\n"
+	.string "bene nella valutazione preliminare, ma\l"
+	.string "ha trionfato in quella finale!\p"
+	.string "Una rimonta miracolosa per\n"
+	.string "{STR_VAR_2}. Evviva!$"
 
 ContestLiveUpdates_Text_EqualRounds::
-	.string "Spectator: The {STR_VAR_2} remained\n"
-	.string "consistent throughout both primary\l"
-	.string "and secondary judging.\p"
-	.string "{STR_VAR_3} and the {STR_VAR_2},\n"
-	.string "they're no ordinary combo!$"
+	.string "Spettatore: {STR_VAR_2} è rimasto\n"
+	.string "costante in entrambe le valutazioni.\p"
+	.string "{STR_VAR_3} e {STR_VAR_2} formano\n"
+	.string "una coppia davvero speciale!$"
 
 ContestLiveUpdates_Text_BetterRound1::
-	.string "Spectator: In terms of being {STR_VAR_1},\n"
-	.string "that {STR_VAR_2} was outstanding.\p"
-	.string "I hope it makes better appeals\n"
-	.string "next time, though.$"
+	.string "Spettatore: Per quanto riguarda\n"
+	.string "{STR_VAR_1}, {STR_VAR_2} è stato eccezionale.\p"
+	.string "Spero però che la prossima volta\n"
+	.string "riesca a fare appelli migliori.$"
 
 ContestLiveUpdates_Text_GotNervous::
-	.string "Spectator: When the {STR_VAR_2} got\n"
-	.string "nervous, I couldn't stop myself from\l"
-	.string "shouting encouragement.\p"
-	.string "I'd like to say this to that\n"
-	.string "{STR_VAR_2}, “Congratulations!”$"
+	.string "Spettatore: Quando {STR_VAR_2} si è\n"
+	.string "innervosito, non ho potuto fare a meno\l"
+	.string "di gridargli parole d'incoraggiamento.\p"
+	.string "Vorrei dire a {STR_VAR_2}:\n"
+	.string "«Congratulazioni!»$"
 
 ContestLiveUpdates_Text_StartledFoes::
-	.string "Spectator: That {STR_VAR_2}'s appeal\n"
-	.string "startled even me!\p"
-	.string "{STR_VAR_2}, you were awesome!$"
+	.string "Spettatore: L'appello di {STR_VAR_2}\n"
+	.string "ha sorpreso persino me!\p"
+	.string "{STR_VAR_2}, sei stato fantastico!$"
 
 ContestLiveUpdates_Text_UsedCombo::
-	.string "Spectator: That {STR_VAR_2}'s combo\n"
-	.string "appeal was stunning!\p"
-	.string "It's shaken me to the core!$"
+	.string "Spettatore: La combinazione di appelli\n"
+	.string "di {STR_VAR_2} è stata incredibile!\p"
+	.string "Mi ha lasciato senza parole!$"
 
 ContestLiveUpdates_Text_ExcitingAppeal::
-	.string "Spectator: The winning {STR_VAR_2}'s\n"
-	.string "appeal got my heart pounding!$"
+	.string "Spettatore: L'appello del vincitore\n"
+	.string "{STR_VAR_2} mi ha fatto battere il cuore!$"
 
 ContestLiveUpdates_Text_WasCool::
 	.string "{STR_VAR_2}!\n"
-	.string "You were cool!$"
+	.string "Sei stato fantastico!$"
 
 ContestLiveUpdates_Text_WasBeautiful::
 	.string "{STR_VAR_2}!\n"
-	.string "You were beautiful!$"
+	.string "Sei stato bellissimo!$"
 
 ContestLiveUpdates_Text_WasCute::
 	.string "{STR_VAR_2}!\n"
-	.string "You were cute!$"
+	.string "Sei stato adorabile!$"
 
 ContestLiveUpdates_Text_WasSmart::
 	.string "{STR_VAR_2}!\n"
-	.string "You were smart!$"
+	.string "Sei stato geniale!$"
 
 ContestLiveUpdates_Text_WasTough::
 	.string "{STR_VAR_2}!\n"
-	.string "You were tough!$"
+	.string "Sei stato grintoso!$"
 
 ContestLiveUpdates_Text_VeryExcitingAppeal::
-	.string "Spectator: The winning {STR_VAR_2}'s\n"
-	.string "appeal still has my heart pounding!$"
+	.string "Spettatore: L'appello del vincitore\n"
+	.string "{STR_VAR_2} mi fa ancora battere il cuore!$"
 
 ContestLiveUpdates_Text_VeryCool::
 	.string "{STR_VAR_2}!\n"
