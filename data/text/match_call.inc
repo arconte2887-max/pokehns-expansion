@@ -702,12 +702,12 @@ MatchCall_PersonalizedText6::
 MatchCall_PersonalizedText7::
 	.string "Salve, sono {STR_VAR_1}…\p"
 	.string "Ultimamente mi sento un po'\n"
-	.string "stanca di essere una SUPERQUATTRO…\p"
+	.string "stanca di essere una FANTALLENATRICE…\p"
 	.string "Tutti mi considerano un'ALLENATRICE\n"
 	.string "perfetta e cerco di essere sempre\l"
 	.string "all'altezza delle aspettative.\p"
 	.string "Ma forse è il prezzo da pagare\n"
-	.string "per essere una SUPERQUATTRO.\p"
+	.string "per essere una FANTALLENATRICE.\p"
 	.string "Devo solo impegnarmi…\n"
 	.string "e sopportare tutto con un sorriso.\p"
 	.string "Sei l'unica persona con cui posso\n"
@@ -1303,7 +1303,7 @@ MatchCall_PersonalizedText58::
 MatchCall_PersonalizedText59::
 	.string "Sono {STR_VAR_1}!\p"
 	.string "Sono tornato ad allenarmi nella\n"
-	.string "PALESTRA di NOTTURNO.\p"
+	.string "PALESTRA di BLURUVIA.\p"
 	.string "BRAWLY, il CAPOPALESTRA, sembra\n"
 	.string "ancora più forte.\p"
 	.string "Dice che le onde selvagge lo hanno\n"
@@ -1636,21 +1636,21 @@ MatchCall_BattleFrontierRecordStreakText14::
 	.string "Ciao ciao!$"
 
 MatchCall_BattleDomeText1::
-	.string "Hi! {PLAYER}?\n"
-	.string "Hello, this is {STR_VAR_1}!\l"
-	.string "I heard the news!\p"
-	.string "You became the champion at\n"
-	.string "the {STR_VAR_2} {STR_VAR_3} times?\p"
-	.string "It's awesome! I have to do better!\n"
-	.string "See you!$"
+	.string "Ciao, {PLAYER}!\n"
+	.string "Sono {STR_VAR_1}!\l"
+	.string "Ho sentito la notizia!\p"
+	.string "Sei diventato campione alla\n"
+	.string "{STR_VAR_2} per {STR_VAR_3} volte?\p"
+	.string "Fantastico! Devo migliorare anch'io!\n"
+	.string "A presto!$"
 
 MatchCall_BattleDomeText2::
-	.string "Hello, it's {STR_VAR_1}!\n"
-	.string "I heard about you!\p"
-	.string "They said you won {STR_VAR_3} titles\n"
-	.string "at the {STR_VAR_2}.\p"
-	.string "That's super! I wonder if I can\n"
-	.string "become a champion?$"
+	.string "Ciao, sono {STR_VAR_1}!\n"
+	.string "Ho sentito parlare di te!\p"
+	.string "Dicono che tu abbia vinto {STR_VAR_3}\n"
+	.string "titoli alla {STR_VAR_2}.\p"
+	.string "È fantastico! Chissà se riuscirò\n"
+	.string "anch'io a diventare campione?$"
 
 MatchCall_BattleDomeText3::
 	.string "Ehi, {PLAYER}!\n"
@@ -2022,7 +2022,7 @@ MatchCall_Text_Mom1::
 MatchCall_Text_Mom2::
 	.string "MAMMA: Ciao, {PLAYER}!\n"
 	.string "Tuo padre è sempre chiuso nella\l"
-	.string "PALESTRA di PETALIPOLI.\p"
+	.string "PALESTRA di FERRUGIPOLI.\p"
 	.string "Ogni tanto torna a casa,\n"
 	.string "ma riparte per la PALESTRA dopo\l"
 	.string "aver mangiato tutto quello che trova.\p"
@@ -2067,11 +2067,11 @@ MatchCall_Text_Roxanne2::
 MatchCall_Text_Roxanne3::
 	.string "ROXANNE: {PLAYER}!\n"
 	.string "La mia PALESTRA è pronta!\p"
-	.string "Vieni a visitare PETALIPOLI\n"
+	.string "Vieni a visitare FERRUGIPOLI\n"
 	.string "appena puoi!$"
 
 MatchCall_Text_Roxanne4::
-	.string "ROXANNE: Alla PALESTRA di PETALIPOLI,\n"
+	.string "ROXANNE: Alla PALESTRA di FERRUGIPOLI,\n"
 	.string "il fatto che abbiamo lottato, {PLAYER},\l"
 	.string "è motivo di orgoglio.$"
 
@@ -2101,7 +2101,7 @@ MatchCall_Text_Brawly2::
 MatchCall_Text_Brawly3::
 	.string "BRAWLY: Ehi, {PLAYER}{KUN}!\n"
 	.string "La mia PALESTRA è pronta!\p"
-	.string "Torna a NOTTURNO quando vuoi\n"
+	.string "Torna a BLURUVIA quando vuoi\n"
 	.string "per una nuova sfida!$"
 
 MatchCall_Text_Brawly4::
@@ -2181,14 +2181,14 @@ MatchCall_Text_Winona1::
 MatchCall_Text_Winona2::
 	.string "WINONA: Ce l'hai fatta, {PLAYER}!\p"
 	.string "La notizia del nuovo CAMPIONE\n"
-	.string "è arrivata fin qui a PORTOVENTO!\p"
+	.string "è arrivata fin qui a FORESTOPOLI!\p"
 	.string "Ma… La prossima volta che lotteremo,\n"
 	.string "le cose andranno diversamente.$"
 
 MatchCall_Text_Winona3::
 	.string "WINONA: È {PLAYER}?\n"
 	.string "La nostra PALESTRA è di nuovo aperta!\p"
-	.string "Ti aspettiamo a PORTOVENTO!$"
+	.string "Ti aspettiamo a FORESTOPOLI!$"
 
 MatchCall_Text_Winona4::
 	.string "WINONA: {PLAYER}…\n"
@@ -2223,7 +2223,7 @@ MatchCall_Text_TateLiza3::
 	.string "TATE: La nostra PALESTRA è pronta!\n"
 	.string "LIZA: La nostra PALESTRA è pronta!\p"
 	.string "TATE: Vieni a trovarci…\n"
-	.string "LIZA: A SESTOSELVA, quando vuoi!$"
+	.string "LIZA: A ALGHEPOLI, quando vuoi!$"
 
 MatchCall_Text_TateLiza4::
 	.string "TATE: {PLAYER}, la lotta che abbiamo fatto…\n"
@@ -2251,7 +2251,7 @@ MatchCall_Text_Juan2::
 
 MatchCall_Text_Juan3::
 	.string "JUAN: Hoho… {PLAYER}{KUN}…\p"
-	.string "La nostra PALESTRA di CICCINOPOLI\n"
+	.string "La nostra PALESTRA di IRIDOPOLI\n"
 	.string "ha finalmente riaperto.\p"
 	.string "Se desideri incontrarmi, puoi\n"
 	.string "venire a trovarmi quando vuoi.$"
@@ -2320,10 +2320,10 @@ MatchCall_Text_May1::
 
 MatchCall_Text_May2::
 	.string "MAY: Ciao, {PLAYER}{KUN}!\p"
-	.string "Sai che cittadine come PETALIPOLI\n"
+	.string "Sai che cittadine come FERRUGIPOLI\n"
 	.string "e BLURUVIA hanno una PALESTRA?\p"
 	.string "Per qualche motivo, il grande porto\n"
-	.string "di PORTO SELCEP OLI non ne ha una.\p"
+	.string "di PORTO SELCEPOLI non ne ha una.\p"
 	.string "Quando ne costruiranno una,\n"
 	.string "dovrei candidarmi come CAPOPALESTRA.$"
 
@@ -2445,9 +2445,9 @@ MatchCall_Text_Brendan1::
 MatchCall_Text_Brendan2::
 	.string "BRENDAN: Ehi, {PLAYER}!\p"
 	.string "Non capisco perché cittadine come\n"
-	.string "PETALIPOLI e BLURUVIA abbiano una PALESTRA.\p"
+	.string "FERRUGIPOLI e BLURUVIA abbiano una PALESTRA.\p"
 	.string "Eppure il grande porto di\n"
-	.string "PORTO SELCEP OLI non ne ha una.\p"
+	.string "PORTO SELCEPOLI non ne ha una.\p"
 	.string "Quando ne costruiranno una,\n"
 	.string "dovrei candidarmi come CAPOPALESTRA.$"
 
@@ -2737,7 +2737,7 @@ MatchCall_Text_Norman8::
 	.string "Che tempismo!\p"
 	.string "Stavolta sarò io a sfidarti\n"
 	.string "in una lotta.\p"
-	.string "Ti aspetto nella PALESTRA di PETALIPOLI.\n"
+	.string "Ti aspetto nella PALESTRA di FERRUGIPOLI.\n"
 	.string "Accetta la mia sfida quando vuoi!$"
 
 MatchCall_Text_Norman9::
@@ -2773,7 +2773,7 @@ MatchCall_Text_Steven4::
 	.string "STEVEN: Pronto?\n"
 	.string "{PLAYER}{KUN}?\p"
 	.string "Mi trovo in una situazione\n"
-	.string complicata al CENTRO SPAZIALE.\p"
+	.string "complicata al CENTRO SPAZIALE.\p"
 	.string "Mi dispiace, ma ora non posso parlare.\n"
 	.string "Ciao!$"
 
@@ -2820,7 +2820,7 @@ MatchCall_Text_MrStone2::
 	.string "Devi consegnare la mia lettera\n"
 	.string "a STEVEN a BLURUVIA.\p"
 	.string "Poi porta il nostro pacco a\n"
-	.string "CAPITAN STERN a PORTO SELCEP OLI.\p"
+	.string "CAPITAN STERN a PORTO SELCEPOLI.\p"
 	.string "Te lo ricordi, vero?\p"
 	.string "Ora, essendo un PRESIDENTE molto\n"
 	.string "impegnato, devo andare! Ciao!$"
@@ -2846,7 +2846,7 @@ MatchCall_Text_MrStone4::
 
 MatchCall_Text_MrStone5::
 	.string "MR. PIETRA: Ciao, ciao, {PLAYER}{KUN}!\p"
-	.string "Qualcuno di PETALIPOLI mi ha detto\n"
+	.string "Qualcuno di FERRUGIPOLI mi ha detto\n"
 	.string "che sei figlio di NORMAN!\p"
 	.string "Ecco perché sei così capace!$"
 
