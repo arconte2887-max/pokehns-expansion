@@ -431,84 +431,84 @@ Route105_Text_FosterIntro:
 	.string "Ne sai qualcosa?$"
 
 Route105_Text_FosterDefeated:
-	.string "I was thinking too much about that\n"
-	.string "rock, while my POKéMON remained weak…$"
+	.string "Pensavo troppo a quella roccia,\n"
+	.string "mentre i miei POKéMON restavano deboli…$"
 
 Route105_Text_FosterPostBattle:
-	.string "I can spend hours and hours staring\n"
-	.string "at a nice rock without growing bored.$"
+	.string "Potrei passare ore e ore a fissare\n"
+	.string "una bella roccia senza annoiarmi.$"
 
 Route105_Text_LuisIntro:
-	.string "Whew! I was worried that a kid was\n"
-	.string "drowning when I saw you.\p"
-	.string "You seem to be okay, so what do you\n"
-	.string "say to a battle?$"
+	.string "Uff! Quando ti ho visto, temevo\n"
+	.string "che un bambino stesse annegando.\p"
+	.string "Sembri stare bene, quindi che ne\n"
+	.string "dici di una lotta?$"
 
 Route105_Text_LuisDefeated:
 	.string "Glub… Glub…$"
 
 Route105_Text_LuisPostBattle:
-	.string "If you are drowning, the signal is to\n"
-	.string "wave one arm toward the beach.$"
+	.string "Se stai annegando, devi agitare\n"
+	.string "un braccio verso la spiaggia.$"
 
 Route105_Text_DominikIntro:
-	.string "Swimming the deep blue sea…\n"
-	.string "It feels the greatest!$"
+	.string "Nuotare nel mare blu e profondo…\n"
+	.string "È la sensazione più bella!$"
 
 Route105_Text_DominikDefeated:
-	.string "I lost…\n"
-	.string "Now I'm feeling blue…$"
+	.string "Ho perso…\n"
+	.string "Ora mi sento giù…$"
 
 Route105_Text_DominikPostBattle:
-	.string "Why is the sea blue?\p"
-	.string "I learned about that at the MUSEUM in\n"
-	.string "SLATEPORT, but I forgot.$"
+	.string "Perché il mare è blu?\p"
+	.string "L'ho imparato al MUSEO di\n"
+	.string "PORTO SELCEPOLI, ma l'ho dimenticato.$"
 
 Route105_Text_BeverlyIntro:
-	.string "My body feels lighter in the water.\n"
-	.string "It's as if I've gotten slimmer!$"
+	.string "In acqua il mio corpo sembra più leggero.\n"
+	.string "È come se fossi dimagrita!$"
 
 Route105_Text_BeverlyDefeated:
-	.string "I'm floating…$"
+	.string "Sto galleggiando…$"
 
 Route105_Text_PostBattle:
-	.string "Your body weight is reduced to just\n"
-	.string "one tenth in the water.\p"
-	.string "That would make me…\n"
-	.string "Whoops! I'm not telling you my weight!$"
+	.string "In acqua il peso del corpo si riduce\n"
+	.string "a un decimo.\p"
+	.string "Allora io peserei…\n"
+	.string "Ops! Non ti dirò il mio peso!$"
 
 Route105_Text_ImaniIntro:
-	.string "The blue, blue sky…\n"
-	.string "The vast sea…\l"
-	.string "It's so peaceful…$"
+	.string "Il cielo azzurro, azzurro…\n"
+	.string "Il mare sconfinato…\l"
+	.string "Che pace…$"
 
 Route105_Text_ImaniDefeated:
-	.string "I lost while I was lounging!$"
+	.string "Ho perso mentre mi rilassavo!$"
 
 Route105_Text_ImaniPostBattle:
-	.string "I want to be told I'm relaxing to be\n"
-	.string "with. Giggle.$"
+	.string "Vorrei che mi dicessero che è\n"
+	.string "rilassante stare in mia compagnia. Ihih.$"
 
 Route105_Text_AndresIntro:
-	.string "I'm convinced that the sea keeps\n"
-	.string "secrets from us.$"
+	.string "Sono convinto che il mare nasconda\n"
+	.string "segreti che non conosciamo.$"
 
 Route105_Text_AndresDefeated:
-	.string "Yes…\n"
-	.string "I am no good at battling…$"
+	.string "Sì…\n"
+	.string "Non sono bravo nelle lotte…$"
 
 Route105_Text_AndresPostBattle:
-	.string "I'm sure there are many secrets to be\n"
-	.string "discovered in the world's seas.\p"
-	.string "I mean to find them all!$"
+	.string "Sono certo che nei mari del mondo\n"
+	.string "ci siano tanti segreti da scoprire.\p"
+	.string "Voglio trovarli tutti!$"
 
 Route105_Text_AndresRegister:
-	.string "Huh? I'm so weak, but you're willing\n"
-	.string "to register me in your POKéNAV?$"
+	.string "Eh? Sono così debole, eppure vuoi\n"
+	.string "registrarmi nel tuo POKéNAV?$"
 
 Route105_Text_AndresRematchIntro:
-	.string "I've told you that I'm weak…\n"
-	.string "Are you sure you want to do this?$"
+	.string "Ti ho detto che sono debole…\n"
+	.string "Sei sicuro di volerlo fare?$"
 
 Route105_Text_AndresRematchDefeated:
 	.string "Yes…\n"
