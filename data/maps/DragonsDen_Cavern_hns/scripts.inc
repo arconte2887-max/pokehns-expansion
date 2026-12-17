@@ -218,11 +218,10 @@ DragonsDen_Cavern_Text_SilverTraining1:
     .string "…\n"
     .string "Cosa? {PLAYER}?\p"
     .string "…No, non lotterò con te adesso…\p"
-    .string "My POKéMON Drago aren't ready to beat\n"
-    .string "\p"
+    .string "I miei POKéMON non sono pronti a batterti.\p"
     .string "Non posso sottoporli a uno sforzo eccessivo.\p"
     .string "Devo essere disciplinato per diventare\n"
-    .string "the greatest POKéMON Drago trainer…$"
+    .string "il più grande Allenatore di POKéMON Drago…$"
 
 DragonsDen_Cavern_Text_SilverTraining2:
     .string "…\p"
@@ -271,5 +270,5 @@ DragonsDen_Cavern_Text_TwinsLeaandPia2Beaten:
     .string "Cattivone.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2After:
-    .string "We'll tell on \p"
-    .string "MASTER will be angry with $"
+    .string "Lo diremo al MAESTRO!\p"
+    .string "Il MAESTRO si arrabbierà con te!$"
