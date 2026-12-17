@@ -1832,16 +1832,16 @@ gTVPokemonNewsBattleFrontierText13::
 	.string "Complimenti a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText14::
-	.string "And to the three POKéMON, {STR_VAR_1},\n"
-	.string "{STR_VAR_2}, and {STR_VAR_3}!\p"
-	.string "Congratulations for your\n"
-	.string "record-breaking performance!$"
+	.string "E anche ai tre POKéMON {STR_VAR_1},\n"
+	.string "{STR_VAR_2} e {STR_VAR_3}!\p"
+	.string "Congratulazioni per la vostra\n"
+	.string "prestazione da record!$"
 
 gTVPokemonNewsBattleFrontierText15::
-	.string "And to the two POKéMON, {STR_VAR_1}\n"
-	.string "and {STR_VAR_2}!\p"
-	.string "Congratulations for your\n"
-	.string "record-breaking performance!$"
+	.string "E anche ai due POKéMON {STR_VAR_1}\n"
+	.string "e {STR_VAR_2}!\p"
+	.string "Congratulazioni per la vostra\n"
+	.string "prestazione da record!$"
 
 gTVPokemonNewsBattleFrontierText16::
 	.string "And to the four POKéMON: {STR_VAR_1}!\p"
@@ -1849,9 +1849,9 @@ gTVPokemonNewsBattleFrontierText16::
 	.string "{STR_VAR_3}!$"
 
 gTVPokemonNewsBattleFrontierText17::
-	.string "And {STR_VAR_1}!\p"
-	.string "Congratulations for your\n"
-	.string "record-breaking performance!$"
+	.string "E a {STR_VAR_1}!\p"
+	.string "Congratulazioni per la tua\n"
+	.string "prestazione da record!$"
 
 gTVPokemonNewsBattleFrontierText18::
 	.string "Ci auguriamo che {STR_VAR_1} e i suoi\n"
@@ -1879,13 +1879,13 @@ gTVWhatsNo1InHoennTodayText01::
 	.string "Non è interessante?$"
 
 gTVWhatsNo1InHoennTodayText02::
-	.string "In one day, {STR_VAR_1} played\n"
-	.string "the ROULETTE game at the GAME\l"
-	.string "CORNER {STR_VAR_2} times.\p"
-	.string "While playing, {STR_VAR_1} shouted,\n"
-	.string "“Let the balls decide!”\p"
-	.string "The TRAINER's eyes were focused and\n"
-	.string "the face showed concentration.$"
+	.string "In un solo giorno, {STR_VAR_1} ha\n"
+	.string "giocato alla ROULETTE del CASINÒ\l"
+	.string "{STR_VAR_2} volte.\p"
+	.string "Durante la partita, {STR_VAR_1} ha\n"
+	.string "gridato: «Che decidano le palline!»\p"
+	.string "Lo sguardo dell'ALLENATORE era fisso\n"
+	.string "e il volto concentrato.$"
 
 gTVWhatsNo1InHoennTodayText03::
 	.string "In un solo giorno, {STR_VAR_1} ha lottato\n"
