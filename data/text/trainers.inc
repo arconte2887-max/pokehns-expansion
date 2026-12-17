@@ -2501,193 +2501,194 @@ Route117_Text_MegNotEnoughMons:
 
 
 Route117_Text_AnnaRematchIntro:
-	.string "ANNA: I can't keep losing in front of\n"
-	.string "my junior partner, right?$"
+	.string "ANNA: Non posso continuare a perdere\n"
+	.string "davanti alla mia compagna più giovane!$"
 
 Route117_Text_AnnaRematchDefeat:
-	.string "ANNA: I couldn't get into the groove.$"
+	.string "ANNA: Non sono riuscita a ingranare.$"
 
 Route117_Text_AnnaPostRematch:
-	.string "ANNA: Your POKéMON have some good\n"
-	.string "combinations.\p"
-	.string "I'd say you're second only to us!$"
+	.string "ANNA: I tuoi POKéMON hanno delle\n"
+	.string "ottime combinazioni.\p"
+	.string "Direi che siete secondi solo a noi!$"
 
 Route117_Text_AnnaRematchNotEnoughMons:
-	.string "ANNA: If you want to battle us,\n"
-	.string "bring two POKéMON with you.$"
+	.string "ANNA: Se vuoi sfidarci, porta con te\n"
+	.string "due POKéMON.$"
 
 Route117_Text_MegRematchIntro:
-	.string "MEG: I'm going to tag up with my\n"
-	.string "senior partner and win this time!$"
+	.string "MEG: Questa volta farò squadra con la\n"
+	.string "mia compagna più esperta e vinceremo!$"
 
 Route117_Text_MegRematchDefeat:
-	.string "MEG: Too strong!$"
+	.string "MEG: Siete troppo forti!$"
 
 Route117_Text_MegPostRematch:
-	.string "MEG: I battled together with my\n"
-	.string "senior partner, but we lost…\p"
-	.string "That's so discouraging…$"
+	.string "MEG: Ho lottato insieme alla mia\n"
+	.string "compagna più esperta, ma abbiamo perso…\p"
+	.string "È davvero scoraggiante…$"
 
 Route117_Text_MegRematchNotEnoughMons:
-	.string "MEG: Do you only have one POKéMON?\n"
-	.string "We can't battle with you, then.\p"
-	.string "We want to have a 2-on-2 battle.$"
+	.string "MEG: Hai un solo POKéMON?\n"
+	.string "Allora non possiamo lottare con te.\p"
+	.string "Vogliamo fare una lotta due contro due.$"
 
 Route117_Text_MelinaIntro:
-	.string "Isn't it nice? To battle while looking\n"
-	.string "at pretty flowers?$"
+	.string "Non è bello lottare ammirando\n"
+	.string "dei fiori meravigliosi?$"
 
 Route117_Text_MelinaDefeat:
-	.string "Oh, that's quite impressive!$"
+	.string "Oh, niente male! Davvero notevole!$"
 
 Route117_Text_MelinaPostBattle:
-	.string "It feels wonderful to go for a jog\n"
-	.string "while looking at flowers.$"
+	.string "È meraviglioso fare jogging\n"
+	.string "ammirando i fiori.$"
 
 Route117_Text_BrandiIntro:
-	.string "Let me demonstrate the power\n"
-	.string "hidden within a PSYCHIC POKéMON!$"
+	.string "Ti mostrerò il potere nascosto\n"
+	.string "nei POKéMON PSICO!$"
 
 Route117_Text_BrandiDefeat:
-	.string "Astonishing!$"
+	.string "Incredibile!$"
 
 Route117_Text_BrandiPostBattle:
-	.string "PSYCHIC POKéMON are complex.\n"
-	.string "You should try catching some.$"
+	.string "I POKéMON PSICO sono complessi.\n"
+	.string "Dovresti provare a catturarne qualcuno.$"
 
 Route117_Text_AishaIntro:
-	.string "Concentrate on getting the win.\n"
-	.string "That's how I battle!$"
+	.string "Concentrati sulla vittoria.\n"
+	.string "È così che lotto io!$"
 
 Route117_Text_AishaDefeat:
-	.string "I don't waste any time being angry\n"
-	.string "over a loss--I would rather train.$"
+	.string "Non perdo tempo ad arrabbiarmi\n"
+	.string "per una sconfitta: preferisco allenarmi.$"
 
 Route117_Text_AishaPostBattle:
-	.string "I think that if you worry about losing,\n"
-	.string "you're more likely to lose.$"
+	.string "Penso che preoccuparsi di perdere\n"
+	.string "renda più probabile la sconfitta.$"
 
 Route118_Text_RoseIntro:
-	.string "The aroma of flowers has a magical\n"
-	.string "power. It cleanses us body and soul.$"
+	.string "Il profumo dei fiori ha un potere\n"
+	.string "magico: purifica corpo e anima.$"
 
 Route118_Text_RoseDefeat:
-	.string "Oh, dear me.\n"
-	.string "I seem to have lost.$"
+	.string "Oh, cielo!\n"
+	.string "A quanto pare ho perso.$"
 
 Route118_Text_RosePostBattle:
-	.string "Flowers, POKéMON…\n"
-	.string "I love whatever smells nice.\p"
-	.string "Stinky things…\n"
-	.string "I'll pass.$"
+	.string "Fiori, POKéMON…\n"
+	.string "Amo tutto ciò che profuma di buono.\p"
+	.string "Le cose puzzolenti…\n"
+	.string "Preferisco evitarle.$"
 
 Route118_Text_RoseRegister:
-	.string "Sniff… That odor--it's a POKéNAV!\n"
-	.string "We must register each other!$"
+	.string "Sniff… Questo odore… è un POKéNAV!\n"
+	.string "Dobbiamo registrarci a vicenda!$"
 
 Route118_Text_RoseRematchIntro:
-	.string "Were you drawn here by the sweet\n"
-	.string "aroma?$"
+	.string "Il dolce profumo ti ha attirato qui?$"
 
 Route118_Text_RoseRematchDefeat:
-	.string "The power of aroma…\n"
-	.string "It didn't seem to do much.$"
+	.string "Il potere del profumo…\n"
+	.string "Non sembra aver fatto granché.$"
 
 Route118_Text_RosePostRematch:
-	.string "If you use a sweet aroma properly,\n"
-	.string "POKéMON will be attracted by it.$"
+	.string "Se usi Aroma con abilità,\n"
+	.string "attirerai i POKéMON.$"
 
 Route118_Text_PerryIntro:
-	.string "BIRD POKéMON that FLY elegantly in\n"
-	.string "the sky… They're the best!$"
+	.string "I POKéMON UCCELLO che volano con\n"
+	.string "eleganza nel cielo… Sono i migliori!$"
 
 Route118_Text_PerryDefeat:
-	.string "Urgh…\n"
-	.string "I crashed…$"
+	.string "Uff…\n"
+	.string "Sono precipitato…$"
 
 Route118_Text_PerryPostBattle:
-	.string "You've got great POKéMON.\n"
-	.string "I'll have to train mine better.$"
+	.string "Hai dei POKéMON formidabili.\n"
+	.string "Dovrò allenare meglio i miei.$"
 
 Route118_Text_ChesterIntro:
-	.string "Take flight!\n"
-	.string "My BIRD POKéMON!$"
+	.string "Spicca il volo!\n"
+	.string "Miei POKéMON UCCELLO!$"
 
 Route118_Text_ChesterDefeat:
-	.string "They did take flight…$"
+	.string "Alla fine hanno spiccato il volo…$"
 
 Route118_Text_ChesterPostBattle:
-	.string "If they'd get stronger, they'd be able\n"
-	.string "to fly more freely…$"
+	.string "Se diventassero più forti, potrebbero\n"
+	.string "volare più liberamente…$"
 
 Route118_Text_BarnyIntro:
-	.string "I'm a FISHERMAN, but also a TRAINER.\n"
-	.string "I'm raising the POKéMON I caught.$"
+	.string "Sono un PESCATORE, ma anche un\n"
+	.string "ALLENATORE. Alleno i POKéMON che pesco.$"
 
 Route118_Text_BarnyDefeat:
-	.string "I thought I was doing okay in my\n"
-	.string "training…$"
+	.string "Pensavo di cavarmela bene\n"
+	.string "con l'allenamento…$"
 
 Route118_Text_BarnyPostBattle:
-	.string "I couldn't win by training POKéMON\n"
-	.string "while I fished…\p"
-	.string "Was I doing things in half measures?$"
+	.string "Non sono riuscito a vincere allenando\n"
+	.string "i POKéMON mentre pescavo…\p"
+	.string "Forse non mi sono impegnato abbastanza?$"
 
 Route118_Text_WadeIntro:
-	.string "For FISHERMEN, equipment is the key.\p"
-	.string "But for TRAINERS, the key ingredients\n"
-	.string "are POKéMON and heart, of course!$"
+	.string "Per i PESCATORI l'attrezzatura è\n"
+	.string "fondamentale.\p"
+	.string "Ma per gli ALLENATORI contano i\n"
+	.string "POKéMON e il cuore, naturalmente!$"
 
 Route118_Text_WadeDefeat:
-	.string "I was beaten in heart?$"
+	.string "Mi ha battuto con il cuore?$"
 
 Route118_Text_WadePostBattle:
-	.string "Come to think of it, fishing is a battle\n"
-	.string "between a FISHERMAN and a POKéMON.$"
+	.string "A pensarci bene, pescare è una lotta\n"
+	.string "tra un PESCATORE e un POKéMON.$"
 
 Route118_Text_DaltonIntro:
-	.string "Let my melody rock your soul!$"
+	.string "Lascia che la mia melodia scuota\n"
+	.string "la tua anima!$"
 
 Route118_Text_DaltonDefeat:
 	.string "La-lalala…$"
 
 Route118_Text_DaltonPostBattle:
-	.string "An electric guitar doesn't always\n"
-	.string "have to be noisy…\p"
-	.string "It can be strummed to squeeze out\n"
-	.string "this heart-stirring melody…$"
+	.string "Una chitarra elettrica non deve per\n"
+	.string "forza essere rumorosa…\p"
+	.string "Può anche suonare dolci note per\n"
+	.string "dare vita a una melodia emozionante…$"
 
 Route118_Text_DaltonRegister:
-	.string "When I compose better melodies,\n"
-	.string "you have to come listen, okay?$"
+	.string "Quando comporrò melodie migliori,\n"
+	.string "dovrai venire ad ascoltarle, va bene?$"
 
 Route118_Text_DaltonRematchIntro:
-	.string "A melody from my POKéMON and me…\n"
-	.string "Let us deliver it to your soul.$"
+	.string "Una melodia nata da me e dai miei\n"
+	.string "POKéMON… Lascia che raggiunga la tua anima.$"
 
 Route118_Text_DaltonRematchDefeat:
 	.string "La-lalala…$"
 
 Route118_Text_DaltonPostRematch:
-	.string "When I play, my emotions should reach\n"
-	.string "you through my electric guitar…$"
+	.string "Quando suono, voglio che le mie\n"
+	.string "emozioni ti raggiungano tramite la chitarra…$"
 
 Route118_Text_DeandreIntro:
-	.string "Go, go, go!\n"
-	.string "POKéMON 1, 2, and 3!$"
+	.string "Forza, forza, forza!\n"
+	.string "POKéMON numero 1, 2 e 3!$"
 
 Route118_Text_DeandreDefeat:
-	.string "Come in, POKéMON! Are you okay?\n"
-	.string "POKéMON 1, 2, and 3?!$"
+	.string "Rientrate, POKéMON! Tutto bene?\n"
+	.string "POKéMON numero 1, 2 e 3?!$"
 
 Route118_Text_DeandrePostBattle:
-	.string "Isn't it cool that I have a POKéMON\n"
-	.string "battle team?\p"
-	.string "You can copy me--I don't mind!$"
+	.string "Non è fantastico avere una squadra\n"
+	.string "di lotta POKéMON?\p"
+	.string "Puoi imitarmi, non mi dispiace!$"
 
 Route119_Text_BrentIntro:
-	.string "We're the MIMIC CIRCLE!\n"
-	.string "We MIMIC what you do!$"
+	.string "Siamo il CIRCOLO DEGLI IMITATORI!\n"
+	.string "Imitiamo tutto ciò che fai!$"
 
 Route119_Text_BrentDefeat:
 	.string "Whoopsie!\n"
