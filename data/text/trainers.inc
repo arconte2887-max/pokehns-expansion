@@ -1,221 +1,218 @@
 Route102_Text_CalvinIntro:
-	.string "If you have POKéMON with you, then\n"
-	.string "you're an official POKéMON TRAINER!\l"
-	.string "You can't say no to my challenge!$"
+	.string "Se hai con te dei POKéMON, allora\n"
+	.string "sei un vero ALLENATORE POKéMON!\l"
+	.string "Non puoi rifiutare la mia sfida!$"
 
 Route102_Text_CalvinDefeated:
-	.string "Arrgh, I lost…\n"
-	.string "I should have trained mine more…$"
+	.string "Argh, ho perso…\n"
+	.string "Avrei dovuto allenare meglio i miei POKéMON…$"
 
 Route102_Text_CalvinPostBattle:
-	.string "Listen, you. If you're strong,\n"
-	.string "you should have told me before!$"
+	.string "Ehi, tu! Se sei così forte,\n"
+	.string "potevi dirmelo prima!$"
 
 Route102_Text_CalvinRegister:
-	.string "I've been working hard at this since\n"
-	.string "I saw you before.\p"
-	.string "I'd like to battle you again, so can\n"
-	.string "you register me in your POKéNAV?$"
+	.string "Mi sono allenato duramente da quando\n"
+	.string "ti ho visto l'ultima volta.\p"
+	.string "Vorrei sfidarti ancora: puoi registrarmi\n"
+	.string "nel tuo POKéNAV?$"
 
 Route102_Text_CalvinRegisterShort:
-	.string "I'd like to battle you again, so can\n"
-	.string "you register me in your POKéNAV?$"
+	.string "Vorrei sfidarti ancora: puoi registrarmi\n"
+	.string "nel tuo POKéNAV?$"
 
 Route102_Text_CalvinRematchIntro:
-	.string "Ever since I lost to you, I desperately\n"
-	.string "trained my POKéMON.\l"
-	.string "You can't say no to my challenge!$"
+	.string "Da quando mi hai sconfitto, mi sono\n"
+	.string "allenato duramente con i miei POKéMON.\l"
+	.string "Non puoi rifiutare la mia sfida!$"
 
 Route102_Text_CalvinRematchDefeated:
-	.string "Arrgh, I lost…\n"
-	.string "Is my training method not right?$"
+	.string "Argh, ho perso…\n"
+	.string "Forse il mio metodo di allenamento non va?$"
 
 Route102_Text_CalvinRematchPostBattle:
-	.string "If you're going to get stronger,\n"
-	.string "I'll get stronger, too.$"
+	.string "Se tu diventerai più forte,\n"
+	.string "lo diventerò anch'io.$"
 
 Route102_Text_AllenIntro:
-	.string "Did you just become a TRAINER?\n"
-	.string "We're both beginners!$"
+	.string "Hai appena iniziato ad allenare POKéMON?\n"
+	.string "Siamo entrambi alle prime armi!$"
 
 Route102_Text_AllenDefeated:
-	.string "I called you because I thought\n"
-	.string "I could beat you…$"
+	.string "Ti ho sfidato perché pensavo\n"
+	.string "di poterti battere…$"
 
 Route102_Text_AllenPostBattle:
-	.string "I haven't won once yet…\n"
-	.string "I wish I would win soon…$"
+	.string "Non ho ancora vinto una sola volta…\n"
+	.string "Vorrei riuscirci, prima o poi…$"
 
 Route102_Text_RickIntro:
-	.string "Hahah! Our eyes met!\n"
-	.string "I'll take you on with my BUG POKéMON!$"
+	.string "Ahahah! I nostri sguardi si sono incrociati!\n"
+	.string "Ti sfiderò con i miei POKéMON INSETTO!$"
 
 Route102_Text_RickDefeated:
-	.string "Ow! Down and out!$"
+	.string "Ahi! Sono al tappeto!$"
 
 Route102_Text_RickPostBattle:
-	.string "If you lock eyes with a TRAINER,\n"
-	.string "you have to challenge! It's a rule!$"
+	.string "Se incroci lo sguardo di un ALLENATORE,\n"
+	.string "devi sfidarlo! È una regola!$"
 
 Route102_Text_TianaIntro:
-	.string "I'm going to keep winning and aim\n"
-	.string "to be the best TRAINER.\p"
-	.string "Help me further my career!$"
+	.string "Continuerò a vincere e punto\n"
+	.string "a diventare la migliore ALLENATRICE.\p"
+	.string "Aiutami a fare carriera!$"
 
 Route102_Text_TianaDefeated:
-	.string "I ended up furthering your career…$"
+	.string "Alla fine ho fatto fare carriera a te…$"
 
 Route102_Text_TianaPostBattle:
-	.string "To keep winning my way up, I see that\n"
-	.string "I have to catch more POKéMON.$"
+	.string "Per continuare a vincere e salire di grado,\n"
+	.string "devo catturare altri POKéMON.$"
 
 Route103_Text_DaisyIntro:
-	.string "Did you feel the tug of our\n"
-	.string "soul-soothing fragrance?$"
+	.string "Hai sentito il richiamo della nostra\n"
+	.string "fragranza che ristora l'anima?$"
 
 Route103_Text_DaisyDefeated:
-	.string "You weren't led astray by our aroma…$"
+	.string "Il nostro aroma non ti ha tratto in inganno…$"
 
 Route103_Text_DaisyPostBattle:
-	.string "Aromatherapy is a form of mental\n"
-	.string "healing that works with fragrances.$"
+	.string "L'aromaterapia è una forma di cura\n"
+	.string "della mente basata sulle fragranze.$"
 
 Route103_Text_AmyIntro:
-	.string "AMY: I'm AMY.\n"
-	.string "And this is my little sister LIV.\l"
-	.string "We battle together!$"
+	.string "AMY: Io sono AMY.\n"
+	.string "E questa è la mia sorellina LIV.\l"
+	.string "Combattiamo insieme!$"
 
 Route103_Text_AmyDefeated:
-	.string "AMY: Uh-oh, we lost.$"
+	.string "AMY: Oh-oh, abbiamo perso.$"
 
 Route103_Text_AmyPostBattle:
-	.string "AMY: You have to think about all\n"
-	.string "kinds of things when you're battling\l"
-	.string "against two TRAINERS.$"
+	.string "AMY: Quando affronti due ALLENATORI\n"
+	.string "devi tenere conto di tante cose diverse.$"
 
 Route103_Text_AmyNotEnoughPokemon:
-	.string "AMY: Uh-oh, you have only one\n"
-	.string "POKéMON with you.\l"
-	.string "You can't battle us like that.$"
+	.string "AMY: Oh-oh, hai con te un solo\n"
+	.string "POKéMON.\l"
+	.string "Non puoi sfidarci così.$"
 
 Route103_Text_LivIntro:
-	.string "LIV: We battle together as one\n"
-	.string "team.$"
+	.string "LIV: Combattiamo insieme come\n"
+	.string "un'unica squadra.$"
 
 Route103_Text_LivDefeated:
-	.string "LIV: Oh, we lost, big sister…$"
+	.string "LIV: Oh, abbiamo perso, sorellona…$"
 
 Route103_Text_LivPostBattle:
-	.string "LIV: We work perfectly together,\n"
-	.string "me and my big sister…\p"
-	.string "But we still lost…$"
+	.string "LIV: Io e la mia sorellona\n"
+	.string "lavoriamo alla perfezione insieme…\p"
+	.string "Eppure abbiamo perso…$"
 
 Route103_Text_AmyLivRegister:
-	.string "LIV: Really, we're a lot better…\n"
-	.string "It's true! We'll show you next time!$"
+	.string "LIV: In realtà siamo molto più forti…\n"
+	.string "È vero! La prossima volta te lo dimostreremo!$"
 
 Route103_Text_LivNotEnoughPokemon:
-	.string "LIV: If you want to battle us,\n"
-	.string "you have to have two POKéMON!\l"
-	.string "It's not fair if you don't!$"
+	.string "LIV: Se vuoi sfidarci,\n"
+	.string "devi avere due POKéMON!\l"
+	.string "Altrimenti non è giusto!$"
 
 Route103_Text_AmyRematchIntro:
-	.string "AMY: I'm AMY.\n"
-	.string "And this is my little sister LIV.\l"
-	.string "We battle together!$"
+	.string "AMY: Io sono AMY.\n"
+	.string "E questa è la mia sorellina LIV.\l"
+	.string "Combattiamo insieme!$"
 
 Route103_Text_AmyRematchDefeated:
-	.string "AMY: Aww, boo!\n"
-	.string "We couldn't win again…$"
+	.string "AMY: Uffa, che rabbia!\n"
+	.string "Non siamo riuscite a vincere neanche stavolta…$"
 
 Route103_Text_AmyRematchPostBattle:
-	.string "AMY: You have to think about all\n"
-	.string "kinds of things when you're battling\l"
-	.string "against two TRAINERS.$"
+	.string "AMY: Quando affronti due ALLENATORI\n"
+	.string "devi tenere conto di tante cose diverse.$"
 
 Route103_Text_AmyRematchNotEnoughPokemon:
-	.string "AMY: Uh-oh, you have only one\n"
-	.string "POKéMON with you.\l"
-	.string "You can't battle us like that.$"
+	.string "AMY: Oh-oh, hai con te un solo\n"
+	.string "POKéMON.\l"
+	.string "Non puoi sfidarci così.$"
 
 Route103_Text_LivRematchIntro:
-	.string "LIV: We battle together as one\n"
-	.string "team.$"
+	.string "LIV: Combattiamo insieme come\n"
+	.string "un'unica squadra.$"
 
 Route103_Text_LivRematchDefeated:
-	.string "LIV: Awww, we lost again…\n"
-	.string "Big sister…$"
+	.string "LIV: Uffa, abbiamo perso di nuovo…\n"
+	.string "Sorellona…$"
 
 Route103_Text_LivRematchPostBattle:
-	.string "LIV: We work perfectly together,\n"
-	.string "me and my big sister…\p"
-	.string "But why did we lose again?$"
+	.string "LIV: Io e la mia sorellona\n"
+	.string "lavoriamo alla perfezione insieme…\p"
+	.string "Ma perché abbiamo perso ancora?$"
 
 Route103_Text_LivRematchNotEnoughPokemon:
-	.string "LIV: If you want to battle us, you\n"
-	.string "have to have two POKéMON!\l"
-	.string "It's not fair if you don't!$"
+	.string "LIV: Se vuoi sfidarci, devi\n"
+	.string "avere due POKéMON!\l"
+	.string "Altrimenti non è giusto!$"
 
 Route103_Text_AndrewIntro:
-	.string "Gah! My fishing line's all snarled up!\n"
-	.string "I'm getting frustrated and mean!\l"
-	.string "That's it! Battle me!$"
+	.string "Accidenti! La mia lenza si è aggrovigliata!\n"
+	.string "Mi sto innervosendo e sto diventando intrattabile!\l"
+	.string "Basta! Combatti con me!$"
 
 Route103_Text_AndrewDefeated:
-	.string "Gah! Lost it!\n"
-	.string "I'm even more annoyed now!$"
+	.string "Accidenti! Ho perso!\n"
+	.string "Ora sono ancora più irritato!$"
 
 Route103_Text_AndrewPostBattle:
-	.string "Gah, I'm still boiling mad…\n"
-	.string "Grrrrr…$"
+	.string "Accidenti, sono ancora furioso…\n"
+	.string "Grrrr…$"
 
 Route103_Text_MiguelIntro:
-	.string "My POKéMON is delightfully adorable!\n"
-	.string "Don't be shy--I'll show you!$"
+	.string "Il mio POKéMON è adorabile da morire!\n"
+	.string "Non essere timido: te lo mostro!$"
 
 Route103_Text_MiguelDefeated:
-	.string "Oh, my gosh!\n"
-	.string "My darling POKéMON!$"
+	.string "Oh, cielo!\n"
+	.string "Il mio tesoruccio POKéMON!$"
 
 Route103_Text_MiguelPostBattle:
-	.string "My delightful POKéMON looks darling\n"
-	.string "even when it's fainted!$"
+	.string "Il mio adorabile POKéMON è carinissimo\n"
+	.string "anche quando finisce KO!$"
 
 Route103_Text_MiguelRegister:
-	.string "I'll get you to come out and look in\n"
-	.string "on my delightful POKéMON again!$"
+	.string "Ti farò tornare a vedere\n"
+	.string "il mio adorabile POKéMON!$"
 
 Route103_Text_MiguelRematchIntro:
-	.string "Hi, you! My delightfully adorable\n"
-	.string "POKéMON has become more darling!$"
+	.string "Ehi, tu! Il mio adorabile POKéMON\n"
+	.string "è diventato ancora più carino!$"
 
 Route103_Text_MiguelRematchDefeated:
 	.string "Oh!\n"
-	.string "My darling POKéMON!$"
+	.string "Il mio tesoruccio POKéMON!$"
 
 Route103_Text_MiguelRematchPostBattle:
-	.string "The more I spend time with it,\n"
-	.string "the more adorable my POKéMON becomes.$"
+	.string "Più tempo passo con lui,\n"
+	.string "più il mio POKéMON diventa adorabile.$"
 
 Route103_Text_PeteIntro:
-	.string "This sort of distance…\n"
-	.string "You should just swim it!$"
+	.string "Una distanza del genere…\n"
+	.string "Dovresti semplicemente attraversarla a nuoto!$"
 
 Route103_Text_PeteDefeated:
-	.string "Oh, that's good going!$"
+	.string "Oh, niente male!$"
 
 Route103_Text_PetePostBattle:
-	.string "Oh, I understand where you're coming\n"
-	.string "from now.\p"
-	.string "If I had a POKéMON that trusty,\n"
-	.string "I'd want to SURF on it, too!$"
+	.string "Oh, ora capisco cosa intendi.\p"
+	.string "Se avessi un POKéMON così fidato,\n"
+	.string "vorrei fare SURF anch'io!$"
 
 Route103_Text_IsabelleIntro:
-	.string "Watch where you're going!\n"
-	.string "We're going to crash!$"
+	.string "Guarda dove vai!\n"
+	.string "Finiremo per scontrarci!$"
 
 Route103_Text_IsabelleDefeated:
-	.string "Groan…$"
+	.string "Uff…$"
 
 Route103_Text_IsabellePostBattle:
 	.string "I'm a poor swimmer so I was practicing…\n"
