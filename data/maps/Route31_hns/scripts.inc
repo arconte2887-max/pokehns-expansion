@@ -158,15 +158,15 @@ Route31_Text_ReadingMail:
 	.string "Vediamo…\p"
 	.string "Grazie per avermela portata.\p"
 	.string "Il mio amico è un brav'uomo,\n"
-	.string "e anche tu sei in gamba!\\p"
+	.string "e anche tu sei in gamba!\p"
 	.string "Vorrei fare anch'io qualcosa\n"
-	.string "di buono per sdebitarmi!\\p"
+	.string "di buono per sdebitarmi!\p"
 	.string "Ci sono! Voglio che tu abbia\n"
 	.string "questo!$"
 
 Route31_Text_DescribeRest:
 	.string "…Zzz…\p"
-	.string "…Ehm… RIPOSO!\\p"
+	.string "…Ehm… RIPOSO!\p"
 	.string "È una mossa che permette di\n"
 	.string "addormentarsi e recuperare PS.$"
 
@@ -174,7 +174,7 @@ Route31_Text_WrongMail:
 	.string "Questa POSTA non è per me.$"
 
 Route31_Text_MissingMail:
-	.string "Perché questo POKéMON è così speciale?\\p"
+	.string "Perché questo POKéMON è così speciale?\p"
 	.string "Non tiene nessuna POSTA.$"
 
 Route31_Text_DeclinedToHandOverMail:
@@ -197,7 +197,7 @@ Route31_Text_Sign:
 	.string "VIOLAPOLI - FIORPESCOPOLI$"
 
 Route31_Text_WadeRegister:
-	.string "Sei fantastico! Mi piaci!\\p"
+	.string "Sei fantastico! Mi piaci!\p"
 	.string "Cerco POKéMON qui ogni giorno.\p"
 	.string "Quando sono nell'erba alta,\n"
 	.string "trovo ogni tipo di BACCA.\p"
@@ -215,7 +215,7 @@ Route31_Text_WadePostRematch:
 	.string "qualcosa che potrebbe piacerti.$"
 
 Route31_Text_WadeHasItem:
-	.string "Ehi! Ti stavo cercando!\\p"
+	.string "Ehi! Ti stavo cercando!\p"
 	.string "Ho trovato qualcosa mentre ero\n"
 	.string "nell'erba alta.\p"
 	.string "Tieni, è tuo!$"
