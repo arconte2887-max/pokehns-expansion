@@ -488,91 +488,91 @@ LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer::
 	.string "What's your opinion of {STR_VAR_1}?$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ThatsWhatYouThink::
-	.string "I see, I see. That's what you think\n"
-	.string "about the TRAINER.$"
+	.string "Capisco, capisco. Questa è la tua\n"
+	.string "opinione sull'ALLENATORE.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_HaveYouForgottenTrainer::
-	.string "Have you completely forgotten\n"
-	.string "about {STR_VAR_1}?$"
+	.string "Hai dimenticato completamente\n"
+	.string "{STR_VAR_1}?$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer2::
-	.string "I'm a big fan of {STR_VAR_1}.\n"
-	.string "What's your opinion of {STR_VAR_1}?$"
+	.string "Sono un grande fan di {STR_VAR_1}.\n"
+	.string "Tu cosa ne pensi di {STR_VAR_1}?$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_HowStrongRateTrainer::
-	.string "How strong would you rate {STR_VAR_1}\n"
-	.string "on a scale of one hundred?$"
+	.string "Quanto valuteresti la forza di\n"
+	.string "{STR_VAR_1} su una scala da uno a cento?$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_HaveYouForgottenTrainer2::
-	.string "Have you completely forgotten\n"
-	.string "about {STR_VAR_1}?$"
+	.string "Hai dimenticato completamente\n"
+	.string "{STR_VAR_1}?$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouShouldMeetTrainer::
-	.string "Oh, I see!\n"
-	.string "You should meet {STR_VAR_1} sometime.\l"
-	.string "I'm sure you'll become a fan, too!$"
+	.string "Oh, capisco!\n"
+	.string "Dovresti incontrare {STR_VAR_1}.\l"
+	.string "Sono sicuro che diventerai un fan anche tu!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ThankYouIllShareThisInfo::
-	.string "I see, I see.\p"
-	.string "Thank you!\n"
-	.string "That's very useful to know.\p"
-	.string "I'll share this information with other\n"
-	.string "{STR_VAR_1} fans and discuss it.$"
+	.string "Capisco, capisco.\p"
+	.string "Grazie!\n"
+	.string "È un'informazione molto utile.\p"
+	.string "La condividerò con gli altri fan\n"
+	.string "di {STR_VAR_1} e ne discuteremo.$"
 
 LilycoveCity_PokemonTrainerFanClub_HopeYouCatchTVSpecial::
-	.string "There's going to be a TV special on\n"
-	.string "{STR_VAR_1} very soon.\p"
-	.string "I hope you catch it!$"
+	.string "Presto andrà in onda uno speciale TV\n"
+	.string "su {STR_VAR_1}.\p"
+	.string "Spero che tu riesca a vederlo!$"
 
 gTVTrainerFanClubSpecialText00::
-	.string "TRAINER FAN CLUB\n"
-	.string "{STR_VAR_1} SPECIAL!\p"
-	.string "This is a special presentation for\n"
-	.string "the fans of {STR_VAR_1} all over HOENN!\p"
-	.string "Today, we ask the question, “What do\n"
-	.string "people think of {STR_VAR_1}?”\p"
-	.string "We posed the question to {STR_VAR_2}\n"
-	.string "as the TRAINER representative.\p"
-	.string "We asked, “In one word, how would\n"
-	.string "you describe {STR_VAR_1}?”\p"
-	.string "The reply: “{STR_VAR_3}.”\p"
-	.string "Kudos to {STR_VAR_2}!\n"
-	.string "What a perceptive opinion!\p"
-	.string "“{STR_VAR_3} {STR_VAR_1}.”\n"
-	.string "It has such a nice ring to it!\p"
-	.string "{STR_VAR_2} also scored {STR_VAR_1}'s\n"
-	.string "strength from 0 to 100.$"
+	.string "CLUB FAN DEGLI ALLENATORI\n"
+	.string "SPECIALE {STR_VAR_1}!\p"
+	.string "Una trasmissione speciale per tutti\n"
+	.string "i fan di {STR_VAR_1} di HOENN!\p"
+	.string "Oggi ci chiediamo: «Cosa pensano\n"
+	.string "le persone di {STR_VAR_1}?»\p"
+	.string "Abbiamo rivolto la domanda a\n"
+	.string "{STR_VAR_2}, in rappresentanza degli ALLENATORI.\p"
+	.string "Abbiamo chiesto: «Come descriveresti\n"
+	.string "{STR_VAR_1} con una sola parola?»\p"
+	.string "La risposta: «{STR_VAR_3}».\p"
+	.string "Complimenti a {STR_VAR_2}!\n"
+	.string "Che opinione perspicace!\p"
+	.string "«{STR_VAR_3} {STR_VAR_1}».\n"
+	.string "Suona davvero bene!\p"
+	.string "{STR_VAR_2} ha anche valutato la forza\n"
+	.string "di {STR_VAR_1} da 0 a 100.$"
 
 gTVTrainerFanClubSpecialText01::
-	.string "The score was {STR_VAR_3} points!\n"
-	.string "That is a very high score indeed!\p"
-	.string "{STR_VAR_2} must obviously hold\n"
-	.string "{STR_VAR_1} in very high esteem.$"
+	.string "Il punteggio è stato di {STR_VAR_3} punti!\n"
+	.string "È davvero un voto molto alto!\p"
+	.string "È evidente che {STR_VAR_2} stima\n"
+	.string "moltissimo {STR_VAR_1}.$"
 
 gTVTrainerFanClubSpecialText02::
-	.string "The score was {STR_VAR_3} points!\n"
-	.string "That is quite a good score.\p"
-	.string "{STR_VAR_2} must consider\n"
-	.string "{STR_VAR_1} to be a rival.$"
+	.string "Il punteggio è stato di {STR_VAR_3} punti!\n"
+	.string "È un buon risultato.\p"
+	.string "Probabilmente {STR_VAR_2} considera\n"
+	.string "{STR_VAR_1} un rivale.$"
 
 gTVTrainerFanClubSpecialText03::
-	.string "The score was {STR_VAR_3} points!\n"
-	.string "That's a rather weak score.\p"
-	.string "{STR_VAR_2} must consider\n"
-	.string "{STR_VAR_1} to be a mere sidekick.$"
+	.string "Il punteggio è stato di {STR_VAR_3} punti!\n"
+	.string "È un voto piuttosto basso.\p"
+	.string "Probabilmente {STR_VAR_2} considera\n"
+	.string "{STR_VAR_1} un semplice aiutante.$"
 
 gTVTrainerFanClubSpecialText04::
-	.string "The score was {STR_VAR_3} point(s)!\n"
-	.string "That's a terrible score.\p"
-	.string "{STR_VAR_2} must consider\n"
-	.string "{STR_VAR_1} to be an underling.$"
+	.string "Il punteggio è stato di {STR_VAR_3} punti!\n"
+	.string "È un voto pessimo.\p"
+	.string "Probabilmente {STR_VAR_2} considera\n"
+	.string "{STR_VAR_1} un subordinato.$"
 
 gTVTrainerFanClubSpecialText05::
-	.string "There you have it, folks!\p"
-	.string "I think we all learned something\n"
-	.string "new about {STR_VAR_1}.\p"
-	.string "In closing, I'll leave you with\n"
-	.string "{STR_VAR_2}'s words.\p"
+	.string "E questo è tutto, amici!\p"
+	.string "Credo che abbiamo imparato qualcosa\n"
+	.string "di nuovo su {STR_VAR_1}.\p"
+	.string "Per concludere, vi lascio con\n"
+	.string "le parole di {STR_VAR_2}.\p"
 	.string "{STR_VAR_3} {STR_VAR_1}!$"
 
 gTVNameRaterText00::
