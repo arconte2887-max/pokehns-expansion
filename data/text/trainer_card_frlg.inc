@@ -49,31 +49,31 @@ FourIsland_House2_Text_BragAboutWhatToday::
 
 FourIsland_House2_Text_WowHoFLowest::
 	.string "Oh, wow! Sei entrato nella\n"
-	.string "HALL OF FAME.\p"
+	.string "SALA D'ONORE.\p"
 	.string "Niente male, davvero!\n"
 	.string "Ti darò uno di questi.$"
 
 FourIsland_House2_Text_WowHoFLow::
 	.string "Oh, wow! Sei entrato spesso nella\n"
-	.string "HALL OF FAME!\p"
+	.string "SALA D'ONORE!\p"
 	.string "È notevole!\n"
 	.string "Ti darò uno di questi.$"
 
 FourIsland_House2_Text_WowHoFHigh::
 	.string "Accidenti! Sei entrato così tante\n"
-	.string "volte nella HALL OF FAME?\l"
+	.string "volte nella SALA D'ONORE?\l"
 	.string "È davvero incredibile!\p"
 	.string "La LEGA POKéMON è roba tua!\n"
 	.string "Ti darò uno di questi.$"
 
 FourIsland_House2_Text_WowHoFHighest::
 	.string "Non ci credo! Sei entrato nella\n"
-	.string "HALL OF FAME così tante volte?\p"
+	.string "SALA D'ONORE così tante volte?\p"
 	.string "Sei incredibile!\n"
 	.string "Devo assolutamente darti questo.$"
 
 FourIsland_House2_Text_HoFStickerApplied::
-	.string "L'ADESIVO HALL OF FAME è stato\n"
+	.string "L'ADESIVO SALA D'ONORE è stato\n"
 	.string "applicato alla TESSERA ALLENATORE.$"
 
 FourIsland_House2_Text_ComeBackWithBetterStoryHoF::
