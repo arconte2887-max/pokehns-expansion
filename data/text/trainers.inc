@@ -2331,84 +2331,84 @@ Route117_Text_IsaacIntro:
 	.string "the POKéMON I'm raising?$"
 
 Route117_Text_IsaacDefeat:
-	.string "You've raised yours superbly…$"
+	.string "Hai allenato i tuoi POKéMON alla perfezione…$"
 
 Route117_Text_IsaacPostBattle:
-	.string "POKéMON isn't all about power.\p"
-	.string "Polishing a unique aspect of one's\n"
-	.string "character is another way of enjoying\l"
-	.string "POKéMON.$"
+	.string "I POKéMON non sono solo una questione\n"
+	.string "di forza.\p"
+	.string "Valorizzare un aspetto unico del loro\n"
+	.string "carattere è un altro modo per amarli.$"
 
 Route117_Text_IsaacRegister:
-	.string "I'm going to redouble my training.\n"
-	.string "Would you come look in on us?$"
+	.string "Raddoppierò i miei allenamenti.\n"
+	.string "Verrai a controllare i nostri progressi?$"
 
 Route117_Text_IsaacRematchIntro:
-	.string "The POKéMON I've been raising are\n"
-	.string "looking good, just like before.$"
+	.string "I POKéMON che ho allenato sono\n"
+	.string "in gran forma, proprio come prima.$"
 
 Route117_Text_IsaacRematchDefeat:
-	.string "You know how to raise them properly.\n"
-	.string "You might have DAY CARE skills…$"
+	.string "Sai come allevarli nel modo giusto.\n"
+	.string "Hai talento per l'ASILO POKéMON…$"
 
 Route117_Text_IsaacPostRematch:
-	.string "Your POKéMON are growing good!\n"
-	.string "You should enter them in CONTESTS.$"
+	.string "I tuoi POKéMON stanno crescendo bene!\n"
+	.string "Dovresti iscriverli alle GARE!$"
 
 Route117_Text_LydiaIntro:
-	.string "Please, allow me to evaluate if you\n"
-	.string "have raised your POKéMON properly.$"
+	.string "Permettimi di valutare se hai allevato\n"
+	.string "i tuoi POKéMON nel modo giusto.$"
 
 Route117_Text_LydiaDefeat:
-	.string "Yes, they are growing properly.$"
+	.string "Sì, stanno crescendo bene.$"
 
 Route117_Text_LydiaPostBattle:
-	.string "Try raising POKéMON with more\n"
-	.string "attention to their character traits.$"
+	.string "Prova ad allevare i POKéMON prestando\n"
+	.string "più attenzione ai tratti del loro carattere.$"
 
 Route117_Text_LydiaRegister:
-	.string "I'm glad I met a superb TRAINER in you.\n"
-	.string "I hope to see you again.$"
+	.string "Sono felice di aver incontrato un'ottima\n"
+	.string "ALLENATRICE come te. A presto!$"
 
 Route117_Text_LydiaRematchIntro:
-	.string "Allow me to reevaluate if you have\n"
-	.string "raised your POKéMON properly.$"
+	.string "Permettimi di valutare di nuovo se hai\n"
+	.string "allevato bene i tuoi POKéMON.$"
 
 Route117_Text_LydiaRematchDefeat:
-	.string "They are growing admirably.$"
+	.string "Stanno crescendo magnificamente.$"
 
 Route117_Text_LydiaPostRematch:
-	.string "POKéMON seem to like different kinds\n"
-	.string "of {POKEBLOCK}S, depending on their nature.$"
+	.string "A seconda della loro natura, i POKéMON\n"
+	.string "preferiscono diversi tipi di {POKEBLOCK}.$"
 
 Route117_Text_DylanIntro:
-	.string "I'm in the middle of a triathlon, but,\n"
-	.string "whatever, let's have a battle!$"
+	.string "Sono nel bel mezzo di un triathlon, ma\n"
+	.string "pazienza, facciamo una lotta!$"
 
 Route117_Text_DylanDefeat:
-	.string "I ran out of energy!$"
+	.string "Ho esaurito le energie!$"
 
 Route117_Text_DylanPostBattle:
-	.string "I may have blown it…\p"
-	.string "I might have dropped to last during\n"
-	.string "that battle…$"
+	.string "Forse ho combinato un disastro…\p"
+	.string "Durante la lotta potrei essere\n"
+	.string "scivolato all'ultimo posto…$"
 
 Route117_Text_DylanRegister:
-	.string "POKéMON have to be strong, too?\n"
-	.string "I'd like you to train me!$"
+	.string "Anche i POKéMON devono essere forti?\n"
+	.string "Vorrei che mi allenassi!$"
 
 Route117_Text_DylanRematchIntro:
-	.string "I'm smack in the middle of a triathlon,\n"
-	.string "but I'm comfortably ahead.\l"
-	.string "Let's make this a quick battle!$"
+	.string "Sono nel bel mezzo di un triathlon,\n"
+	.string "ma sono comodamente in testa.\l"
+	.string "Facciamo una lotta veloce!$"
 
 Route117_Text_DylanRematchDefeat:
-	.string "I ran out of energy again!$"
+	.string "Ho esaurito di nuovo le energie!$"
 
 Route117_Text_DylanPostRematch:
-	.string "I was tops in swimming and cycling,\n"
-	.string "but I'm not quite that confident with\l"
-	.string "POKéMON yet.$"
+	.string "Sono il migliore nel nuoto e nel ciclismo,\n"
+	.string "ma non ho ancora molta fiducia nelle\l"
+	.string "mie capacità con i POKéMON.$"
 
 Route117_Text_MariaIntro:
 	.string "I do my triathlon training with POKéMON,\n"
