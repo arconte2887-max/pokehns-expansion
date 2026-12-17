@@ -2412,94 +2412,93 @@ Route117_Text_DylanPostRematch:
 	.string "mie capacità con i POKéMON.$"
 
 Route117_Text_MariaIntro:
-	.string "I do my triathlon training with POKéMON,\n"
-	.string "so I'm pretty confident about my speed.$"
+	.string "Mi alleno per il triathlon insieme\n"
+	.string "ai POKéMON, quindi sono veloce!$"
 
 Route117_Text_MariaDefeat:
-	.string "I need to get more practices in,\n"
-	.string "I guess.$"
+	.string "Credo che debba esercitarmi\n"
+	.string "ancora un po'.$"
 
 Route117_Text_MariaPostBattle:
-	.string "Training is meaningful only if you\n"
-	.string "keep it up regularly.\p"
-	.string "Okay! I'll resume my training!\n"
-	.string "Tomorrow!$"
+	.string "L'allenamento è utile solo se\n"
+	.string "lo pratichi con regolarità.\p"
+	.string "Bene! Riprenderò ad allenarmi!\n"
+	.string "Domani!$"
 
 Route117_Text_MariaRegister:
-	.string "You appear to be training properly…\n"
-	.string "If you'd like, I'll battle you later!$"
+	.string "Sembra che tu ti alleni bene…\n"
+	.string "Se vuoi, lotteremo un'altra volta!$"
 
 Route117_Text_MariaRematchIntro:
-	.string "Are you keeping up with your training?\n"
-	.string "I sure am!\l"
-	.string "Let me show you the evidence!$"
+	.string "Continui ad allenarti?\n"
+	.string "Io sì!\l"
+	.string "Ti mostrerò i risultati!$"
 
 Route117_Text_MariaRematchDefeat:
-	.string "I need to get more practices in,\n"
-	.string "I guess.$"
+	.string "Credo che debba esercitarmi\n"
+	.string "ancora un po'.$"
 
 Route117_Text_MariaPostRematch:
-	.string "I'll resume training tomorrow.\n"
-	.string "Let's battle again sometime!$"
+	.string "Riprenderò ad allenarmi domani.\n"
+	.string "Lottiamo ancora qualche volta!$"
 
 Route117_Text_DerekIntro:
-	.string "Once a BUG CATCHER!\n"
-	.string "And now a BUG MANIAC!\p"
-	.string "But my love for POKéMON remains\n"
-	.string "unchanged!$"
+	.string "Un tempo ero un PIGLIAMOSCHE!\n"
+	.string "Ora sono un FANATICO COLEOTTERI!\p"
+	.string "Ma il mio amore per i POKéMON\n"
+	.string "è rimasto immutato!$"
 
 Route117_Text_DerekDefeat:
-	.string "My ineptitude also remains\n"
-	.string "unchanged…$"
+	.string "Anche la mia incapacità è rimasta\n"
+	.string "immutata…$"
 
 Route117_Text_DerekPostBattle:
-	.string "All I did was follow my heart, and now\n"
-	.string "they call me a BUG MANIAC…\p"
-	.string "Still, I am an expert on BUG POKéMON,\n"
-	.string "so it's only natural that they call me\l"
-	.string "a BUG MANIAC.$"
+	.string "Ho semplicemente seguito il mio cuore,\n"
+	.string "e ora mi chiamano FANATICO COLEOTTERI…\p"
+	.string "Comunque sono un esperto di POKéMON\n"
+	.string "COLEOTTERO, quindi è naturale!$"
 
 Route117_Text_AnnaIntro:
-	.string "ANNA: I'm with my pretty junior student\n"
-	.string "partner. I have to do good!$"
+	.string "ANNA: Sono con la mia graziosa\n"
+	.string "allieva. Devo fare bella figura!$"
 
 Route117_Text_AnnaDefeat:
-	.string "ANNA: I'm with my pretty junior student\n"
-	.string "partner! Let me win!$"
+	.string "ANNA: Sono con la mia graziosa allieva!\n"
+	.string "Lasciami vincere!$"
 
 Route117_Text_AnnaPostBattle:
-	.string "ANNA: Your POKéMON have some good\n"
-	.string "combinations.\p"
-	.string "I'd say you're second only to us!$"
+	.string "ANNA: I tuoi POKéMON hanno delle\n"
+	.string "ottime combinazioni.\p"
+	.string "Direi che siete secondi solo a noi!$"
 
 Route117_Text_AnnaAndMegRegister:
-	.string "ANNA: We can't take this lying down!\n"
-	.string "You will come back, won't you?$"
+	.string "ANNA: Non possiamo accettare una cosa\n"
+	.string "del genere! Tornerai, vero?$"
 
 Route117_Text_AnnaNotEnoughMons:
-	.string "ANNA: If you want to battle us,\n"
-	.string "bring two POKéMON with you.$"
+	.string "ANNA: Se vuoi lottare con noi,\n"
+	.string "porta due POKéMON.$"
 
 Route117_Text_MegIntro:
-	.string "MEG: I'm going to tag up with my super\n"
-	.string "senior student partner and beat you!$"
+	.string "MEG: Farò squadra con la mia fantastica\n"
+	.string "maestra e ti batteremo!$"
 
 Route117_Text_MegDefeat:
 	.string "MEG: Oh, no!\n"
-	.string "I'm sorry, ANNA! I let you down…$"
+	.string "Scusami, ANNA! Ti ho delusa…$"
 
 Route117_Text_MegPostBattle:
-	.string "MEG: I dragged ANNA down…\n"
-	.string "If I didn't, she would have won!$"
+	.string "MEG: Ho trascinato ANNA nella sconfitta…\n"
+	.string "Senza di me avrebbe vinto!$"
 
 Route117_Text_MegNotEnoughMons:
-	.string "MEG: Do you only have one POKéMON?\n"
-	.string "We can't battle with you, then.\p"
-	.string "We want to have a 2-on-2 battle.$"
+	.string "MEG: Hai un solo POKéMON?\n"
+	.string "Allora non possiamo lottare con te.\p"
+	.string "Vogliamo fare una lotta due contro due.$"
 
 Route117_Text_AnnaRematchIntro:
-	.string "ANNA: I can't keep losing in front of\n"
-	.string "my junior partner, right?$"
+	.string "ANNA: Non posso continuare a perdere\n"
+	.string "davanti alla mia allieva, vero?$"
 
 Route117_Text_AnnaRematchDefeat:
 	.string "ANNA: I couldn't get into the groove.$"
