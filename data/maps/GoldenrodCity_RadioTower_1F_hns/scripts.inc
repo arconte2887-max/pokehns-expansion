@@ -56,7 +56,7 @@ RadioTower1F_Text_Whitney1::
 RadioTower1F_Text_Whitney2::
 	.string "CHIARA: Wow, ce l'hai fatta!\p"
 	.string "Pensavo che la risposta alla terza\n"
-	.string "domanda fosse sicuramente le GHIocCOCCHE!\l"
+	.string "domanda fosse sicuramente le GHICOCCHE!\l"
 	.string "Ops!\p"
 	.string "È ora di tornare in PALESTRA!$"
 
@@ -194,7 +194,7 @@ RadioTower1F_Text_QuizQuestion3:
     .string "Centro!\n"
     .string "Domanda 3:\p"
     .string "FRANZ, il creatore delle POKé BALL, usa\n"
-	.string "le GHIocCOCCHE come ingredienti?$"
+	.string "le GHICOCCHE come ingredienti?$"
 
 RadioTower1F_Text_QuizQuestion4:
     .string "Fin qui tutto bene!\n"
@@ -393,15 +393,13 @@ GoldenrodCity_RadioTower_1F_Text_TicketNumberIsXPleaseWait:
 
 GoldenrodCity_RadioTower_1F_Text_TicketMatchesPartyMon:
 	.string "Congratulazioni!\p"
-	.string "Il numero ID del tuo {STR_VAR_1} in squadra\n"
-	.string "corrisponde al numero del tuo\l"
-	.string "BIGLIETTO LOTTO!$"
+	.string "Il numero ID del {STR_VAR_1} della tua squadra\n"
+	.string "corrisponde al numero del BIGLIETTO LOTTO!$"
 
 GoldenrodCity_RadioTower_1F_Text_TicketMatchesPCMon:
 	.string "Congratulazioni!\p"
-	.string "Il numero ID del tuo {STR_VAR_1} nel BOX\n"
-	.string "corrisponde al numero del tuo\l"
-	.string "BIGLIETTO LOTTO!$"
+	.string "Il numero ID del {STR_VAR_1} nel BOX\n"
+	.string "corrisponde al numero del BIGLIETTO LOTTO!$"
 
 GoldenrodCity_RadioTower_1F_Text_NoNumbersMatched:
 	.string "Mi dispiace.\n"
