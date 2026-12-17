@@ -2934,8 +2934,8 @@ Route119_Text_RachelPostBattle:
 	.string "di quante ne porti io!$"
 
 Route120_Text_ColinIntro:
-	.string "Hai mosse in grado di colpire\n"
-	.string "un POKéMON volante?$"
+	.string "Hai delle mosse capaci di colpire\n"
+	.string "un POKéMON VOLANTE?$"
 
 Route120_Text_ColinDefeat:
 	.string "Hai volato più in alto di me!$"
@@ -2943,7 +2943,7 @@ Route120_Text_ColinDefeat:
 Route120_Text_ColinPostBattle:
 	.string "La mossa VOLO è comoda,\n"
 	.string "non credi?\p"
-	.string "Mentre il POKéMON è in volo,\n"
+	.string "Mentre un POKéMON vola,\n"
 	.string "quasi nessuna mossa può colpirlo.$"
 
 Route120_Text_RobertIntro:
