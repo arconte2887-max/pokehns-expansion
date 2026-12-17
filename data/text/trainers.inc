@@ -3640,194 +3640,193 @@ Route124_Text_JennyPostRematch:
 	.string "but maybe I'll visit the TRICK HOUSE.$"
 
 Route124_Text_GraceIntro:
-	.string "I'm growing bored of swimming…\n"
-	.string "How about a battle?$"
+	.string "Mi sto annoiando a nuotare…\n"
+	.string "Che ne dici di una lotta?$"
 
 Route124_Text_GraceDefeat:
-	.string "I had no idea that you were\n"
-	.string "this strong!$"
+	.string "Non immaginavo fossi\n"
+	.string "così forte!$"
 
 Route124_Text_GracePostBattle:
-	.string "All the effort you put in must have\n"
-	.string "made you this strong.$"
+	.string "Tutto l'impegno che hai messo\n"
+	.string "deve averti reso così forte.$"
 
 Route124_Text_ChadIntro:
-	.string "Fufufufu… I dive deep underwater\n"
-	.string "to go deep under cover.\l"
-	.string "Plumbing the depths is where I excel!$"
+	.string "Fufufufu… Mi immergo in profondità\n"
+	.string "per agire nell'ombra.\l"
+	.string "Le profondità marine sono il mio forte!$"
 
 Route124_Text_ChadDefeat:
 	.string "Glub, glub, glub…\n"
-	.string "I'm sinking…$"
+	.string "Sto affondando…$"
 
 Route124_Text_ChadPostBattle:
-	.string "I have it on good authority that\n"
-	.string "there's a DIVE spot around here.\p"
-	.string "It gives me the urge to go deep\n"
-	.string "again…$"
+	.string "Ho informazioni attendibili:\n"
+	.string "qui nei dintorni c'è un punto per IMMERSIONE.\p"
+	.string "Mi fa venire voglia di tornare\n"
+	.string "nelle profondità…$"
 
 Route124_Text_LilaIntro:
 	.string "LILA: Sigh…\p"
-	.string "Here I am in the sea, but who's with me?\n"
-	.string "My little brother!\p"
-	.string "Let's battle so I won't have to dwell\n"
-	.string "on that!$"
+	.string "Sono qui in mare, ma chi mi fa\n"
+	.string "compagnia? Il mio fratellino!\p"
+	.string "Lottiamo, così smetterò di pensarci!$"
 
 Route124_Text_LilaDefeat:
-	.string "LILA: ROY! It's your fault we lost!\n"
-	.string "You're in for it later!$"
+	.string "LILA: ROY! È colpa tua se abbiamo perso!\n"
+	.string "Dopo faremo i conti!$"
 
 Route124_Text_LilaPostBattle:
 	.string "LILA: Sigh…\p"
-	.string "If only it wasn't my little brother\n"
-	.string "next to me, but a nice boyfriend…$"
+	.string "Se solo al mio fianco ci fosse un bel\n"
+	.string "fidanzato invece del mio fratellino…$"
 
 Route124_Text_LilaNotEnoughMons:
-	.string "LILA: You're planning to battle us?\n"
-	.string "Not unless you have two POKéMON.$"
+	.string "LILA: Vuoi lottare contro di noi?\n"
+	.string "Non se non hai due POKéMON.$"
 
 Route124_Text_RoyIntro:
-	.string "ROY: My big sister is tough at POKéMON!\p"
-	.string "Don't cry when you lose!$"
+	.string "ROY: Mia sorella maggiore è fortissima\n"
+	.string "con i POKéMON!\p"
+	.string "Non piangere quando perderai!$"
 
 Route124_Text_RoyDefeat:
-	.string "ROY: Uh-oh…\n"
-	.string "My big sister will chew me out…$"
+	.string "ROY: Oh-oh…\n"
+	.string "Mia sorella mi farà una ramanzina…$"
 
 Route124_Text_RoyPostBattle:
-	.string "ROY: My big sister is really scary\n"
-	.string "when she gets angry.\p"
-	.string "That's why she doesn't have a\n"
-	.string "boyfriend.$"
+	.string "ROY: Mia sorella maggiore fa davvero\n"
+	.string "paura quando si arrabbia.\p"
+	.string "Ecco perché non ha un fidanzato.$"
 
 Route124_Text_LilaRoyRegister:
-	.string "ROY: Will you battle with us again?\n"
-	.string "But take it easy next time, okay?$"
+	.string "ROY: Lutterai ancora con noi?\n"
+	.string "Ma la prossima volta vacci piano, ok?$"
 
 Route124_Text_RoyNotEnoughMons:
-	.string "ROY: Did you want to battle us?\n"
-	.string "Bring two POKéMON, then.$"
+	.string "ROY: Vuoi lottare contro di noi?\n"
+	.string "Allora porta due POKéMON.$"
 
 Route124_Text_LilaRematchIntro:
 	.string "LILA: Sigh…\p"
-	.string "Here I am in the sea, but who's with me?\n"
-	.string "My little brother!\p"
-	.string "Oh, hi, it's been a while. Let's battle\n"
-	.string "so I won't have to dwell on things!$"
+	.string "Sono qui in mare, ma chi mi fa\n"
+	.string "compagnia? Il mio fratellino!\p"
+	.string "Oh, ciao! È passato un po' di tempo.\n"
+	.string "Lottiamo, così non ci penserò più!$"
 
 Route124_Text_LilaRematchDefeat:
 	.string "LILA: ROY!\n"
-	.string "It's your fault we lost again!\p"
-	.string "We're having a training session later!$"
+	.string "È di nuovo colpa tua se abbiamo perso!\p"
+	.string "Più tardi faremo un allenamento!$"
 
 Route124_Text_LilaPostRematch:
 	.string "LILA: Sigh…\p"
-	.string "If I had a nice boyfriend, we'd beat\n"
-	.string "anyone with lovely combinations…$"
+	.string "Se avessi un bel fidanzato, insieme\n"
+	.string "batteremmo chiunque con le nostre combinazioni…$"
 
 Route124_Text_LilaRematchNotEnoughMons:
-	.string "LILA: You're planning to battle us?\n"
-	.string "Not unless you have two POKéMON.$"
+	.string "LILA: Vuoi lottare contro di noi?\n"
+	.string "Non se non hai due POKéMON.$"
 
 Route124_Text_RoyRematchIntro:
-	.string "ROY: If we lose, I'll catch heck.\n"
-	.string "I'm going to go totally all out!$"
+	.string "ROY: Se perdiamo, saranno guai.\n"
+	.string "Darò tutto me stesso!$"
 
 Route124_Text_RoyRematchDefeat:
-	.string "ROY: Uh-oh…\n"
-	.string "My big sister will chew me out again.$"
+	.string "ROY: Oh-oh…\n"
+	.string "Mia sorella mi farà un'altra ramanzina.$"
 
 Route124_Text_RoyPostRematch:
-	.string "ROY: My big sister is really scary\n"
-	.string "when she gets angry.\p"
-	.string "She's going to make me train really\n"
-	.string "hard with POKéMON later…$"
+	.string "ROY: Mia sorella maggiore fa davvero\n"
+	.string "paura quando si arrabbia.\p"
+	.string "Più tardi mi costringerà ad allenarmi\n"
+	.string "duramente con i POKéMON…$"
 
 Route124_Text_RoyRematchNotEnoughMons:
-	.string "ROY: Did you want to battle us?\n"
-	.string "Bring two POKéMON, then.$"
+	.string "ROY: Vuoi lottare contro di noi?\n"
+	.string "Allora porta due POKéMON.$"
 
 Route124_Text_DeclanIntro:
-	.string "Here I am swimming by my lonesome\n"
-	.string "on this wide, beautiful sea.\p"
-	.string "There's no other word for it.\n"
-	.string "This is pathetic!$"
+	.string "Eccomi qui, a nuotare tutto solo\n"
+	.string "in questo mare vasto e meraviglioso.\p"
+	.string "Non c'è altro modo per dirlo:\n"
+	.string "è patetico!$"
 
 Route124_Text_DeclanDefeat:
-	.string "I'm feeling blue.\n"
-	.string "Blue as the sky…$"
+	.string "Mi sento giù di morale.\n"
+	.string "Triste come il cielo…$"
 
 Route124_Text_DeclanPostBattle:
-	.string "I should chat up lady SWIMMERS\n"
-	.string "and invite them on a long swim.$"
+	.string "Dovrei attaccare bottone con le\n"
+	.string "NUOTATRICI e invitarle a una lunga nuotata.$"
 
 Route124_Text_IsabellaIntro:
-	.string "I'm not going to lose to some\n"
-	.string "surfer TRAINER.$"
+	.string "Non perderò contro un ALLENATORE\n"
+	.string "che fa SURF.$"
 
 Route124_Text_IsabellaDefeat:
-	.string "I've only got sweat in my eyes!\n"
-	.string "I am not crying!$"
+	.string "Ho solo il sudore negli occhi!\n"
+	.string "Non sto piangendo!$"
 
 Route124_Text_IsabellaPostBattle:
-	.string "You can find pretty colored shards\n"
-	.string "of things around here.$"
+	.string "Qui intorno puoi trovare frammenti\n"
+	.string "di pietre dai bei colori.$"
 
 Route125_Text_NolenIntro:
-	.string "I heard you approaching, so I hung\n"
-	.string "around for you!$"
+	.string "Ho sentito che ti avvicinavi, così\n"
+	.string "mi sono fermato ad aspettarti!$"
 
 Route125_Text_NolenDefeat:
-	.string "I surrender!$"
+	.string "Mi arrendo!$"
 
 Route125_Text_NolenPostBattle:
-	.string "Sound travels faster in water than\n"
-	.string "it does through air.$"
+	.string "Il suono viaggia più velocemente\n"
+	.string "nell'acqua che nell'aria.$"
 
 Route125_Text_StanIntro:
-	.string "Hey, there!\n"
-	.string "Check out my sweet POKéMON!$"
+	.string "Ehi, tu!\n"
+	.string "Guarda che POKéMON fantastici che ho!$"
 
 Route125_Text_StanDefeat:
-	.string "I floundered…$"
+	.string "Sono finito a gambe all'aria…$"
 
 Route125_Text_StanPostBattle:
-	.string "I was blown away by HORSEA's charm,\n"
-	.string "so I started swimming, too.$"
+	.string "Sono rimasto affascinato dal fascino\n"
+	.string "di HORSEA, così ho iniziato a nuotare anch'io.$"
 
 Route125_Text_TanyaIntro:
-	.string "I'm tired of swimming.\n"
-	.string "Are you up for a battle with me?$"
+	.string "Sono stanca di nuotare.\n"
+	.string "Ti va di lottare con me?$"
 
 Route125_Text_TanyaDefeat:
-	.string "You're too much!$"
+	.string "Sei incredibile!$"
 
 Route125_Text_TanyaPostBattle:
-	.string "Whew…\n"
-	.string "Which way is it to MOSSDEEP CITY?$"
+	.string "Uff…\n"
+	.string "Da che parte si va per CITTÀ ALGHE?$"
 
 Route125_Text_SharonIntro:
-	.string "How would you like to take on the\n"
-	.string "WATER-type POKéMON I raised?$"
+	.string "Che ne dici di affrontare i POKéMON\n"
+	.string "di tipo ACQUA che ho allenato?$"
 
 Route125_Text_SharonDefeat:
-	.string "Lost it…$"
+	.string "Ho perso…$"
 
 Route125_Text_SharonPostBattle:
-	.string "Your power… You're the real deal.\n"
-	.string "I'm amazed!$"
+	.string "La tua forza… Sei davvero in gamba.\n"
+	.string "Sono sbalordita!$"
 
 Route125_Text_ErnestIntro:
-	.string "Ahoy! I'm a buff, tough SAILOR!\n"
-	.string "I've braved the world's seas!$"
+	.string "Ahoy! Sono un MARINAIO forte e\n"
+	.string "robusto! Ho solcato i mari del mondo!$"
 
 Route125_Text_ErnestDefeat:
 	.string "Gwrroooar!\n"
-	.string "I couldn't win!$"
+	.string "Non sono riuscito a vincere!$"
 
 Route125_Text_ErnestPostBattle:
-	.string "The tide ebbs and flows inside the\n"
-	.string "SHOAL CAVE.\p"
+	.string "La marea sale e scende all'interno\n"
+	.string "della CAVERNA BASSOFONDO.\p"
 	.string "By the way, it's about six hours from\n"
 	.string "high tide to low tide. Did you know?$"
 
