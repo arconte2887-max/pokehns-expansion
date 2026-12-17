@@ -319,7 +319,7 @@ GoldenrodCity_Text_ElmName:
 	.string "PROF. ELM$"
 
 GoldenrodCity_Text_ElmCall:
-	.string "PROF. ELM: Hello, {PLAYER}?\n"
+	.string "PROF. ELM: Pronto, {PLAYER}?\n"
 	.string "L'UOVO si è già schiuso?\p"
 	.string "Quando si schiuderà, non dimenticare di\n"
 	.string "portarlo al laboratorio! Devo\l"
