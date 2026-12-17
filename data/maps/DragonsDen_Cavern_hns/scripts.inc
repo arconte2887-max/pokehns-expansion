@@ -20,10 +20,10 @@ DragonsDen_EventScript_ClairRematch::
     end
 
 DragonsDen_Text_Clair:
-    .string "{PLAYER}… So you're here.\p"
-	.string "If you think you can keep up,\n"
-	.string "with me, come to the FIGHTING\l"
-	.string "DOJO in SAFFRON.$"
+    .string "{PLAYER}… Sei arrivato fin qui.\p"
+	.string "Se pensi di riuscire a starmi dietro,\n"
+	.string "vieni al DOJO KARATE\l"
+	.string "di ZAFFERANOPOLI.$"
 
 DragonsDen_Cavern_Trigger_ClairLeft::
 	lock
@@ -142,34 +142,34 @@ DragonsDen_Cavern_Movement_ClairLeaveRight:
 	step_end
 
 DragonsDen_Cavern_Text_Clair_GiveTM:
-    .string "CLAIR: WAIT!\p"
-	.string "I'm sorry about this.\n"
-    .string "Here, take this as my apology.$"
+    .string "SANDRA: ASPETTA!\p"
+	.string "Mi dispiace per quello che è successo.\n"
+    .string "Tieni, accetta questo come scusa.$"
 
 DragonsDen_Cavern_Text_Clair_ExplainTM:
-    .string "DRAGON PULSE is a kind of er...\n"
-	.string "never mind!\p"
-	.string "It's a huge energy of some kind.\p"
-	.string "If you don't want it, you don't have\n"
-	.string "to take it.$"
+    .string "DRAGOPULSAR è una specie di... ehm...\n"
+	.string "lascia perdere!\p"
+	.string "È una sorta di enorme energia.\p"
+	.string "Se non lo vuoi, non sei obbligato\n"
+	.string "a prenderlo.$"
 
 DragonsDen_Cavern_Text_ClairWhatsTheMatter:
-    .string "What's the matter? Aren't\n"
-    .string "you going on to the POKéMON\l"
-    .string "LEAGUE?\p"
-    .string "After you become CHAMPION, you\n"
-    .string "can rematch any GYM LEADER you\l"
-    .string "want.\p"
-    .string "Go to the POKéMON LEAGUE.\p"
-    .string "Do you know how to get there?\p"
-    .string "From here, go to NEW BARK TOWN.\p"
-    .string "Then SURF east to POKéMON LEAGUE.\p"
-    .string "The route there is very tough.\p"
-    .string "Don't you dare lose at the POKéMON\n"
-    .string "LEAGUE!\p"
-    .string "If you do, I'll feel even worse\n"
-    .string "about having lost to you!\p"
-    .string "Give it everything you've got.$"
+    .string "Che succede? Non stai andando\n"
+    .string "alla\l"
+    .string "LEGA POKéMON Drago?\p"
+    .string "Dopo essere diventato CAMPIONE, potrai\n"
+    .string "sfidare di nuovo qualsiasi CAPOPALESTRA\l"
+    .string "tu voglia.\p"
+    .string "Vai alla LEGA POKéMON Drago.\p"
+    .string "Sai come arrivarci?\p"
+    .string "Da qui, vai a BORGO FOGLIANOVA.\p"
+    .string "Poi usa SURF verso est per raggiungere la LEGA POKéMON Drago.\p"
+    .string "Il percorso è molto impegnativo.\p"
+    .string "Non osare perdere alla\n"
+    .string "LEGA POKéMON Drago!\p"
+    .string "Se succederà, mi sentirò ancora peggio\n"
+    .string "per aver perso contro di te!\p"
+    .string "Dai il massimo.$"
 
 DragonsDen_Cavern_EventScript_Darin::
 	trainerbattle_single TRAINER_DARIN_HNS, DragonsDen_Cavern_Text_CooltrainermDarinSeen, DragonsDen_Cavern_Text_CooltrainermDarinBeaten
@@ -208,68 +208,68 @@ DragonsDen_Cavern_EventScript_Item_PP_Max::
 
 
 DragonsDen_Cavern_Text_DragonShrineSign:
-    .string "DRAGON SHRINE\p"
-    .string "A shrine honoring the dragon\n"
-    .string "POKéMON\p"
-    .string "said to have lived in DRAGON'S\n"
-    .string "DEN.$"
+    .string "SANTUARIO DEL DRAGO\p"
+    .string "Un santuario in onore dei\n"
+    .string "POKéMON Drago\p"
+    .string "che si dice abbiano vissuto nella\n"
+    .string "TANA DEL DRAGO.$"
 
 DragonsDen_Cavern_Text_SilverTraining1:
     .string "…\n"
-    .string "What? {PLAYER}?\p"
-    .string "…No, I won't battle you now…\p"
-    .string "My POKéMON aren't ready to beat\n"
-    .string "you.\p"
-    .string "I can't push them too hard now.\p"
-    .string "I have to be disciplined to become\n"
-    .string "the greatest POKéMON trainer…$"
+    .string "Cosa? {PLAYER}?\p"
+    .string "…No, non lotterò con te adesso…\p"
+    .string "My POKéMON Drago aren't ready to beat\n"
+    .string "\p"
+    .string "Non posso sottoporli a uno sforzo eccessivo.\p"
+    .string "Devo essere disciplinato per diventare\n"
+    .string "the greatest POKéMON Drago trainer…$"
 
 DragonsDen_Cavern_Text_SilverTraining2:
     .string "…\p"
-    .string "Whew…\p"
-    .string "Learn to stay out of my way…$"
+    .string "Uff…\p"
+    .string "Impara a non intralciarmi…$"
 
 DragonsDen_Cavern_Text_CooltrainermDarinSeen:
-    .string "You! How dare you enter\n"
-    .string "uninvited!$"
+    .string "Tu! Come osi entrare\n"
+    .string "senza permesso!$"
 
 DragonsDen_Cavern_Text_CooltrainermDarinBeaten:
-    .string "S-strong!$"
+    .string "F-forte!$"
 
 DragonsDen_Cavern_Text_CooltrainermDarinAfter:
-    .string "The SHRINE ahead is home to the\n"
-    .string "MASTER of our dragon-user clan.\p"
-    .string "You're not allowed to just go in!$"
+    .string "Il SANTUARIO più avanti è la dimora del\n"
+    .string "MAESTRO del nostro clan di Domadraghi.\p"
+    .string "Non puoi entrare così, senza permesso!$"
 
 DragonsDen_Cavern_Text_CooltrainerfCaraSeen:
-    .string "You shouldn't be in here!$"
+    .string "Non dovresti essere qui!$"
 
 DragonsDen_Cavern_Text_CooltrainerfCaraBeaten:
-    .string "Oh yikes, I lost!$"
+    .string "Accidenti, ho perso!$"
 
 DragonsDen_Cavern_Text_CooltrainerfCaraAfter:
-    .string "Soon I'm going to get permission\n"
-    .string "from our MASTER to use dragons.\p"
-    .string "When I do, I'm going to become an\n"
-    .string "admirable dragon trainer and gain\l"
-    .string "our MASTER's approval.$"
+    .string "Presto otterrò il permesso\n"
+    .string "dal nostro MAESTRO per usare i draghi.\p"
+    .string "Quando succederà, diventerò un\n"
+    .string "Domadraghi ammirevole e otterrò\l"
+    .string "l'approvazione del nostro MAESTRO.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1Seen:
-    .string "It's a stranger we don't know.$"
+    .string "È uno sconosciuto che non conosciamo.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1Beaten:
-    .string "Ouchies.$"
+    .string "Ahi.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1After:
-    .string "It was like having to battle\n"
+    .string "È stato come dover lottare contro\n"
     .string "LANCE.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2Seen:
-    .string "Who are you?$"
+    .string "Chi sei?$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2Beaten:
-    .string "Meanie.$"
+    .string "Cattivone.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2After:
-    .string "We'll tell on you.\p"
-    .string "MASTER will be angry with you.$"
+    .string "We'll tell on \p"
+    .string "MASTER will be angry with $"
