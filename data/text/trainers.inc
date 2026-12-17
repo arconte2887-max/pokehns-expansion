@@ -1998,14 +1998,14 @@ Route115_Text_TimothyPostBattle:
 	.string "È ciò in cui credo…$"
 
 Route115_Text_TimothyRegister:
-	.string "Hmm… Non ricordavo una sconfitta\n"
-	.string "così netta.\p"
+	.string "Mmm… Non ricordo una sconfitta così\n"
+	.string "netta da molto tempo.\p"
 	.string "Se me lo permetti, vorrei avere\n"
 	.string "un'altra occasione per lottare.$"
 
 Route115_Text_TimothyRematchIntro:
 	.string "Hm… Come sempre, la tua agilità\n"
-	.string "parla da sé.\l"
+	.string "parla da sola.\l"
 	.string "Vieni, fammi compagnia!$"
 
 Route115_Text_TimothyRematchDefeat:
@@ -2013,28 +2013,28 @@ Route115_Text_TimothyRematchDefeat:
 
 Route115_Text_TimothyPostRematch:
 	.string "Basta impegnarsi!\p"
-	.string "Ho perso perché non mi sono\n"
-	.string "impegnato abbastanza!$"
+	.string "Ho perso perché non mi sono impegnato\n"
+	.string "abbastanza!$"
 
 Route115_Text_KoichiIntro:
-	.string "Tu!\p"
-	.string "Il mio MACHOP!\p"
-	.string "Pretendete una lotta!$"
+	.string "Ehi, tu!\p"
+	.string "MACHOP!\p"
+	.string "Pretendi una lotta!$"
 
 Route115_Text_KoichiDefeat:
 	.string "Ahi, ahi, ahi!$"
 
 Route115_Text_KoichiPostBattle:
 	.string "La mia squadra di MACHOP!\p"
-	.string "Finché cercheranno la forza,\n"
-	.string "io diventerò forte insieme a loro!$"
+	.string "Finché cercheranno la forza, io\n"
+	.string "diventerò più forte insieme a loro!$"
 
 Route115_Text_NobIntro:
 	.string "La mia abilità migliore è spaccare\n"
 	.string "mattoni con la fronte!$"
 
 Route115_Text_NobDefeat:
-	.string "Uguaaaah!\n"
+	.string "Uwaaah!\n"
 	.string "Mi sono spaccato la testa!$"
 
 Route115_Text_NobPostBattle:
