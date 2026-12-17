@@ -1074,83 +1074,84 @@ Route110_Text_AbigailRematchIntro:
 
 Route110_Text_AbigailRematchDefeated:
 	.string "Wow…\n"
-	.string "How could you be so strong?$"
+	.string "Come fai a essere così forte?$"
 
 Route110_Text_AbigailRematchPostBattle:
-	.string "Were you going after a record?\p"
-	.string "I'm sorry if I held you up!$"
+	.string "Stavi cercando di battere un record?\p"
+	.string "Spero di non averti rallentato!$"
 
 Route110_Text_JasmineIntro:
-	.string "I've been riding without stopping.\n"
-	.string "My thighs are like rocks!$"
+	.string "Pedalo senza mai fermarmi.\n"
+	.string "Ho le cosce dure come la roccia!$"
 
 Route110_Text_JasmineDefeated:
-	.string "I'm worried about muscle cramps…$"
+	.string "Temo di avere dei crampi muscolari…$"
 
 Route110_Text_JasminePostBattle:
-	.string "Oh, you have some GYM BADGES?\n"
-	.string "No wonder you're so strong!$"
+	.string "Oh, hai delle MEDAGLIE?\n"
+	.string "Ecco perché sei così forte!$"
 
 Route110_Text_EdwardIntro:
-	.string "I have foreseen your intentions!\n"
-	.string "I cannot possibly lose!$"
+	.string "Ho previsto le tue intenzioni!\n"
+	.string "Non posso assolutamente perdere!$"
 
 Route110_Text_EdwardDefeated:
-	.string "I failed to prophesize my own demise!$"
+	.string "Non sono riuscito a prevedere\n"
+	.string "la mia stessa sconfitta!$"
 
 Route110_Text_EdwardPostBattle:
-	.string "I see your future…\p"
+	.string "Vedo il tuo futuro…\p"
 	.string "Hmm…\n"
-	.string "I see a shining light…$"
+	.string "Vedo una luce splendente…$"
 
 Route110_Text_JaclynIntro:
 	.string "Ahahahaha!\n"
-	.string "I'll dazzle you with my wonders!$"
+	.string "Ti stupirò con le mie meraviglie!$"
 
 Route110_Text_JaclynDefeated:
-	.string "I wondrously lost!$"
+	.string "Ho perso in modo meraviglioso!$"
 
 Route110_Text_JaclynPostBattle:
-	.string "You managed to win only because it was\n"
-	.string "a wonder! Yes, a wonder!\l"
-	.string "Don't think you can win all the time!$"
+	.string "Hai vinto solo per miracolo!\n"
+	.string "Sì, proprio un miracolo!\l"
+	.string "Non credere di poter vincere sempre!$"
 
 Route110_Text_EdwinIntro:
-	.string "Could I see your POKéMON?\n"
-	.string "Just one look, please?$"
+	.string "Potrei vedere i tuoi POKéMON?\n"
+	.string "Solo un'occhiata, per favore?$"
 
 Route110_Text_EdwinDefeated:
-	.string "I wanted to complete\n"
-	.string "my collection…$"
+	.string "Volevo completare\n"
+	.string "la mia collezione…$"
 
 Route110_Text_EdwinPostBattle:
-	.string "When I see a POKéMON that I don't know,\n"
-	.string "my passion as a collector is ignited!$"
+	.string "Quando vedo un POKéMON che non conosco,\n"
+	.string "si risveglia la mia passione da collezionista!$"
 
 Route110_Text_EdwinRegister:
-	.string "I like collecting MATCH CALL\n"
-	.string "registrations, too…$"
+	.string "Mi piace collezionare anche le\n"
+	.string "registrazioni delle CHIAMATE ALLENATORI…$"
 
 Route110_Text_EdwinRematchIntro:
-	.string "Hi, have you caught any new POKéMON?\p"
-	.string "Could I see your POKéMON?\n"
-	.string "Just one look, please?$"
+	.string "Ciao, hai catturato nuovi POKéMON?\p"
+	.string "Potrei vederli?\n"
+	.string "Solo un'occhiata, per favore?$"
 
 Route110_Text_EdwinRematchDefeated:
-	.string "Your POKéMON…\n"
-	.string "I envy you.$"
+	.string "I tuoi POKéMON…\n"
+	.string "Ti invidio.$"
 
 Route110_Text_EdwinRematchPostBattle:
-	.string "Oh, I long to make all rare POKéMON\n"
-	.string "mine!$"
+	.string "Oh, quanto vorrei possedere\n"
+	.string "tutti i POKéMON rari!$"
 
 Route110_Text_DaleIntro:
-	.string "Hey!\n"
-	.string "Don't sneak up behind me like that!$"
+	.string "Ehi!\n"
+	.string "Non spuntarmi alle spalle così!$"
 
 Route110_Text_DaleDefeated:
-	.string "I lost!\n"
-	.string "Drat!$"
+	.string "Ho perso!\n"
+	.string "Accidenti!$"
 
 Route110_Text_DalePostBattle:
 	.string "Fishing is all about concentration.\n"
