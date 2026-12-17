@@ -569,63 +569,62 @@ Route20_Text_DarrinRematchIntro::
 	.string "Non hai ancora imparato a nuotare?$"
 
 Route20_Text_RogerRematchIntro::
-	.string "I rode my bird POKéMON here.$"
+	.string "Sono arrivato fin qui cavalcando\n"
+	.string "il mio POKéMON UCCELLO.$"
 
 Route20_Text_NoraRematchIntro::
-	.string "My boyfriend gave me big pearls.\n"
-	.string "And, they've grown bigger!$"
+	.string "Il mio ragazzo mi ha regalato delle\n"
+	.string "perle enormi. E sono cresciute ancora!$"
 
 Route20_Text_MissyRematchIntro::
-	.string "I swam here from CINNABAR ISLAND.\n"
-	.string "It wasn't easy, like I said.$"
+	.string "Sono arrivata qui a nuoto dall'ISOLA\n"
+	.string "CANNELLA. Non è stato facile!$"
 
 Route20_Text_MelissaRematchIntro::
-	.string "CINNABAR, in the west, has a LAB\n"
-	.string "for POKéMON.\p"
-	.string "My daddy works there.$"
+	.string "A ISOLA CANNELLA, a ovest, c'è un\n"
+	.string "LABORATORIO POKéMON.\p"
+	.string "Ci lavora il mio papà.$"
 
 Route21_North_Text_RonaldRematchIntro::
-	.string "You want to know if the fish are\n"
-	.string "biting?$"
+	.string "Vuoi sapere se i pesci abboccano?$"
 
 Route21_North_Text_WadeRematchIntro::
-	.string "I got a big haul again!\n"
-	.string "Wanna go for it once more?$"
+	.string "Ho fatto un'altra grossa pescata!\n"
+	.string "Vuoi riprovarci?$"
 
 Route21_North_Text_SpencerRematchIntro::
-	.string "The sea cleanses my body and soul!$"
+	.string "Il mare purifica il corpo e l'anima!$"
 
-@ Unused trainer from RB that had a rematch intro added
 Route21_North_Text_CueBallRematchIntro::
-	.string "きょうも　およぎに\n"
-	.string "きちまったぜ$"
+	.string "Anche oggi sono venuto\n"
+	.string "fin qui a nuotare!$"
 
 Route21_South_Text_JackRematchIntro::
-	.string "I caught my POKéMON at sea.\n"
-	.string "And that's where I train them.$"
+	.string "Ho catturato i miei POKéMON in mare.\n"
+	.string "Ed è proprio lì che li alleno.$"
 
 Route21_South_Text_JeromeRematchIntro::
-	.string "Right now, I'm in another triathlon\n"
-	.string "meet!$"
+	.string "In questo momento sto partecipando\n"
+	.string "a un'altra gara di triathlon!$"
 
 Route21_South_Text_RolandRematchIntro::
 	.string "Ahh!\n"
-	.string "Feel the sun and the wind!$"
+	.string "Senti il sole e il vento!$"
 
 Route21_South_Text_ClaudeRematchIntro::
-	.string "Hey, cut it out already.\n"
-	.string "You always scare away the fish!$"
+	.string "Ehi, smettila una buona volta.\n"
+	.string "Continui a spaventare i pesci!$"
 
 Route21_South_Text_NolanRematchIntro::
-	.string "Keep me company till I get a hit.$"
+	.string "Fammi compagnia finché non abbocca qualcosa.$"
 
 Route21_North_Text_LilRematchIntro::
-	.string "LIL: Huh? A battle again?\n"
-	.string "IAN, can't you do it alone?$"
+	.string "LIL: Eh? Ancora una lotta?\n"
+	.string "IAN, non puoi farcela da solo?$"
 
 Route21_North_Text_IanRematchIntro::
-	.string "IAN: My sis is still a slob.\n"
-	.string "Help me get her into shape!$"
+	.string "IAN: Mia sorella è ancora una scansafatiche.\n"
+	.string "Aiutami a rimetterla in riga!$"
 
 Route25_Text_JoeyRematchIntro::
 	.string "I won't lose while I'm here!$"
