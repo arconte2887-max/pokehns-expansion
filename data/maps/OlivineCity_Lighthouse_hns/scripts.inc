@@ -300,7 +300,7 @@ OlivineLighthouse_Text_JasmineCianwoodPharmacy:
 	.string "ansimando…\p"
 	.string "…So che c'è una\n"
 	.string "fantastica FARMACIA a FIORLISOPOLI…\p"
-	.string "But that's per attraversare il mare…\n"
+	.string "Ma si trova dall'altra parte del mare…\n"
 	.string "E non posso lasciare AMPHY da solo…$"
 
 OlivineLighthouse_Text_JasmineGetMedicine:
@@ -310,7 +310,7 @@ OlivineLighthouse_Text_JasmineGetMedicine:
 OlivineLighthouse_Text_JasmineGetMedicine2:
 	.string "C'è una fantastica FARMACIA\n"
 	.string "a FIORLISOPOLI…\p"
-	.string "But that's per attraversare il mare…\n"
+	.string "Ma si trova dall'altra parte del mare…\n"
 	.string "E non posso lasciare AMPHY da solo…\p"
 	.string "…Potresti procurarmi una medicina\n"
 	.string "per lui? Ti prego.$"
