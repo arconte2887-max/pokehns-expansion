@@ -2895,7 +2895,7 @@ Route119_Text_ChrisPostBattle:
 Route119_Text_FabianIntro:
 	.string "Suonami un accordo potente!\n"
 	.string "La vittoria sarà mia!\l"
-	.string "È il nostro momento di brillare, yeah!$"
+	.string "È il nostro momento di brillare, sì!$"
 
 Route119_Text_FabianDefeat:
 	.string "Mi hai mostrato chi comanda!\n"
