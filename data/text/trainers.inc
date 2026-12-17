@@ -3140,7 +3140,7 @@ Route121_Text_VanessaDefeat:
 	.string "Non intendevo che finisse così!$"
 
 Route121_Text_VanessaPostBattle:
-	.string "Parteciperò a una GARA a PORTO ALGHE.\p"
+	.string "Parteciperò a una GARA a PORTO ALGHEPOLI.\p"
 	.string "I miei POKéMON non avranno problemi\n"
 	.string "a conquistare la MASTER CLASS.$"
 
@@ -3291,7 +3291,7 @@ Route121_Text_CaleDefeat:
 
 Route121_Text_CalePostBattle:
 	.string "Ho comprato troppe cose al\n"
-	.string "CENTRO COMMERCIALE di PORTO ALGHE.\p"
+	.string "CENTRO COMMERCIALE di PORTO ALGHEPOLI.\p"
 	.string "È più avanti lungo la strada.\n"
 	.string "Vorrei avere una BORSA come la tua.$"
 
@@ -3803,7 +3803,7 @@ Route125_Text_TanyaDefeat:
 
 Route125_Text_TanyaPostBattle:
 	.string "Uff…\n"
-	.string "Da che parte si va per CITTÀ ALGHE?$"
+	.string "Da che parte si va per VERDEAZZUPOLI?$"
 
 Route125_Text_SharonIntro:
 	.string "Che ne dici di affrontare i POKéMON\n"
@@ -3826,7 +3826,7 @@ Route125_Text_ErnestDefeat:
 
 Route125_Text_ErnestPostBattle:
 	.string "La marea sale e scende all'interno\n"
-	.string "della CAVERNA BASSOFONDO.\p"
+	.string "della GROTTA ONDOSA.\p"
 	.string "By the way, it's about six hours from\n"
 	.string "high tide to low tide. Did you know?$"
 
@@ -3843,7 +3843,7 @@ Route125_Text_ErnestRematchDefeat:
 	.string "Non ce l'ho proprio fatta!$"
 
 Route125_Text_ErnestRematchPostBattle:
-	.string "La CAVERNA BASSOFONDO…\p"
+	.string "La GROTTA ONDOSA…\p"
 	.string "A seconda del livello della marea,\n"
 	.string "alcuni luoghi diventano accessibili\l"
 	.string "mentre altri non lo sono.\p"
@@ -3859,7 +3859,7 @@ Route125_Text_KimDefeat:
 	.string "KIM: Pensavo che avremmo vinto.$"
 
 Route125_Text_KimPostBattle:
-	.string "KIM: Nella CAVERNA BASSOFONDO vive\n"
+	.string "KIM: Nella GROTTA ONDOSA vive\n"
 	.string "davvero un vecchietto buffo, vero?\p"
 	.string "Andiamo a trovarlo, IRIS!$"
 
@@ -3876,7 +3876,7 @@ Route125_Text_IrisDefeat:
 
 Route125_Text_IrisPostBattle:
 	.string "IRIS: KIM, entreremo davvero nella\n"
-	.string "CAVERNA BASSOFONDO?\l"
+	.string "GROTTA ONDOSA?\l"
 	.string "Ci bagneremo tutte!$"
 
 Route125_Text_IrisNotEnoughMons:
@@ -3925,14 +3925,14 @@ Route126_Text_BarryPostBattle:
 
 Route126_Text_DeanIntro:
 	.string "Questa gigantesca montagna di roccia\n"
-	.string "bianca è CITTÀ SOMMARGIA.$"
+	.string "bianca è CENERIDE.$"
 
 Route126_Text_DeanDefeat:
 	.string "Mi hai sconfitto?$"
 
 Route126_Text_DeanPostBattle:
 	.string "Non riesco a trovare l'ingresso di\n"
-	.string "CITTÀ SOMMARGIA. Dove sarà?$"
+	.string "CENERIDE. Dove sarà?$"
 
 Route126_Text_NikkiIntro:
 	.string "Ufufufufu!\n"
@@ -4138,7 +4138,7 @@ Route127_Text_AthenaPostBattle:
 	.string "e dal cielo azzurro, il tempo sembra rallentare.$"
 
 Route128_Text_IsaiahIntro:
-	.string "CITTÀ CORTESE è ancora molto\n"
+	.string "IRIDOPOLI è ancora molto\n"
 	.string "lontana…$"
 
 Route128_Text_IsaiahDefeat:
@@ -4156,13 +4156,13 @@ Route128_Text_IsaiahRegister:
 
 Route128_Text_IsaiahRematchIntro:
 	.string "Mi sento ancora in forma. Continuerò\n"
-	.string "a nuotare fino a CITTÀ CORTESE.$"
+	.string "a nuotare fino a IRIDOPOLI.$"
 
 Route128_Text_IsaiahRematchDefeat:
 	.string "Non ho ancora assaporato la mia prima vittoria…$"
 
 Route128_Text_IsaiahPostRematch:
-	.string "Prima o poi raggiungerò CITTÀ CORTESE\n"
+	.string "Prima o poi raggiungerò IRIDOPOLI\n"
 	.string "e finalmente riuscirò a vincere…$"
 
 Route128_Text_KatelynIntro:
@@ -4219,7 +4219,7 @@ Route128_Text_RubenPostBattle:
 	.string "più forte di te!$"
 
 Route128_Text_WayneIntro:
-	.string "Voglio visitare CITTÀ CORTESE, così\n"
+	.string "Voglio visitare IRIDOPOLI, così\n"
 	.string "ho catturato un POKéMON che conosce\l"
 	.string "CASCATA, per risalire la corrente.$"
 
@@ -4240,7 +4240,7 @@ Route128_Text_HarrisonDefeat:
 	.string "Immagino fosse impossibile vincere.$"
 
 Route128_Text_HarrisonPostBattle:
-	.string "Nei dintorni di CITTÀ CORTESE ci sono\n"
+	.string "Nei dintorni di IRIDOPOLI ci sono\n"
 	.string "tantissimi ALLENATORI forti.\p"
 	.string "Credi che io sia fuori\n"
 	.string "dalla mia portata?$"
@@ -4421,7 +4421,7 @@ Route131_Text_ReliDefeat:
 	.string "nemmeno collaborando…$"
 
 Route131_Text_ReliPostBattle:
-	.string "RELI: Gli abitanti di PORTO SELVAGGIO\n"
+	.string "RELI: Gli abitanti di OROCEA\n"
 	.string "vivono in armonia con il mare e i POKéMON\l"
 	.string "fin dal giorno in cui nascono.$"
 
@@ -4438,10 +4438,10 @@ Route131_Text_IanDefeat:
 	.string "ma non siamo riusciti a vincere…$"
 
 Route131_Text_IanPostBattle:
-	.string "IAN: Sai che PORTO SELVAGGIO è\n"
+	.string "IAN: Sai che OROCEA è\n"
 	.string "una città galleggiante?\p"
 	.string "Perciò, ovunque ci sia il mare,\n"
-	.string "quella è una parte di PORTO SELVAGGIO!$"
+	.string "quella è una parte di OROCEA!$"
 
 Route131_Text_IanNotEnoughMons:
 	.string "IAN: Se hai due POKéMON,\n"
@@ -4461,7 +4461,7 @@ Route131_Text_TaliaPostBattle:
 	.string "Perché non vai a dare un'occhiata?$"
 
 Route131_Text_KevinIntro:
-	.string "Gli abitanti di PORTO SELVAGGIO\n"
+	.string "Gli abitanti di OROCEA\n"
 	.string "sono gente pacifica.\p"
 	.string "Non si arrabbiano mai.\n"
 	.string "Nemmeno io.$"
