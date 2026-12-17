@@ -262,7 +262,7 @@ AzaleaTown_KurtsHouse_Movement_KurtWalkDown:
 	step_end
 
 KurtsHouse_Text_KurtGetStarted:
-	.string "KURT: Mi metto subito al lavoro!$"
+	.string "FRANZ: Mi metto subito al lavoro!$"
 
 KurtsHouse_Text_KurtMakingBallsMustWait:
 	.string "Mh? Chi sei?\p"
@@ -280,11 +280,11 @@ KurtsHouse_Text_KurtMakingBallsMustWait:
 	.string "dove tagliano le CODE agli SLOWPOKE\l"
 	.string "per rivenderle!\p"
 	.string "Vado a dar loro una bella lezione!\p"
-	.string "Resisti, SLOWPOKE! Il vecchio KURT\n"
+	.string "Resisti, SLOWPOKE! Il vecchio FRANZ\n"
 	.string "sta arrivando!$"
 
 KurtsHouse_Text_KurtHonoredToMakeBalls:
-	.string "KURT: Ciao, {PLAYER}!\p"
+	.string "FRANZ: Ciao, {PLAYER}!\p"
 	.string "Ti sei comportato da vero eroe\n"
 	.string "al POZZO SLOWPOKE.\p"
 	.string "Mi piace il tuo stile!\p"
@@ -294,20 +294,20 @@ KurtsHouse_Text_KurtHonoredToMakeBalls:
 	.string "ma prendile.$"
 
 KurtsHouse_Text_KurtBallsFromApricorns:
-	.string "KURT: Preparo le POKé BALL con\n"
+	.string "FRANZ: Preparo le POKé BALL con\n"
 	.string "le GHICOCCHE.\p"
 	.string "Raccoglile dagli alberi e portamele.\p"
 	.string "Le trasformerò in POKé BALL.$"
 
 KurtsHouse_Text_KurtAskYouHaveAnApricorn:
-	.string "KURT: Hai delle GHICOCCHE per me?\p"
+	.string "FRANZ: Hai delle GHICOCCHE per me?\p"
 	.string "Bene! Le trasformerò in POKé BALL.$"
 
 KurtsHouse_Text_KurtThatsALetdown:
-	.string "KURT: Non vedo nessuna {STR_VAR_1}!$"
+	.string "FRANZ: Non vedo nessuna {STR_VAR_1}!$"
 
 KurtsHouse_Text_KurtFinishedPlural:
-	.string "KURT: {PLAYER}!\n"
+	.string "FRANZ: {PLAYER}!\n"
 	.string "Le tue {STR_VAR_1} sono pronte. Eccole!$"
 
 KurtsHouse_Text_KurtObtainedPlural:
@@ -315,7 +315,7 @@ KurtsHouse_Text_KurtObtainedPlural:
 	.string "{STR_VAR_2} {STR_VAR_1}!$"
 
 KurtsHouse_Text_KurtFinishedSingular:
-	.string "KURT: {PLAYER}!\n"
+	.string "FRANZ: {PLAYER}!\n"
 	.string "La tua {STR_VAR_1} è pronta. Eccola!$"
 
 KurtsHouse_Text_KurtObtainedSingular:
@@ -323,7 +323,7 @@ KurtsHouse_Text_KurtObtainedSingular:
 	.string "{STR_VAR_1}!$"
 
 KurtsHouse_Text_KurtTurnedOutGreat:
-	.string "KURT: È venuta benissimo.\p"
+	.string "FRANZ: È venuta benissimo.\p"
 	.string "Prova a catturare dei POKéMON con questa.$"
 
 KurtsHouse_Text_KurtWhatIsThat:
