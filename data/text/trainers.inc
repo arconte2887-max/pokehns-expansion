@@ -2327,29 +2327,30 @@ Route116_Text_JohnsonPostBattle:
 	.string "Vuoi restare qui a farmi compagnia?$"
 
 Route117_Text_IsaacIntro:
-	.string "Listen, could I get you to battle\n"
-	.string "the POKéMON I'm raising?$"
+	.string "Senti, ti andrebbe di lottare contro\n"
+	.string "i POKéMON che sto allevando?$"
 
 Route117_Text_IsaacDefeat:
-	.string "Hai allenato i tuoi POKéMON alla perfezione…$"
+	.string "Hai allevato i tuoi POKéMON alla perfezione…$"
 
 Route117_Text_IsaacPostBattle:
 	.string "I POKéMON non sono solo una questione\n"
 	.string "di forza.\p"
 	.string "Valorizzare un aspetto unico del loro\n"
-	.string "carattere è un altro modo per amarli.$"
+	.string "carattere è un altro modo per godersi\l"
+	.string "il mondo dei POKéMON.$"
 
 Route117_Text_IsaacRegister:
-	.string "Raddoppierò i miei allenamenti.\n"
-	.string "Verrai a controllare i nostri progressi?$"
+	.string "Raddoppierò gli allenamenti.\n"
+	.string "Verresti a trovarci?$"
 
 Route117_Text_IsaacRematchIntro:
-	.string "I POKéMON che ho allenato sono\n"
-	.string "in gran forma, proprio come prima.$"
+	.string "I POKéMON che sto allevando sono\n"
+	.string "in ottima forma, proprio come prima.$"
 
 Route117_Text_IsaacRematchDefeat:
 	.string "Sai come allevarli nel modo giusto.\n"
-	.string "Hai talento per l'ASILO POKéMON…$"
+	.string "Potresti lavorare al CENTRO DIURNO…$"
 
 Route117_Text_IsaacPostRematch:
 	.string "I tuoi POKéMON stanno crescendo bene!\n"
