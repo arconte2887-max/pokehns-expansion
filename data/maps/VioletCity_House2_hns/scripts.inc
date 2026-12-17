@@ -29,7 +29,7 @@ VioletCity_House2_EventScript_Pidgey::
 
 VioletCity_NicknameHouse_Text_Teacher:
 	.string "Lei usa i nomi dei suoi cibi\n"
-	.string "preferiti.\\p"
+	.string "preferiti.\p"
 	.string "Mi riferisco ai soprannomi che dà\n"
 	.string "ai suoi POKéMON.$"
 
