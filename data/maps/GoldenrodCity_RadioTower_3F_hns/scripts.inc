@@ -216,7 +216,7 @@ GoldenrodCity_RadioTower_3F_Text_GruntM9Beaten:
 	.string "Per me è finita!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM9After:
-	.string "Cosa?! You made it past our men in\n"
+	.string "Cosa?! Sei riuscito a superare i nostri uomini nel\n"
 	.string "SOTTERRANEO?\p"
 	.string "Come hai fatto?$"
 
