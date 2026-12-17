@@ -49,66 +49,66 @@ Route46_EventScript_Item_Revive::
 	end
 
 Route46_Text_HikerBaileySeen:
-	.string "Awright! I'll show you the\n"
-	.string "power of mountain POKéMON!$"
+	.string "Bene! Ti mostrerò la\n"
+	.string "forza dei POKéMON di montagna!$"
 
 Route46_Text_HikerBaileyBeaten:
-	.string "Mercy! You showed me your\n"
-	.string "power!$"
+	.string "Misericordia! Mi hai mostrato la tua\n"
+	.string "forza!$"
 
 Route46_Text_HikerBaileyAfterBattle:
-	.string "It's over. I don't mind.\n"
-	.string "We HIKERS are like that.$"
+	.string "È finita. Non importa.\n"
+	.string "Noi ESCURSIONISTI siamo fatti così.$"
 
 Route46_Text_CamperTedSeen:
-	.string "I'm raising POKéMON too!\p"
-	.string "Will you battle with me?$"
+	.string "Anch'io allevo POKéMON!\p"
+	.string "Vuoi lottare con me?$"
 
 Route46_Text_CamperTedBeaten:
-	.string "Wha…?$"
+	.string "Cosa…?$"
 
 Route46_Text_CamperTedAfterBattle:
-	.string "I did my best but came up\n"
-	.string "short.\p"
-	.string "No excuses--I admit I lost.$"
+	.string "Ho fatto del mio meglio, ma non sono\n"
+	.string "stato all'altezza.\p"
+	.string "Niente scuse: ammetto la sconfitta.$"
 
 Route46_Text_PicnickerErinSeen:
-	.string "I raise POKéMON too!\p"
-	.string "Will you battle with me?$"
+	.string "Anch'io allevo POKéMON!\p"
+	.string "Vuoi lottare con me?$"
 
 Route46_Text_PicnickerErinBeaten:
-	.string "Oh, rats!$"
+	.string "Accidenti!$"
 
 Route46_Text_PicnickerErinAfterBattle:
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "Sono stata in molte PALESTRE, ma la\n"
+	.string "PALESTRA di FIORDOROPOLI è la mia preferita.\p"
+	.string "È piena di bellissimi fiori!$"
 
 Route46_Text_ErinRegister:
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "Sono stata in molte PALESTRE, ma la\n"
+	.string "PALESTRA di FIORDOROPOLI è la mia preferita.\p"
+	.string "È piena di bellissimi fiori!$"
 
 Route46_Text_ErinRematchIntro:
-	.string "I raise POKéMON too!\p"
-	.string "Will you battle with me?$"
+	.string "Anch'io allevo POKéMON!\p"
+	.string "Vuoi lottare con me?$"
 
 Route46_Text_ErinRematchDefeat:
-	.string "Oh, rats!$"
+	.string "Accidenti!$"
 
 Route46_Text_ErinPostRematch:
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "Sono stata in molte PALESTRE, ma la\n"
+	.string "PALESTRA di FIORDOROPOLI è la mia preferita.\p"
+	.string "È piena di bellissimi fiori!$"
 
 Route46_Text_PicnickerErin2Beaten:
-	.string "Aww… I keep losing all the time!\p"
-	.string "I'll just have to try harder!\n"
-	.string "Anyway, thanks for battling\n"
-	.string "me again and again.\p"
-	.string "Here's that present from the\n"
-	.string "other time.$"
+	.string "Uffa… Continuo a perdere!\p"
+	.string "Dovrò impegnarmi di più!\n"
+	.string "Comunque, grazie per aver lottato\n"
+	.string "con me ancora e ancora.\p"
+	.string "Ecco il regalo di cui ti avevo\n"
+	.string "parlato l'altra volta.$"
 
 Route46_Text_Sign:
-	.string "ROUTE 46\n"
-	.string "MOUNTAIN RD. AHEAD$"
+	.string "PERCORSO 46\n"
+	.string "STRADA DI MONTAGNA PIÙ AVANTI$"
