@@ -249,100 +249,99 @@ Route104_Text_GinaIntro:
 	.string "POKéMON!$"
 
 Route104_Text_GinaDefeat:
-	.string "GINA: Losing upsets me!$"
+	.string "GINA: Mi dà fastidio perdere!$"
 
 Route104_Text_GinaPostBattle:
-	.string "GINA: You are strong!\n"
-	.string "We have to train lots more!$"
+	.string "GINA: Sei forte!\n"
+	.string "Dobbiamo allenarci molto di più!$"
 
 Route104_Text_GinaNotEnoughMons:
-	.string "GINA: Oh? Only one POKéMON?\n"
-	.string "Then, we don't battle with you.\p"
-	.string "If there's only one POKéMON, it will\n"
-	.string "be lonesome. That's not nice.$"
+	.string "GINA: Oh? Hai un solo POKéMON?\n"
+	.string "Allora non lotteremo con te.\p"
+	.string "Se un POKéMON è da solo, si sente\n"
+	.string "triste. Non sarebbe bello.$"
 
 Route104_Text_MiaIntro:
-	.string "MIA: We are twins, so we battle\n"
-	.string "POKéMON together.$"
+	.string "MIA: Siamo gemelle, quindi lottiamo\n"
+	.string "insieme con i nostri POKéMON.$"
 
 Route104_Text_MiaDefeat:
-	.string "MIA: We battled together, but we\n"
-	.string "both lost…$"
+	.string "MIA: Abbiamo lottato insieme, ma\n"
+	.string "abbiamo perso entrambe…$"
 
 Route104_Text_MiaPostBattle:
-	.string "MIA: We will train our POKéMON more\n"
-	.string "and be strong like you.$"
+	.string "MIA: Alleneremo ancora i nostri\n"
+	.string "POKéMON per diventare forti come te.$"
 
 Route104_Text_MiaNotEnoughMons:
-	.string "MIA: You want to battle with us?\p"
-	.string "It's a big no-no if you don't have two\n"
-	.string "POKéMON with you.\l"
-	.string "We're too strong for you!$"
+	.string "MIA: Vuoi lottare con noi?\p"
+	.string "Non puoi farlo se non hai due\n"
+	.string "POKéMON con te.\l"
+	.string "Siamo troppo forti per te!$"
 
 Route104_Text_IvanIntro:
-	.string "Why keep it a secret?\n"
-	.string "I'm the WATER POKéMON expert!\p"
-	.string "Huh?\n"
-	.string "You don't know me?$"
+	.string "Perché tenerlo segreto?\n"
+	.string "Sono un esperto di POKéMON ACQUA!\p"
+	.string "Eh?\n"
+	.string "Non mi conosci?$"
 
 Route104_Text_IvanDefeat:
-	.string "I thought I wasn't too bad, if I may\n"
-	.string "say so, but I guess not… Bleah…$"
+	.string "Credevo di non essere poi così male,\n"
+	.string "ma a quanto pare mi sbagliavo… Bleah…$"
 
 Route104_Text_IvanPostBattle:
-	.string "I got too into fishing.\n"
-	.string "I forgot I had to raise my POKéMON…$"
+	.string "Mi sono appassionato troppo alla pesca.\n"
+	.string "Ho dimenticato di allenare i POKéMON…$"
 
 Route104_Text_BillyIntro:
-	.string "Leaving footprints in the sand is\n"
-	.string "so fun!$"
+	.string "È così divertente lasciare impronte\n"
+	.string "sulla sabbia!$"
 
 Route104_Text_BillyDefeat:
-	.string "Waah! I got sand in my runners!\n"
-	.string "They're all gritty!$"
+	.string "Uaaah! Mi è entrata sabbia nelle scarpe!\n"
+	.string "Sono tutte piene di granelli!$"
 
 Route104_Text_BillyPostBattle:
-	.string "I want to leave my footprints in\n"
-	.string "the sand everywhere, but they\l"
-	.string "disappear quickly…$"
+	.string "Vorrei lasciare le mie impronte\n"
+	.string "ovunque sulla sabbia, ma spariscono\l"
+	.string "subito…$"
 
 Route104_Text_HaleyIntro:
-	.string "Should I…\n"
-	.string "Or shouldn't I?\p"
-	.string "Okay, sure, I will battle!$"
+	.string "Dovrei…\n"
+	.string "O non dovrei?\p"
+	.string "Va bene, ti sfiderò!$"
 
 Route104_Text_HaleyDefeat:
-	.string "I shouldn't have battled…$"
+	.string "Non avrei dovuto lottare…$"
 
 Route104_Text_HaleyPostBattle:
-	.string "If you're faced with a decision and\n"
-	.string "you let someone else choose for you,\l"
-	.string "you will regret it, however things\l"
-	.string "turn out.$"
+	.string "Se devi prendere una decisione e\n"
+	.string "lasci scegliere qualcun altro al posto\l"
+	.string "tuo, te ne pentirai comunque vada.$"
 
 Route104_Text_HaleyRegister1:
-	.string "You're strong, but should I register\n"
-	.string "you in my POKéNAV?\l"
-	.string "Maybe I shouldn't…\p"
-	.string "Okay, sure, I will register you!$"
+	.string "Sei forte, ma dovrei registrarti\n"
+	.string "nel mio POKéNAV?\l"
+	.string "Forse è meglio di no…\p"
+	.string "Va bene, ti registrerò!$"
 
 Route104_Text_HaleyRegister2:
-	.string "You're strong, but should I register\n"
-	.string "you in my POKéNAV?\l"
-	.string "Maybe I shouldn't…\p"
-	.string "Okay, sure, I will register you!$"
+	.string "Sei forte, ma dovrei registrarti\n"
+	.string "nel mio POKéNAV?\l"
+	.string "Forse è meglio di no…\p"
+	.string "Va bene, ti registrerò!$"
 
 Route104_Text_HaleyRematchIntro:
-	.string "Come on, battle with me!$"
+	.string "Dai, lotta con me!$"
 
 Route104_Text_HaleyRematchDefeat:
 	.string "Ohh…\n"
-	.string "I thought I could win…$"
+	.string "Credevo di poter vincere…$"
 
 Route104_Text_HaleyPostRematch:
-	.string "I made the decision to battle, so\n"
-	.string "I can accept this loss with grace.\p"
-	.string "I am still upset about losing!$"
+	.string "Ho deciso di lottare, quindi posso\n"
+	.string "accettare la sconfitta con dignità.\p"
+	.string "Ma sono comunque arrabbiata per aver perso!$"
 
 Route104_Text_WinstonIntro:
 	.string "Oh, sure, I'll accept your challenge.\n"
