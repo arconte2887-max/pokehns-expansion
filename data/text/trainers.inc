@@ -3218,11 +3218,11 @@ Route121_Text_JoyNotEnoughMons:
 	.string "per sfidarci!$"
 
 Route121_Text_JessicaIntro:
-	.string "Fermati! Ammira i miei POKéMON\n"
-	.string "preziosissimi!$"
+	.string "Fermati! Ammira come si deve\n"
+	.string "i miei preziosi POKéMON!$"
 
 Route121_Text_JessicaDefeat:
-	.string "Oh, come ti permetti!\n"
+	.string "Oh, come osi!\n"
 	.string "Non prenderla così sul serio!$"
 
 Route121_Text_JessicaPostBattle:
@@ -3230,12 +3230,12 @@ Route121_Text_JessicaPostBattle:
 	.string "nella ZONA SAFARI.$"
 
 Route121_Text_JessicaRegister:
-	.string "Questa volta non mi sono impegnata!\n"
-	.string "La prossima non sarà così!$"
+	.string "Stavolta non mi sono impegnata al massimo!\n"
+	.string "La prossima volta non sarà così!$"
 
 Route121_Text_JessicaRematchIntro:
-	.string "I miei POKéMON preziosi sono cresciuti!\n"
-	.string "Dai un'occhiata!$"
+	.string "I miei preziosi POKéMON sono cresciuti!\n"
+	.string "Ammirali come si deve!$"
 
 Route121_Text_JessicaRematchDefeat:
 	.string "Oh, come ti permetti!\n"
