@@ -962,116 +962,109 @@ MatchCall_HNS_Reena_Battle::
 	.string "Lottiamo!$"
 
 MatchCall_HNS_Alex_General1::
-	.string "Hey, {PLAYER}!\n"
-	.string "It's ALEX!\p"
-	.string "My regal POKéMON\n"
-	.string "grow sharper by the day.\p"
-	.string "{STR_VAR_3} is getting\n"
-	.string "really tough!$"
+	.string "Ehi, {PLAYER}!\n"
+	.string "Sono ALEX!\p"
+	.string "I miei nobili POKéMON\n"
+	.string "migliorano ogni giorno.\p"
+	.string "{STR_VAR_3} sta diventando\n"
+	.string "davvero forte!$"
 
 MatchCall_HNS_Alex_General2::
-	.string "Hey, {PLAYER}!\p"
-	.string "I heard other regions have\n"
-	.string "kings and queens. Why\l"
-	.string "doesn't KANTO have\p"
-	.string "any royalty?$"
+	.string "Ehi, {PLAYER}!\p"
+	.string "Ho sentito che in altre regioni\n"
+	.string "ci sono re e regine. Perché\l"
+	.string "a KANTO non c'è nobiltà?$"
 
 MatchCall_HNS_Alex_Battle::
-	.string "Hey, {PLAYER}!\n"
-	.string "It's ALEX!\p"
-	.string "My regal POKéMON are ready\n"
-	.string "for a rematch! Come to ROUTE 13!$"
+	.string "Ehi, {PLAYER}!\n"
+	.string "Sono ALEX!\p"
+	.string "I miei nobili POKéMON sono\n"
+	.string "pronti per la rivincita!\l"
+	.string "Vieni sul PERCORSO 13!$"
 
-@ Riley - Biker, Route 17
 MatchCall_HNS_Riley_General1::
-	.string "Yo, {PLAYER}!\n"
-	.string "RILEY here.\p"
-	.string "CYCLING ROAD is the best.\n"
-	.string "Nothing beats the wind\l"
-	.string "in your face.\p"
-	.string "{STR_VAR_3} loves the\n"
-	.string "speed too!$"
+	.string "Ehi, {PLAYER}!\n"
+	.string "Sono RILEY.\p"
+	.string "La PISTA CICLABILE è fantastica.\n"
+	.string "Niente batte il vento in faccia.\p"
+	.string "Anche {STR_VAR_3} adora\n"
+	.string "la velocità!$"
 
 MatchCall_HNS_Riley_General2::
-	.string "Yo, {PLAYER}!\p"
-	.string "You JOHTO kids aren't bad.\n"
-	.string "Maybe I misjudged you.\p"
-	.string "Don't let it go to your\n"
-	.string "head though!$"
+	.string "Ehi, {PLAYER}!\p"
+	.string "Voi ragazzi di JOHTO non siete\n"
+	.string "male. Forse vi avevo giudicati\l"
+	.string "troppo in fretta.\p"
+	.string "Ma non montarti la testa!$"
 
 MatchCall_HNS_Riley_Battle::
-	.string "Yo, {PLAYER}!\n"
-	.string "RILEY here.\p"
-	.string "Get down to CYCLING ROAD!\n"
-	.string "I want a rematch!$"
+	.string "Ehi, {PLAYER}!\n"
+	.string "Sono RILEY.\p"
+	.string "Vieni alla PISTA CICLABILE!\n"
+	.string "Voglio la rivincita!$"
 
-@ Trevor - Juggler, Route 14
 MatchCall_HNS_Trevor_General1::
-	.string "Hi, {PLAYER}!\n"
-	.string "It's TREVOR.\p"
-	.string "Did you know POKéMON get\n"
-	.string "friendlier when you train\l"
-	.string "in memorable places?\p"
-	.string "{STR_VAR_3} seems to\n"
-	.string "like it here.$"
+	.string "Ciao, {PLAYER}!\n"
+	.string "Sono TREVOR.\p"
+	.string "Lo sapevi che i POKéMON\n"
+	.string "diventano più amichevoli se\l"
+	.string "si allenano in luoghi speciali?\p"
+	.string "A {STR_VAR_3} sembra\n"
+	.string "piacere questo posto.$"
 
 MatchCall_HNS_Trevor_General2::
-	.string "Hi, {PLAYER}!\p"
-	.string "Some POKéMON moves\n"
-	.string "are stronger when your\p"
-	.string "POKéMON feels more\n"
-	.string "friendly toward you!$"
+	.string "Ciao, {PLAYER}!\p"
+	.string "Alcune mosse dei POKéMON\n"
+	.string "sono più potenti quando il\p"
+	.string "POKéMON è più affezionato\n"
+	.string "al suo ALLENATORE!$"
 
 MatchCall_HNS_Trevor_Battle::
-	.string "Hi, {PLAYER}!\n"
-	.string "It's TREVOR.\p"
-	.string "My friends are ready for battle!\n"
-	.string "Come see on ROUTE 14!$"
+	.string "Ciao, {PLAYER}!\n"
+	.string "Sono TREVOR.\p"
+	.string "I miei amici sono pronti a lottare!\n"
+	.string "Vieni sul PERCORSO 14!$"
 
-@ Kyle - Fisherman, Route 12
 MatchCall_HNS_Kyle_General1::
-	.string "Who is this?!\n"
-	.string "I called you?\p"
-	.string "This is KYLE. Don't forget!$"
+	.string "Chi parla?!\n"
+	.string "Ti ho chiamato io?\p"
+	.string "Sono KYLE. Non dimenticarlo!$"
 
 MatchCall_HNS_Kyle_General2::
-	.string "Hey, {PLAYER}!\p"
-	.string "Do you remember?\n"
-	.string "The secrets of fishing?$"
+	.string "Ehi, {PLAYER}!\p"
+	.string "Ti ricordi?\n"
+	.string "I segreti della pesca?$"
 
 MatchCall_HNS_Kyle_Battle::
-	.string "Hey, {PLAYER}!\n"
-	.string "KYLE here.\p"
-	.string "I've reeled in some tough\n"
-	.string "new POKéMON!\p"
-	.string "Come to ROUTE 12 for\n"
-	.string "a battle!$"
+	.string "Ehi, {PLAYER}!\n"
+	.string "Sono KYLE.\p"
+	.string "Ho pescato nuovi POKéMON\n"
+	.string "davvero forti!\p"
+	.string "Vieni sul PERCORSO 12\n"
+	.string "per una lotta!$"
 
-@ Carter - Pokefan, Route 14
 MatchCall_HNS_Carter_General1::
-	.string "Hi there, {PLAYER}!\n"
-	.string "CARTER here.\p"
-	.string "I've been collecting rare\n"
-	.string "starter POKéMON.\p"
-	.string "My {STR_VAR_3} is my\n"
-	.string "newest pride and joy!$"
+	.string "Ciao, {PLAYER}!\n"
+	.string "Sono CARTER.\p"
+	.string "Colleziono POKéMON iniziali\n"
+	.string "rari.\p"
+	.string "Il mio {STR_VAR_3} è la mia\n"
+	.string "ultima grande conquista!$"
 
 MatchCall_HNS_Carter_General2::
-	.string "Hi, {PLAYER}!\p"
-	.string "Did you know there are\n"
-	.string "starter POKéMON from many\l"
-	.string "different regions?\p"
-	.string "I want to collect them\n"
-	.string "all!$"
+	.string "Ciao, {PLAYER}!\p"
+	.string "Lo sapevi che esistono POKéMON\n"
+	.string "iniziali provenienti da tante\l"
+	.string "regioni diverse?\p"
+	.string "Voglio collezionarli tutti!$"
 
 MatchCall_HNS_Carter_Battle::
-	.string "Hi, {PLAYER}!\n"
-	.string "CARTER here.\p"
-	.string "I have new starters to\n"
-	.string "show off! Come to\l"
-	.string "ROUTE 14!$"
+	.string "Ciao, {PLAYER}!\n"
+	.string "Sono CARTER.\p"
+	.string "Ho dei nuovi POKéMON iniziali\n"
+	.string "da mostrarti! Vieni sul\l"
+	.string "PERCORSO 14!$"
 
-@ Hillary - Expert, Route 15
 MatchCall_HNS_Hillary_General1::
 	.string "Hello, {PLAYER}.\n"
 	.string "It's TEACHER HILLARY.\p"
