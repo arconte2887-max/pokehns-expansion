@@ -215,8 +215,8 @@ Route103_Text_IsabelleDefeated:
 	.string "Uff…$"
 
 Route103_Text_IsabellePostBattle:
-	.string "I'm a poor swimmer so I was practicing…\n"
-	.string "Sorry for almost crashing into you.$"
+	.string "Non sono una gran nuotatrice, così mi\n"
+	.string "stavo esercitando… Scusa se quasi ti urtavo.$"
 Route103_Text_RhettIntro:
 	.string "Ehi!\n"
 	.string "Come hai fatto a entrare in uno spazio così angusto?$"
@@ -3067,9 +3067,9 @@ Route120_Text_ClarissaDefeat:
 	.string "attacchi dei POKéMON…$"
 
 Route120_Text_ClarissaPostBattle:
-	.string "I don't think strong sunlight is good\n"
-	.string "for my POKéMON.\l"
-	.string "So I shield them with my parasol.$"
+	.string "Non credo che la luce intensa del sole\n"
+	.string "faccia bene ai miei POKéMON.\l"
+	.string "Per questo li proteggo col parasole.$"
 
 Route120_Text_AngelicaIntro:
 	.string "Io, i miei POKéMON e il mio parasole…\p"
@@ -3254,7 +3254,7 @@ Route121_Text_CristinIntro:
 
 Route121_Text_CristinDefeat:
 	.string "No!\n"
-	.string "You're horrid!$"
+	.string "Sei terribile!$"
 
 Route121_Text_CristinPostBattle:
 	.string "Non pensavo di perdere così facilmente…\n"
@@ -3446,8 +3446,8 @@ Route123_Text_YukiDefeat:
 	.string "YUKI: Oh-oh, abbiamo perso.$"
 
 Route123_Text_YukiPostBattle:
-	.string "YUKI: Why are you so strong?\n"
-	.string "We've never lost before.$"
+	.string "YUKI: Perché sei così forte?\n"
+	.string "Non avevamo mai perso prima.$"
 
 Route123_Text_YukiNotEnoughMons:
 	.string "YUKI: Non è divertente lottare se non\n"
