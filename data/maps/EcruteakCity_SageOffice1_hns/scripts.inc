@@ -15,8 +15,8 @@ EcruteakCity_SageOffice1_EventScript_Sign::
 	end
 
 EcruteakCity_SageOffice1_Text_Sign:
-	.string "The bell of tin rings clearly for\n"
-	.string "those under the tower's wing.$"
+	.string "La campana di latta risuona limpida per\n"
+	.string "coloro che sono protetti dalla torre.$"
 
 EcruteakCity_SageOffice2_EventScript_SageA::
 	lock
@@ -89,63 +89,63 @@ EcruteakCity_SageOffice2_Movement_StandAside:
 	step_end
 
 EcruteakTinTowerEntrance_Text_SageNoBadge:
-	.string "TIN TOWER is off limits to the\n"
-	.string "unworthy. Sorry but you'll have\l"
-	.string "to leave.$"
+	.string "La TORRE CAMPANA è vietata a chi\n"
+	.string "non ne è degno. Mi dispiace, ma dovrai\l"
+	.string "andartene.$"
 
 EcruteakTinTowerEntrance_Text_SageWithBadge:
-	.string "TIN TOWER is off limits to anyone\n"
-	.string "without ECRUTEAK GYM's BADGE.\p"
+	.string "La TORRE CAMPANA è vietata a chiunque\n"
+	.string "non possieda la MEDAGLIA della PALESTRA di AMARANTOPOLI.\p"
 	.string "Ah!\p"
-	.string "ECRUTEAK's GYM BADGE! Please, go\n"
-	.string "right through.$"
+	.string "La MEDAGLIA della PALESTRA di AMARANTOPOLI! Prego, passa\n"
+	.string "pure.$"
 
 EcruteakTinTowerEntrance_Text_SageNoClearBell:
-	.string "A momentous event has occurred.\p"
-	.string "I beg your pardon, but I must ask\n"
-	.string "you to leave.\p"
-	.string "…What soothes the soul…\p"
-	.string "The WISE TRIO say things that are\n"
-	.string "so very difficult to understand…$"
+	.string "È accaduto un evento straordinario.\p"
+	.string "Mi perdoni, ma devo chiederle\n"
+	.string "you andartene.\p"
+	.string "…Ciò che placa l'anima…\p"
+	.string "I TRE SAGGI dicono cose\n"
+	.string "davvero difficili da comprendere…$"
 
 EcruteakTinTowerEntrance_Text_SageHearsClearBell1:
-	.string "A momentous event has occurred.\p"
-	.string "I beg your pardon, but I must ask\n"
-	.string "you to leave.\p"
+	.string "È accaduto un evento straordinario.\p"
+	.string "Mi perdoni, ma devo chiederle\n"
+	.string "you andartene.\p"
 	.string "..............................$"
 EcruteakTinTowerEntrance_Text_SageHearsClearBell2:
 	.string "Ah!\p"
-	.string "The sound of that CLEAR BELL!\p"
-	.string "It… It's sublime!\p"
-	.string "I've never heard so beautiful a\n"
-	.string "sound before!\p"
-	.string "That bell's chime is indicative of\n"
-	.string "the bearer's soul.\p"
-	.string "You…\p"
-	.string "You may be able to make it through\n"
-	.string "TIN TOWER.\p"
-	.string "Please, do go on.$"
+	.string "Il suono della CAMPANA CHIARA!\p"
+	.string "È… È sublime!\p"
+	.string "Non ho mai sentito un suono così\n"
+	.string "meraviglioso!\p"
+	.string "Il rintocco di quella campana rivela\n"
+	.string "l'anima di chi la porta.\p"
+	.string "Tu…\p"
+	.string "Potresti riuscire a entrare nella\n"
+	.string "TORRE CAMPANA.\p"
+	.string "Prego, procedi.$"
 
 EcruteakTinTowerEntrance_Text_SagePleaseDoGoOn:
-	.string "Please, do go on.$"
+	.string "Prego, procedi.$"
 
 EcruteakTinTowerEntrance_Text_SageDone:
-	.string "That bell's chime is indicative of\n"
-	.string "the bearer's soul.\p"
-	.string "You…\n"
-	.string "Truly are worthy.$"
+	.string "Il rintocco di quella campana rivela\n"
+	.string "l'anima di chi la porta.\p"
+	.string "Tu…\n"
+	.string "Sei davvero degno.$"
 
 EcruteakTinTowerEntrance_Text_WanderingSage:
-	.string "The TIN TOWER ahead is a nine-\n"
-	.string "tier tower of divine beauty.\p"
-	.string "It soothes the soul of all who\n"
-	.string "see it.$"
+	.string "La TORRE CAMPANA che hai davanti è una torre di nove\n"
+	.string "piani, di una bellezza divina.\p"
+	.string "Placa l'anima di chiunque\n"
+	.string "la ammiri.$"
 
 EcruteakTinTowerEntrance_Text_WanderingSageClearBell:
-	.string "The TIN TOWER shook! A POKéMON must\n"
-	.string "have returned to the top!$"
+	.string "La TORRE CAMPANA ha tremato! Un POKéMON deve essere\n"
+	.string "tornato in cima!$"
 
 EcruteakTinTowerEntrance_Text_Gramps:
-	.string "Two towers… Two POKéMON…\p"
-	.string "But when one burned down, both\n"
-	.string "POKéMON flew away, never to return.$"
+	.string "Due torri… Due POKéMON…\p"
+	.string "Ma quando una delle torri bruciò, entrambi i\n"
+	.string "POKéMON volarono via e non tornarono più.$"
