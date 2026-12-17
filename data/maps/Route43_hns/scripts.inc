@@ -144,7 +144,7 @@ Route43_Text_FisherMarvinBeaten:
     .string "Ho perso, ma mi sento comunque meglio.$"
 
 Route43_Text_FisherMarvinAfter:
-    .string "La ESCABALL di FRANZ è la migliore per\n"
+    .string "La ESCA BALL di FRANZ è la migliore per\n"
     .string "catturare i POKéMON che abboccano.\p"
     .string "È molto più efficace di una\n"
     .string "ULTRABALL.$"
