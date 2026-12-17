@@ -145,7 +145,7 @@ GoldenrodCity_RadioTower_2F_EventScript_Jigglypuff::
 
 RadioTower2FBuenaPasswordIsHelpText:
 	.string "BUENA: Eh? La password di oggi?\n"
-	.string "HELP, of course!$"
+	.string "AIUTO, naturalmente!$"
 
 GoldenrodCity_RadioTower_2F_Text_SuperNerd:
 	.string "Puoi ascoltare la radio\n"
@@ -254,7 +254,7 @@ GoldenrodCity_RadioTower_2F_Text_BuenaComeBack:
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAlreadyPlayed:
 	.string "BUENA: Hai già indovinato\n"
-	.string "today's password di oggi!\p"
+	.string "la password di oggi!\p"
 	.string "Riascolta domani!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaBagFull:
