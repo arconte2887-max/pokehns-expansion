@@ -18,17 +18,17 @@ AzaleaTown_Mart_EventScriptBugCatcher::
 	end
 
 AzaleaMart_Text_CooltrainerM:
-	.string "Are you able to buy a GREAT BALL?\n"
-	.string "All I can buy are POKé BALLS.\p"
-	.string "I heard that more items become\n"
-	.string "available to buy when you earn\l"
-	.string "GYM BADGES!\p"
-	.string "I wish KURT would make me some\n"
-	.string "of his custom BALLS.$"
+	.string "Riesci a comprare una MEGA BALL?\n"
+	.string "Io posso comprare solo POKé BALL.\p"
+	.string "Ho sentito che, ottenendo altre\n"
+	.string "MEDAGLIE, saranno disponibili\l"
+	.string "nuovi articoli!\p"
+	.string "Vorrei che KURT mi preparasse\n"
+	.string "alcune delle sue BALL speciali.$"
 
 AzaleaMart_Text_BugCatcher:
-	.string "A GREAT BALL is better for catch-\n"
-	.string "ing POKéMON than a POKé BALL.\p"
-	.string "But KURT's might be better some-\n"
-	.string "times.$"
+	.string "Una MEGA BALL è più efficace di una\n"
+	.string "POKé BALL per catturare POKéMON.\p"
+	.string "Ma a volte quelle di KURT sono\n"
+	.string "ancora migliori.$"
 
