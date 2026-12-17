@@ -2082,25 +2082,25 @@ Route115_Text_CyndyRematchDefeat:
 	.string "Io so lottare, ma i miei POKéMON…$"
 
 Route115_Text_CyndyPostRematch:
-	.string "Even when I lose, I still get some\n"
-	.string "enjoyment out of it.\l"
-	.string "It must be that I love POKéMON.$"
+	.string "Anche quando perdo, riesco comunque\n"
+	.string "a divertirmi.\l"
+	.string "Dev'essere perché amo i POKéMON.$"
 
 Route115_Text_HectorIntro:
-	.string "I have a rare POKéMON!\n"
-	.string "Would you like me to show you?$"
+	.string "Ho un POKéMON raro!\n"
+	.string "Vuoi che te lo mostri?$"
 
 Route115_Text_HectorDefeat:
-	.string "You…\n"
-	.string "You want my POKéMON, don't you?$"
+	.string "Tu…\n"
+	.string "Vuoi il mio POKéMON, vero?$"
 
 Route115_Text_HectorPostBattle:
-	.string "I have this rare POKéMON.\n"
-	.string "It's enough to keep me satisfied.$"
+	.string "Ho questo POKéMON raro.\n"
+	.string "Mi basta per essere soddisfatto.$"
 
 Route115_Text_KyraIntro:
-	.string "I'll battle while I'm running!\n"
-	.string "Try to keep up with me!$"
+	.string "Lotto mentre corro!\n"
+	.string "Prova a starmi dietro!$"
 
 Route115_Text_KyraDefeat:
 	.string "Gasp, gasp…$"
