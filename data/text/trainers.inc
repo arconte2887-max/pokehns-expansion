@@ -3121,13 +3121,13 @@ Route120_Text_CalliePostBattle:
 
 Route120_Text_LeonelIntro:
 	.string "I POKéMON della tua squadra…\n"
-	.string "Hai tipi diversi?$"
+	.string "Sono di tipi diversi?$"
 
 Route120_Text_LeonelDefeat:
 	.string "Ho visto la tua strategia in azione!$"
 
 Route120_Text_LeonelPostBattle:
-	.string "Trovo fantastico che tu sia così forte\n"
+	.string "È fantastico che tu sia così forte\n"
 	.string "lottando con i tuoi POKéMON preferiti.$"
 
 Route121_Text_VanessaIntro:
@@ -3135,17 +3135,17 @@ Route121_Text_VanessaIntro:
 	.string "deliziosamente graziosi?$"
 
 Route121_Text_VanessaDefeat:
-	.string "Non intendevo questo!$"
+	.string "Non è questo che intendevo!$"
 
 Route121_Text_VanessaPostBattle:
-	.string "Sto andando a una GARA a PORTOVECCHIO.\p"
+	.string "Andrò a una GARA a PORTOVECCHIO.\p"
 	.string "I miei POKéMON non avranno problemi\n"
-	.string "a conquistare la MASTER CLASS.$"
+	.string "a conquistare la CLASSE MASTER.$"
 
 Route121_Text_WalterIntro:
 	.string "Con i miei POKéMON ho viaggiato\n"
 	.string "nei quattro angoli del mondo.\p"
-	.string "Si può dire che abbia una certa\n"
+	.string "Si potrebbe dire che ho una certa\n"
 	.string "fiducia nelle mie capacità.$"
 
 Route121_Text_WalterDefeat:
@@ -3162,7 +3162,7 @@ Route121_Text_WalterRegister:
 Route121_Text_WalterRematchIntro:
 	.string "Con i miei POKéMON ho viaggiato\n"
 	.string "nei quattro angoli del mondo.\p"
-	.string "Si può dire che abbia una certa\n"
+	.string "Si potrebbe dire che ho una certa\n"
 	.string "fiducia nelle mie capacità.$"
 
 Route121_Text_WalterRematchDefeat:
@@ -3170,8 +3170,8 @@ Route121_Text_WalterRematchDefeat:
 
 Route121_Text_WalterPostRematch:
 	.string "Tu e i tuoi POKéMON…\p"
-	.string "La vostra abilità sarà considerata\n"
-	.string "notevole anche all'estero.$"
+	.string "La vostra abilità congiunta è\n"
+	.string "considerata notevole anche all'estero.$"
 
 Route121_Text_TammyIntro:
 	.string "Nel mondo esistono poteri che vanno\n"
