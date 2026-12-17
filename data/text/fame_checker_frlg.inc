@@ -1206,10 +1206,10 @@ gFameCheckerFlavorTextOriginObjectName_Erika4::
 	.string "ERIKA$"
 
 gFameCheckerFlavorTextOriginObjectName_Erika5::
-	.string "POKéMON JOURNAL$"
+	.string "RIVISTA POKéMON$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga0::
-	.string "SIGN$"
+	.string "CARTELLO$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga1::
 	.string "KOGA$"
@@ -1221,16 +1221,16 @@ gFameCheckerFlavorTextOriginObjectName_Koga3::
 	.string "CHARINE$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga4::
-	.string "POKéMON JOURNAL$"
+	.string "RIVISTA POKéMON$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga5::
-	.string "MAN$"
+	.string "UOMO$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina0::
-	.string "SIGN$"
+	.string "CARTELLO$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina1::
-	.string "YOUNG MAN$"
+	.string "GIOVANE$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina2::
 	.string "SABRINA$"
@@ -1239,13 +1239,13 @@ gFameCheckerFlavorTextOriginObjectName_Sabrina3::
 	.string "SABRINA$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina4::
-	.string "POKéMON JOURNAL$"
+	.string "RIVISTA POKéMON$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina5::
 	.string "TYRON$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine0::
-	.string "SIGN$"
+	.string "CARTELLO$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine1::
 	.string "BLAINE$"
@@ -1254,10 +1254,10 @@ gFameCheckerFlavorTextOriginObjectName_Blaine2::
 	.string "DEREK$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine3::
-	.string "WOMAN$"
+	.string "DONNA$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine4::
-	.string "PHOTO$"
+	.string "FOTOGRAFIA$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine5::
 	.string "POKéMON JOURNAL$"
