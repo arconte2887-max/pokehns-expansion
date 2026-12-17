@@ -115,7 +115,7 @@ Route35GoldenrodGate_Text_RandyMyPalSnoozing:
 	.string "che ti avevo detto?$"
 
 Route35GoldenrodGate_Text_PokefanF_TreeBlocking:
-	.string "A strange tree is che bloccava la strada.\p"
+	.string "Uno strano albero blocca la strada.\p"
 	.string "Si dimena se gli parli.\p"
 	.string "Ho sentito che è diventato selvatico quando qualcuno\n"
 	.string "l'ha annaffiato con un ANNAFFIATOIO.$"
