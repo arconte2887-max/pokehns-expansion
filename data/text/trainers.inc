@@ -1662,85 +1662,85 @@ Route113_Text_LaoDefeat:
 	.string "Ammetto la sconfitta con onore!$"
 
 Route113_Text_LaoPostBattle:
-	.string "I must refine the art of concealment.\n"
-	.string "I bid thee farewell.$"
+	.string "Devo perfezionare l'arte del\n"
+	.string "mimetismo. Ti saluto.$"
 
 Route113_Text_LaoRegister:
-	.string "Yiiyaah! Witness the ancient ninja\n"
-	.string "technique of POKéNAV registration!$"
+	.string "Yiiyaah! Ammira l'antica tecnica ninja\n"
+	.string "per registrarsi nel POKéNAV!$"
 
 Route113_Text_LaoRematchIntro:
-	.string "From out of the ashes I leap! Hiyah!\n"
-	.string "I challenge thee!$"
+	.string "Salto fuori dalla cenere! Hiyah!\n"
+	.string "Ti sfido!$"
 
 Route113_Text_LaoRematchDefeat:
-	.string "With honor I admit defeat!$"
+	.string "Ammetto la sconfitta con onore!$"
 
 Route113_Text_LaoPostRematch:
-	.string "My flawless concealment was let down\n"
-	.string "by my immature battle skills…\p"
-	.string "I bid thee farewell.$"
+	.string "Il mio mimetismo perfetto è stato\n"
+	.string "tradito dalle mie scarse abilità\l"
+	.string "nelle lotte… Ti saluto.$"
 
 Route113_Text_LungIntro:
-	.string "Thanks for finding me!\n"
-	.string "But we still have to battle!$"
+	.string "Grazie per avermi trovato!\n"
+	.string "Ma dobbiamo comunque lottare!$"
 
 Route113_Text_LungDefeat:
-	.string "I'll use my ninjutsu on you…\n"
-	.string "“VOLCANIC ASH SWIRL CLOAK”!\p"
-	.string "…What?\n"
-	.string "It's already over?$"
+	.string "Userò il mio ninjutsu su di te…\n"
+	.string "«MANTELLO TURBINE DI CENERE»!\p"
+	.string "…Come?\n"
+	.string "È già finita?$"
 
 Route113_Text_LungPostBattle:
-	.string "You know what's crummy about hiding?\n"
-	.string "It's lonely if no one comes along.$"
+	.string "Sai cosa c'è di brutto nel nascondersi?\n"
+	.string "È triste se nessuno viene a cercarti.$"
 
 Route113_Text_ToriIntro:
-	.string "TORI: Both of us, we collect ashes.\n"
-	.string "We battle POKéMON, too.$"
+	.string "TORI: Noi due raccogliamo cenere.\n"
+	.string "E lottiamo anche con i POKéMON.$"
 
 Route113_Text_ToriDefeat:
-	.string "TORI: We lost… It's boring, so I'm going\n"
-	.string "to get some more ashes.$"
+	.string "TORI: Abbiamo perso… Che noia!\n"
+	.string "Vado a raccogliere altra cenere.$"
 
 Route113_Text_ToriPostBattle:
-	.string "TORI: How much ash do we have?\n"
-	.string "Enough for a WHITE FLUTE, I hope.$"
+	.string "TORI: Quanta cenere abbiamo raccolto?\n"
+	.string "Spero abbastanza per un FLAUTO BIANCO.$"
 
 Route113_Text_ToriNotEnoughMons:
-	.string "TORI: We want to battle 2-on-2.\n"
-	.string "If we didn't, we would lose!$"
+	.string "TORI: Vogliamo lottare in due contro due.\n"
+	.string "Altrimenti perderemmo!$"
 
 Route113_Text_TiaIntro:
-	.string "TIA: Both of us, we collect ashes.\n"
-	.string "We battle POKéMON, too.$"
+	.string "TIA: Noi due raccogliamo cenere.\n"
+	.string "E lottiamo anche con i POKéMON.$"
 
 Route113_Text_TiaDefeat:
-	.string "TIA: We couldn't win… It's boring,\n"
-	.string "so I'm getting some more ashes.$"
+	.string "TIA: Non siamo riuscite a vincere…\n"
+	.string "Che noia! Vado a raccogliere altra cenere.$"
 
 Route113_Text_TiaPostBattle:
-	.string "TIA: We have a lot of ashes!\n"
-	.string "I think enough for a WHITE FLUTE!$"
+	.string "TIA: Abbiamo raccolto tanta cenere!\n"
+	.string "Credo che basti per un FLAUTO BIANCO!$"
 
 Route113_Text_TiaNotEnoughMons:
-	.string "TIA: We want to battle 2-on-2.\n"
-	.string "If we don't, we won't win!$"
+	.string "TIA: Vogliamo lottare in due contro due.\n"
+	.string "Altrimenti non vinceremo!$"
 
 Route113_Text_CobyIntro:
-	.string "Pfft, with these wings I can\n"
-	.string "flick you away!$"
+	.string "Pfft, con queste ali posso\n"
+	.string "spazzarti via!$"
 
 Route113_Text_CobyDefeat:
-	.string "A… What?$"
+	.string "C… Come?$"
 
 Route113_Text_CobyPostBattle:
-	.string "I don't know what to say when I get\n"
-	.string "beaten so easily…$"
+	.string "Non so cosa dire quando vengo\n"
+	.string "sconfitto così facilmente…$"
 
 Route113_Text_SophieIntro:
-	.string "The warmth here is making me drowsy.\n"
-	.string "Battle with me so I can stay awake.$"
+	.string "Qui fa così caldo che mi viene sonno.\n"
+	.string "Lotta con me per tenermi sveglia.$"
 
 Route113_Text_SophieDefeat:
 	.string "This is a dream.\n"
