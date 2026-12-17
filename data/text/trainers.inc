@@ -4578,7 +4578,7 @@ Route133_Text_FranklinIntro:
 	.string "Lottiamo!$"
 
 Route133_Text_FranklinDefeat:
-	.string "Forte!\n"
+	.string "Sei forte!\n"
 	.string "Fin troppo!$"
 
 Route133_Text_FranklinPostBattle:
