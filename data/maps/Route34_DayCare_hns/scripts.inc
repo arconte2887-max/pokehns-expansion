@@ -30,20 +30,20 @@ Route34_DayCare_Bookshelf4::
 	end
 
 Route34_DayCare_Text_Bookshelf1:
-	.string "A BABY POKéMON encyclopedia!\p"
-	.string "VOLUME 1: ALL ABOUT ABILITIES$"
+	.string "Un'enciclopedia sui BABY POKéMON!\p"
+	.string "VOLUME 1: TUTTO SULLE ABILITÀ$"
 
 Route34_DayCare_Text_Bookshelf2:
-	.string "A BABY POKéMON encyclopedia!\p"
-	.string "VOLUME 2: TYPICAL TYPES$"
+	.string "Un'enciclopedia sui BABY POKéMON!\p"
+	.string "VOLUME 2: I TIPI PIÙ COMUNI$"
 
 Route34_DayCare_Text_Bookshelf3:
-	.string "A BABY POKéMON encyclopedia!\p"
-	.string "VOLUME 3: BABIES' CRIES$"
+	.string "Un'enciclopedia sui BABY POKéMON!\p"
+	.string "VOLUME 3: I VERSI DEI BABY$"
 
 Route34_DayCare_Text_Bookshelf4:
-	.string "A BABY POKéMON encyclopedia!\p"
-	.string "VOLUME 4: ADORABLE ACTIONS$"
+	.string "Un'enciclopedia sui BABY POKéMON!\p"
+	.string "VOLUME 4: AZIONI ADORABILI$"
 
 Route34_DayCare_EventScript_Clerk::
 	lock
@@ -152,40 +152,40 @@ Route34_DayCare_EventScript_ClerkAfter::
 	end
 
 Route34_DayCare_Text_ClerkBefore:
-	.string "I'm the DAY-CARE couple's son.\p"
-	.string "An ODD EGG was found with a TRAINER's\n"
-	.string "POKéMON, but they didn't want it...\p"
-	.string "I'd offer it to you...\n"
-	.string "But how can I know you'll take good\l"
-	.string "care of it?$"
+	.string "Sono il figlio della coppia della PENSIONE.\p"
+	.string "Un UOVO STRANO è stato trovato con i POKéMON\n"
+	.string "di un ALLENATORE, ma non lo volevano...\p"
+	.string "Vorrei dartelo...\n"
+	.string "Ma come posso sapere se ti prenderai\l"
+	.string "cura di lui?$"
 
 Route34_DayCare_Text_ClerkNoRoom:
-	.string "It looks like you can't carry another\n"
-	.string "POKéMON anyway.$"
+	.string "Sembra che tu non possa portare con te\n"
+	.string "altri POKéMON.$"
 
 Route34_DayCare_Text_ClerkQuestion:
-	.string "Answer this question for me.\n"
-	.string "How do you feel about this ODD EGG?$"
+	.string "Rispondi a questa domanda.\n"
+	.string "Che cosa ne pensi di questo UOVO STRANO?$"
 
 Route34_DayCare_Text_Rejection:
-	.string "Hmm, I think this EGG isn't for you.\p"
-	.string "It would be irresponsible of me to\n"
-	.string "give out a precious EGG like this\l"
-	.string "to someone who isn't as well-read\l"
-	.string "on the subject of baby POKéMON!$"
+	.string "Mmh, credo che questo UOVO non faccia per te.\p"
+	.string "Sarebbe irresponsabile da parte mia\n"
+	.string "affidare un UOVO così prezioso\l"
+	.string "a qualcuno che non conosce abbastanza\l"
+	.string "i BABY POKéMON!$"
 
 Route34_DayCare_Text_ReceivedOddEgg:
-	.string "{PLAYER} Received the ODD EGG.$"
+	.string "{PLAYER} ha ricevuto l'UOVO STRANO.$"
 
 Route34_DayCare_Text_TakeCare:
-	.string "I knew you were the right trainer\n"
-	.string "for the job. Take good care of it!$"
+	.string "Sapevo che eri l'Allenatore giusto\n"
+	.string "per questo compito. Abbine cura!$"
 
 Route34_DayCare_Text_ClerkAfter:
-	.string "We see a lot of those eggs around\n"
-	.string "here.\p"
-	.string "Something was different about that\n"
-	.string "one, though.$"
+	.string "Qui vediamo spesso uova del genere\n"
+	.string "in giro.\p"
+	.string "Ma quell'uovo aveva qualcosa di\n"
+	.string "diverso.$"
 
 Route34_DayCare_EventScript_Ditto::
 	lock
@@ -332,9 +332,9 @@ Route34_DayCare_EventScript_ClosedForChallenge::
 	end
 
 Route34_DayCare_Text_ClosedForChallenge:
-	.string "Sorry, we can't look after your\n"
-	.string "POKéMON during a party limit\l"
-	.string "challenge!$"
+	.string "Mi dispiace, non possiamo occuparci dei tuoi\n"
+	.string "POKéMON durante una sfida con limite\l"
+	.string "alla squadra!$"
 
 Route34_DayCare_EventScript_OnlyOneMon::
 	msgbox Route34_DayCare_Text_YouHaveJustOneMon, MSGBOX_DEFAULT
@@ -470,141 +470,141 @@ Route34_DayCare_EventScript_TwoMonsInDaycare::
 	end
 
 Route34_Text_SeeWifeIfYoudLikeMeToRaiseMon:
-	.string "I'm the DAY-CARE MAN.\p"
-	.string "I help take care of the precious\n"
-	.string "POKéMON of TRAINERS.\p"
-	.string "If you'd like me to raise your POKéMON,\n"
-	.string "have a word with my wife.$"
+	.string "Sono il GESTORE della PENSIONE.\p"
+	.string "Mi prendo cura dei preziosi\n"
+	.string "POKéMON degli ALLENATORI.\p"
+	.string "Se vuoi affidarmi i tuoi POKéMON, parlane\n"
+	.string "con mia moglie.$"
 
 Route34_Text_DoYouWantEgg:
-	.string "Ah, it's you!\p"
-	.string "We were raising your POKéMON,\n"
-	.string "and my goodness, were we surprised!\p"
-	.string "Your POKéMON had an EGG!\p"
-	.string "We don't know how it got there,\n"
-	.string "but your POKéMON had it.\p"
-	.string "You do want it, yes?$"
+	.string "Ah, sei tu!\p"
+	.string "Ci stavamo prendendo cura dei tuoi POKéMON,\n"
+	.string "e che sorpresa abbiamo avuto!\p"
+	.string "I tuoi POKéMON hanno fatto un UOVO!\p"
+	.string "Non sappiamo come sia successo,\n"
+	.string "ma i tuoi POKéMON hanno un UOVO.\p"
+	.string "Lo vuoi, vero?$"
 
 Route34_Text_YourMonIsDoingFine:
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your {STR_VAR_1}'s doing fine.$"
+	.string "Ah, sei tu! Good to see you.\n"
+	.string "Il tuo {STR_VAR_1} sta benissimo.$"
 
 Route34_Text_IllKeepIt:
-	.string "Well then, I'll keep it.\n"
-	.string "Thanks!$"
+	.string "Allora lo terrò io.\n"
+	.string "Grazie!$"
 
 Route34_Text_YouHaveNoRoomForIt:
-	.string "You have no room for it…\n"
-	.string "Come back when you've made room.$"
+	.string "Non hai spazio per lui…\n"
+	.string "Torna quando avrai fatto spazio.$"
 
 Route34_Text_ReceivedEgg:
-	.string "{PLAYER} received the EGG from\n"
-	.string "the DAY-CARE MAN.$"
+	.string "{PLAYER} ha ricevuto l'UOVO dal\n"
+	.string "GESTORE della PENSIONE.$"
 
 Route34_Text_TakeGoodCareOfIt:
-	.string "Take good care of it.$"
+	.string "Abbine cura.$"
 
 Route34_Text_FriendlyWithOtherTrainersMon:
-	.string "By the way, about your {STR_VAR_1},\n"
-	.string "it seemed to be friendly with\l"
-	.string "{STR_VAR_2}'s {STR_VAR_3}.\p"
-	.string "I may even have seen it receiving\n"
-	.string "a piece of MAIL.$"
+	.string "A proposito del tuo {STR_VAR_1},\n"
+	.string "sembra che abbia fatto amicizia con\l"
+	.string "il {STR_VAR_3} di {STR_VAR_2}.\p"
+	.string "Mi è sembrato persino di vederlo ricevere\n"
+	.string "una LETTERA.$"
 
 @ Unused
 Route34_Text_SeeWifeIfYouWantToPickUpMon:
-	.string "If you want to pick up your POKéMON,\n"
-	.string "have a word with my wife.$"
+	.string "Se vuoi riprendere i tuoi POKéMON,\n"
+	.string "con mia moglie.$"
 
 Route34_Text_YourMonsAreDoingFine:
-	.string "Ah, it's you! Your {STR_VAR_1} and\n"
-	.string "{STR_VAR_2} are doing fine.$"
+	.string "Ah, sei tu! Your {STR_VAR_1} and\n"
+	.string "{STR_VAR_2} stanno benissimo.$"
 
 Route34_Text_IWillKeepDoYouWantIt:
-	.string "I really will keep it.\n"
-	.string "You do want this, yes?$"
+	.string "Allora lo terrò davvero.\n"
+	.string "Lo vuoi, vero?$"
 
 Route34_DayCare_Text_WouldYouLikeUsToRaiseAMon:
-	.string "I'm the DAY-CARE LADY.\p"
-	.string "We can raise POKéMON for you.\p"
-	.string "Would you like us to raise one?$"
+	.string "Sono la GESTRICE della PENSIONE.\p"
+	.string "Possiamo allevare i tuoi POKéMON.\p"
+	.string "Vuoi affidarci un POKéMON?$"
 
 Route34_DayCare_Text_WhichMonShouldWeRaise:
-	.string "Which POKéMON should we raise for\n"
-	.string "you?$"
+	.string "Quale POKéMON vuoi affidarci\n"
+	.string "da allevare?$"
 
 Route34_DayCare_Text_WellRaiseYourMon:
-	.string "Fine, we'll raise your {STR_VAR_1}\n"
-	.string "for a while.\p"
-	.string "Come back for it later.$"
+	.string "Bene, ci prenderemo cura del tuo {STR_VAR_1}\n"
+	.string "per un po'.\p"
+	.string "Torna a riprenderlo più tardi.$"
 
 Route34_DayCare_Text_WeCanRaiseOneMore:
-	.string "We can raise two of your POKéMON.\n"
-	.string "Would you like us to raise one more?$"
+	.string "Possiamo allevare due dei tuoi POKéMON.\n"
+	.string "Vuoi affidarci anche un altro POKéMON?$"
 
 Route34_DayCare_Text_HusbandWasLookingForYou:
-	.string "My husband was looking for you.$"
+	.string "Mio marito ti stava cercando.$"
 
 Route34_DayCare_Text_FineThenComeAgain:
-	.string "Oh, fine, then.\n"
-	.string "Come again.$"
+	.string "Va bene, allora.\n"
+	.string "Torna a trovarci.$"
 
 Route34_DayCare_Text_NotEnoughMoney:
-	.string "You don't have enough money…$"
+	.string "Non hai abbastanza denaro…$"
 
 Route34_DayCare_Text_TakeOtherOneBackToo:
-	.string "Will you take back the other one,\n"
-	.string "too?$"
+	.string "Vuoi riprendere anche l'altro\n"
+	.string "POKéMON?$"
 
 Route34_DayCare_Text_ComeAgain:
-	.string "Fine.\n"
-	.string "Come again.$"
+	.string "Va bene.\n"
+	.string "Torna a trovarci.$"
 
 Route34_DayCare_Text_GoodToSeeYou:
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your POKéMON can only be doing good!$"
+	.string "Ah, sei tu! Good to see you.\n"
+	.string "Il tuo POKéMON non può che stare bene!$"
 
 Route34_DayCare_Text_YourMonHasGrownXLevels:
-	.string "By level, your {STR_VAR_1} has\n"
-	.string "grown by {STR_VAR_2}.$"
+	.string "Il tuo {STR_VAR_1} è salito di\n"
+	.string "{STR_VAR_2} livelli.$"
 
 Route34_DayCare_Text_YourTeamIsFull:
-	.string "Your POKéMON team is full.\n"
-	.string "Make room, then come see me.$"
+	.string "La tua squadra POKéMON è al completo.\n"
+	.string "Fai spazio e poi torna da me.$"
 
 @ Unused
 Route34_DayCare_Text_TakeBackWhichMon:
-	.string "Which POKéMON will you take back?$"
+	.string "Quale POKéMON vuoi riprendere?$"
 
 Route34_DayCare_Text_ItWillCostX:
-	.string "If you want your {STR_VAR_1} back,\n"
-	.string "it will cost ¥{STR_VAR_2}.$"
+	.string "Per riprendere il tuo {STR_VAR_1},\n"
+	.string "dovrai pagare ¥{STR_VAR_2}.$"
 
 Route34_DayCare_Text_HeresYourMon:
-	.string "Perfect!\n"
-	.string "Here's your POKéMON.$"
+	.string "Perfetto!\n"
+	.string "Ecco il tuo POKéMON.$"
 
 Route34_DayCare_Text_TookBackMon:
-	.string "{PLAYER} took back {STR_VAR_1} from\n"
-	.string "the DAY-CARE LADY.$"
+	.string "{PLAYER} ha ripreso {STR_VAR_1} dalla\n"
+	.string "GESTRICE della PENSIONE.$"
 
 Route34_DayCare_Text_YouHaveJustOneMon:
-	.string "Oh? But you have just one\n"
+	.string "Oh? Ma hai un solo\n"
 	.string "POKéMON.\p"
-	.string "Come back another time.$"
+	.string "Torna un'altra volta.$"
 
 Route34_DayCare_Text_TakeYourMonBack:
-	.string "Will you take your POKéMON back?$"
+	.string "Vuoi riprendere il tuo POKéMON?$"
 
 Route34_DayCare_Text_WhatWillYouBattleWith:
-	.string "If you leave me that POKéMON,\n"
-	.string "what will you battle with?\p"
-	.string "Come back another time.$"
+	.string "Se mi lasci quel POKéMON,\n"
+	.string "con che cosa lotterai?\p"
+	.string "Torna un'altra volta.$"
 
 Route34_DayCare_Text_YoullBeLeftWithJustOne:
-	.string "Huh?\n"
-	.string "Now, now.\p"
-	.string "If you leave that POKéMON with\n"
-	.string "me, you'll be left with just one.\p"
-	.string "You will be better off if you catch\n"
-	.string "some more, I dare say.$"
+	.string "Eh?\n"
+	.string "Su, su.\p"
+	.string "Se lasci quel POKéMON qui da me,\n"
+	.string "te ne resterà soltanto uno.\p"
+	.string "Faresti meglio a catturarne\n"
+	.string "qualcun altro.$"
