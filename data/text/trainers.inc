@@ -837,82 +837,81 @@ Route109_Text_EdmondIntro:
 	.string "Vuoi lottare con me?$"
 
 Route109_Text_EdmondDefeated:
-	.string "Urp… Ooooooohhhhhh…\n"
+	.string "Urrp… Ooooooohhhhhh…\n"
 	.string "Urrrrpppp…$"
 
 Route109_Text_EdmondPostBattle:
-	.string "I'm usually stronger than this!\n"
-	.string "I'm just seasick as a dog!\p"
-	.string "I'm a SAILOR, but…$"
+	.string "Di solito sono più forte!\n"
+	.string "È solo che sono malato di mare!\p"
+	.string "Eppure sono un MARINAIO…$"
 
 Route109_Text_RickyIntro:
-	.string "I'm thirsty… I could go for a SODA POP\n"
-	.string "at the SEASHORE HOUSE…$"
+	.string "Ho sete… Mi berrei volentieri una\n"
+	.string "GASSOSA alla CASA SULLA SPIAGGIA…$"
 
 Route109_Text_RickyDefeated:
-	.string "Groan…$"
+	.string "Uff…$"
 
 Route109_Text_RickyPostBattle:
-	.string "I'm getting famished… My inner tube\n"
-	.string "looks like a giant doughnut…$"
+	.string "Sto morendo di fame… Il mio salvagente\n"
+	.string "sembra una ciambella gigante…$"
 
 Route109_Text_RickyRegister:
-	.string "Will you have another match with me\n"
-	.string "when I'm not all thirsty?$"
+	.string "Lottiamo ancora quando non avrò\n"
+	.string "più tutta questa sete?$"
 
 Route109_Text_RickyRematchIntro:
-	.string "I'm hungry, but I've got enough pep in\n"
-	.string "me for a battle!$"
+	.string "Ho fame, ma ho ancora abbastanza\n"
+	.string "energia per una lotta!$"
 
 Route109_Text_RickyRematchDefeated:
-	.string "I lost…\n"
-	.string "It's because I'm hungry…$"
+	.string "Ho perso…\n"
+	.string "È perché ho fame…$"
 
 Route109_Text_RickyRematchPostBattle:
-	.string "When you eat on a beach, everything\n"
-	.string "seems to taste a little better.$"
+	.string "Quando mangi in spiaggia, tutto\n"
+	.string "sembra avere un sapore migliore.$"
 
 Route109_Text_LolaIntro:
-	.string "Doesn't a beach umbrella look like\n"
-	.string "a giant flower?$"
+	.string "Un ombrellone da spiaggia non sembra\n"
+	.string "un fiore gigante?$"
 
 Route109_Text_LolaDefeated:
-	.string "Mommy!$"
+	.string "Mamma!$"
 
 Route109_Text_LolaPostBattle:
-	.string "If you look at the beach from the sky,\n"
-	.string "it looks like a big flower garden!$"
+	.string "Se guardi la spiaggia dall'alto,\n"
+	.string "sembra un grande giardino fiorito!$"
 
 Route109_Text_LolaRegister:
-	.string "Me?\n"
-	.string "I'm here every day!$"
+	.string "Io?\n"
+	.string "Sono qui tutti i giorni!$"
 
 Route109_Text_LolaRematchIntro:
-	.string "I'm not losing to you again!\n"
-	.string "That's why I have my inner tube!$"
+	.string "Non perderò di nuovo contro di te!\n"
+	.string "Per questo ho il mio salvagente!$"
 
 Route109_Text_LolaRematchDefeated:
-	.string "Mommy!$"
+	.string "Mamma!$"
 
 Route109_Text_LolaRematchPostBattle:
-	.string "If I have an inner tube, me and my\n"
-	.string "POKéMON's cuteness goes way up!$"
+	.string "Con il mio salvagente, io e i miei\n"
+	.string "POKéMON diventiamo molto più carini!$"
 
 Route109_Text_AustinaIntro:
-	.string "I can't swim without my inner tube,\n"
-	.string "but I won't lose at POKéMON!$"
+	.string "Senza il mio salvagente non so nuotare,\n"
+	.string "ma non perderò nelle lotte POKéMON!$"
 
 Route109_Text_AustinaDefeated:
-	.string "Did I lose because I have an inner\n"
-	.string "tube?$"
+	.string "Ho perso perché ho un salvagente?$"
 
 Route109_Text_AustinaPostBattle:
-	.string "My inner tube is a fashion item.\n"
-	.string "I can't be seen without it.$"
+	.string "Il mio salvagente è un accessorio\n"
+	.string "di moda. Non posso farne a meno.$"
 
 Route109_Text_GwenIntro:
-	.string "Hi, big TRAINER.\n"
-	.string "Will you battle with me?$"
+	.string "Ciao, grande ALLENATORE.\n"
+	.string "Vuoi lottare con me?$"
 
 Route109_Text_GwenDefeated:
 	.string "Oh, you're strong.$"
