@@ -1915,65 +1915,64 @@ Route114_Text_NolanPostBattle:
 	.string "a rinunciare né alla pesca né ai POKéMON.$"
 
 Route114_Text_TyraIntro:
-	.string "TYRA: Certo.\n"
-	.string "Sono dell'umore giusto.\l"
+	.string "TYRA: Certo!\n"
+	.string "Oggi ho proprio voglia di lottare.\l"
 	.string "Ti insegnerò qualcosa sui POKéMON.$"
 
 Route114_Text_TyraDefeat:
 	.string "TYRA: Che stile di lotta incredibile!$"
 
 Route114_Text_TyraPostBattle:
-	.string "TYRA: Stavo insegnando qualcosa\n"
-	.string "sui POKéMON alla mia allieva IVY.$"
+	.string "TYRA: Stavo insegnando qualcosa sui\n"
+	.string "POKéMON alla mia allieva IVY.$"
 
 Route114_Text_TyraNotEnoughMons:
-	.string "TYRA: Ihih…\n"
+	.string "TYRA: Ehehe…\n"
 	.string "Se vuoi lottare con noi, un solo\l"
 	.string "POKéMON non basta!$"
 
 Route114_Text_IvyIntro:
-	.string "IVY: Chi ti ha insegnato tutto\n"
-	.string "sui POKéMON?$"
+	.string "IVY: Chi ti ha insegnato tutto sui POKéMON?$"
 
 Route114_Text_IvyDefeat:
 	.string "IVY: Che stile di lotta incredibile!$"
 
 Route114_Text_IvyPostBattle:
 	.string "IVY: Ho iniziato ad allenare POKéMON\n"
-	.string "perché TYRA, la mia mentore,\l"
-	.string "mi ha insegnato tutto!$"
+	.string "perché me l'ha insegnato TYRA,\l"
+	.string "la mia mentore.$"
 
 Route114_Text_IvyNotEnoughMons:
 	.string "IVY: Hai un solo POKéMON?\n"
-	.string "Immagino che si senta solo.$"
+	.string "Dev'essere piuttosto solitario.$"
 
 Route114_Text_KaiIntro:
 	.string "Ne ho pescato uno enorme!\n"
-	.string "Davvero gigantesco!$"
+	.string "Ti dico che era gigantesco!$"
 
 Route114_Text_KaiDefeat:
-	.string "Che è successo?\n"
+	.string "Che cosa è successo?\n"
 	.string "Il mio era più piccolo?$"
 
 Route114_Text_KaiPostBattle:
-	.string "Bene!\n"
+	.string "Va bene!\n"
 	.string "Ne pescherò uno ancora più grande!$"
 
 Route114_Text_CharlotteIntro:
 	.string "Io!\n"
-	.string "Non sono solo un bel visino!$"
+	.string "Non sono solo un bel faccino!$"
 
 Route114_Text_CharlotteDefeat:
 	.string "Non è stato affatto carino!$"
 
 Route114_Text_CharlottePostBattle:
 	.string "Non voglio un POKéMON che sia\n"
-	.string "solo carino.\p"
+	.string "soltanto carino.\p"
 	.string "Adoro quelli adorabili che hanno\n"
-	.string "anche qualche particolarità!$"
+	.string "qualche particolarità!$"
 
 Route114_Text_AngelinaIntro:
-	.string "Hai fatto evolvere spesso i tuoi\n"
+	.string "Hai fatto evolvere molti dei tuoi\n"
 	.string "POKéMON?$"
 
 Route114_Text_AngelinaDefeat:
