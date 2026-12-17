@@ -759,80 +759,82 @@ Route108_Text_MissyPostBattle:
 	.string "Fa benissimo alla salute!$"
 
 Route108_Text_CoryIntro:
-	.string "I love WATER-type POKéMON.\n"
-	.string "I love other POKéMON, too!$"
+	.string "Adoro i POKéMON di tipo ACQUA.\n"
+	.string "Ma mi piacciono anche gli altri!$"
 
 Route108_Text_CoryDefeated:
-	.string "Waaah! I lost!\n"
-	.string "Waaah! Waaah!$"
+	.string "Uaaah! Ho perso!\n"
+	.string "Uaaah! Uaaah!$"
 
 Route108_Text_CoryPostBattle:
-	.string "Shouting is good for me!\n"
-	.string "It uplifts me!$"
+	.string "Gridare mi fa bene!\n"
+	.string "Mi dà la carica!$"
 
 Route108_Text_CoryRegister:
-	.string "I love tough TRAINERS, too!\n"
-	.string "Register me in your POKéNAV!$"
+	.string "Mi piacciono anche gli ALLENATORI forti!\n"
+	.string "Registrami nel tuo POKéNAV!$"
 
 Route108_Text_CoryRematchIntro:
-	.string "Win or lose, I love battling at sea!$"
+	.string "Che vinca o perda, adoro lottare in mare!$"
 
 Route108_Text_CoryRematchDefeated:
-	.string "Waaah! I lost again!\n"
-	.string "Waaah! Waaah!$"
+	.string "Uaaah! Ho perso di nuovo!\n"
+	.string "Uaaah! Uaaah!$"
 
 Route108_Text_CoryRematchPostBattle:
-	.string "If you're faced with a challenge,\n"
-	.string "try shouting at the sea!$"
+	.string "Se devi affrontare una sfida,\n"
+	.string "prova a gridare verso il mare!$"
 
 Route108_Text_CarolinaIntro:
-	.string "I take huge pride in my POKéMON.\n"
-	.string "We'll show you one speedy battle!$"
+	.string "Sono molto orgogliosa dei miei POKéMON.\n"
+	.string "Ti mostreremo una lotta velocissima!$"
 
 Route108_Text_CarolinaDefeated:
-	.string "That wasn't cute at all.$"
+	.string "Non è stato affatto carino.$"
 
 Route108_Text_CarolinaPostBattle:
-	.string "Since I'm at sea like this, I wouldn't\n"
-	.string "mind putting on a pink, frilly swimsuit…$"
+	.string "Visto che sono in mare, non mi\n"
+	.string "dispiacerebbe indossare un costume\n"
+	.string "rosa con tanti volant…$"
 
 Route109_Text_DavidIntro:
-	.string "Hiyah! Look at my chiseled abs!\n"
-	.string "This is what you call “cut”!$"
+	.string "Hiyah! Guarda i miei addominali scolpiti!\n"
+	.string "Questo sì che è un fisico definito!$"
 
 Route109_Text_DavidDefeated:
 	.string "Aiyah!\n"
-	.string "Flubbed out!$"
+	.string "Mi sono afflosciato!$"
 
 Route109_Text_DavidPostBattle:
 	.string "Hiyah!\p"
-	.string "My sculpted abs have nothing to do\n"
-	.string "with POKéMON battles!$"
+	.string "I miei addominali scolpiti non c'entrano\n"
+	.string "niente con le lotte POKéMON!$"
 
 Route109_Text_AliceIntro:
-	.string "Are you properly protected against\n"
-	.string "the sun?$"
+	.string "Ti sei protetto adeguatamente\n"
+	.string "dal sole?$"
 
 Route109_Text_AliceDefeated:
-	.string "Ouch, ouch, ouch!$"
+	.string "Ahi, ahi, ahi!$"
 
 Route109_Text_AlicePostBattle:
-	.string "Cheeks are the most prone to burning!$"
+	.string "Le guance sono la parte che si scotta\n"
+	.string "più facilmente!$"
 
 Route109_Text_HueyIntro:
-	.string "I've laid anchor in ports around\n"
-	.string "the world, but SLATEPORT's the best.$"
+	.string "Ho attraccato in porti di tutto il\n"
+	.string "mondo, ma PORTO SELCEPOLI è il migliore.$"
 
 Route109_Text_HueyDefeated:
-	.string "You're the best!$"
+	.string "Sei il migliore!$"
 
 Route109_Text_HueyPostBattle:
-	.string "In the best port was the best\n"
-	.string "TRAINER…$"
+	.string "Nel porto migliore si trova il\n"
+	.string "migliore ALLENATORE…$"
 
 Route109_Text_EdmondIntro:
 	.string "Urrrrppp…\n"
-	.string "Battle? With me?$"
+	.string "Vuoi lottare con me?$"
 
 Route109_Text_EdmondDefeated:
 	.string "Urp… Ooooooohhhhhh…\n"
