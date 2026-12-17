@@ -787,197 +787,196 @@ Route108_Text_CoryRematchPostBattle:
 Route108_Text_CarolinaIntro:
 	.string "Vado molto fiera dei miei POKéMON.\n"
 	.string "Ti mostreremo una lotta fulminea!$"
-
 Route108_Text_CarolinaDefeated:
-	.string "That wasn't cute at all.$"
+	.string "Non è stato affatto carino.$"
 
 Route108_Text_CarolinaPostBattle:
-	.string "Since I'm at sea like this, I wouldn't\n"
-	.string "mind putting on a pink, frilly swimsuit…$"
+	.string "Visto che sono in mare, non mi\n"
+	.string "dispiacerebbe indossare un costume rosa e arricciato…$"
 
 Route109_Text_DavidIntro:
-	.string "Hiyah! Look at my chiseled abs!\n"
-	.string "This is what you call “cut”!$"
+	.string "Ehià! Guarda i miei addominali scolpiti!\n"
+	.string "Questo sì che è un fisico definito!$"
 
 Route109_Text_DavidDefeated:
-	.string "Aiyah!\n"
-	.string "Flubbed out!$"
+	.string "Ahià!\n"
+	.string "Mi sono sgonfiato!$"
 
 Route109_Text_DavidPostBattle:
-	.string "Hiyah!\p"
-	.string "My sculpted abs have nothing to do\n"
-	.string "with POKéMON battles!$"
+	.string "Ehià!\p"
+	.string "I miei addominali scolpiti non c'entrano\n"
+	.string "nulla con le lotte POKéMON!$"
 
 Route109_Text_AliceIntro:
-	.string "Are you properly protected against\n"
-	.string "the sun?$"
+	.string "Hai preso tutte le precauzioni\n"
+	.string "per proteggerti dal sole?$"
 
 Route109_Text_AliceDefeated:
-	.string "Ouch, ouch, ouch!$"
+	.string "Ahi, ahi, ahi!$"
 
 Route109_Text_AlicePostBattle:
-	.string "Cheeks are the most prone to burning!$"
+	.string "Le guance sono la parte che si scotta più facilmente!$"
 
 Route109_Text_HueyIntro:
-	.string "I've laid anchor in ports around\n"
-	.string "the world, but SLATEPORT's the best.$"
+	.string "Ho gettato l'ancora in porti di tutto\n"
+	.string "il mondo, ma PORTO SELVEPOLI è il migliore.$"
 
 Route109_Text_HueyDefeated:
-	.string "You're the best!$"
+	.string "Sei il migliore!$"
 
 Route109_Text_HueyPostBattle:
-	.string "In the best port was the best\n"
-	.string "TRAINER…$"
+	.string "Nel porto migliore c'è anche\n"
+	.string "il miglior ALLENATORE…$"
 
 Route109_Text_EdmondIntro:
-	.string "Urrrrppp…\n"
-	.string "Battle? With me?$"
+	.string "Urrr…\n"
+	.string "Una lotta? Con me?$"
 
 Route109_Text_EdmondDefeated:
-	.string "Urp… Ooooooohhhhhh…\n"
-	.string "Urrrrpppp…$"
+	.string "Urp… Ooooooh…\n"
+	.string "Urrrrp…$"
 
 Route109_Text_EdmondPostBattle:
-	.string "I'm usually stronger than this!\n"
-	.string "I'm just seasick as a dog!\p"
-	.string "I'm a SAILOR, but…$"
+	.string "Di solito sono più forte!\n"
+	.string "È solo che ho il mal di mare!\p"
+	.string "E pensare che sono un MARINAIO…$"
 
 Route109_Text_RickyIntro:
-	.string "I'm thirsty… I could go for a SODA POP\n"
-	.string "at the SEASHORE HOUSE…$"
+	.string "Ho sete… Mi berrei una BIBITA\n"
+	.string "alla CASA MARINA…$"
 
 Route109_Text_RickyDefeated:
-	.string "Groan…$"
+	.string "Uff…$"
 
 Route109_Text_RickyPostBattle:
-	.string "I'm getting famished… My inner tube\n"
-	.string "looks like a giant doughnut…$"
+	.string "Sto morendo di fame… Il mio salvagente\n"
+	.string "sembra una ciambella gigante…$"
 
 Route109_Text_RickyRegister:
-	.string "Will you have another match with me\n"
-	.string "when I'm not all thirsty?$"
+	.string "Vuoi sfidarmi ancora quando\n"
+	.string "non avrò più sete?$"
 
 Route109_Text_RickyRematchIntro:
-	.string "I'm hungry, but I've got enough pep in\n"
-	.string "me for a battle!$"
+	.string "Ho fame, ma ho ancora abbastanza\n"
+	.string "energie per una lotta!$"
 
 Route109_Text_RickyRematchDefeated:
-	.string "I lost…\n"
-	.string "It's because I'm hungry…$"
+	.string "Ho perso…\n"
+	.string "È perché ho fame…$"
 
 Route109_Text_RickyRematchPostBattle:
-	.string "When you eat on a beach, everything\n"
-	.string "seems to taste a little better.$"
+	.string "Quando mangi in spiaggia, tutto\n"
+	.string "sembra avere un sapore migliore.$"
 
 Route109_Text_LolaIntro:
-	.string "Doesn't a beach umbrella look like\n"
-	.string "a giant flower?$"
+	.string "Un ombrellone da spiaggia non sembra\n"
+	.string "un fiore gigante?$"
 
 Route109_Text_LolaDefeated:
-	.string "Mommy!$"
+	.string "Mamma!$"
 
 Route109_Text_LolaPostBattle:
-	.string "If you look at the beach from the sky,\n"
-	.string "it looks like a big flower garden!$"
+	.string "Se guardi la spiaggia dall'alto,\n"
+	.string "sembra un grande giardino fiorito!$"
 
 Route109_Text_LolaRegister:
-	.string "Me?\n"
-	.string "I'm here every day!$"
+	.string "Io?\n"
+	.string "Sono qui tutti i giorni!$"
 
 Route109_Text_LolaRematchIntro:
-	.string "I'm not losing to you again!\n"
-	.string "That's why I have my inner tube!$"
+	.string "Non perderò di nuovo contro di te!\n"
+	.string "Ecco perché ho il mio salvagente!$"
 
 Route109_Text_LolaRematchDefeated:
-	.string "Mommy!$"
+	.string "Mamma!$"
 
 Route109_Text_LolaRematchPostBattle:
-	.string "If I have an inner tube, me and my\n"
-	.string "POKéMON's cuteness goes way up!$"
+	.string "Con il mio salvagente, la mia e la\n"
+	.string "tenerezza dei miei POKéMON aumentano tantissimo!$"
 
 Route109_Text_AustinaIntro:
-	.string "I can't swim without my inner tube,\n"
-	.string "but I won't lose at POKéMON!$"
+	.string "Non so nuotare senza il mio salvagente,\n"
+	.string "ma non perderò nelle lotte POKéMON!$"
 
 Route109_Text_AustinaDefeated:
-	.string "Did I lose because I have an inner\n"
-	.string "tube?$"
+	.string "Ho perso perché avevo\n"
+	.string "il salvagente?$"
 
 Route109_Text_AustinaPostBattle:
-	.string "My inner tube is a fashion item.\n"
-	.string "I can't be seen without it.$"
+	.string "Il mio salvagente è un accessorio\n"
+	.string "di moda. Non posso farne a meno.$"
 
 Route109_Text_GwenIntro:
-	.string "Hi, big TRAINER.\n"
-	.string "Will you battle with me?$"
+	.string "Ciao, grande ALLENATORE.\n"
+	.string "Vuoi combattere con me?$"
 
 Route109_Text_GwenDefeated:
-	.string "Oh, you're strong.$"
+	.string "Oh, sei forte.$"
 
 Route109_Text_GwenPostBattle:
-	.string "How did you get to be so strong?$"
+	.string "Come hai fatto a diventare così forte?$"
 
 Route109_Text_CarterIntro:
-	.string "Wahahah! This dude's going to catch\n"
-	.string "himself a big one!$"
+	.string "Uahahah! Questo tipo sta per\n"
+	.string "pescare un pesce enorme!$"
 
 Route109_Text_CarterDefeated:
-	.string "This dude just lost one…$"
+	.string "Questo tipo ne ha appena perso uno…$"
 
 Route109_Text_CarterPostBattle:
-	.string "This dude thinks you're a big one.\n"
-	.string "No, you're a big-one-to-be!$"
+	.string "Questo tipo pensa che tu sia un pezzo grosso.\n"
+	.string "Anzi, lo diventerai presto!$"
 
 Route109_Text_PaulIntro:
-	.string "PAUL: Well, this is a mood-breaker.\p"
-	.string "I wish you wouldn't disturb our\n"
-	.string "precious time together.$"
+	.string "PAUL: Beh, che guastafeste.\p"
+	.string "Vorrei che non disturbassi il nostro\n"
+	.string "prezioso tempo insieme.$"
 
 Route109_Text_PaulDefeated:
-	.string "PAUL: Well, I give up.$"
+	.string "PAUL: Beh, mi arrendo.$"
 
 Route109_Text_PaulPostBattle:
-	.string "PAUL: Well, don't tell anyone that\n"
-	.string "we're here.\l"
-	.string "This is just our private world of two!$"
+	.string "PAUL: Non dire a nessuno che siamo qui.\l"
+	.string "Questo è il nostro mondo privato, solo per noi due!$"
 
 Route109_Text_PaulNotEnoughPokemon:
-	.string "PAUL: We're totally, deeply in love.\n"
-	.string "That's why we make our POKéMON battle\l"
-	.string "together.$"
+	.string "PAUL: Siamo innamorati, profondamente.\n"
+	.string "Per questo facciamo combattere insieme\l"
+	.string "i nostri POKéMON.$"
 
 Route109_Text_MelIntro:
-	.string "MEL: We're, like, totally in love.\n"
-	.string "Our romance is heating up all of HOENN!$"
+	.string "MEL: Siamo innamoratissimi.\n"
+	.string "La nostra storia d'amore infiamma tutta HOENN!$"
 
 Route109_Text_MelDefeated:
-	.string "MEL: We lost, and it's my fault!\n"
-	.string "PAUL will hate me!$"
+	.string "MEL: Abbiamo perso, ed è colpa mia!\n"
+	.string "PAUL mi odierà!$"
 
 Route109_Text_MelPostBattle:
-	.string "MEL: Um, PAUL, are you angry with me?\n"
-	.string "Please don't be angry.$"
+	.string "MEL: Ehm, PAUL, sei arrabbiato con me?\n"
+	.string "Ti prego, non arrabbiarti.$"
 
 Route109_Text_MelNotEnoughPokemon:
-	.string "MEL: We're, like, deeply and truly in love.\n"
-	.string "That's why we make our POKéMON\l"
-	.string "battle together.$"
+	.string "MEL: Siamo innamorati profondamente e sinceramente.\n"
+	.string "Per questo facciamo combattere insieme\l"
+	.string "i nostri POKéMON.$"
 
 Route109_Text_ChandlerIntro:
-	.string "Tadaah! See?\n"
-	.string "My inner tube's round!$"
+	.string "Ta-daa! Hai visto?\n"
+	.string "Il mio salvagente è rotondo!$"
 
 Route109_Text_ChandlerDefeated:
 	.string "Oh, oh!\n"
-	.string "Too bad!$"
+	.string "Peccato!$"
 
 Route109_Text_ChandlerPostBattle:
-	.string "After I showed you my round inner\n"
-	.string "tube, too…$"
+	.string "E pensare che ti avevo anche mostrato\n"
+	.string "il mio salvagente rotondo…$"
 
 Route109_Text_HaileyIntro:
-	.string "I can't swim, so I'm pretending\n"
-	.string "to swim.$"
+	.string "Non so nuotare, quindi faccio finta\n"
+	.string "di nuotare.$"
+
 
 Route109_Text_HaileyDefeated:
 	.string "I thought so!\n"
