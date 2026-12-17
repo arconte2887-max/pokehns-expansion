@@ -176,51 +176,51 @@ DragonsDen_Shrine_EventScript_ElderQuizFinish::
 
 
 DragonsDen_Shrine_Text_ElderGreeting:
-    .string "Hm… Good to see you here.\p"
-    .string "No need to explain why you came.\n"
-    .string "CLAIR sent you here, didn't she?\p"
-    .string "That girl is a handful…\n"
-    .string "I am sorry, but I must test you.\p"
-    .string "Not to worry, you are to answer\n"
-    .string "only a few questions.\l"
-    .string "Ready?$"
+    .string "Mmh… È un piacere vederti qui.\p"
+    .string "Non serve che tu spieghi perché sei venuto.\n"
+    .string "SANDRA ti ha mandato qui, vero?\p"
+    .string "Quella ragazza è un bel caratterino…\n"
+    .string "Mi dispiace, ma devo metterti alla prova.\p"
+    .string "Non preoccuparti, dovrai rispondere\n"
+    .string "soltanto a poche domande.\l"
+    .string "Sei pronto?$"
 
 DragonsDen_Shrine_Text_Question1:
-    .string "What are POKéMON to you?$"
+    .string "Che cosa rappresentano per te i POKéMON?$"
 
 DragonsDen_Shrine_Text_Question2:
-    .string "What helps you to win battles?$"
+    .string "Che cosa ti aiuta a vincere le lotte?$"
 
 DragonsDen_Shrine_Text_Question3:
-    .string "What kind of trainer do you wish\n"
-    .string "to battle?$"
+    .string "Che tipo di Allenatore vorresti\n"
+    .string "affrontare?$"
 
 DragonsDen_Shrine_Text_Question4:
-    .string "What is most important for\n"
-    .string "raising POKéMON?$"
+    .string "Che cosa è più importante per\n"
+    .string "allevare i POKéMON?$"
 
 DragonsDen_Shrine_Text_Question5:
-    .string "Strong POKéMON. Weak POKéMON.\n"
-    .string "Which is more important?$"
+    .string "POKéMON forti. POKéMON deboli.\n"
+    .string "Quali sono più importanti?$"
 
 DragonsDen_Shrine_Text_WrongAnswer1:
-    .string "Hah? I didn't quite catch that…$"
+    .string "Eh? Non ho capito bene…$"
 
 DragonsDen_Shrine_Text_WrongAnswer2:
-    .string "What was it you said?$"
+    .string "Che cosa hai detto?$"
 
 DragonsDen_Shrine_Text_RightAnswer:
-    .string "Oh, I understand…$"
+    .string "Oh, capisco…$"
 
 DragonsDen_Shrine_Text_PassedTest:
-    .string "Hm… I see…\p"
-    .string "You care deeply for POKéMON.\p"
-    .string "Very commendable.\p"
-    .string "That conviction is what is\n"
-    .string "important!\p"
-    .string "{PLAYER}, don't lose that belief.\p"
-    .string "It will see you through at the\n"
-    .string "POKéMON LEAGUE.$"
+    .string "Mmh… Capisco…\p"
+    .string "Hai molto a cuore i POKéMON.\p"
+    .string "È davvero ammirevole.\p"
+    .string "È questa convinzione ciò che conta\n"
+    .string "davvero!\p"
+    .string "{PLAYER}, non perdere questa convinzione.\p"
+    .string "Ti sarà utile alla\n"
+    .string "LEGA POKéMON.$"
 
 DragonsDen_Shrine_EventScript_ClairEnter::
 	clearflag FLAG_HIDE_DRAGONS_DEN_SHRINE_CLAIR
@@ -336,61 +336,61 @@ DragonsDen_Shrine_Movement_ClairLeave:
 	step_end
 
 DragonsDen_Shrine_Text_ClairYouPassed:
-    .string "So how did it go?\p"
-    .string "I guess there's no point\n"
-	.string "in asking. You did fail?\p"
+    .string "Allora, com'è andata?\p"
+    .string "Immagino che non abbia senso\n"
+	.string "chiederlo. Hai fallito?\p"
     .string "..................................\p"
-    .string "…What? You passed?$"
+    .string "…Cosa? Hai superato la prova?$"
 
 DragonsDen_Shrine_Text_ClairThatCantBe:
-    .string "That can't be!$"
+    .string "Non è possibile!$"
 
 DragonsDen_Shrine_Text_ClairYoureLying:
-    .string "You're lying!\p"
-    .string "Even I haven't been approved!$"
+    .string "Stai mentendo!\p"
+    .string "Nemmeno io ho superato la prova!$"
 
 DragonsDen_Shrine_Text_MustIInformLance:
-    .string "CLAIR!\p"
-    .string "This child is impeccable,\n"
-    .string "in skill and spirit!\p"
-    .string "Admit defeat and confer the\n"
-    .string "RISINGBADGE!\p"
-    .string "…Or must I inform LANCE of this?$"
+    .string "SANDRA!\p"
+    .string "Questo ragazzo è impeccabile,\n"
+    .string "per abilità e spirito!\p"
+    .string "Ammetti la sconfitta e consegnagli la\n"
+    .string "MEDAGLIA LEVANTE!\p"
+    .string "…O devo informare LANCE?$"
 
 DragonsDen_Shrine_Text_IUnderstand:
-    .string "I-I understand…$"
+    .string "H-ho capito…$"
 
 DragonsDen_Shrine_Text_HereRisingBadge:
-    .string "Here, this is the RISINGBADGE…\p"
-    .string "Hurry up! Take it!$"
+    .string "Ecco, questa è la MEDAGLIA LEVANTE…\p"
+    .string "Sbrigati! Prendila!$"
 
 DragonsDen_Shrine_Text_PlayerReceivedRisingBadge:
-    .string "{PLAYER} received RISINGBADGE.$"
+    .string "{PLAYER} ha ricevuto la MEDAGLIA LEVANTE.$"
 
 DragonsDen_Shrine_Text_RisingBadgeExplanation:
-    .string "RISINGBADGE will enable your\n"
-    .string "POKéMON to use the move for\l"
-    .string "climbing waterfalls.\p"
-    .string "Also, all POKéMON will recognize\n"
-    .string "you as a trainer and obey your\l"
-    .string "every command without question.$"
+    .string "La MEDAGLIA LEVANTE permetterà ai tuoi\n"
+    .string "POKéMON di usare la mossa per\l"
+    .string "risalire le cascate.\p"
+    .string "Inoltre, tutti i POKéMON ti riconosceranno\n"
+    .string "come Allenatore e obbediranno a ogni tuo\l"
+    .string "ordine senza esitazione.$"
 
 DragonsDen_Shrine_Text_ElderScoldsClair:
-    .string "CLAIR…\p"
-    .string "Reflect upon what it is that you\n"
-    .string "lack and this child has.$"
+    .string "SANDRA…\p"
+    .string "Rifletti su ciò che ti\n"
+    .string "manca e che questo ragazzo possiede.$"
 
 DragonsDen_Shrine_Text_Speechless:
     .string "..................................$"
 
 DragonsDen_Shrine_Text_ComeAgain:
-    .string "Come again, if you so desire.$"
+    .string "Torna quando lo desideri.$"
 
 DragonsDen_Shrine_Text_SilverIsInTraining:
-    .string "A boy close to your age is in\n"
-    .string "training here.\p"
-    .string "He is much like CLAIR when she was\n"
-    .string "younger. It is a little worrisome…$"
+    .string "Qui si sta allenando un ragazzo\n"
+    .string "della tua età.\p"
+    .string "Mi ricorda molto SANDRA quando era\n"
+    .string "più giovane. È un po' preoccupante…$"
 
 DragonsDen_Shrine_EventScript_Elder2::
 	msgbox DragonsDen_Shrine_Text_Elder2, MSGBOX_NPC
@@ -401,16 +401,16 @@ DragonsDen_Shrine_EventScript_Elder3::
 	end
 
 DragonsDen_Shrine_Text_Elder2:
-    .string "It's been quite some time since a\n"
-    .string "trainer has gained our MASTER's\l"
-    .string "rare approval.\p"
-    .string "In fact, not since Master LANCE.$"
+    .string "È passato molto tempo da quando un\n"
+    .string "Allenatore ha ottenuto l'approvazione del nostro MAESTRO\l"
+    .string ".\p"
+    .string "In effetti, non dai tempi del Maestro LANCE.$"
 
 DragonsDen_Shrine_Text_Elder3:
-    .string "You know young Master LANCE?\p"
-    .string "He looks so much like our MASTER\n"
-    .string "did in his youth.\p"
-    .string "It's in their blood.$"
+    .string "Conosci il giovane Maestro LANCE?\p"
+    .string "Assomiglia molto al nostro MAESTRO\n"
+    .string "da giovane.\p"
+    .string "Ce l'hanno nel sangue.$"
 
 DragonsDen_Shrine_EventScript_ElderChooseDratini::
 	goto_if_eq VAR_DRAGONS_DEN_QUIZ, 0, DragonsDen_Shrine_EventScript_ElderGiveSpecialDratini
@@ -450,19 +450,19 @@ DragonsDen_Shrine_EventScript_ElderAlreadyGotDratini::
 	end
 
 DragonsDen_Shrine_Text_TakeThisDratini:
-    .string "Hm… Good to see you here.\p"
-    .string "Your arrival is most fortunate.\p"
-    .string "I have something for you.\p"
-    .string "Take this DRATINI as proof that I\n"
-    .string "have recognized your worth.$"
+    .string "Mmh… È un piacere vederti qui.\p"
+    .string "Il tuo arrivo è provvidenziale.\p"
+    .string "Ho qualcosa per te.\p"
+    .string "Prendi questo DRATINI come prova che\n"
+    .string "ho riconosciuto il tuo valore.$"
 
 DragonsDen_Shrine_Text_SymbolicDragon:
-    .string "Dragon POKéMON are symbolic of our\n"
+    .string "I POKéMON Drago sono il simbolo del nostro\n"
     .string "clan.\p"
-    .string "You have shown that you can be\n"
-    .string "entrusted with one.$"
+    .string "Hai dimostrato di poter essere\n"
+    .string "degno di riceverne uno.$"
 
 DragonsDen_Shrine_Text_ClairsGrandfather:
-    .string "CLAIR appears to have learned an\n"
-    .string "invaluable lesson from you.\p"
-    .string "I thank you as her grandfather.$"
+    .string "Sembra che SANDRA abbia imparato una\n"
+    .string "lezione preziosa da te.\p"
+    .string "Ti ringrazio in qualità di suo nonno.$"
