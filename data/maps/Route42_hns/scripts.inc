@@ -302,7 +302,7 @@ Route42_Text_TullyHasItem:
 
 Route42_Text_TullyGaveItem:
 	.string "Ti farò sapere se\n"
-	.string "pescherò qualcos'altro!$"
+	.string "pescherò qualcos'altro!$"
 
 Route42_Text_TullyNoRoom:
 	.string "Mmh, la tua BORSA è piena.\p"
