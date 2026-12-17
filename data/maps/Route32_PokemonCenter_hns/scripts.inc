@@ -41,28 +41,28 @@ Route32_PokemonCenter_EventScript_FishingGuru3::
 
 
 Route32_Pokecenter_Text_FishingGuruQuestion:
-	.string "This is a great fishing spot.\p"
-	.string "You saw people fishing?\n"
-	.string "How about you?\p"
-	.string "Would you like one of my RODS?$"
+	.string "Questo è un ottimo posto per pescare.\p"
+	.string "Hai visto qualcuno pescare?\n"
+	.string "E tu?\p"
+	.string "Vuoi una delle mie CANNE da pesca?$"
 
 Route32_Pokecenter_Text_FishingGuruYes:
-	.string "Heh, that's good to hear.\p"
-	.string "Now you're an angler too!$"
+	.string "Eh, mi fa piacere sentirlo.\p"
+	.string "Ora anche tu sei un pescatore!$"
 
 Route32_Pokecenter_Text_FishingGuruGiveRod:
-	.string "Fishing is great!\p"
-	.string "If there's water, be it the sea or\n"
-	.string "a stream, try out your ROD.$"
+	.string "La pesca è fantastica!\p"
+	.string "Se c'è dell'acqua, che sia il mare o\n"
+	.string "un ruscello, prova la tua CANNA.$"
 
 Route32_Pokecenter_Text_FishingGuruNo:
-	.string "Oh. That's rather disappointing…$"
+	.string "Oh. Che delusione…$"
 
 Route32_Pokecenter_Text_FishingGuruAfter:
-	.string "Yo, kid. How are they biting?$"
+	.string "Ehi, ragazzo. Come abboccano? $"
 
 Route32_Pokecenter_Text_CooltrainerF:
-	.string "What should I make my POKéMON hold?\p"
-	.string "Maybe an item that increases\n"
-	.string "ATTACK power…$"
+	.string "Che strumento dovrei far tenere al mio POKéMON?\p"
+	.string "Forse uno strumento che aumenta\n"
+	.string "la potenza dell'ATTACCO…$"
 
