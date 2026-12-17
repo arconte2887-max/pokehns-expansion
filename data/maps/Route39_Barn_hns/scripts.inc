@@ -140,43 +140,43 @@ Route39_Barn_EventScript_TwinsAfter::
 	end
 
 Route39_Text_BarnTwinMoomooIsSick:
-	.string "MOOMOO is sick…\p"
-	.string "She needs lots of ORAN BERRIES.$"
+	.string "MUMU sta male…\p"
+	.string "Ha bisogno di tante BACCANCE.$"
 
 Route39_Text_BarnTwinFeedingMoomoo:
-	.string "MOOMOO is all better!\n"
-	.string "Thank you!$"
+	.string "MUMU è completamente guarita!\n"
+	.string "Grazie!$"
 
 Route39_Text_MoomooWeakMoo:
 	.string "MILTANK: …Moo…$"
 
 Route39_Text_BarnCryIsWeak:
-	.string "Its cry is weak…\n"
-	.string "Give an ORAN BERRY to MILTANK?$"
+	.string "Il suo verso è debole…\n"
+	.string "Dare una BACCANCIA a MILTANK?$"
 
 Route39_Text_MoomooHappyMoo:
 	.string "MILTANK: Mooo!$"
 
 Route39_Text_BarnGaveBerry:
-	.string "{PLAYER} gave an ORAN BERRY to\n"
-	.string "MILTANK.$"
+	.string "{PLAYER} ha dato una BACCANCIA\n"
+	.string "a MILTANK.$"
 
 Route39_Text_BarnLittleHealthier:
-	.string "MILTANK became a little\n"
-	.string "healthier!$"
+	.string "MILTANK è diventata un po'\n"
+	.string "più sana!$"
 
 Route39_Text_BarnQuiteHealthy:
-	.string "MILTANK became quite\n"
-	.string "healthy!$"
+	.string "MILTANK è diventata molto\n"
+	.string "più sana!$"
 
 Route39_Text_BarnTotallyHealthy:
-	.string "MILTANK became totally\n"
-	.string "healthy!$"
+	.string "MILTANK è diventata completamente\n"
+	.string "più sana!$"
 
 Route39_Text_BarnNoBerries:
-	.string "{PLAYER} has no ORAN BERRIES…$"
+	.string "{PLAYER} non ha BACCANCE…$"
 
 Route39_Text_BarnRefusedBerry:
-	.string "{PLAYER} wouldn't give an\n"
-	.string "ORAN BERRY.\p"
-	.string "MILTANK looks sad.$"
+	.string "{PLAYER} non ha voluto dare una\n"
+	.string "BACCANCIA.\p"
+	.string "MILTANK sembra triste.$"
