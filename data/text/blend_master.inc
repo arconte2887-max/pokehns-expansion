@@ -1,85 +1,93 @@
 BerryBlender_Text_BlendWithTheBlendMaster:
-	.string "BLEND MASTER: Indeed I am!\n"
-	.string "The BLEND MASTER am I!\p"
-	.string "Blend with me, and you shall witness\n"
-	.string "the mastery I bring to blending!$"
+	.string "MAESTRO FRULLATO: Proprio così!
+"
+	.string "Sono io, il MAESTRO FRULLATO!p"
+	.string "Frulla con me e vedrai la maestria
+"
+	.string "con cui preparo i Pokémelle!$"
 
 BerryBlender_Text_SeeMyMasteryInAction:
-	.string "BLEND MASTER: Hmmm! So, you wish to\n"
-	.string "see my mastery in action?$"
+	.string "MAESTRO FRULLATO: Mmm! Dunque vuoi
+"
+	.string "vedere la mia maestria all'opera?$"
 
 BerryBlender_Text_TooBusyNowIsee:
-	.string "Hmmm!\p"
-	.string "So, you are too busy now, I see!\p"
-	.string "But fear not!\n"
-	.string "I shall be here all day!\l"
-	.string "Hurry back from your errand!$"
+	.string "Mmm!p"
+	.string "Vedo che ora sei troppo impegnato!p"
+	.string "Ma non temere!
+"
+	.string "Resterò qui tutto il giorno!l"
+	.string "Torna presto, dopo aver sbrigato le tue faccende!$"
 
 BerryBlender_Text_BlendMasterNoBerries:
-	.string "Hmmm!\p"
-	.string "You haven't got a single BERRY!\p"
-	.string "I shall be here all day!\n"
-	.string "Hurry back with some BERRIES!$"
+	.string "Mmm!p"
+	.string "Non hai nemmeno una BACCA!p"
+	.string "Resterò qui tutto il giorno!
+"
+	.string "Torna presto con qualche BACCA!$"
 
 BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks:
-	.string "Of course!\n"
-	.string "Of course!\p"
-	.string "Incidentally…\n"
-	.string "You do know how to blend {POKEBLOCK}S\l"
-	.string "from BERRIES?$"
+	.string "Certamente!
+"
+	.string "Certamente!p"
+	.string "A proposito…
+"
+	.string "Sai come si preparano i POKéMELLE\l"
+	.string "con le BACCHE?$"
 
 BerryBlender_Text_BlendMasterExplainBerryBlending:
-	.string "Hmmm!\p"
-	.string "Ah, but it is a simple process!\p"
-	.string "When the BLENDER's arrow comes to\n"
-	.string "your marker, just press the A Button.\p"
-	.string "That's all you have to do.\p"
-	.string "When you see how precisely I press\n"
-	.string "the A Button, you will understand.$"
+	.string "Mmm!p"
+	.string "Ah, ma è un procedimento semplice!p"
+	.string "Quando la freccia del FRULLATORE\n"
+	.string "raggiunge il tuo indicatore, premi A.p"
+	.string "Non devi fare altro.p"
+	.string "Osserva con quanta precisione premo\n"
+	.string "il pulsante A e capirai.$"
 
 BerryBlender_Text_BlendMasterLetsBerryBlender:
-	.string "Fine!\p"
-	.string "Let's get started, then!\p"
-	.string "All together with the BLEND MASTER,\n"
-	.string "let's BERRY BLENDER!$"
+	.string "Perfetto!p"
+	.string "Allora cominciamo!p"
+	.string "Tutti insieme al MAESTRO FRULLATO,\n"
+	.string "facciamo un FRULLATO DI BACCHE!$"
 
 BerryBlender_Text_BlendMasterNoPokeblockCase:
-	.string "Hmmm!\p"
-	.string "You don't appear to have gotten\n"
-	.string "the {POKEBLOCK} CASE!\p"
-	.string "I shall be here all day!\n"
-	.string "Obtain the {POKEBLOCK} CASE and hurry back!$"
+	.string "Mmm!p"
+	.string "A quanto pare non hai ancora\n"
+	.string "ottenuto il PORTAPOKéMELLE!p"
+	.string "Resterò qui tutto il giorno!\n"
+	.string "Procuratelo e torna presto!$"
 
 BerryBlender_Text_BlendMasterPokeblockCaseFull:
-	.string "Hmmm!\p"
-	.string "Your {POKEBLOCK} CASE appears to be full!\p"
-	.string "I shall be here all day!\n"
-	.string "Use some {POKEBLOCK}S and hurry back!$"
+	.string "Mmm!p"
+	.string "Il tuo PORTAPOKéMELLE sembra pieno!p"
+	.string "Resterò qui tutto il giorno!\n"
+	.string "Usa qualche POKéMELLE e torna presto!$"
 
 BerryBlender_Text_WhoaAwesome:
-	.string "Whoa!\n"
-	.string "Awesome!$"
+	.string "Accidenti!
+"
+	.string "Fantastico!$"
 
 BerryBlender_Text_WickedlyFast:
-	.string "Wickedly fast!$"
+	.string "Velocissimo!$"
 
 BerryBlender_Text_WhatAnExpert:
-	.string "What an expert!$"
+	.string "Che esperto!$"
 
 BerryBlender_Text_MadeAmazingPokeblocksWithMaster:
-	.string "When I blended with the MASTER,\n"
-	.string "we made amazing {POKEBLOCK}S!$"
+	.string "Frullando con il MAESTRO abbiamo\n"
+	.string "preparato dei POKéMELLE fantastici!$"
 
 BerryBlender_Text_QualitiesOfBlendMaster:
-	.string "Eyes that track the arrow with\n"
-	.string "machinelike intensity…\p"
-	.string "A hand that taps the A Button\n"
-	.string "with clockwork-like precision…\p"
-	.string "Possessing these qualities makes\n"
-	.string "the BLEND MASTER truly great.$"
+	.string "Occhi che seguono la freccia con\n"
+	.string "la precisione di una macchina…p"
+	.string "Una mano che preme A con la\n"
+	.string "precisione di un orologio…p"
+	.string "Sono queste le qualità che rendono\n"
+	.string "il MAESTRO FRULLATO un vero maestro.$"
 
 BerryBlender_Text_MasterWorksOnSkillsInMountains:
-	.string "The BLEND MASTER's supposed to work\n"
-	.string "on his skills deep in the mountains.\p"
-	.string "Sometimes, he comes to LILYCOVE\n"
-	.string "to blend BERRIES all day long.$"
+	.string "Pare che il MAESTRO FRULLATO si\n"
+	.string "alleni in montagna, lontano da tutti.p"
+	.string "A volte viene a PORTOVECCHIO e passa\n"
+	.string "tutto il giorno a frullare BACCHE.$
