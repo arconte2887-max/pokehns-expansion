@@ -659,151 +659,156 @@ AzaleaTown_Gym_EventScript_Statue2::
 	end
 
 AzaleaTown_Gym_Text_GymStatue:
-	.string "AZALEA POKéMON GYM$"
+	.string "PALESTRA POKéMON di AZALEA$"
 
 AzaleaTown_Gym_Text_GymStatueCertified:
-	.string "AZALEA TOWN POKéMON GYM\p"
-	.string "BUGSY'S CERTIFIED TRAINERS:\n"
+	.string "PALESTRA POKéMON di AZALEA\p"
+	.string "ALLENATORI CERTIFICATI DA BUGSY:\n"
 	.string "{PLAYER}$"
 
 AzaleaTown_Gym_Text_BugsyIntro:
-	.string "I'm BUGSY!\p"
-	.string "I never lose when it comes\n"
-	.string "to bug POKéMON.\p"
-	.string "My research is going to make me the\n"
-	.string "authority on bug POKéMON!\p"
-	.string "Let me demonstrate all I've\n"
-	.string "learned from my studies.$"
+	.string "Sono BUGSY!\p"
+	.string "Non perdo mai quando si tratta\n"
+	.string di POKéMON COLEOTTERO.\p"
+	.string "Le mie ricerche mi renderanno\n"
+	.string "un'autorità sui POKéMON COLEOTTERO!\p"
+	.string "Ti mostrerò tutto ciò che ho\n"
+	.string "imparato dai miei studi.$"
 
 AzaleaTown_Gym_Text_BugsyBeaten:
-	.string "Whoa, amazing! You're an\n"
-	.string "expert on POKéMON!\p"
-	.string "My research isn't complete\n"
-	.string "yet.\p"
-	.string "OK, you win. Take this\n"
-	.string "BADGE.$"
+	.string "Wow, incredibile! Sei un vero\n"
+	.string "esperto di POKéMON!\p"
+	.string "Le mie ricerche non sono ancora\n"
+	.string "complete.\p"
+	.string "Va bene, hai vinto. Prendi questa\n"
+	.string "MEDAGLIA.$"
 
 AzaleaTown_Gym_Text_ReceivedHiveBadge:
-	.string "{PLAYER} received HIVEBADGE.$"
+	.string "{PLAYER} ha ricevuto la MEDAGLIA\n"
+	.string "ALVEARE.$"
 
 AzaleaTown_Gym_Text_HiveBadgeSpeech:
-	.string "Do you know the benefits\n"
-	.string "of HIVEBADGE?\p"
-	.string "If you have it, POKéMON up\n"
-	.string "to L30 will obey you,\l"
-	.string "even traded ones.\p"
-	.string "POKéMON that know CUT will be able\n"
-	.string "to use it outside of battle too.\p"
-	.string "Here, I also want you to\n"
-	.string "have this.$"
+	.string "Sai quali sono i vantaggi della\n"
+	.string "MEDAGLIA ALVEARE?\p"
+	.string "Con questa medaglia, i POKéMON\n"
+	.string "fino al L. 30 ti obbediranno,\l"
+	.string "anche se scambiati.\p"
+	.string "Inoltre, i POKéMON che conoscono\n"
+	.string "TAGLIO potranno usarlo fuori lotta.\p"
+	.string "Ecco, voglio darti anche questo.$"
 
 AzaleaTown_Gym_Text_FuryCutterSpeech:
-	.string "TM89 contains U-TURN.\p"
-	.string "U-TURN lets you do damage and\n"
-	.string "switch your POKéMON in the same\l"
-	.string "turn!\p"
-	.string "Isn't that great?\n"
-	.string "I discovered it!$"
+	.string "La MT89 contiene RETROMARCIA.\p"
+	.string "RETROMARCIA infligge danni e ti\n"
+	.string "permette di sostituire il POKéMON\l"
+	.string "nello stesso turno!\p"
+	.string "Non è fantastico?\n"
+	.string "L'ho scoperta io!$"
 
 AzaleaTown_Gym_Text_BugsyAdvice:
-	.string "Bug POKéMON are deep. There are\n"
-	.string "many mysteries to be explored.\p"
-	.string "Study your favorites thoroughly.$"
+	.string "I POKéMON COLEOTTERO sono\n"
+	.string "affascinanti. Nascondono molti misteri.\p"
+	.string "Studia a fondo i tuoi preferiti.$"
 
 AzaleaTown_Gym_Text_BugsyRematch:
-	.string "Wow, you're the JOHTO CHAMPION now!\p"
-	.string "Your skills are truly impressive!\p"
-	.string "I've been busy with my research.\p"
-	.string "I'm ready to show you my new\n"
-	.string "findings.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Wow, ora sei il CAMPIONE di JOHTO!\p"
+	.string "Le tue abilità sono davvero notevoli!\p"
+	.string "Sono stato impegnato con le mie ricerche.\p"
+	.string "Sono pronto a mostrarti le mie\n"
+	.string "nuove scoperte.\p"
+	.string "Vuoi fare una rivincita?$"
 
 AzaleaTown_Gym_Text_BugsyRematchDefeat:
-	.string "Wow, you must be an expert trainer.\n"
-	.string "My research must not be complete...$"
+	.string "Wow, devi essere un ALLENATORE esperto.\n"
+	.string "Le mie ricerche non sono ancora complete…$"
 
 AzaleaTown_Gym_Text_BugCatcherBennySeen:
-	.string "Bug POKéMON evolve young. So they\n"
-	.string "get stronger that much faster.$"
+	.string "I POKéMON COLEOTTERO si evolvono\n"
+	.string "presto. Perciò diventano forti\n"
+	.string "molto più in fretta.$"
 
 AzaleaTown_Gym_Text_BugCatcherBennyBeaten:
-	.string "Just evolving isn't enough!$"
+	.string "Evolversi non basta!$"
 
 AzaleaTown_Gym_Text_BugCatcherBennyAfter:
-	.string "POKéMON become stronger\n"
-	.string "if they evolve. Really!$"
+	.string "I POKéMON diventano più forti\n"
+	.string "quando si evolvono. Davvero!$"
 
 AzaleaTown_Gym_Text_BugCatcherAlSeen:
-	.string "Bug POKéMON are cool and tough!\n"
-	.string "I'll prove it to you!$"
+	.string "I POKéMON COLEOTTERO sono forti\n"
+	.string "e tosti! Te lo dimostrerò!$"
 
 AzaleaTown_Gym_Text_BugCatcherAlBeaten:
-	.string "You proved how tough you are…$"
+	.string "Hai dimostrato quanto sei forte…$"
 
 AzaleaTown_Gym_Text_BugCatcherAlAfter:
-	.string "They're so cool, but most girls\n"
-	.string "don't like bug POKéMON.\p"
-	.string "I don't know why…$"
+	.string "Sono così forti, ma alla maggior\n"
+	.string "parte delle ragazze non piacciono\l"
+	.string "i POKéMON COLEOTTERO.\p"
+	.string "Chissà perché…$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshSeen:
-	.string "You saved all the SLOWPOKE?\n"
-	.string "Whew, you're mighty!\p"
-	.string "But my grown-up POKéMON are\n"
-	.string "pretty tough too!$"
+	.string "Hai salvato tutti gli SLOWPOKE?\n"
+	.string "Accidenti, sei fortissimo!\p"
+	.string "Ma anche i miei POKéMON adulti\n"
+	.string "sono piuttosto forti!$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshBeaten:
 	.string "Urrgggh!$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshAfter:
-	.string "I guess I should teach them\n"
-	.string "better moves…$"
+	.string "Forse dovrei insegnare loro\n"
+	.string "mosse migliori…$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Seen:
-	.string "AMY: Hi! Are you challenging\n"
-	.string "the LEADER? No way!$"
+	.string "AMY: Ciao! Sfidi il CAPOPALESTRA?\n"
+	.string "Non ci credo!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Beaten:
-	.string "AMY & MAY: Oh, double\n"
-	.string "goodness!$"
+	.string "AMY e MAY: Oh, mamma mia!\n"
+	.string "Che disastro!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1After:
-	.string "AMY: You're really strong!\p"
-	.string "But BUGSY's even stronger!\n"
-	.string "His SCYTHER's CUT almost\l"
-	.string "always makes critical hits!$"
+	.string "AMY: Sei davvero forte!\p"
+	.string "Ma BUGSY lo è ancora di più!\n"
+	.string "Il TAGLIO del suo SCYTHER\l"
+	.string "mette quasi sempre a segno\n"
+	.string "un brutto colpo!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Seen:
-	.string "MAY: You want to see the\n"
-	.string "LEADER? Good luck!\p"
-	.string "BUGSY is so strong!\n"
-	.string "His SCYTHER's CUT always\l"
-	.string "seems to crit!$"
+	.string "MAY: Vuoi vedere il CAPOPALESTRA?\n"
+	.string "Buona fortuna!\p"
+	.string "BUGSY è fortissimo!\n"
+	.string "Il TAGLIO del suo SCYTHER\l"
+	.string "sembra sempre infliggere\n"
+	.string "un brutto colpo!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Beaten:
-	.string "AMY & MAY: Oh, double\n"
-	.string "goodness!$"
+	.string "AMY e MAY: Oh, mamma mia!\n"
+	.string "Che disastro!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2After:
-	.string "MAY: Our bug POKéMON lost!\n"
-	.string "Oh, what a shame.\p"
-	.string "BUGSY's won't lose though!\p"
-	.string "His PINECO makes short work\n"
-	.string "of ROCK-type POKéMON!$"
+	.string "MAY: I nostri POKéMON COLEOTTERO\n"
+	.string "hanno perso!\n"
+	.string "Oh, che peccato.\p"
+	.string "Ma quelli di BUGSY non perderanno!\p"
+	.string "Il suo PINECO mette facilmente KO\n"
+	.string "i POKéMON di tipo ROCCIA!$"
 
 AzaleaTown_Gym_Text_GymGuide:
-	.string "Yo, challenger!\p"
-	.string "BUGSY's young, but his knowledge\n"
-	.string "of bug POKéMON is for real.\p"
-	.string "It's going to be tough\n"
-	.string "without my advice.\p"
-	.string "Let's see… BUGSY's bagworm POKéMON\n"
-	.string "knows a move that covers its\l"
-	.string "ROCK-type weakness.\p"
-	.string "Oh, and don't forget about those\n"
-	.string "nasty critical hits! Good luck!$"
+	.string "Ehi, sfidante!\p"
+	.string "BUGSY è giovane, ma conosce davvero\n"
+	.string "bene i POKéMON COLEOTTERO.\p"
+	.string "Sarà dura senza i miei consigli.\p"
+	.string "Vediamo… Il POKéMON bozzolo di BUGSY\n"
+	.string "conosce una mossa che compensa la sua\l"
+	.string "debolezza al tipo ROCCIA.\p"
+	.string "E non dimenticare quei fastidiosi\n"
+	.string "brutti colpi! Buona fortuna!$"
 
 AzaleaTown_Gym_Text_GymGuideWin:
-	.string "Well done! That was a great\n"
-	.string "clash of talented young trainers.\p"
-	.string "With people like you, the\n"
-	.string "future of POKéMON is bright!$"
+	.string "Ben fatto! È stata una grande lotta\n"
+	.string "tra due giovani ALLENATORI di talento.\p"
+	.string "Con persone come te, il futuro\n"
+	.string "dei POKéMON è luminoso!$"
+
