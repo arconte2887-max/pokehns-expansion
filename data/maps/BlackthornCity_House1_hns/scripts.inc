@@ -16,11 +16,11 @@ BlackthornCity_House1EventScript_Dratini::
 	end
 
 BlackthornCity_House1_Text_Granny:
-	.string "A clan of trainers who can freely\n"
-	.string "command dragons live right here in\l"
-	.string "BLACKTHORN.\p"
-	.string "As a result, there are many legends\n"
-	.string "about dragons in this town.$"
+	.string "Un clan di Allenatori capaci di comandare\n"
+	.string "liberamente i draghi vive proprio qui a\l"
+	.string "EBANOPOLI.\p"
+	.string "Per questo, in questa città ci sono molte leggende\n"
+	.string "sui draghi.$"
 
 BlackthornCity_House1_Text_Dratini:
 	.string "DRATINI: Draa!$"
