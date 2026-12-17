@@ -494,122 +494,131 @@ AkalaIsle_hns_Movement_FacePlayerUpAfterTotemWarp:
 
 
 Alola_Akala_Sign_Text_0:
-	.string "AKALA ISLE$"
+	.string "ISOLA DI AKALA$"
 
 Alola_Akala_House_Sign_Text_0:
-	.string "AKALA VILLA\p"
-	.string "A place for visitors to stay while\n"
-	.string "on AKALA ISLE.$"
+	.string "VILLA DI AKALA\p"
+	.string "Un luogo dove i visitatori possono\n"
+	.string "soggiornare durante la permanenza\l"
+	.string "sull'ISOLA DI AKALA.$"
 
 Alola_Akala_Natu_Text_0:
 	.string "NATU: TUUUUU!$"
 
 Alola_Akala_OldManOnBench_Text_0:
-	.string "Ah the weather is so nice today,\n"
-	.string "isn't it?\p"
-	.string "I was just feeding the NATU and this\n"
-	.string "one decided to join me on my bench!$"
+	.string "Ah, oggi il tempo è davvero bello,\n"
+	.string "non trovi?\p"
+	.string "Stavo dando da mangiare ai NATU e\n"
+	.string "questo ha deciso di farmi compagnia!$"
 
 Alola_Akala_TotemBattle_Text_0:
 	.string "Mortaar!$"
 
 Alola_Akala_TotemBattle_Text_1:
-	.string "Totem MAGMORTAR was defeated!\n"
-	.string "It scampered off somewhere…$"
+	.string "Il POKéMON DOMINANTE MAGMORTAR è stato\n"
+	.string "sconfitto! È scappato da qualche parte…$"
 
 Alola_Akala_TotemBattle_Text_2:
 	.string "Prrrob!$"
 
 Alola_Akala_TotemBattle_Text_3:
-	.string "Totem PROBOPASS was defeated!\n"
-	.string "It scampered off somewhere…$"
+	.string "Il POKéMON DOMINANTE PROBOPASS è stato\n"
+	.string "sconfitto! È scappato da qualche parte…$"
 
 Alola_Akala_Totem_sign_Text_0:
-	.string "The totem is emanating a strong\n"
-	.string "energy…\p"
-	.string "Touch the totem to teleport to another\n"
-	.string "Isle?$"
+	.string "Il totem emana una forte energia…\p"
+	.string "Vuoi toccarlo per teletrasportarti\n"
+	.string "su un'altra isola?$"
 
 Alola_Akala_Totem_sign_Text_1:
-	.string "MELEMELE ISLE$"
+	.string "ISOLA DI MELEMELE$"
 
 Alola_Akala_Totem_sign_Text_2:
-	.string "ULA'ULA ISLE$"
+	.string "ISOLA DI ULA'ULA$"
 
 Alola_Akala_Totem_sign_Text_3:
-	.string "PONI ISLE$"
+	.string "ISOLA DI PONI$"
 
 Alola_Akala_Totem_sign_Text_4:
-	.string "CANCEL$"
+	.string "ANNULLA$"
 
 Alola_Akala_Totem_sign_Text_5:
-	.string "A strange totem stands here,\n"
-	.string "power is emanating from it…$"
+	.string "Qui si trova uno strano totem.\n"
+	.string "Emana una strana energia…$"
 
 Alola_Akala_BattleVsTapuLele_Text_0:
 	.string "Le-Lele!$"
 
 Alola_Akala_TrainerBattleHiker_Text_0:
-	.string "I came to the ISLES to hike the\nmountains!$"
+	.string "Sono venuto sulle ISOLE per\n"
+	.string "fare escursioni in montagna!$"
 
 Alola_Akala_TrainerBattleHiker_Text_1:
-	.string "And down I tumble…$"
+	.string "E giù rotolo…$"
 
 Alola_Akala_TrainerBattleHiker_Text_2:
-	.string "AKALA ISLE has the best hiking!\n"
-	.string "It's got lush forests and rugged trails!$"
+	.string "L'ISOLA DI AKALA è il posto migliore\n"
+	.string "per fare escursioni!\n"
+	.string "Ha foreste rigogliose e sentieri impervi!$"
 
 Alola_Akala_TrainerBattlePicnicker_Text_0:
-	.string "Ha! Didn't see me, did you?$"
+	.string "Ah! Non mi avevi visto, vero?$"
 
 Alola_Akala_TrainerBattlePicnicker_Text_1:
-	.string "I guess the element of surprise isn't\nalways super effective…$"
+	.string "A quanto pare l'effetto sorpresa\n"
+	.string "non è sempre superefficace…$"
 
 Alola_Akala_TrainerBattlePicnicker_Text_2:
-	.string "It's so lush on AKALA ISLE,\n"
-	.string "I can easily hide in the trees!$"
+	.string "L'ISOLA DI AKALA è così rigogliosa\n"
+	.string "che posso nascondermi facilmente tra gli alberi!$"
 
 Alola_Akala_TrainerBattleCamper_Text_0:
-	.string "I want to be the first to prove myself\nto the Totem POKéMON!$"
+	.string "Voglio essere il primo a dimostrare\n"
+	.string "il mio valore al POKéMON DOMINANTE!$"
 
 Alola_Akala_TrainerBattleCamper_Text_1:
-	.string "Drat,\nthat's not going to help my case.$"
+	.string "Accidenti,\n"
+	.string "così non farò una bella figura.$"
 
 Alola_Akala_TrainerBattleCamper_Text_2:
-	.string "There's a weird Totem further ahead but\n"
-	.string "I haven't seen a Totem POKéMON.$"
+	.string "Più avanti c'è uno strano totem, ma\n"
+	.string "non ho ancora visto un POKéMON DOMINANTE.$"
 
 Alola_Akala_TrainerBattleSwimmerLand_Text_0:
-	.string "Hey! No shoes on the beach!$"
+	.string "Ehi! Niente scarpe sulla spiaggia!$"
 
 Alola_Akala_TrainerBattleSwimmerLand_Text_1:
-	.string "Ouch,\nwhere's a lifeguard when you need one…$"
+	.string "Ahi,\n"
+	.string "dov'è un bagnino quando serve…$"
 
 Alola_Akala_TrainerBattleSwimmerLand_Text_2:
-	.string "AKALA ISLE has the best beaches!\n"
-	.string "It's got soft sand and clear waters!$"
+	.string "L'ISOLA DI AKALA ha le spiagge migliori!\n"
+	.string "Ha sabbia soffice e acque limpide!$"
 
 Alola_Akala_TrainerBattleSwimmerWater_Text_0:
-	.string "Out of my way!\nI'm swimming laps!$"
+	.string "Fatti da parte!\n"
+	.string "Sto facendo vasche!$"
 
 Alola_Akala_TrainerBattleSwimmerWater_Text_1:
-	.string "Not the break I was looking for…$"
+	.string "Non era questa la pausa che cercavo…$"
 
 Alola_Akala_TrainerBattleSwimmerWater_Text_2:
-	.string "ULA'ULA ISLE has the best beaches!\n"
-	.string "Ignore anyone who says otherwise!$"
+	.string "L'ISOLA DI ULA'ULA ha le spiagge migliori!\n"
+	.string "Non ascoltare chi dice il contrario!$"
 
 Alola_Akala_TrainerBattleSwimmerWaterM_Text_0:
-	.string "Hah!\nYou need to ride a POKéMON to surf?$"
+	.string "Ah!\n"
+	.string "Hai bisogno di cavalcare un POKéMON per fare SURF?$"
 
 Alola_Akala_TrainerBattleSwimmerWaterM_Text_1:
-	.string "If I hadn't swam myself\nmaybe I would've had the energy to win…$"
+	.string "Se non avessi nuotato personalmente,\n"
+	.string "forse avrei avuto le energie per vincere…$"
 
 Alola_Akala_TrainerBattleSwimmerWaterM_Text_2:
-	.string "The current out here is strong!\n"
-	.string "A POKéMON must be really powerful to\l"
-	.string "migrate all the way out to the ISLES!$"
+	.string "Qui la corrente è forte!\n"
+	.string "Un POKéMON deve essere davvero potente\l"
+	.string "per migrare fin qui, sulle ISOLE!$"
 
 Alola_Akala_Bench_Heal_Text_0:
-	.string "Would you like to take a rest on this\n"
-	.string "bench?$"
+	.string "Vuoi riposarti su questa panchina?$"
+
