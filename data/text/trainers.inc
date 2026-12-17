@@ -3218,115 +3218,114 @@ Route121_Text_JoyNotEnoughMons:
 	.string "per sfidarci!$"
 
 Route121_Text_JessicaIntro:
-	.string "Stop! Have a good look at my precious\n"
-	.string "POKéMON!$"
+	.string "Fermati! Ammira i miei POKéMON\n"
+	.string "preziosissimi!$"
 
 Route121_Text_JessicaDefeat:
-	.string "Oh, how dare you!\n"
-	.string "Don't take it so seriously!$"
+	.string "Oh, come ti permetti!\n"
+	.string "Non prenderla così sul serio!$"
 
 Route121_Text_JessicaPostBattle:
-	.string "Maybe I'll go catch more POKéMON at\n"
-	.string "the SAFARI.$"
+	.string "Forse andrò a catturare altri POKéMON\n"
+	.string "nella ZONA SAFARI.$"
 
 Route121_Text_JessicaRegister:
-	.string "I took it easy on you this time!\n"
-	.string "It won't be that way the next time!$"
+	.string "Questa volta non mi sono impegnata!\n"
+	.string "La prossima non sarà così!$"
 
 Route121_Text_JessicaRematchIntro:
-	.string "My precious POKéMON grew!\n"
-	.string "Have a good look!$"
+	.string "I miei POKéMON preziosi sono cresciuti!\n"
+	.string "Dai un'occhiata!$"
 
 Route121_Text_JessicaRematchDefeat:
-	.string "Oh, how dare you!\n"
-	.string "You still won't take it easy!$"
+	.string "Oh, come ti permetti!\n"
+	.string "Non vuoi ancora andarci piano!$"
 
 Route121_Text_JessicaPostRematch:
-	.string "Maybe I'll go catch more POKéMON at\n"
-	.string "the SAFARI.$"
+	.string "Forse andrò a catturare altri POKéMON\n"
+	.string "nella ZONA SAFARI.$"
 
 Route121_Text_CristinIntro:
-	.string "I have this routine.\n"
-	.string "Defeat five TRAINERS a day.\l"
-	.string "Guess what? You're number five!$"
+	.string "Ho una routine.\n"
+	.string "Sconfiggere cinque ALLENATORI al giorno.\l"
+	.string "Indovina? Sei il quinto!$"
 
 Route121_Text_CristinDefeat:
 	.string "No!\n"
-	.string "You're horrid!$"
+	.string "Sei terribile!$"
 
 Route121_Text_CristinPostBattle:
-	.string "I didn't expect to lose this easily…\n"
-	.string "I'll win next time!$"
+	.string "Non pensavo di perdere così facilmente…\n"
+	.string "La prossima volta vincerò!$"
 
 Route121_Text_CristinRegister:
-	.string "That was total humiliation!\n"
-	.string "I won't forget you…\l"
-	.string "Hand over your POKéNAV!$"
+	.string "È stata un'umiliazione totale!\n"
+	.string "Non ti dimenticherò…\l"
+	.string "Dammi il tuo POKéNAV!$"
 
 Route121_Text_CristinRematchIntro:
-	.string "I have this new routine.\n"
-	.string "Defeat ten TRAINERS a day.\l"
-	.string "Guess what? You're number ten!$"
+	.string "Ho una nuova routine.\n"
+	.string "Sconfiggere dieci ALLENATORI al giorno.\l"
+	.string "Indovina? Sei il decimo!$"
 
 Route121_Text_CristinRematchDefeat:
-	.string "Wait! That's nasty!\n"
-	.string "I demand a rematch!$"
+	.string "Ehi! Non è giusto!\n"
+	.string "Pretendo una rivincita!$"
 
 Route121_Text_CristinPostRematch:
-	.string "An opponent I just can't beat…\n"
-	.string "Snivel…\l"
-	.string "I can't believe this is happening…$"
+	.string "Un avversario che non riesco proprio\n"
+	.string "a battere… Sniff…\l"
+	.string "Non posso credere che stia succedendo…$"
 
 Route121_Text_CaleIntro:
-	.string "Can't you see that I have all this\n"
-	.string "stuff with me?\p"
-	.string "Despite that, you still insist that\n"
-	.string "we battle?$"
+	.string "Non vedi che ho già le mani piene?\p"
+	.string "Eppure insisti per fare una lotta?$"
 
 Route121_Text_CaleDefeat:
-	.string "Of course I lost!\n"
-	.string "I'm holding stuff in both hands!$"
+	.string "Certo che ho perso!\n"
+	.string "Ho le mani occupate!$"
 
 Route121_Text_CalePostBattle:
-	.string "I bought too much stuff at\n"
-	.string "the LILYCOVE DEPT. STORE.\p"
-	.string "It's up the road from here.\n"
-	.string "I wish I had a BAG like yours.$"
+	.string "Ho comprato troppa roba al CENTRO\n"
+	.string "COMMERCIALE di PORTOVECCHIO.\p"
+	.string "È più avanti lungo la strada.\n"
+	.string "Vorrei avere una BORSA come la tua.$"
 
 Route121_Text_MylesIntro:
-	.string "There's nothing I love more than\n"
-	.string "checking out other people's POKéMON!$"
+	.string "Non c'è niente che ami di più che\n"
+	.string "sbirciare i POKéMON degli altri!$"
 
 Route121_Text_MylesDefeat:
-	.string "Super awesome!$"
+	.string "Fantastico!$"
 
 Route121_Text_MylesPostBattle:
-	.string "They're great, your POKéMON!\n"
-	.string "How do you raise them?$"
+	.string "I tuoi POKéMON sono magnifici!\n"
+	.string "Come fai ad allevarli?$"
 
 Route121_Text_PatIntro:
-	.string "I want everybody to see the POKéMON\n"
-	.string "I've raised!$"
+	.string "Voglio che tutti vedano i POKéMON\n"
+	.string "che ho allevato!$"
 
 Route121_Text_PatDefeat:
 	.string "Wow!\n"
-	.string "Spectacular!$"
+	.string "Straordinario!$"
 
 Route121_Text_PatPostBattle:
-	.string "I raise every POKéMON with the same\n"
-	.string "love and care--I don't pick favorites.$"
+	.string "Allevo ogni POKéMON con lo stesso\n"
+	.string "amore e la stessa cura: non ho preferiti.$"
 
 Route121_Text_MarcelIntro:
-	.string "My POKéMON have never tasted defeat!\n"
-	.string "On their next win, I'm entering them\l"
-	.string "in CONTESTS.$"
+	.string "I miei POKéMON non hanno mai perso!\n"
+	.string "Alla prossima vittoria li iscriverò\l"
+	.string "alle GARE.$"
 
 Route121_Text_MarcelDefeat:
-	.string "Oh, now what happened here?$"
+	.string "Oh, che cosa è successo?$"
 
 Route121_Text_MarcelPostBattle:
-	.string "I may have to train my gang some more\n"
-	.string "before entering any CONTEST.$"
+	.string "Forse dovrò allenare ancora un po'\n"
+	.string "la mia squadra prima di iscriverla\l"
+	.string "a una GARA.$"
 
 Route123_Text_WendyIntro:
 	.string "Want to determine how strong you are?\n"
