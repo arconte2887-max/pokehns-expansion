@@ -1,62 +1,62 @@
 gText_ApprenticeChallenge0::
-	.string "Um, I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "Snivel… This tension is getting to me…$"
+	.string "Ehm, sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}. Uff… Che tensione…$"
 
 gText_ApprenticeChallenge1::
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "Here we come!$"
+	.string "Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}! Eccomi!$"
 
 gText_ApprenticeChallenge2::
-	.string "I'm the no. {STR_VAR_2} apprentice of {STR_VAR_1}!\n"
-	.string "Accept my challenge!$"
+	.string "Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}! Accetta la sfida!$"
 
 gText_ApprenticeChallenge3::
-	.string "Um… I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice…\n"
-	.string "Do you think someone like me can win?$"
+	.string "Ehm… Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}… Pensi che possa vincere?$"
 
 gText_ApprenticeChallenge4::
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "I'll let you challenge me!$"
+	.string "Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}! Ti sfido volentieri!$"
 
 gText_ApprenticeChallenge5::
-	.string "I'm horribly busy, but I also happen\n"
-	.string "to be {STR_VAR_1}'s no. {STR_VAR_2} apprentice.$"
+	.string "Sono impegnatissimo, ma sono anche\n"
+	.string "l'apprendista n. {STR_VAR_2} di {STR_VAR_1}.$"
 
 gText_ApprenticeChallenge6::
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "Glad to meet you!$"
+	.string "Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}. Piacere di conoscerti!$"
 
 gText_ApprenticeChallenge7::
-	.string "I serve as {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "May I begin?$"
+	.string "Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}. Posso cominciare?$"
 
 gText_ApprenticeChallenge8::
-	.string "Eek! I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "I'll do my best!$"
+	.string "Eek! Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}! Farò del mio meglio!$"
 
 gText_ApprenticeChallenge9::
-	.string "Yeehaw! I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "Put 'em up!$"
+	.string "Yeehaw! Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}! Preparati!$"
 
 gText_ApprenticeChallenge10::
-	.string "I'm {STR_VAR_1}'s 1,000th apprentice!\n"
-	.string "Actually, I'm no. {STR_VAR_2}! Here goes!$"
+	.string "Sono il millesimo apprendista di {STR_VAR_1}!\n"
+	.string "In realtà sono il n. {STR_VAR_2}! Si parte!$"
 
 gText_ApprenticeChallenge11::
-	.string "Yeah, I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "Let's get rockin' and a-rollin'!$"
+	.string "Già, sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}! Scateniamoci!$"
 
 gText_ApprenticeChallenge12::
-	.string "Yippee-yahoo! I'm what you call\n"
-	.string "{STR_VAR_1}'s no. {STR_VAR_2} apprentice!$"
+	.string "Evviva! Sono quello che si dice\n"
+	.string "l'apprendista n. {STR_VAR_2} di {STR_VAR_1}!$"
 
 gText_ApprenticeChallenge13::
-	.string "Cough! I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "Good to meet you! Cough!$"
+	.string "Coff! Sono l'apprendista n. {STR_VAR_2}\n"
+	.string "di {STR_VAR_1}. Piacere! Coff!$"
 
 gText_ApprenticeChallenge14::
-	.string "This is nerve-racking…\n"
-	.string "I'm the no. {STR_VAR_2} apprentice of {STR_VAR_1}.$"
+	.string "Che agitazione…\n"
+	.string "Sono l'apprendista n. {STR_VAR_2} di {STR_VAR_1}.$"
 
 gText_ApprenticeChallenge15::
 	.string "I am {STR_VAR_1}'s no. {STR_VAR_2} apprentice,\n"
