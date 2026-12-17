@@ -222,7 +222,7 @@ Route34_Text_Sign_IlexForest:
 Route34_Text_Sign_Route34:
 	.string "PERCORSO 34\n"
 	.string "FIORDOROPOLI - AZALOPOLI\p"
-	.string "BOSCO DI LECCI SOMEWHERE BETWEEN$"
+	.string "IL BOSCO DI LECCI SI TROVA LUNGO IL PERCORSO$"
 
 Route34_Text_TrainerTips:
 	.string "CONSIGLI PER ALLENATORI\p"
