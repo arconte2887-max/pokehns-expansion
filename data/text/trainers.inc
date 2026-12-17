@@ -4305,7 +4305,7 @@ Route129_Text_TishaPostBattle:
 
 Route129_Text_ClarenceIntro:
 	.string "Fare SURF non è facile come sembra,\n"
-	.string "non è vero?$"
+	.string "vero?$"
 
 Route129_Text_ClarenceDefeat:
 	.string "Vincere non è affatto facile.$"
@@ -4316,41 +4316,41 @@ Route129_Text_ClarencePostBattle:
 
 Route130_Text_RodneyIntro:
 	.string "Che sorpresa! Non mi aspettavo di\n"
-	.string "vedere un ALLENATORE in mare.\p"
-	.string "Direi che dovremmo lottare!$"
+	.string "incontrare un ALLENATORE in mare.\p"
+	.string "Credo che dovremmo lottare!$"
 
 Route130_Text_RodneyDefeat:
-	.string "Questo ragazzino è davvero forte…$"
+	.string "Questo ragazzino è davvero tosto…$"
 
 Route130_Text_RodneyPostBattle:
 	.string "Hai lo sguardo di chi ha affrontato\n"
-	.string "sfide difficili e ne è uscito vincitore.\l"
-	.string "Ti dona molto!$"
+	.string "dure prove e ne è uscito vincitore.\l"
+	.string "Ti dona!$"
 
 Route130_Text_KatieIntro:
 	.string "Nel profondo mare blu,\n"
-	.string "il mio cuore spezzato trova\l"
-	.string "conforto tra le onde.$"
+	.string "il mio cuore infranto trova conforto\l"
+	.string "tra le onde.$"
 
 Route130_Text_KatieDefeat:
 	.string "Come il vasto mare blu,\n"
 	.string "il mondo dei POKéMON nasconde\l"
-	.string "profondità incredibili.$"
+	.string "profondità inimmaginabili.$"
 
 Route130_Text_KatiePostBattle:
 	.string "I bambini di tutto il mondo sognano\n"
-	.string "di diventare un giorno\l"
-	.string "CAMPIONI POKéMON.$"
+	.string "di diventare un giorno CAMPIONI\l"
+	.string "della LEGA POKéMON.$"
 
 Route130_Text_SantiagoIntro:
-	.string "Galleggiare così in mare aperto…\n"
-	.string "È rilassante.$"
+	.string "Galleggiare in mare aperto così…\n"
+	.string "È davvero rilassante.$"
 
 Route130_Text_SantiagoDefeat:
 	.string "Avrei dovuto essere un po' meno rilassato!$"
 
 Route130_Text_SantiagoPostBattle:
-	.string "Nuotare e lottare in questo modo…\n"
+	.string "Nuotare e lottare così…\n"
 	.string "Sono un uomo felice…$"
 
 Route131_Text_RichardIntro:
@@ -4359,7 +4359,7 @@ Route131_Text_RichardIntro:
 
 Route131_Text_RichardDefeat:
 	.string "I POKéMON allevati dagli ALLENATORI\n"
-	.string "sono davvero forti…$"
+	.string "sono davvero fortissimi…$"
 
 Route131_Text_RichardPostBattle:
 	.string "Ans… ans…\n"
