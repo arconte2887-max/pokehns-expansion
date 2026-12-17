@@ -1,84 +1,84 @@
 Route102_Text_CalvinIntro:
-	.string "If you have POKéMON with you, then\n"
-	.string "you're an official POKéMON TRAINER!\l"
-	.string "You can't say no to my challenge!$"
+	.string "Se hai dei POKéMON con te,\n"
+	.string "sei un vero ALLENATORE POKéMON!\l"
+	.string "Non puoi rifiutare la mia sfida!$"
 
 Route102_Text_CalvinDefeated:
-	.string "Arrgh, I lost…\n"
-	.string "I should have trained mine more…$"
+	.string "Argh, ho perso…\n"
+	.string "Avrei dovuto allenarmi di più…$"
 
 Route102_Text_CalvinPostBattle:
-	.string "Listen, you. If you're strong,\n"
-	.string "you should have told me before!$"
+	.string "Ehi, tu. Se sei così forte,\n"
+	.string "potevi dirmelo prima!$"
 
 Route102_Text_CalvinRegister:
-	.string "I've been working hard at this since\n"
-	.string "I saw you before.\p"
-	.string "I'd like to battle you again, so can\n"
-	.string "you register me in your POKéNAV?$"
+	.string "Da quando ci siamo incontrati,\n"
+	.string "mi sono allenato duramente.\p"
+	.string "Vorrei lottare ancora con te.\n"
+	.string "Mi registri nel tuo POKéNAV?$"
 
 Route102_Text_CalvinRegisterShort:
-	.string "I'd like to battle you again, so can\n"
-	.string "you register me in your POKéNAV?$"
+	.string "Vorrei lottare ancora con te.\n"
+	.string "Mi registri nel tuo POKéNAV?$"
 
 Route102_Text_CalvinRematchIntro:
-	.string "Ever since I lost to you, I desperately\n"
-	.string "trained my POKéMON.\l"
-	.string "You can't say no to my challenge!$"
+	.string "Da quando ho perso contro di te,\n"
+	.string "ho allenato duramente i miei POKéMON.\l"
+	.string "Non puoi rifiutare la mia sfida!$"
 
 Route102_Text_CalvinRematchDefeated:
-	.string "Arrgh, I lost…\n"
-	.string "Is my training method not right?$"
+	.string "Argh, ho perso…\n"
+	.string "Il mio metodo di allenamento è sbagliato?$"
 
 Route102_Text_CalvinRematchPostBattle:
-	.string "If you're going to get stronger,\n"
-	.string "I'll get stronger, too.$"
+	.string "Se diventerai più forte,\n"
+	.string "lo diventerò anch'io.$"
 
 Route102_Text_AllenIntro:
-	.string "Did you just become a TRAINER?\n"
-	.string "We're both beginners!$"
+	.string "Hai appena iniziato a fare\n"
+	.string "l'ALLENATORE? Siamo entrambi principianti!$"
 
 Route102_Text_AllenDefeated:
-	.string "I called you because I thought\n"
-	.string "I could beat you…$"
+	.string "Ti ho sfidato perché pensavo\n"
+	.string "di poterti battere…$"
 
 Route102_Text_AllenPostBattle:
-	.string "I haven't won once yet…\n"
-	.string "I wish I would win soon…$"
+	.string "Non ho ancora vinto una sola lotta…\n"
+	.string "Spero di riuscirci presto…$"
 
 Route102_Text_RickIntro:
-	.string "Hahah! Our eyes met!\n"
-	.string "I'll take you on with my BUG POKéMON!$"
+	.string "Ahahah! I nostri sguardi si sono incrociati!\n"
+	.string "Ti sfiderò con i miei POKéMON COLEOTTERO!$"
 
 Route102_Text_RickDefeated:
-	.string "Ow! Down and out!$"
+	.string "Ahi! Sono fuori combattimento!$"
 
 Route102_Text_RickPostBattle:
-	.string "If you lock eyes with a TRAINER,\n"
-	.string "you have to challenge! It's a rule!$"
+	.string "Se incroci lo sguardo di un ALLENATORE,\n"
+	.string "devi sfidarlo! È una regola!$"
 
 Route102_Text_TianaIntro:
-	.string "I'm going to keep winning and aim\n"
-	.string "to be the best TRAINER.\p"
-	.string "Help me further my career!$"
+	.string "Continuerò a vincere per diventare\n"
+	.string "la migliore ALLENATRICE.\p"
+	.string "Aiutami a fare carriera!$"
 
 Route102_Text_TianaDefeated:
-	.string "I ended up furthering your career…$"
+	.string "Alla fine ho fatto fare carriera a te…$"
 
 Route102_Text_TianaPostBattle:
-	.string "To keep winning my way up, I see that\n"
-	.string "I have to catch more POKéMON.$"
+	.string "Per continuare a vincere, mi rendo conto\n"
+	.string "che devo catturare altri POKéMON.$"
 
 Route103_Text_DaisyIntro:
-	.string "Did you feel the tug of our\n"
-	.string "soul-soothing fragrance?$"
+	.string "Hai sentito il richiamo della nostra\n"
+	.string "fragranza che calma l'anima?$"
 
 Route103_Text_DaisyDefeated:
-	.string "You weren't led astray by our aroma…$"
+	.string "Il nostro aroma non ti ha tratto in inganno…$"
 
 Route103_Text_DaisyPostBattle:
-	.string "Aromatherapy is a form of mental\n"
-	.string "healing that works with fragrances.$"
+	.string "L'aromaterapia è una forma di cura\n"
+	.string "mentale basata sulle fragranze.$"
 
 Route103_Text_AmyIntro:
 	.string "AMY: I'm AMY.\n"
