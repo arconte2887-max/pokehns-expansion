@@ -397,207 +397,207 @@ Route104_Text_CindyRegister2:
 	.string "che ci lega.\p"
 	.string "Registriamoci a vicenda nei nostri\n"
 
-	.string "POKéNAVS.$"
+	.string "POKéNAV.$"
 
 Route104_Text_CindyRematchIntro:
-	.string "Hello, we meet again.\n"
-	.string "May I ask you for a battle?$"
+	.string "Ciao, ci incontriamo di nuovo.\n"
+	.string "Posso chiederti di combattere?$"
 
 Route104_Text_CindyRematchDefeat:
-	.string "Oh, my…\n"
-	.string "I did the best that I could…$"
+	.string "Oh, cielo…\n"
+	.string "Ho fatto del mio meglio…$"
 
 Route104_Text_CindyPostRematch:
-	.string "“Hello” is the beginning of “good-bye.”\n"
-	.string "I hope we meet again.$"
+	.string "«Ciao» è l'inizio di «addio».\n"
+	.string "Spero che ci incontreremo ancora.$"
 
 Route104_Text_DarianIntro:
-	.string "I fished up a tough-looking POKéMON!\p"
-	.string "It has this magical quality to it!\n"
-	.string "It surely looks tough, yes it does!$"
+	.string "Ho pescato un POKéMON dall'aspetto tosto!\p"
+	.string "Ha qualcosa di magico!\n"
+	.string "Sembra davvero forte, eccome!$"
 
 Route104_Text_DarianDefeat:
-	.string "What the…$"
+	.string "Ma che…$"
 
 Route104_Text_DarianPostBattle:
-	.string "Hey, MAGIKARP, you sure don't live up\n"
-	.string "to your name, do you?$"
+	.string "Ehi, MAGIKARP, non sei all'altezza\n"
+	.string "del tuo nome, vero?$"
 
 Route105_Text_FosterIntro:
-	.string "There's supposed to be a mystical\n"
-	.string "rock around here.\l"
-	.string "Do you know anything about it?$"
+	.string "Da queste parti dovrebbe esserci\n"
+	.string "una roccia mistica.\l"
+	.string "Ne sai qualcosa?$"
 
 Route105_Text_FosterDefeated:
-	.string "I was thinking too much about that\n"
-	.string "rock, while my POKéMON remained weak…$"
+	.string "Pensavo troppo a quella roccia,\n"
+	.string "mentre i miei POKéMON restavano deboli…$"
 
 Route105_Text_FosterPostBattle:
-	.string "I can spend hours and hours staring\n"
-	.string "at a nice rock without growing bored.$"
+	.string "Potrei passare ore e ore a fissare\n"
+	.string "una bella roccia senza annoiarmi.$"
 
 Route105_Text_LuisIntro:
-	.string "Whew! I was worried that a kid was\n"
-	.string "drowning when I saw you.\p"
-	.string "You seem to be okay, so what do you\n"
-	.string "say to a battle?$"
+	.string "Uff! Quando ti ho visto, temevo che\n"
+	.string "un bambino stesse annegando.\p"
+	.string "Sembra che tu stia bene. Che ne dici\n"
+	.string "di una lotta?$"
 
 Route105_Text_LuisDefeated:
 	.string "Glub… Glub…$"
 
 Route105_Text_LuisPostBattle:
-	.string "If you are drowning, the signal is to\n"
-	.string "wave one arm toward the beach.$"
+	.string "Se stai annegando, il segnale è\n"
+	.string "agitare un braccio verso la spiaggia.$"
 
 Route105_Text_DominikIntro:
-	.string "Swimming the deep blue sea…\n"
-	.string "It feels the greatest!$"
+	.string "Nuotare nel mare blu profondo…\n"
+	.string "È una sensazione fantastica!$"
 
 Route105_Text_DominikDefeated:
-	.string "I lost…\n"
-	.string "Now I'm feeling blue…$"
+	.string "Ho perso…\n"
+	.string "Ora mi sento giù di morale…$"
 
 Route105_Text_DominikPostBattle:
-	.string "Why is the sea blue?\p"
-	.string "I learned about that at the MUSEUM in\n"
-	.string "SLATEPORT, but I forgot.$"
+	.string "Perché il mare è blu?\p"
+	.string "L'ho imparato al MUSEO di PORTO SELVEPOLI,\n"
+	.string "ma l'ho dimenticato.$"
 
 Route105_Text_BeverlyIntro:
-	.string "My body feels lighter in the water.\n"
-	.string "It's as if I've gotten slimmer!$"
+	.string "In acqua il mio corpo sembra più leggero.\n"
+	.string "È come se fossi dimagrita!$"
 
 Route105_Text_BeverlyDefeated:
-	.string "I'm floating…$"
+	.string "Sto galleggiando…$"
 
 Route105_Text_PostBattle:
-	.string "Your body weight is reduced to just\n"
-	.string "one tenth in the water.\p"
-	.string "That would make me…\n"
-	.string "Whoops! I'm not telling you my weight!$"
+	.string "In acqua il peso del corpo si riduce\n"
+	.string "a un decimo.\p"
+	.string "Allora io peserei…\n"
+	.string "Ops! Non ti dirò quanto peso!$"
 
 Route105_Text_ImaniIntro:
-	.string "The blue, blue sky…\n"
-	.string "The vast sea…\l"
-	.string "It's so peaceful…$"
+	.string "Il cielo azzurro, azzurro…\n"
+	.string "Il vasto mare…\l"
+	.string "Che pace…$"
 
 Route105_Text_ImaniDefeated:
-	.string "I lost while I was lounging!$"
+	.string "Ho perso mentre me ne stavo rilassata!$"
 
 Route105_Text_ImaniPostBattle:
-	.string "I want to be told I'm relaxing to be\n"
-	.string "with. Giggle.$"
+	.string "Vorrei che mi dicessero che è piacevole\n"
+	.string "stare in mia compagnia. Ih ih.$"
 
 Route105_Text_AndresIntro:
-	.string "I'm convinced that the sea keeps\n"
-	.string "secrets from us.$"
+	.string "Sono convinto che il mare custodisca\n"
+	.string "segreti che ancora non conosciamo.$"
 
 Route105_Text_AndresDefeated:
-	.string "Yes…\n"
-	.string "I am no good at battling…$"
+	.string "Sì…\n"
+	.string "Non sono proprio bravo a lottare…$"
 
 Route105_Text_AndresPostBattle:
-	.string "I'm sure there are many secrets to be\n"
-	.string "discovered in the world's seas.\p"
-	.string "I mean to find them all!$"
+	.string "Sono certo che nei mari del mondo\n"
+	.string "ci siano tanti segreti da scoprire.\p"
+	.string "Voglio trovarli tutti!$"
 
 Route105_Text_AndresRegister:
-	.string "Huh? I'm so weak, but you're willing\n"
-	.string "to register me in your POKéNAV?$"
+	.string "Eh? Sono così debole, eppure vuoi\n"
+	.string "registrarmi nel tuo POKéNAV?$"
 
 Route105_Text_AndresRematchIntro:
-	.string "I've told you that I'm weak…\n"
-	.string "Are you sure you want to do this?$"
+	.string "Ti ho detto che sono debole…\n"
+	.string "Sei sicuro di volerlo fare?$"
 
 Route105_Text_AndresRematchDefeated:
-	.string "Yes…\n"
-	.string "I didn't think I could win.$"
+	.string "Sì…\n"
+	.string "Non pensavo proprio di poter vincere.$"
 
 Route105_Text_AndresRematchPostBattle:
-	.string "I may be weak at battling, but my\n"
-	.string "drive to explore can't be bested.\p"
-	.string "I will travel the seas all around\n"
-	.string "the world!$"
+	.string "Forse non sono bravo a lottare, ma\n"
+	.string "nessuno può battere la mia voglia di esplorare.\p"
+	.string "Viaggerò per tutti i mari\n"
+	.string "del mondo!$"
 
 Route105_Text_JosueIntro:
-	.string "I'm exhausted from swimming.\n"
-	.string "I'm just not used to it.\p"
-	.string "I need a battle for a change of pace!$"
+	.string "Sono esausto dopo aver nuotato.\n"
+	.string "Non ci sono proprio abituato.\p"
+	.string "Mi serve una lotta per cambiare ritmo!$"
 
 Route105_Text_JosueDefeated:
-	.string "I lost because I battled at sea.$"
+	.string "Ho perso perché ho combattuto in mare.$"
 
 Route105_Text_JosuePostBattle:
-	.string "Yeah, for me, the sky is a much better\n"
-	.string "match than the sea.$"
+	.string "Già, per me il cielo è molto meglio\n"
+	.string "del mare.$"
 
 Route106_Text_ElliotIntro:
-	.string "Which do you prefer, fishing in the\n"
-	.string "sea or a stream?$"
+	.string "Cosa preferisci: pescare in mare\n"
+	.string "o in un torrente?$"
 
 Route106_Text_ElliotDefeated:
-	.string "Like in deep-sea fishing, I lost\n"
-	.string "spectacularly!$"
+	.string "Come nella pesca d'altura, ho subito\n"
+	.string "una sconfitta clamorosa!$"
 
 Route106_Text_ElliotPostBattle:
-	.string "Fishing is the greatest whether it's\n"
-	.string "in the sea or a stream.\l"
-	.string "You agree with me, right?$"
+	.string "Pescare è fantastico, sia in mare\n"
+	.string "sia in un torrente.\l"
+	.string "Sei d'accordo con me?$"
 
 Route106_Text_ElliotRegister:
-	.string "Fishing's great, but so is battling.\n"
-	.string "If you don't mind, can we meet again?$"
+	.string "La pesca è fantastica, ma anche le lotte.\n"
+	.string "Se non ti dispiace, possiamo rivederci?$"
 
 Route106_Text_ElliotRematchIntro:
-	.string "I caught a bunch of POKéMON fishing.\n"
-	.string "I'll show you an impressive battle!$"
+	.string "Ho pescato un sacco di POKéMON.\n"
+	.string "Ti mostrerò una lotta impressionante!$"
 
 Route106_Text_ElliotRematchDefeated:
-	.string "I lost again spectacularly!$"
+	.string "Ho perso di nuovo in modo clamoroso!$"
 
 Route106_Text_ElliotRematchPostBattle:
-	.string "Win or lose, POKéMON are the greatest!\n"
-	.string "You agree with me, right?$"
+	.string "Che si vinca o si perda, i POKéMON\n"
+	.string "sono fantastici! Sei d'accordo?$"
 
 Route106_Text_NedIntro:
-	.string "What do people do if they need to go\n"
-	.string "to a washroom?\p"
-	.string "What if my ROD hooks a big one while\n"
-	.string "I'm in the washroom? I just can't go…$"
+	.string "Che cosa si fa quando si deve andare\n"
+	.string "in bagno?\p"
+	.string "E se il mio AMO abbocca a un pesce enorme\n"
+	.string "mentre sono in bagno? Non posso andarci…$"
 
 Route106_Text_NedDefeated:
-	.string "I lost because I'm trying to not go\n"
-	.string "to the washroom…$"
+	.string "Ho perso perché sto cercando\n"
+	.string "di trattenermi…$"
 
 Route106_Text_NedPostBattle:
-	.string "Oh, no! I've got this feeling I'll hook\n"
-	.string "a big one!$"
+	.string "Oh, no! Ho la sensazione che\n"
+	.string "abboccherà un pesce enorme!$"
 
 Route106_Text_DouglasIntro:
-	.string "Hahahah! I'm a lousy runner, but in\n"
-	.string "the water you can't catch me!$"
+	.string "Ahahah! Sono un pessimo corridore, ma\n"
+	.string "in acqua non riuscirai a prendermi!$"
 
 Route106_Text_DouglasDefeated:
-	.string "I give up!$"
+	.string "Mi arrendo!$"
 
 Route106_Text_DouglasPostBattle:
-	.string "I wouldn't lose in a swim race…$"
+	.string "In una gara di nuoto non perderei…$"
 
 Route106_Text_KylaIntro:
-	.string "The sea is my backyard. I'm not going\n"
-	.string "to take it easy because you're a kid!$"
+	.string "Il mare è il mio giardino. Non mi\n"
+	.string "tratterrò solo perché sei un bambino!$"
 
 Route106_Text_KylaDefeated:
-	.string "Did you take it easy on me by any\n"
-	.string "chance?$"
+	.string "Per caso non hai fatto sul serio con me?$"
 
 Route106_Text_KylaPostBattle:
-	.string "Drifting along with the waves…\n"
-	.string "I love it! Why don't you give it a try?$"
+	.string "Lasciarmi trasportare dalle onde…\n"
+	.string "Lo adoro! Perché non provi anche tu?$"
 
 Route107_Text_DarrinIntro:
-	.string "Yawn…\p"
-	.string "I must have drifted off to sleep while\n"
-	.string "I was drifting in the waves.$"
+	.string "Sbadiglio…\p"
+	.string "Devo essermi addormentato mentre\n"
+	.string "mi lasciavo trasportare dalle onde.$"
+
 
 Route107_Text_DarrinDefeated:
 	.string "Ahaha, I lost…\n"
