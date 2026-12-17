@@ -1,49 +1,48 @@
 EventTicket_Text_ShowOldSeaMap:
-	.string "The ferry to SLATEPORT is…\p"
-	.string "I beg your pardon?\n"
-	.string "Can we sail to this place on the map?\p"
-	.string "I know someone who will help you better.\n"
-	.string "Please wait.$"
+	.string "Il traghetto per PORTO SELCEPOLI…\p"
+	.string "Come, prego?\n"
+	.string "Possiamo raggiungere il luogo segnato sulla mappa?\p"
+	.string "Conosco qualcuno che potrà aiutarti meglio.\n"
+	.string "Attendi.$"
 
 EventTicket_Text_ThatPass:
-	.string "The ferry to SLATEPORT is…\p"
+	.string "Il traghetto per PORTO SELCEPOLI…\p"
 	.string "Oh?\n"
-	.string "That PASS…$"
+	.string "Quel BIGLIETTO…$"
 
 EventTicket_Text_ShowEonTicket:
-	.string "Aye, mate, are you the one who brought\n"
-	.string "that mighty odd PASS?\p"
-	.string "I'll tell you, you're trying to reach a\n"
-	.string "tiny spit of an island far in the south.\p"
-	.string "There's no telling what we'll encounter\n"
-	.string "once we reach there, aye.\l"
-	.string "That shivers my timbers!\p"
-	.string "All aboard!$"
+	.string "Ehi, amico! Sei tu che hai portato\n"
+	.string "quel biglietto così insolito?\p"
+	.string "Vuoi raggiungere un'isoletta sperduta\n"
+	.string "molto a sud, vero?\p"
+	.string "Chissà cosa incontreremo una volta\n"
+	.string "arrivati! Mi vengono i brividi!\p"
+	.string "Tutti a bordo!$"
 
 #if IS_HNS
 EventTicket_Text_SouthernIslandSailBack:
-	.string "Aye, mate, there's nothing here to\n"
-	.string "see or do on this forgettable island.\p"
-	.string "What say we sail back to OLIVINE?$"
+	.string "Ehi, amico! Su quest'isola sperduta\n"
+	.string "non c'è proprio niente da vedere o fare.\p"
+	.string "Che ne dici di tornare a OLIVINOPOLI?$"
 #else
 EventTicket_Text_SouthernIslandSailBack:
-	.string "Aye, mate, there's nothing here to\n"
-	.string "see or do on this forgettable island.\p"
-	.string "What say we sail back to LILYCOVE?$"
+	.string "Ehi, amico! Su quest'isola sperduta\n"
+	.string "non c'è proprio niente da vedere o fare.\p"
+	.string "Che ne dici di tornare a PORTOVECCHIO?$"
 #endif 
 
 
 EventTicket_Text_SailHome:
-	.string "Aye, right, then!\n"
-	.string "Sail home we will!$"
+	.string "D'accordo, allora!\n"
+	.string "Si torna a casa!$"
 
 EventTicket_Text_AsYouLike:
-	.string "Aye, right, as you like, then.$"
+	.string "Va bene, come preferisci.$"
 
 SouthernIsland_Interior_Text_Sign:
-	.string "“All dreams are but another reality.\n"
-	.string "Never forget…”$"
+	.string "«Tutti i sogni sono un'altra realtà.\n"
+	.string "Non dimenticarlo mai…»$"
 
 SouthernIsland_Exterior_Text_Sign:
-	.string "“Those whose memories fade seek to\n"
-	.string "carve them in their hearts…”$"
+	.string "«Chi teme di perdere i ricordi cerca\n"
+	.string "di scolpirli nel proprio cuore…»$
