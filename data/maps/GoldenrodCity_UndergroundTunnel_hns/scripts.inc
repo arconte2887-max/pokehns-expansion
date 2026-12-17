@@ -111,17 +111,17 @@ GoldenrodCity_UndergroundTunnel_Movement_Kimono_Leave2:
 
 
 GoldenrodCity_UndergroundTunnel_Text_Kimono1:
-	.string "Team Rocket members in black suits\n"
-	.string "have been running around...\p"
-	.string "I was wondering what was going on.\n"
-	.string "So, you took on Team Rocket?\l"
-	.string "You are impressive!\p"
-	.string "You may be able to face the\n"
-	.string "legendary POKé...$"
+	.string "Alcuni membri del TEAM ROCKET in abito nero\n"
+	.string "si aggiravano da queste parti...\p"
+	.string "Mi chiedevo che cosa stesse succedendo.\n"
+	.string "Quindi hai affrontato il TEAM ROCKET?\l"
+	.string "Sei impressionante!\p"
+	.string "Forse potrai affrontare i\n"
+	.string "POKéMON leggendari...$"
 
 GoldenrodCity_UndergroundTunnel_Text_Kimono2:
-	.string "Hahaha! Never mind.\n"
-	.string "I must go now.$"
+	.string "Ahahaha! Lascia perdere.\n"
+	.string "Ora devo andare.$"
 
 GoldenrodUnderground_EventScript_Eric::
 	trainerbattle_single TRAINER_ERIC_HNS, GoldenrodUnderground_Text_SupernerdEricSeen, GoldenrodUnderground_Text_SupernerdEricBeaten
@@ -321,127 +321,127 @@ GoldenrodCity_UndergroundTunnel_EventScript_Item_Antidote::
 
 
 GoldenrodUnderground_Text_YoungerBrotherOffer:
-    .string "Welcome to the POKéMON SALON!\p"
-    .string "I'm the younger and less expensive\n"
-    .string "of the two HAIRCUT BROTHERS.\p"
-    .string "I'll spiff up your POKéMON for just\n"
+    .string "Benvenuto al SALONE POKéMON!\p"
+    .string "Sono il più giovane e il meno costoso\n"
+    .string "dei due FRATELLI PARRUCCHIERI.\p"
+    .string "Renderò il tuo POKéMON elegantissimo per soli\n"
     .string "¥300.\p"
-    .string "So? How about it?$"
+    .string "Allora? Che ne dici?$"
 
 GoldenrodUnderground_Text_YoungerBrotherAskWhich:
-    .string "OK, which POKéMON should I do?$"
+    .string "Bene, di quale POKéMON mi occupo?$"
 
 GoldenrodUnderground_Text_YoungerBrotherLookCool:
-    .string "OK! I'll make it look cool!$"
+    .string "Bene! Lo renderò bellissimo!$"
 
 GoldenrodUnderground_Text_YoungerBrotherAllDone:
-    .string "There we go! All done!$"
+    .string "Ecco fatto! Finito!$"
 
 GoldenrodUnderground_Text_YoungerBrotherDisappointed:
-    .string "No? How disappointing!$"
+    .string "No? Che delusione!$"
 
 GoldenrodUnderground_Text_YoungerBrotherShortOnFunds:
-    .string "You're a little short on funds.$"
+    .string "Ti mancano un po' di soldi.$"
 
 GoldenrodUnderground_Text_YoungerBrotherOnePerDay:
-    .string "I can do only one haircut a day.\p"
-    .string "Sorry, but I'm all done for today.$"
+    .string "Posso fare un solo taglio al giorno.\p"
+    .string "Mi dispiace, per oggi ho finito.$"
 
 
 
 GoldenrodUnderground_Text_OlderBrotherOffer:
-    .string "Welcome!\p"
-    .string "I run the POKéMON SALON!\p"
-    .string "I'm the older and better of the two\n"
-    .string "HAIRCUT BROTHERS.\p"
-    .string "I can make your POKéMON beautiful\n"
-    .string "for just ¥500.\p"
-    .string "Would you like me to do that?$"
+    .string "Benvenuto!\p"
+    .string "Gestisco il SALONE POKéMON!\p"
+    .string "Sono il più anziano e il più bravo dei due\n"
+    .string "FRATELLI PARRUCCHIERI.\p"
+    .string "Posso rendere bellissimo il tuo POKéMON\n"
+    .string "per soli ¥500.\p"
+    .string "Vuoi che lo faccia?$"
 
 GoldenrodUnderground_Text_OlderBrotherAskWhich:
-    .string "Which POKéMON should I work on?$"
+    .string "Di quale POKéMON mi devo occupare?$"
 
 GoldenrodUnderground_Text_OlderBrotherWatchItBeautiful:
-    .string "OK! Watch it become beautiful!$"
+    .string "Bene! Guarda come diventa bellissimo!$"
 
 GoldenrodUnderground_Text_OlderBrotherAllDone:
-    .string "There! All done!$"
+    .string "Ecco! Fatto!$"
 
 GoldenrodUnderground_Text_OlderBrotherThatsAShame:
-    .string "Is that right? That's a shame!$"
+    .string "Davvero? Che peccato!$"
 
 GoldenrodUnderground_Text_OlderBrotherNeedMoreMoney:
-    .string "You'll need more money than that.$"
+    .string "Ti servono più soldi.$"
 
 GoldenrodUnderground_Text_OlderBrotherOnePerDay:
-    .string "I do only one haircut a day.\n"
-    .string "I'm done for today.$"
+    .string "Faccio un solo taglio al giorno.\n"
+    .string "Per oggi ho finito.$"
 
 GoldenrodUnderground_Text_SupernerdEricSeen:
-    .string "I got booted out of the GAME CORNER.\p"
-    .string "I was trying to cheat using my\n"
+    .string "Mi hanno cacciato dalla SALA GIOCHI.\p"
+    .string "Stavo cercando di barare usando il mio\n"
     .string "POKéMON…$"
 
 GoldenrodUnderground_Text_SupernerdEricBeaten:
-    .string "…Grumble…$"
+    .string "…Brontolo…$"
 
 GoldenrodUnderground_Text_SupernerdEricAfterBattle:
-    .string "I guess I have to do things fair and\n"
-    .string "square…$"
+    .string "Immagino che dovrò comportarmi in modo corretto e\n"
+    .string "onesto…$"
 
 GoldenrodUnderground_Text_SupernerdTeruSeen:
-    .string "Do you consider type alignments in\n"
-    .string "battle?\p"
-    .string "If you know your type advantages,\n"
-    .string "you'll do better in battle.$"
+    .string "Tieni conto dei tipi durante le\n"
+    .string "lotte?\p"
+    .string "Se conosci i vantaggi dei tipi,\n"
+    .string "lotterai meglio.$"
 
 GoldenrodUnderground_Text_SupernerdTeruBeaten:
-    .string "Ow, ow, ow!$"
+    .string "Ahi, ahi, ahi!$"
 
 GoldenrodUnderground_Text_SupernerdTeruAfterBattle:
-    .string "I know my POKéMON type alignments.\p"
-    .string "But I only use one type of POKéMON.$"
+    .string "Conosco le affinità di tipo dei miei raro.\p"
+    .string "Ma uso soltanto POKéMON di un tipo.$"
 
 GoldenrodUnderground_Text_PokemaniacIssacSeen:
-    .string "My POKéMON just got a haircut!\p"
-    .string "I'll show you how strong it is!$"
+    .string "Il mio POKéMON ha appena fatto un taglio di capelli!\p"
+    .string "Ti mostrerò quanto è forte!$"
 
 GoldenrodUnderground_Text_PokemaniacIssacBeaten:
     .string "Aiyeeee!$"
 
 GoldenrodUnderground_Text_PokemaniacIssacAfterBattle:
-    .string "Your POKéMON will like you more if\n"
-    .string "you give them haircuts.$"
+    .string "I tuoi POKéMON ti vorranno più bene se\n"
+    .string "farai loro un taglio di capelli.$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldSeen:
-    .string "I think you have some rare POKéMON\n"
-    .string "with you.\p"
-    .string "Let me see them!$"
+    .string "Credo che tu abbia con te alcuni POKéMON rari\n"
+    .string ".\p"
+    .string "Fammi vederli!$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldBeaten:
-    .string "Gaah! I lost! That makes me mad!$"
+    .string "Gaaah! Ho perso! Mi fa arrabbiare!$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldAfterBattle:
-	.string "When I was walking near the BIKE\n"
-	.string "SHOP last night, I felt like I was\l"
-	.string "being watched from the rooftops...$"
+	.string "Quando camminavo vicino al NEGOZIO DI\n"
+	.string "BICICLETTE ieri sera, mi è sembrato di essere\l"
+	.string "osservato dai tetti...$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldAfterBattleOld:
-    .string "Are you making a POKéDEX? Here's a\n"
-    .string "hot tip.\p"
-    .string "The HIKER on ROUTE 33, ANTHONY, is a\n"
-    .string "good guy.\p"
-    .string "He'll phone you if he sees any rare\n"
-    .string "POKéMON.$"
+    .string "Stai completando il POKéDEX? Ecco un\n"
+    .string "consiglio utile.\p"
+    .string "L'ESCURSIONISTA ANTHONY del PERCORSO 33 è un\n"
+    .string "bravo ragazzo.\p"
+    .string "Ti chiamerà se vedrà qualche POKéMON\n"
+    .string "raro.$"
 
 GoldenrodUnderground_Text_DoorsLocked:
-    .string "The door's locked…$"
+    .string "La porta è chiusa…$"
 
 GoldenrodUnderground_Text_DoorIsOpen:
-    .string "The door is open.$"
+    .string "La porta è aperta.$"
 
 GoldenrodUnderground_Text_KeyOpenedDoor:
-    .string "The BASEMENT KEY opened the door.$"
+    .string "La CHIAVE SOTTERRANEO ha aperto la porta.$"
 
 GoldenrodUnderground_Text_NoEntry:
-    .string "NO ENTRY BEYOND THIS POINT$"
+    .string "VIETATO L'ACCESSO OLTRE QUESTO PUNTO$"
