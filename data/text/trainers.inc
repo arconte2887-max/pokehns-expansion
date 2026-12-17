@@ -3450,138 +3450,137 @@ Route123_Text_YukiPostBattle:
 	.string "We've never lost before.$"
 
 Route123_Text_YukiNotEnoughMons:
-	.string "YUKI: It's no fun to battle if you\n"
-	.string "don't have two POKéMON.$"
+	.string "YUKI: Non è divertente lottare se non\n"
+	.string "hai due POKéMON.$"
 
 Route123_Text_KindraIntro:
-	.string "MT. PYRE…\n"
-	.string "Where the spirits of POKéMON sleep…\l"
-	.string "Will your POKéMON sleep?$"
+	.string "IL MONTE PIRA…\n"
+	.string "Dove riposano gli spiriti dei POKéMON…\l"
+	.string "Anche i tuoi POKéMON dormiranno?$"
 
 Route123_Text_KindraDefeat:
-	.string "Overflowing with vitality…$"
+	.string "Traboccante di vitalità…$"
 
 Route123_Text_KindraPostBattle:
-	.string "MT. PYRE…\n"
-	.string "Where the spirits of POKéMON sleep…\p"
-	.string "It must overflow with a power that\n"
-	.string "soothes spirits…$"
+	.string "IL MONTE PIRA…\n"
+	.string "Dove riposano gli spiriti dei POKéMON…\p"
+	.string "Deve essere permeato da un potere\n"
+	.string "capace di placare gli spiriti…$"
 
 Route123_Text_FernandoIntro:
-	.string "I'll turn your lights out while\n"
-	.string "I rip through this tune!$"
+	.string "Ti farò perdere la testa mentre\n"
+	.string "scateno questa melodia!$"
 
 Route123_Text_FernandoDefeat:
-	.string "Hey, hold it!\n"
-	.string "I was still playing the intro!$"
+	.string "Ehi, aspetta!\n"
+	.string "Stavo ancora suonando l'introduzione!$"
 
 Route123_Text_FernandoPostBattle:
-	.string "You're rock steady.\n"
-	.string "I'd like to write a tune about you.$"
+	.string "Hai un ritmo davvero solido.\n"
+	.string "Vorrei scrivere una canzone su di te.$"
 
 Route123_Text_FernandoRegister:
-	.string "The next time, lend your ears to\n"
-	.string "the full tune, will you?$"
+	.string "La prossima volta ascolta\n"
+	.string "la canzone fino alla fine, d'accordo?$"
 
 Route123_Text_FernandoRematchIntro:
-	.string "Today's the day I'm going to do it!\n"
-	.string "I'll turn out your lights before\l"
-	.string "I finish singing my song!$"
+	.string "Oggi è il grande giorno!\n"
+	.string "Ti farò perdere la testa prima ancora\l"
+	.string "di finire la mia canzone!$"
 
 Route123_Text_FernandoRematchDefeat:
-	.string "Hey, hold it!\n"
-	.string "I haven't even hit the chorus!$"
+	.string "Ehi, aspetta!\n"
+	.string "Non sono nemmeno arrivato al ritornello!$"
 
 Route123_Text_FernandoPostRematch:
-	.string "I thought you'd be so enthralled\n"
-	.string "by my tune, you'd lose.$"
+	.string "Pensavo che la mia melodia ti avrebbe\n"
+	.string "talmente conquistato da farti perdere.$"
 
 Route123_Text_DavisIntro:
-	.string "This is my awesome BUG POKéMON!\n"
-	.string "My big brother got it for me.$"
+	.string "Questo è il mio fantastico POKéMON\n"
+	.string "COLEOTTERO! Me l'ha regalato mio fratello.$"
 
 Route123_Text_DavisDefeat:
-	.string "Waaaah!\n"
-	.string "You meanie!$"
+	.string "Uaaah!\n"
+	.string "Sei cattivissimo!$"
 
 Route123_Text_DavisPostBattle:
-	.string "Don't tell my brother I lost.\n"
-	.string "You have to keep it a secret!$"
+	.string "Non dire a mio fratello che ho perso.\n"
+	.string "Deve restare un segreto!$"
 
 Route123_Text_JazmynIntro:
-	.string "My confidence will get a boost by\n"
-	.string "beating someone obviously strong!$"
+	.string "La mia sicurezza aumenterà se riuscirò\n"
+	.string "a battere qualcuno che sembra forte!$"
 
 Route123_Text_JazmynDefeat:
-	.string "There goes my confidence…$"
+	.string "Addio alla mia sicurezza…$"
 
 Route123_Text_JazmynPostBattle:
-	.string "They say that you can't judge a person\n"
-	.string "by their appearance.\p"
-	.string "But often, their looks don't lie…$"
+	.string "Dicono che non si possa giudicare\n"
+	.string "una persona dall'aspetto.\p"
+	.string "Ma spesso l'apparenza non inganna…$"
 
 Route123_Text_FrederickIntro:
-	.string "Hello, child!\n"
-	.string "Can you spare some time?$"
+	.string "Salve, giovanotto!\n"
+	.string "Hai un momento da dedicarmi?$"
 
 Route123_Text_FrederickDefeat:
-	.string "Ah, a mighty capable child!\n"
-	.string "Let me contribute to your allowance.$"
+	.string "Ah, un giovane davvero capace!\n"
+	.string "Lascia che contribuisca alla tua paghetta.$"
 
 Route123_Text_FrederickPostBattle:
-	.string "Contribute to your allowance?\n"
-	.string "Wasn't the prize money enough?$"
+	.string "Un contributo alla tua paghetta?\n"
+	.string "Non bastava il premio in denaro?$"
 
 Route123_Text_AlbertoIntro:
-	.string "I have to tell you, BIRD POKéMON\n"
-	.string "are my obsession!\p"
-	.string "Birds are cool!\n"
-	.string "They're the best!$"
+	.string "Devo dirtelo: i POKéMON UCCELLO\n"
+	.string "sono la mia ossessione!\p"
+	.string "Gli uccelli sono fantastici!\n"
+	.string "Sono i migliori!$"
 
 Route123_Text_AlbertoDefeat:
-	.string "Even in defeat, BIRD POKéMON are cool!$"
+	.string "Anche da sconfitto, so che i POKéMON UCCELLO sono fantastici!$"
 
 Route123_Text_AlbertoPostBattle:
-	.string "I gather BIRD POKéMON feathers that\n"
-	.string "scatter during battles.\p"
-	.string "I'm going to make a hat with\n"
-	.string "BIRD POKéMON feathers.$"
+	.string "Raccolgo le piume dei POKéMON UCCELLO\n"
+	.string "che si spargono durante le lotte.\p"
+	.string "Voglio farmi un cappello con le piume\n"
+	.string "dei POKéMON UCCELLO.$"
 
 Route123_Text_EdIntro:
-	.string "When there are no TRAINERS around,\n"
-	.string "I let my POKéMON battle each other.\l"
-	.string "I watch them.$"
+	.string "Quando non ci sono ALLENATORI in giro,\n"
+	.string "faccio lottare i miei POKéMON tra loro.\l"
+	.string "E li osservo.$"
 
 Route123_Text_EdDefeat:
-	.string "I kind of like your POKéMON.$"
+	.string "Devo ammettere che i tuoi POKéMON mi piacciono.$"
 
 Route123_Text_EdPostBattle:
-	.string "Hehe, I'm swiping your battling ideas!\n"
-	.string "I think they'll make me better.$"
+	.string "Eheh, ti ruberò qualche idea per le lotte!\n"
+	.string "Credo che mi renderanno più bravo.$"
 
 Route123_Text_JonasIntro:
-	.string "I lay in ambush, and a TRAINER has\n"
-	.string "landed in my trap!$"
+	.string "Sono in agguato e un ALLENATORE\n"
+	.string "è finito dritto nella mia trappola!$"
 
 Route123_Text_JonasDefeat:
-	.string "If you don't lose, how am I supposed\n"
-	.string "to have fun playing ninja?$"
+	.string "Se non perdi, come faccio a divertirmi\n"
+	.string "a giocare al ninja?$"
 
 Route123_Text_JonasPostBattle:
-	.string "I'm going to ambush a weaker-looking\n"
-	.string "TRAINER next time.$"
+	.string "La prossima volta tenderò un'imboscata\n"
+	.string "a un ALLENATORE dall'aria più debole.$"
 
 Route123_Text_KayleyIntro:
-	.string "I just bought this parasol.\n"
-	.string "My cuteness should be up by a third!$"
+	.string "Ho appena comprato questo parasole.\n"
+	.string "Ora sono più carina di un terzo!$"
 
 Route123_Text_KayleyDefeat:
-	.string "You're better than me by about\n"
-	.string "five times!$"
+	.string "Sei circa cinque volte più bravo di me!$"
 
 Route123_Text_KayleyPostBattle:
-	.string "Using accessories effectively is\n"
-	.string "the secret behind fashion appeal.$"
+	.string "Usare gli accessori nel modo giusto\n"
+	.string "è il segreto per essere alla moda.$"
 
 Route124_Text_SpencerIntro:
 	.string "Hey, are you lost at sea?\p"
