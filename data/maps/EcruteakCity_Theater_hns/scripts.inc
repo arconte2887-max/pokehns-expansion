@@ -106,8 +106,8 @@ EcruteakCity_Theater_Movement_KimonoGirlMoveBack:
 	step_end
 
 EcruteakCity_Theater_Text_Rocket1:
-	.string "ROCKET: Smettila di ballare in modo così serio\n"
-	.string "! Fammi vedere qualcosa come\l"
+	.string "ROCKET: Smettila di ballare in modo così serio!\n"
+	.string "Fammi vedere qualcosa come\l"
 	.string "una danza hula!$"
 
 EcruteakCity_Theater_Text_KimonoRocket1:
@@ -1072,7 +1072,7 @@ EcruteakCity_Theater_Text_ZukiAfterAll:
 	.string "Grazie per il tuo aiuto\n"
 	.string "dell'altro giorno.\p"
 	.string "Hai dimostrato che il legame tra\n"
-	.string "people can grow con i POKéMON...\p"
+	.string "le persone possono rafforzarsi grazie ai POKéMON...\p"
 	.string "Apprezziamo il modo in cui hai soddisfatto\n"
 	.string "le nostre aspettative, {PLAYER}!\p"
 	.string "Se hai imparato qualcosa da\n"
@@ -1081,5 +1081,5 @@ EcruteakCity_Theater_Text_ZukiAfterAll:
 
 EcruteakCity_Theater_Text_KimonoGirlsBeforeBattle:
 	.string "Parla con ZUKI, al centro,\n"
-	.string "when you are pronto.$"
+	.string "quando sei pronto.$"
 
