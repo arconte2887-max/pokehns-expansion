@@ -627,70 +627,70 @@ Route21_North_Text_IanRematchIntro::
 	.string "Aiutami a rimetterla in riga!$"
 
 Route25_Text_JoeyRematchIntro::
-	.string "I won't lose while I'm here!$"
+	.string "Finché sono qui, non perderò!$"
 
 Route25_Text_DanRematchIntro::
-	.string "Dad took me to a great party on\n"
-	.string "the S.S. ANNE at VERMILION CITY.$"
+	.string "Papà mi ha portato a una festa\n"
+	.string "fantastica sulla M/N ANNA, ad ARANCIOPOLI.$"
 
 Route25_Text_FlintRematchIntro::
-	.string "I'm a cool guy.\n"
-	.string "I've got a girlfriend!\p"
-	.string "I'll show her how cool I am for\n"
-	.string "sure this time!$"
+	.string "Sono un tipo in gamba.\n"
+	.string "Ho una ragazza!\p"
+	.string "Stavolta le mostrerò quanto\n"
+	.string "sono fantastico!$"
 
 Route25_Text_KelseyRematchIntro::
-	.string "Hi!\n"
-	.string "My boyfriend is cool!\l"
-	.string "My conditioning's good today!$"
+	.string "Ciao!\n"
+	.string "Il mio ragazzo è fantastico!\l"
+	.string "Oggi sono in gran forma!$"
 
 Route25_Text_ChadRematchIntro::
-	.string "I had this feeling…\n"
-	.string "I knew I had to battle you again!$"
+	.string "Avevo una sensazione…\n"
+	.string "Sapevo che avrei dovuto lottare ancora con te!$"
 
 Route25_Text_HaleyRematchIntro::
-	.string "My friend has many cute POKéMON.\n"
-	.string "I'm so jealous!$"
+	.string "La mia amica ha tanti POKéMON carini.\n"
+	.string "Sono così invidiosa!$"
 
 Route25_Text_FranklinRematchIntro::
-	.string "I just trained up on MT. MOON,\n"
-	.string "but I've still got gas in the tank!$"
+	.string "Mi sono allenato sul MONTE LUNA,\n"
+	.string "ma ho ancora energie da vendere!$"
 
 Route25_Text_NobRematchIntro::
-	.string "A POKéMANIAC lives on the cape.\n"
-	.string "Have you seen his collection?$"
+	.string "Sul promontorio vive un POKéMANIACO.\n"
+	.string "Hai visto la sua collezione?$"
 
 Route25_Text_WayneRematchIntro::
-	.string "You're going to see BILL again?\n"
-	.string "First, we battle!$"
+	.string "Vai di nuovo da BILL?\n"
+	.string "Prima, però, lottiamo!$"
 
 Route24_Text_ShaneRematchIntro::
-	.string "I saw your feat from the grass!$"
+	.string "Ho visto la tua impresa dall'erba!$"
 
 Route24_Text_EthanRematchIntro::
-	.string "Okay!\n"
-	.string "I'll stomp you!$"
+	.string "Va bene!\n"
+	.string "Ti straccerò!$"
 
 Route24_Text_ReliRematchIntro::
-	.string "You always look so busy…\n"
-	.string "Aren't you getting tired?$"
+	.string "Sembri sempre così impegnato…\n"
+	.string "Non ti stanchi mai?$"
 
 Route24_Text_TimmyRematchIntro::
-	.string "You really must love coming to\n"
-	.string "NUGGET BRIDGE.$"
+	.string "Devi proprio amare venire\n"
+	.string "al PONTE PEPITA.$"
 
 Route24_Text_AliRematchIntro::
-	.string "The time we battled…\p"
-	.string "Even though I was the second in\n"
-	.string "line, I was the best, wasn't I?$"
+	.string "Quando abbiamo lottato…\p"
+	.string "Anche se ero il secondo in fila,\n"
+	.string "ero il migliore, vero?$"
 
 Route24_Text_CaleRematchIntro::
-	.string "People call this the NUGGET\n"
-	.string "BRIDGE!\p"
-	.string "You've already beaten us, so you're\n"
-	.string "not allowed to take the challenge…\p"
-	.string "…But, you're welcome to battle with\n"
-	.string "us again.$"
+	.string "La gente chiama questo posto\n"
+	.string "PONTE PEPITA!\p"
+	.string "Ci hai già battuti, quindi non puoi\n"
+	.string "più partecipare alla sfida…\p"
+	.string "…Ma puoi sempre lottare di nuovo\n"
+	.string "con noi.$"
 
 OneIsland_TreasureBeach_Text_AmaraRematchIntro::
 	.string "Lying back, rocked by the waves…\n"
