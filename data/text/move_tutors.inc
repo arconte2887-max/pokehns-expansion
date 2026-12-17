@@ -1,257 +1,258 @@
 MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce:
-	.string "This move can be learned only\n"
-	.string "once. Is that okay?$"
+	.string "Questa mossa può essere insegnata\n"
+	.string "una sola volta. Va bene?$"
 
 MoveTutor_Text_SwaggerTeach:
-	.string "Heh! My POKéMON totally rules!\n"
-	.string "It's cooler than any POKéMON!\p"
-	.string "I was lipping off with a swagger in\n"
-	.string "my step like that when the CHAIRMAN\l"
-	.string "chewed me out.\p"
-	.string "That took the swagger out of my step.\p"
-	.string "If you'd like, I'll teach the move\n"
-	.string "SWAGGER to a POKéMON of yours.$"
+	.string "Ehi! Il mio POKéMON è fantastico!\n"
+	.string "È più forte di qualsiasi altro!\p"
+	.string "Me ne andavo in giro tutto tronfio,\n"
+	.string "finché il PRESIDENTE non mi ha\l"
+	.string "fatto una bella ramanzina.\p"
+	.string "Mi ha fatto passare tutta la boria.\p"
+	.string "Se vuoi, posso insegnare la mossa\n"
+	.string "BULLO a un tuo POKéMON.$"
 
 MoveTutor_Text_SwaggerDeclined:
-	.string "What, no? Can't you get into\n"
-	.string "the spirit of things?$"
+	.string "Come, no? Non riesci proprio a\n"
+	.string "entrare nello spirito?$"
 
 MoveTutor_Text_SwaggerWhichMon:
-	.string "All right, which POKéMON wants to\n"
-	.string "learn how to SWAGGER?$"
+	.string "D'accordo, quale POKéMON vuole\n"
+	.string "imparare BULLO?$"
 
 MoveTutor_Text_SwaggerTaught:
-	.string "I'll just praise my POKéMON from now\n"
-	.string "on without the swagger.$"
+	.string "D'ora in poi mi limiterò a lodare il\n"
+	.string "mio POKéMON senza vantarmi.$"
 
 MoveTutor_Text_RolloutTeach:
-	.string "Did you know that you can go from\n"
-	.string "here a long way in that direction\l"
-	.string "without changing direction?\p"
-	.string "I might even be able to roll\n"
-	.string "that way.\p"
-	.string "Do you think your POKéMON will\n"
-	.string "want to roll, too?\p"
-	.string "I can teach one the move ROLLOUT\n"
-	.string "if you'd like.$"
+	.string "Lo sapevi che puoi andare molto\n"
+	.string "lontano in quella direzione senza\l"
+	.string "mai cambiare traiettoria?\p"
+	.string "Potrei persino rotolare fin laggiù.\p"
+	.string "Credi che anche il tuo POKéMON\n"
+	.string "vorrebbe rotolare?\p"
+	.string "Se vuoi, posso insegnargli\n"
+	.string "la mossa ROTOLAMENTO.$"
 
 MoveTutor_Text_RolloutDeclined:
-	.string "You don't need to be shy about it.\n"
-	.string "Let's roll!$"
+	.string "Non essere timido.\n"
+	.string "Rotoliamo!$"
 
 MoveTutor_Text_RolloutWhichMon:
-	.string "Ehehe, sure thing! It'd be great if\n"
-	.string "the POKéMON looked like me.$"
+	.string "Ehehe, certo! Sarebbe bello se il\n"
+	.string "POKéMON mi somigliasse.$"
 
 MoveTutor_Text_RolloutTaught:
-	.string "Rolling around in the grass makes me\n"
-	.string "happy. Come on, let's roll!$"
+	.string "Rotolare nell'erba mi rende felice.\n"
+	.string "Forza, rotoliamo!$"
 
 MoveTutor_Text_FuryCutterTeach:
-	.string "There's a move that gets stronger\n"
-	.string "when you keep using it in a row.\p"
-	.string "It's a BUG-type move, and it is\n"
-	.string "wickedly cool.\p"
-	.string "It's called FURY CUTTER.\n"
-	.string "Want me to teach it to a POKéMON?$"
+	.string "C'è una mossa che diventa più forte\n"
+	.string "se la usi più volte di seguito.\p"
+	.string "È una mossa di tipo COLEOTTERO ed è\n"
+	.string "davvero fantastica.\p"
+	.string "Si chiama TAGLIOFURIA. Vuoi che la\n"
+	.string "insegni a un tuo POKéMON?$"
 
 MoveTutor_Text_FuryCutterDeclined:
-	.string "We're not on the same wavelength.$"
+	.string "Non siamo sulla stessa lunghezza\n"
+	.string "d'onda.$"
 
 MoveTutor_Text_FuryCutterWhichMon:
-	.string "Yay!\n"
-	.string "Show me which POKéMON I should teach.$"
+	.string "Evviva!\n"
+	.string "Fammi vedere a quale POKéMON insegnarla.$"
 
 MoveTutor_Text_FuryCutterTaught:
-	.string "I get a thrill watching to see if\n"
-	.string "the move keeps hitting in succession!$"
+	.string "Mi emoziona vedere se la mossa\n"
+	.string "continua a colpire in successione!$"
 
 MoveTutor_MimicTeach:
-	.string "Ah, young one!\p"
-	.string "I am also a young one, but I mimic\n"
-	.string "the styles and speech of the elderly\l"
-	.string "folks of this town.\p"
-	.string "What do you say, young one?\n"
-	.string "Would you agree to it if I were to\l"
-	.string "offer to teach the move MIMIC?$"
+	.string "Ah, giovanotto!\p"
+	.string "Anch'io sono giovane, ma imito lo\n"
+	.string "stile e il modo di parlare degli\l"
+	.string "anziani di questa città.\p"
+	.string "Che ne dici, giovanotto?\n"
+	.string "Accetteresti se ti proponessi di\l"
+	.string "insegnare la mossa MIMICA?$"
 
 MoveTutor_MimicDeclined:
-	.string "Oh, boo! I wanted to teach MIMIC\n"
-	.string "to your POKéMON!$"
+	.string "Oh, uffa! Volevo insegnare MIMICA\n"
+	.string "al tuo POKéMON!$"
 
 MoveTutor_Text_MimicWhichMon:
-	.string "Fwofwo! And so I shall!\n"
-	.string "Let me see the POKéMON\l"
-	.string "you wish me to teach.$"
+	.string "Fwofwo! E così sia!\n"
+	.string "Fammi vedere il POKéMON a cui\l"
+	.string "vuoi insegnarla.$"
 
 MoveTutor_Text_MimicTaught:
-	.string "MIMIC is a move of great depth.\p"
-	.string "Could you execute it to perfection\n"
-	.string "as well as me…?$"
+	.string "MIMICA è una mossa molto profonda.\p"
+	.string "Riuscirai a eseguirla alla perfezione\n"
+	.string "come me…?$"
 
 MoveTutor_Text_MetronomeTeach:
-	.string "I want all sorts of things!\n"
-	.string "But I used up my allowance…\p"
-	.string "Wouldn't it be nice if there were\n"
-	.string "a spell that made money appear when\l"
-	.string "you waggle a finger?\p"
-	.string "If you want, I can teach your POKéMON\n"
-	.string "the move METRONOME.\p"
-	.string "Money won't appear, but your POKéMON\n"
-	.string "will waggle a finger. Yes?$"
+	.string "Vorrei tante cose!\n"
+	.string "Ma ho già speso tutta la paghetta…\p"
+	.string "Non sarebbe bello se esistesse un\n"
+	.string "incantesimo per far apparire denaro\l"
+	.string "schioccando un dito?\p"
+	.string "Se vuoi, posso insegnare ai tuoi\n"
+	.string "POKéMON la mossa METRONOMO.\p"
+	.string "Non apparirà denaro, ma il tuo\n"
+	.string "POKéMON agiterà un dito. Che ne dici?$"
 
 MoveTutor_Text_MetronomeDeclined:
-	.string "Okay. I'll be here if you change\n"
-	.string "your mind.$"
+	.string "Va bene. Sarò qui se cambi idea.$"
 
 MoveTutor_Text_MetronomeWhichMon:
-	.string "Okay! I'll teach it!\n"
-	.string "Which POKéMON should I teach?$"
+	.string "Perfetto! Gliela insegnerò!\n"
+	.string "A quale POKéMON?$"
 
 MoveTutor_Text_MetronomeTaught:
-	.string "When a POKéMON waggles its finger\n"
-	.string "like a METRONOME, all sorts of nice\l"
-	.string "things happen.\p"
-	.string "Wouldn't it be nice if we could\n"
-	.string "use it, too?$"
+	.string "Quando un POKéMON agita un dito come\n"
+	.string "un METRONOMO, possono accadere tante\l"
+	.string "cose piacevoli.\p"
+	.string "Non sarebbe bello poterlo usare\n"
+	.string "anche noi?$"
 
 MoveTutor_Text_SleepTalkTeach:
-	.string "Humph! My wife relies on HIDDEN\n"
-	.string "POWER to stay awake.\p"
-	.string "She should just take a nap like I do,\n"
-	.string "and SLEEP TALK.\p"
-	.string "I can teach your POKéMON how to\n"
-	.string "SLEEP TALK instead. Interested?$"
+	.string "Uff! Mia moglie usa il POTERE NASCOSTO\n"
+	.string "per restare sveglia.\p"
+	.string "Dovrebbe fare un sonnellino come me\n"
+	.string "e usare SONNOLALIA.\p"
+	.string "Posso insegnare invece SONNOLALIA\n"
+	.string "al tuo POKéMON. Ti interessa?$"
 
 MoveTutor_Text_SleepTalkDeclined:
-	.string "Oh, fine, fine. You want to stay awake\n"
-	.string "with HIDDEN POWER, too…$"
+	.string "Va bene, va bene. Anche tu vuoi\n"
+	.string "restare sveglio con POTERE NASCOSTO…$"
 
 MoveTutor_Text_SleepTalkWhichMon:
-	.string "Ah, an appreciative child!\n"
-	.string "Which POKéMON should I teach?$"
+	.string "Ah, un ragazzo che apprezza!\n"
+	.string "A quale POKéMON la insegno?$"
 
 MoveTutor_Text_SleepTalkTaught:
-	.string "I've never once gotten my wife's\n"
-	.string "coin trick right.\p"
-	.string "I would be happy if I got it right\n"
-	.string "even as I SLEEP TALK…$"
+	.string "Non sono mai riuscito a indovinare\n"
+	.string "il trucco della moneta di mia moglie.\p"
+	.string "Mi piacerebbe riuscirci persino\n"
+	.string "mentre uso SONNOLALIA…$"
 
 MoveTutor_Text_SubstituteTeach:
-	.string "When I see the wide world from up\n"
-	.string "here on the roof…\p"
-	.string "I think about how nice it would be\n"
-	.string "if there were more than just one me\l"
-	.string "so I could enjoy all sorts of lives.\p"
-	.string "Of course it's not possible.\n"
-	.string "Giggle…\p"
-	.string "I know! Would you be interested in\n"
-	.string "having a POKéMON learn SUBSTITUTE?$"
+	.string "Quando guardo il vasto mondo da\n"
+	.string "quassù sul tetto…\p"
+	.string "Penso a quanto sarebbe bello avere\n"
+	.string "più copie di me, per vivere tante\l"
+	.string "vite diverse.\p"
+	.string "Naturalmente è impossibile.\n"
+	.string "Eheh…\p"
+	.string "Ho un'idea! Ti interesserebbe far\n"
+	.string "imparare SOSTITUTO a un POKéMON?$"
 
 MoveTutor_Text_SubstituteDeclined:
 	.string "Oh, no?\p"
-	.string "A POKéMON can make a copy of\n"
-	.string "itself using it, you know.$"
+	.string "Lo sai che con questa mossa un\n"
+	.string "POKéMON può creare una copia di sé?$"
 
 MoveTutor_Text_SubstituteWhichMon:
-	.string "Giggle…\n"
-	.string "Which POKéMON do you want me to\l"
-	.string "teach SUBSTITUTE?$"
+	.string "Eheh…\n"
+	.string "A quale POKéMON vuoi che insegni\l"
+	.string "SOSTITUTO?$"
 
 MoveTutor_Text_SubstituteTaught:
-	.string "We human beings should enjoy our\n"
-	.string "own lives to the utmost!\p"
-	.string "I hope you'll get that way, too!$"
+	.string "Noi esseri umani dovremmo goderci\n"
+	.string "al massimo la nostra vita!\p"
+	.string "Spero che anche tu faccia così!$"
 
 MoveTutor_Text_DynamicPunchTeach:
-	.string "I can't do this anymore!\p"
-	.string "It's utterly hopeless!\p"
-	.string "I'm a FIGHTING-type TRAINER,\n"
-	.string "so I can't win at the GYM\l"
-	.string "no matter how hard I try!\p"
-	.string "Argh! Punch! Punch! Punch!\n"
-	.string "Punch! Punch! Punch!\p"
-	.string "What, don't look at me that way!\n"
-	.string "I'm only hitting the ground!\p"
-	.string "Or do you want me to teach your\n"
-	.string "POKéMON DYNAMICPUNCH?$"
+	.string "Non ce la faccio più!\p"
+	.string "È tutto inutile!\p"
+	.string "Sono un ALLENATORE di tipo LOTTA,\n"
+	.string "ma non riesco a vincere in PALESTRA,\l"
+	.string "per quanto mi impegni!\p"
+	.string "Argh! Pugno! Pugno! Pugno!\n"
+	.string "Pugno! Pugno! Pugno!\p"
+	.string "Ehi, perché mi guardi così?\n"
+	.string "Sto colpendo solo il terreno!\p"
+	.string "O vuoi che insegni DINAMIPUGNO\n"
+	.string "al tuo POKéMON?$"
 
 MoveTutor_Text_DynamicPunchDeclined:
-	.string "Darn! You're even making fun of me?\n"
-	.string "Punch! Punch! Punch!$"
+	.string "Accidenti! Mi rifiuti perché mi\n"
+	.string "prendi in giro? Pugno! Pugno! Pugno!$"
 
 MoveTutor_Text_DynamicPunchWhichMon:
-	.string "What? You do? You're a good person!\n"
-	.string "Which POKéMON should I teach?$"
+	.string "Davvero? Sei una brava persona!\n"
+	.string "A quale POKéMON la insegno?$"
 
 MoveTutor_Text_DynamicPunchTaught:
-	.string "I want you to win at the CERULEAN GYM\n"
-	.string "using that DYNAMICPUNCH!$"
+	.string "Voglio che tu vinca alla PALESTRA\n"
+	.string "di CELESTOPOLI usando DINAMIPUGNO!$"
 
 MoveTutor_Text_DoubleEdgeTeach:
-	.string "Sigh…\p"
-	.string "The GYM LEADER is really\n"
-	.string "lovably admirable.\p"
-	.string "But that also means I have many\n"
-	.string "rivals for his attention.\p"
-	.string "He's got appeal with a DOUBLE-EDGE.\n"
-	.string "I couldn't even catch his eye.\p"
-	.string "Please, let me teach your POKéMON\n"
-	.string "the move DOUBLE-EDGE!$"
+	.string "Sospiro…\p"
+	.string "Il CAPOPALESTRA è davvero\n"
+	.string "ammirevole e adorabile.\p"
+	.string "Ma questo significa anche che ho\n"
+	.string "molti rivali che cercano le sue\l"
+	.string "attenzioni.\p"
+	.string "Ha un fascino a DOPPIOTAGLIO.\n"
+	.string "Non riesco nemmeno a farmi notare.\p"
+	.string "Ti prego, lascia che insegni\n"
+	.string "SDOPPIATORE al tuo POKéMON!$"
 
 MoveTutor_Text_DoubleEdgeDeclined:
 	.string "Oh…\n"
-	.string "Even you rejected me…$"
+	.string "Persino tu mi hai rifiutato…$"
 
 MoveTutor_Text_DoubleEdgeWhichMon:
-	.string "Okay, which POKéMON should I teach\n"
-	.string "DOUBLE-EDGE?$"
+	.string "Bene, a quale POKéMON insegno\n"
+	.string "SDOPPIATORE?$"
 
 MoveTutor_Text_DoubleEdgeTaught:
-	.string "I won't live for love anymore!\n"
-	.string "I'll become tough!$"
+	.string "Non vivrò più per amore!\n"
+	.string "Diventerò forte!$"
 
 MoveTutor_Text_ExplosionTeach:
-	.string "I don't intend to be going nowhere\n"
-	.string "fast in the sticks like this forever.\p"
-	.string "You watch me, I'll get out to the city\n"
-	.string "and become a huge hit.\p"
-	.string "Seriously, I'm going to cause\n"
-	.string "a huge EXPLOSION of popularity!\p"
-	.string "If you overheard that, I'll happily\n"
-	.string "teach EXPLOSION to your POKéMON!$"
+	.string "Non resterò per sempre bloccato\n"
+	.string "in questo paesino.\p"
+	.string "Vedrai, andrò in città e diventerò\n"
+	.string "una celebrità.\p"
+	.string "Farò davvero un'esplosione di\n"
+	.string "popolarità!\p"
+	.string "Se hai sentito, sarò felice di\n"
+	.string "insegnare ESPLOSIONE al tuo POKéMON!$"
 
 MoveTutor_Text_ExplosionDeclined:
-	.string "Gaah! You're turning me down because\n"
-	.string "I live in the country?$"
+	.string "Gaaah! Mi rifiuti perché vivo in\n"
+	.string "campagna?$"
 
 MoveTutor_Text_ExplosionWhichMon:
-	.string "Fine! An EXPLOSION it is!\n"
-	.string "Which POKéMON wants to blow up?$"
+	.string "Bene! ESPLOSIONE sia!\n"
+	.string "Quale POKéMON vuole esplodere?$"
 
 MoveTutor_Text_ExplosionTaught:
-	.string "For a long time, I've taught POKéMON\n"
-	.string "how to use EXPLOSION, but I've yet\l"
-	.string "to ignite my own EXPLOSION…\p"
-	.string "Maybe it's because deep down,\n"
-	.string "I would rather stay here…$"
+	.string "Da tanto tempo insegno ai POKéMON\n"
+	.string "a usare ESPLOSIONE, ma non ho ancora\l"
+	.string "innescato la mia…\p"
+	.string "Forse, in fondo, preferisco restare\n"
+	.string "qui…$"
 
 MoveTutor_Text_HeadbuttTeach:
-	.string "What am I doing?\p"
-	.string "I'm shaking trees using HEADBUTT.\p"
-	.string "Do you think your POKéMON will\n"
-	.string "want to HEADBUTT, too?\p"
-	.string "I can teach one the move HEADBUTT\n"
-	.string "if you'd like. It's fun!$"
-	
+	.string "Che sto facendo?\p"
+	.string "Sto scuotendo gli alberi con\n"
+	.string "CUORURTO.\p"
+	.string "Credi che anche il tuo POKéMON\n"
+	.string "vorrebbe usare CUORURTO?\p"
+	.string "Se vuoi, posso insegnargli questa\n"
+	.string "mossa. È divertente!$"
+
 MoveTutor_Text_HeadbuttWhichMon:
-	.string "Ehehe, sure thing! It'd be great if\n"
-	.string "the POKéMON looked like me.$"
+	.string "Ehehe, certo! Sarebbe bello se il\n"
+	.string "POKéMON mi somigliasse.$"
 
 MoveTutor_Text_HeadbuttDeclined:
-	.string "You don't need to be shy about it.\n"
-	.string "Let's butt heads!$"
+	.string "Non essere timido.\n"
+	.string "Facciamo a testate!$"
 
 MoveTutor_Text_HeadbuttTaught:
-	.string "Rattle trees with HEADBUTT.\n"
-	.string "Sometimes, sleeping POKéMON fall out.$"
+	.string "Scuoti gli alberi con CUORURTO.\n"
+	.string "A volte cadono POKéMON addormentati.$
