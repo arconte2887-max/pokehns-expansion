@@ -3257,193 +3257,193 @@ Route121_Text_CristinDefeat:
 	.string "You're horrid!$"
 
 Route121_Text_CristinPostBattle:
-	.string "I didn't expect to lose this easily…\n"
-	.string "I'll win next time!$"
+	.string "Non pensavo di perdere così facilmente…\n"
+	.string "La prossima volta vincerò!$"
 
 Route121_Text_CristinRegister:
-	.string "That was total humiliation!\n"
-	.string "I won't forget you…\l"
-	.string "Hand over your POKéNAV!$"
+	.string "Che umiliazione!\n"
+	.string "Non ti dimenticherò…\l"
+	.string "Dammi il tuo POKéNAV!$"
 
 Route121_Text_CristinRematchIntro:
-	.string "I have this new routine.\n"
-	.string "Defeat ten TRAINERS a day.\l"
-	.string "Guess what? You're number ten!$"
+	.string "Ho una nuova routine:\n"
+	.string "sconfiggere dieci ALLENATORI al giorno.\l"
+	.string "Indovina? Tu sei il decimo!$"
 
 Route121_Text_CristinRematchDefeat:
-	.string "Wait! That's nasty!\n"
-	.string "I demand a rematch!$"
+	.string "Ehi! Non è corretto!\n"
+	.string "Esigo una rivincita!$"
 
 Route121_Text_CristinPostRematch:
-	.string "An opponent I just can't beat…\n"
-	.string "Snivel…\l"
-	.string "I can't believe this is happening…$"
+	.string "Un avversario che non riesco proprio a battere…\n"
+	.string "Sniff…\l"
+	.string "Non posso credere che stia succedendo…$"
 
 Route121_Text_CaleIntro:
-	.string "Can't you see that I have all this\n"
-	.string "stuff with me?\p"
-	.string "Despite that, you still insist that\n"
-	.string "we battle?$"
+	.string "Non vedi quanta roba ho\n"
+	.string "da portare?\p"
+	.string "E nonostante tutto insisti\n"
+	.string "per lottare?$"
 
 Route121_Text_CaleDefeat:
-	.string "Of course I lost!\n"
-	.string "I'm holding stuff in both hands!$"
+	.string "Certo che ho perso!\n"
+	.string "Ho le mani occupate!$"
 
 Route121_Text_CalePostBattle:
-	.string "I bought too much stuff at\n"
-	.string "the LILYCOVE DEPT. STORE.\p"
-	.string "It's up the road from here.\n"
-	.string "I wish I had a BAG like yours.$"
+	.string "Ho comprato troppe cose al\n"
+	.string "CENTRO COMMERCIALE di PORTO ALGHE.\p"
+	.string "È più avanti lungo la strada.\n"
+	.string "Vorrei avere una BORSA come la tua.$"
 
 Route121_Text_MylesIntro:
-	.string "There's nothing I love more than\n"
-	.string "checking out other people's POKéMON!$"
+	.string "Non c'è niente che mi piaccia più\n"
+	.string "di ammirare i POKéMON degli altri!$"
 
 Route121_Text_MylesDefeat:
-	.string "Super awesome!$"
+	.string "Fantastico!$"
 
 Route121_Text_MylesPostBattle:
-	.string "They're great, your POKéMON!\n"
-	.string "How do you raise them?$"
+	.string "I tuoi POKéMON sono magnifici!\n"
+	.string "Come li alleni?$"
 
 Route121_Text_PatIntro:
-	.string "I want everybody to see the POKéMON\n"
-	.string "I've raised!$"
+	.string "Voglio che tutti vedano i POKéMON\n"
+	.string "che ho allevato!$"
 
 Route121_Text_PatDefeat:
 	.string "Wow!\n"
-	.string "Spectacular!$"
+	.string "Spettacolare!$"
 
 Route121_Text_PatPostBattle:
-	.string "I raise every POKéMON with the same\n"
-	.string "love and care--I don't pick favorites.$"
+	.string "Allevo ogni POKéMON con lo stesso\n"
+	.string "amore e la stessa cura: non ho preferiti.$"
 
 Route121_Text_MarcelIntro:
-	.string "My POKéMON have never tasted defeat!\n"
-	.string "On their next win, I'm entering them\l"
-	.string "in CONTESTS.$"
+	.string "I miei POKéMON non hanno mai perso!\n"
+	.string "Alla prossima vittoria li iscriverò\l"
+	.string "alle GARE.$"
 
 Route121_Text_MarcelDefeat:
-	.string "Oh, now what happened here?$"
+	.string "Oh, ma che cosa è successo?$"
 
 Route121_Text_MarcelPostBattle:
-	.string "I may have to train my gang some more\n"
-	.string "before entering any CONTEST.$"
+	.string "Forse dovrò allenare ancora un po'\n"
+	.string "la mia squadra prima di partecipare a una GARA.$"
 
 Route123_Text_WendyIntro:
-	.string "Want to determine how strong you are?\n"
-	.string "I'll be the test!$"
+	.string "Vuoi scoprire quanto sei forte?\n"
+	.string "Sarò io a metterti alla prova!$"
 
 Route123_Text_WendyDefeat:
-	.string "You passed with flying colors!$"
+	.string "Hai superato la prova a pieni voti!$"
 
 Route123_Text_WendyPostBattle:
-	.string "To best even me…\n"
-	.string "Your strength is marvelous!$"
+	.string "Hai battuto persino me…\n"
+	.string "La tua forza è straordinaria!$"
 
 Route123_Text_BraxtonIntro:
-	.string "You seem to have a big collection\n"
-	.string "of GYM BADGES.\p"
-	.string "Let me see if you're actually worthy of\n"
-	.string "those BADGES!$"
+	.string "Sembra che tu abbia una bella\n"
+	.string "collezione di MEDAGLIE.\p"
+	.string "Vediamo se sei davvero degno\n"
+	.string "di possederle!$"
 
 Route123_Text_BraxtonDefeat:
-	.string "Oh, you're worthy, all right!$"
+	.string "Oh, sei davvero degno, eccome!$"
 
 Route123_Text_BraxtonPostBattle:
-	.string "You did your BADGES proud in that\n"
-	.string "match!$"
+	.string "In quella lotta hai reso onore\n"
+	.string "alle tue MEDAGLIE!$"
 
 Route123_Text_VioletIntro:
-	.string "They say that good times are filled\n"
-	.string "with good aromas.$"
+	.string "Si dice che i bei momenti siano\n"
+	.string "accompagnati da buoni profumi.$"
 
 Route123_Text_VioletDefeat:
 	.string "Oh…\n"
-	.string "I smell the bitter scent of misery…$"
+	.string "Sento il profumo amaro della tristezza…$"
 
 Route123_Text_VioletPostBattle:
-	.string "The BERRY MASTER's garden is filled\n"
-	.string "with uplifting fragrances.$"
+	.string "Il giardino del MAESTRO DELLE BACCHE\n"
+	.string "è pieno di profumi inebrianti.$"
 
 Route123_Text_CameronIntro:
-	.string "Being a psychic is about willpower.\p"
-	.string "I've willed myself not to lose to\n"
-	.string "anyone. That makes me strong!$"
+	.string "Essere un sensitivo richiede forza di volontà.\p"
+	.string "Mi sono convinto che nessuno potrà\n"
+	.string "sconfiggermi. Questo mi rende forte!$"
 
 Route123_Text_CameronDefeat:
-	.string "I feel sad…$"
+	.string "Mi sento triste…$"
 
 Route123_Text_CameronPostBattle:
-	.string "Being a psychic is about willpower.\n"
-	.string "I thought I wouldn't lose to you…$"
+	.string "Essere un sensitivo richiede forza di volontà.\n"
+	.string "Credevo di non poter perdere contro di te…$"
 
 Route123_Text_CameronRegister:
-	.string "I sense it!\n"
-	.string "You and I shall battle again!\l"
-	.string "I can't tell if I'll win, though…\p"
-	.string "Let's see your POKéNAV.$"
+	.string "Lo sento!\n"
+	.string "Noi due lotteremo ancora!\l"
+	.string "Anche se non so se vincerò…\p"
+	.string "Fammi vedere il tuo POKéNAV.$"
 
 Route123_Text_CameronRematchIntro:
-	.string "I've convinced myself that I won't\n"
-	.string "lose anymore. That makes me strong!$"
+	.string "Mi sono convinto che ormai non\n"
+	.string "perderò più. Questo mi rende forte!$"
 
 Route123_Text_CameronRematchDefeat:
-	.string "I feel sad…$"
+	.string "Mi sento triste…$"
 
 Route123_Text_CameronPostRematch:
-	.string "I should train at MT. PYRE…\n"
-	.string "I'll never beat you this way…$"
+	.string "Dovrei allenarmi sul MONTE PIRA…\n"
+	.string "Così non riuscirò mai a batterti…$"
 
 Route123_Text_JackiIntro:
-	.string "Don't be too happy if your POKéMON\n"
-	.string "develop psychic powers.\p"
-	.string "You need to refine those powers to\n"
-	.string "make them really useful.$"
+	.string "Non essere troppo felice se i tuoi\n"
+	.string "POKéMON sviluppano poteri psichici.\p"
+	.string "Devi affinare quei poteri per renderli\n"
+	.string "davvero utili.$"
 
 Route123_Text_JackiDefeat:
-	.string "Overwhelmed!$"
+	.string "Sono sopraffatta!$"
 
 Route123_Text_JackiPostBattle:
-	.string "We all have psychic powers.\n"
-	.string "We've just forgotten how to use them.$"
+	.string "Tutti possediamo poteri psichici.\n"
+	.string "Abbiamo solo dimenticato come usarli.$"
 
 Route123_Text_JackiRegister:
-	.string "I would like to face you again.\n"
-	.string "Is that okay with you?$"
+	.string "Vorrei affrontarti di nuovo.\n"
+	.string "Ti andrebbe?$"
 
 Route123_Text_JackiRematchIntro:
-	.string "Have you awoken the psychic powers\n"
-	.string "within you?$"
+	.string "Hai risvegliato i poteri psichici\n"
+	.string "che si celano dentro di te?$"
 
 Route123_Text_JackiRematchDefeat:
-	.string "Astounding!$"
+	.string "Sbalorditivo!$"
 
 Route123_Text_JackiPostRematch:
-	.string "Your power with POKéMON…\n"
-	.string "That could be a psychic power, too.$"
+	.string "La tua sintonia con i POKéMON…\n"
+	.string "Potrebbe essere anche questa una capacità psichica.$"
 
 Route123_Text_MiuIntro:
-	.string "MIU: Hello, TRAINER. I hope your\n"
-	.string "POKéMON won't cry when they lose.$"
+	.string "MIU: Salve, ALLENATORE. Spero che i tuoi\n"
+	.string "POKéMON non piangano quando perdono.$"
 
 Route123_Text_MiuDefeat:
-	.string "MIU: Uh-oh, we lost.$"
+	.string "MIU: Oh-oh, abbiamo perso.$"
 
 Route123_Text_MiuPostBattle:
-	.string "MIU: TRAINER, your POKéMON are\n"
-	.string "strong because you are friends.$"
+	.string "MIU: ALLENATORE, i tuoi POKéMON sono\n"
+	.string "forti perché siete amici.$"
 
 Route123_Text_MiuNotEnoughMons:
-	.string "MIU: It's no fun to battle if you\n"
-	.string "don't have two POKéMON.$"
+	.string "MIU: Non è divertente lottare se non\n"
+	.string "hai due POKéMON.$"
 
 Route123_Text_YukiIntro:
-	.string "YUKI: Okay!\n"
-	.string "We're beating the TRAINER's POKéMON!$"
+	.string "YUKI: Forza!\n"
+	.string "Sconfiggeremo i POKéMON dell'ALLENATORE!$"
 
 Route123_Text_YukiDefeat:
-	.string "YUKI: Uh-oh, we lost.$"
+	.string "YUKI: Oh-oh, abbiamo perso.$"
 
 Route123_Text_YukiPostBattle:
 	.string "YUKI: Why are you so strong?\n"
