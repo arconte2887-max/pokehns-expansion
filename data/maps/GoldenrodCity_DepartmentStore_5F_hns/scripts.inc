@@ -63,36 +63,36 @@ GoldenrodDeptStore5_EventScript_Receptionist_Already::
 	end
 
 GoldenrodDeptStore_Text_5FReceptionistOhYourMon:
-    .string "Hello. Oh, your POKéMON…$"
+    .string "Salve. Oh, il tuo POKéMON…$"
 
 GoldenrodDeptStore_Text_5FReceptionistWait:
-    .string "Wait, I already gave you that TM!$"
+    .string "Aspetta, ti ho già dato quella MT!$"
 
 GoldenrodDeptStore_Text_5FReceptionistPutInSomeMoreEffort:
-	.string "Hmm…\n"
-	.string "It's not bad, but it's also not good.\p"
-	.string "You, as the TRAINER, need to put in\n"
-	.string "some more effort.$"
+	.string "Mmh…\n"
+	.string "Non è male, ma non è nemmeno granché.\p"
+	.string "Tu, come ALLENATORE, devi metterci\n"
+	.string "più impegno.$"
 
 GoldenrodDeptStore_Text_5FReceptionistThisMoveShouldBePerfect:
-    .string "It's very attached to you.\p"
-    .string "This move should be perfect for a\n"
-    .string "pair like you.$"
+    .string "È molto affezionato a te.\p"
+    .string "Questa mossa dovrebbe essere perfetta per una\n"
+    .string "coppia come voi.$"
 
 GoldenrodDeptStore_Text_5FLass:
-    .string "During the day, a lady comes to check\n"
-    .string "out POKéMON.\p"
-    .string "She even gives away TMs!$"
+    .string "Durante il giorno, una signora viene a controllare\n"
+    .string "i POKéMON.\p"
+    .string "Regala persino delle MT!$"
 
 GoldenrodDeptStore_Text_5FPokefanM:
-    .string "You can't rename a POKéMON you get\n"
-    .string "in a trade.\p"
-    .string "The name is a reflection of the\n"
-    .string "original trainer's feelings for it.$"
+    .string "Non puoi cambiare il nome a un POKéMON ottenuto\n"
+    .string "tramite uno scambio.\p"
+    .string "Il nome riflette i sentimenti\n"
+    .string "dell'Allenatore originale nei suoi confronti.$"
 
 GoldenrodDeptStore_Text_Girl:
-	.string "The lady gave me RETURN!\n"
-    .string "My POKéMON must really like me!$"
+	.string "La signora mi ha dato RITORNO!\n"
+    .string "I miei POKéMON devono volermi davvero bene!$"
 
 GoldenrodDeptStore5_EventScript_Clerk::
 	lock
@@ -120,5 +120,5 @@ GoldenrodDeptStore5_Pokemart:
 
 
 GoldenrodDeptStore_Text_5FDirectory:
-    .string "Customize Your POKéMON\p"
-    .string "5F TM CORNER$"
+    .string "Personalizza i tuoi POKéMON\p"
+    .string "5° PIANO: ANGOLO MT$"
