@@ -122,67 +122,67 @@ Route9_Text_ChrisRematchIntro::
 	.string "quei POKéMON così belli.$"
 
 Route9_Text_DrewRematchIntro::
-	.string "I'm taking ROCK TUNNEL to go to\n"
-	.string "LAVENDER…\p"
-	.string "But I keep getting stopped by\n"
-	.string "everyone along the way…$"
+	.string "Prendo il TUNNEL ROCCIOSO per andare\n"
+	.string "a LAVANDONIA…\p"
+	.string "Ma lungo la strada tutti continuano\n"
+	.string "a fermarmi…$"
 
 Route9_Text_CaitlinRematchIntro::
-	.string "Don't you dare patronize me today!\n"
-	.string "We're playing for keeps!$"
+	.string "Non osare trattarmi con sufficienza!\n"
+	.string "Stavolta facciamo sul serio!$"
 
 Route9_Text_JeremyRematchIntro::
 	.string "Bwahaha!\n"
-	.string "Great! I was bored again, eh!$"
+	.string "Fantastico! Mi stavo annoiando!$"
 
 Route9_Text_BriceRematchIntro::
 	.string "Hahaha!\n"
-	.string "A little toughie, as always!$"
+	.string "Sei un osso duro, come sempre!$"
 
 Route9_Text_BrentRematchIntro::
-	.string "I got up early every day to train\n"
-	.string "my POKéMON from cocoons!$"
+	.string "Mi alzavo presto ogni giorno per\n"
+	.string "allenare i miei POKéMON dai bozzoli!$"
 
 Route9_Text_AlanRematchIntro::
 	.string "Hahahaha!\n"
-	.string "I'll win this time!$"
+	.string "Stavolta vincerò!$"
 
 Route9_Text_ConnerRematchIntro::
-	.string "Go win, my super BUG POKéMON!$"
+	.string "Vai e vinci, miei super POKéMON INSETTO!$"
 
 Route10_Text_MarkRematchIntro::
-	.string "Wow, you came here again?\n"
-	.string "Maybe you're a POKéMANIAC, too?\l"
-	.string "Want to see my collection?$"
+	.string "Wow, sei tornato qui?\n"
+	.string "Forse anche tu sei un POKéMANIACO?\l"
+	.string "Vuoi vedere la mia collezione?$"
 
 Route10_Text_ClarkRematchIntro::
 	.string "Ha-hahah-ah-ha!\n"
-	.string "I can't stop sneezing!$"
+	.string "Non riesco a smettere di starnutire!$"
 
 Route10_Text_HermanRematchIntro::
-	.string "Hi, kid!\n"
-	.string "Did I show you my POKéMON?$"
+	.string "Ciao, ragazzo!\n"
+	.string "Ti ho già mostrato i miei POKéMON?$"
 
 Route10_Text_HeidiRematchIntro::
-	.string "I went out to a POKéMON GYM again.\p"
-	.string "…But I lost as usual.$"
+	.string "Sono tornata in una PALESTRA POKéMON.\p"
+	.string "…Ma ho perso, come al solito.$"
 
 Route10_Text_TrentRematchIntro::
 	.string "Ah!\n"
-	.string "This mountain air is delicious!\l"
-	.string "It's so good, I can't leave!$"
+	.string "L'aria di montagna è deliziosa!\l"
+	.string "È così buona che non riesco ad andarmene!$"
 
 Route10_Text_CarolRematchIntro::
-	.string "My head is starting to spin.\n"
-	.string "I've been hiking for too long…$"
+	.string "Comincia a girarmi la testa.\n"
+	.string "Ho camminato in montagna troppo a lungo…$"
 
 Route11_Text_HugoRematchIntro::
-	.string "Win, lose, or draw!\n"
-	.string "Now for our rematch!$"
+	.string "Vinci, perdi o pareggi!\n"
+	.string "Ora la nostra rivincita!$"
 
 Route11_Text_JasperRematchIntro::
-	.string "Competing is the ultimate thrill.\n"
-	.string "I still can't get enough!$"
+	.string "Competere è un'emozione unica.\n"
+	.string "Non mi stanco mai!$"
 
 Route11_Text_EddieRematchIntro::
 	.string "You know, right?\n"
