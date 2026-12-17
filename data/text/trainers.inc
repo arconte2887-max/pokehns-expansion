@@ -4200,109 +4200,110 @@ Route128_Text_AlexaDefeat:
 	.string "Come può essere successo?!$"
 
 Route128_Text_AlexaPostBattle:
-	.string "After all I've done to get here,\n"
-	.string "I won't give up after one setback.$"
+	.string "Dopo tutto quello che ho fatto per\n"
+	.string "arrivare fin qui, non mi arrenderò\l"
+	.string "per una sola battuta d'arresto.$"
 
 Route128_Text_RubenIntro:
-	.string "There is no stronger TRAINER than I!$"
+	.string "Non esiste un ALLENATORE più forte di me!$"
 
 Route128_Text_RubenDefeat:
-	.string "This can't be!$"
+	.string "Non è possibile!$"
 
 Route128_Text_RubenPostBattle:
-	.string "There probably is no stronger TRAINER\n"
-	.string "than you!$"
+	.string "Probabilmente non esiste un ALLENATORE\n"
+	.string "più forte di te!$"
 
 Route128_Text_WayneIntro:
-	.string "I want to visit EVER GRANDE, so I\n"
-	.string "caught myself a POKéMON that knows\l"
-	.string "the move WATERFALL to crest the falls.$"
+	.string "Voglio visitare CENERIDE, così ho\n"
+	.string "catturato un POKéMON che conosce\l"
+	.string "CASCATA per risalire le cascate.$"
 
 Route128_Text_WayneDefeat:
-	.string "I'm crestfallen!$"
+	.string "Sono a pezzi!$"
 
 Route128_Text_WaynePostBattle:
-	.string "Awww, phooey!\p"
-	.string "My POKéMON knows WATERFALL, but\n"
-	.string "I don't have the SOOTOPOLIS GYM BADGE!$"
+	.string "Uffa!\p"
+	.string "Il mio POKéMON conosce CASCATA, ma\n"
+	.string "non ho la MEDAGLIA della PALESTRA\l"
+	.string "di CENERIDE!$"
 
 Route128_Text_HarrisonIntro:
-	.string "You're looking awfully tough.\n"
-	.string "I wonder if I can win?$"
+	.string "Sembri davvero forte.\n"
+	.string "Chissà se riuscirò a vincere?$"
 
 Route128_Text_HarrisonDefeat:
-	.string "Ouch!\n"
-	.string "I guess it was impossible to win.$"
+	.string "Ahi!\n"
+	.string "Immagino fosse impossibile vincere.$"
 
 Route128_Text_HarrisonPostBattle:
-	.string "There are tough TRAINERS galore\n"
-	.string "around EVER GRANDE.\p"
-	.string "Do you think I may be out\n"
-	.string "of my league?$"
+	.string "Nei dintorni di CENERIDE ci sono\n"
+	.string "tantissimi ALLENATORI forti.\p"
+	.string "Pensi che io sia fuori dalla mia\n"
+	.string "portata?$"
 
 Route128_Text_CarleeIntro:
-	.string "The sunlight seems to be more harsh\n"
-	.string "in this area.$"
+	.string "La luce del sole sembra più intensa\n"
+	.string "in questa zona.$"
 
 Route128_Text_CarleeDefeat:
-	.string "I couldn't see very well because of\n"
-	.string "the sun's glare.$"
+	.string "Non riuscivo a vedere bene a causa\n"
+	.string "del riflesso del sole.$"
 
 Route128_Text_CarleePostBattle:
-	.string "I should go back soon.\n"
-	.string "I need to reapply my sunscreen.$"
+	.string "Dovrei tornare presto.\n"
+	.string "Devo rimettere la crema solare.$"
 
 Route129_Text_ChaseIntro:
-	.string "This is my first triathlon.\n"
-	.string "I'm all tense and nervous!$"
+	.string "Questo è il mio primo triathlon.\n"
+	.string "Sono tutto teso e nervoso!$"
 
 Route129_Text_ChaseDefeat:
 	.string "Wroooaaar!\n"
-	.string "I failed to win!$"
+	.string "Non sono riuscito a vincere!$"
 
 Route129_Text_ChasePostBattle:
-	.string "If I'm all tensed up, I won't be able to\n"
-	.string "give it my all.$"
+	.string "Se sono troppo teso, non riuscirò\n"
+	.string "a dare il massimo.$"
 
 Route129_Text_AllisonIntro:
-	.string "I'm in the middle of a triathlon,\n"
-	.string "but, sure, why don't we battle?$"
+	.string "Sono nel bel mezzo di un triathlon,\n"
+	.string "ma certo, perché non lottare?$"
 
 Route129_Text_AllisonDefeat:
-	.string "I was sure I'd win!$"
+	.string "Ero sicura di vincere!$"
 
 Route129_Text_AllisonPostBattle:
-	.string "Do you know what's the greatest thing\n"
-	.string "about triathlons?\p"
-	.string "Testing the limits of your own\n"
-	.string "strength and endurance against\l"
-	.string "Mother Nature!$"
+	.string "Sai qual è la cosa più bella\n"
+	.string "dei triathlon?\p"
+	.string "Mettere alla prova la propria forza\n"
+	.string "e resistenza contro la natura!$"
 
 Route129_Text_ReedIntro:
-	.string "Say hey, hey!\n"
-	.string "Let's get on with it!$"
+	.string "Ehi, ehi!\n"
+	.string "Diamoci dentro!$"
 
 Route129_Text_ReedDefeat:
-	.string "Beat, I'm beaten.\n"
-	.string "That's it, done!$"
+	.string "Basta, sono sconfitto.\n"
+	.string "È finita!$"
 
 Route129_Text_ReedPostBattle:
-	.string "There's nothing for a loser.\n"
-	.string "Time for me to beat it home.$"
+	.string "Un perdente non ha più nulla.\n"
+	.string "È ora che me ne torni a casa.$"
 
 Route129_Text_TishaIntro:
-	.string "What's the hurry?\n"
-	.string "Let's take it slow and easy.$"
+	.string "Perché tutta questa fretta?\n"
+	.string "Prendiamocela comoda.$"
 
 Route129_Text_TishaDefeat:
-	.string "Oh, my.\n"
-	.string "I wanted to relax a little more…$"
+	.string "Oh, cielo.\n"
+	.string "Volevo rilassarmi ancora un po'…$"
 
 Route129_Text_TishaPostBattle:
-	.string "Don't you hate making mistakes when\n"
-	.string "you're in a rush?\p"
-	.string "That's why I try to take things\n"
-	.string "slowly.$"
+	.string "Non odi fare errori quando\n"
+	.string "hai fretta?\p"
+	.string "Ecco perché cerco di fare tutto\n"
+	.string "con calma.$"
 
 Route129_Text_ClarenceIntro:
 	.string "Surfing isn't as easy as it seems,\n"
