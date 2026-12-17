@@ -3984,19 +3984,20 @@ Route126_Text_PabloPostRematch:
 	.string "Devi tornare a trovarmi!$"
 
 Route126_Text_LeonardoIntro:
-	.string "L'anno scorso non sapevo nemmeno nuotare,\n"
-	.string "ma ora sono un NUOTATORE discreto.\p"
-	.string "Credo di poter fare qualsiasi cosa!$"
+	.string "L'anno scorso non sapevo nemmeno\n"
+	.string "nuotare, ma ora sono un NUOTATORE\l"
+	.string "discreto.\p"
+	.string "Credo di poter fare qualsiasi cosa.$"
 
 Route126_Text_LeonardoDefeat:
 	.string "Accidenti, essere troppo ambizioso\n"
-	.string "non mi è servito a nulla.$"
+	.string "non mi ha aiutato affatto.$"
 
 Route126_Text_LeonardoPostBattle:
 	.string "Se ti eserciti in qualcosa,\n"
-	.string "finirai per migliorare.\p"
-	.string "Sei giovane: non aver paura di\n"
-	.string "provare tante cose diverse!$"
+	.string "prima o poi migliorerai.\p"
+	.string "Sei giovane: non aver paura di provare\n"
+	.string "ogni sorta di attività!$"
 
 Route126_Text_IsobelIntro:
 	.string "Se ti entra acqua di mare nel naso,\n"
