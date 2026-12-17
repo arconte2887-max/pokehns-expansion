@@ -3831,187 +3831,187 @@ Route125_Text_ErnestPostBattle:
 	.string "high tide to low tide. Did you know?$"
 
 Route125_Text_ErnestRegister:
-	.string "Register me in your POKéNAV,\n"
-	.string "and I'll tell you something good.$"
+	.string "Registrami nel tuo POKéNAV\n"
+	.string "e ti dirò qualcosa di interessante.$"
 
 Route125_Text_ErnestRematchIntro:
-	.string "It's high time I get my payback\n"
-	.string "from you! Come on, we're battling!$"
+	.string "È arrivato il momento di prendermi\n"
+	.string "la rivincita! Forza, lottiamo!$"
 
 Route125_Text_ErnestRematchDefeat:
-	.string "I couldn't win!\n"
-	.string "I flat out couldn't win!$"
+	.string "Non sono riuscito a vincere!\n"
+	.string "Non ce l'ho proprio fatta!$"
 
 Route125_Text_ErnestRematchPostBattle:
-	.string "The SHOAL CAVE…\p"
-	.string "There are places you can and can't\n"
-	.string "get to depending on the rise and fall\l"
-	.string "of the tide.\p"
-	.string "By the way, it's about six hours from\n"
-	.string "high tide to low tide. Don't forget!$"
+	.string "La CAVERNA BASSOFONDO…\p"
+	.string "A seconda del livello della marea,\n"
+	.string "alcuni luoghi diventano accessibili\l"
+	.string "mentre altri non lo sono.\p"
+	.string "A proposito, tra alta e bassa marea\n"
+	.string "passano circa sei ore. Ricordatelo!$"
 
 Route125_Text_KimIntro:
-	.string "KIM: A funny old man lives in the\n"
-	.string "SHOAL CAVE. Someone told me.\l"
-	.string "Are you going to see him, too?$"
+	.string "KIM: Mi hanno detto che nella CAVERNA\n"
+	.string "BASSOFONDO vive un vecchietto buffo.\l"
+	.string "Anche tu vai a trovarlo?$"
 
 Route125_Text_KimDefeat:
-	.string "KIM: I thought we would win.$"
+	.string "KIM: Pensavo che avremmo vinto.$"
 
 Route125_Text_KimPostBattle:
-	.string "KIM: A funny old man lives in the\n"
-	.string "SHOAL CAVE, doesn't he?\p"
-	.string "Let's go see him, IRIS!$"
+	.string "KIM: Nella CAVERNA BASSOFONDO vive\n"
+	.string "davvero un vecchietto buffo, vero?\p"
+	.string "Andiamo a trovarlo, IRIS!$"
 
 Route125_Text_KimNotEnoughMons:
-	.string "KIM: No, no, no! You need two POKéMON,\n"
-	.string "or it's just no good!$"
+	.string "KIM: No, no, no! Ti servono due POKéMON,\n"
+	.string "altrimenti non va bene!$"
 
 Route125_Text_IrisIntro:
-	.string "IRIS: KIM, can you tell me what we're\n"
-	.string "looking for out here?$"
+	.string "IRIS: KIM, mi dici che cosa stiamo\n"
+	.string "cercando qui?$"
 
 Route125_Text_IrisDefeat:
-	.string "IRIS: Oh, we came sort of close.$"
+	.string "IRIS: Oh, ci siamo andate abbastanza vicine.$"
 
 Route125_Text_IrisPostBattle:
-	.string "IRIS: KIM, are we really going into\n"
-	.string "the SHOAL CAVE?\l"
-	.string "We'll get all wet.$"
+	.string "IRIS: KIM, entreremo davvero nella\n"
+	.string "CAVERNA BASSOFONDO?\l"
+	.string "Ci bagneremo tutte!$"
 
 Route125_Text_IrisNotEnoughMons:
-	.string "IRIS: Oh, we could never, ever do\n"
-	.string "anything like a 2-on-1 battle.$"
+	.string "IRIS: Oh, non potremmo mai fare\n"
+	.string "una lotta due contro uno!$"
 
 Route125_Text_PresleyIntro:
-	.string "Why would a BIRDKEEPER like me\n"
-	.string "come out to the sea?$"
+	.string "Perché uno come me, un DOMATORE,\n"
+	.string "dovrebbe venire al mare?$"
 
 Route125_Text_PresleyDefeat:
-	.string "Okay.\n"
-	.string "I'll tell you why I'm here.$"
+	.string "Va bene.\n"
+	.string "Ti dirò perché sono qui.$"
 
 Route125_Text_PresleyPostBattle:
-	.string "I put a message in a bottle and put\n"
-	.string "it out to sea.\p"
-	.string "I'm sure that a girl SWIMMER will\n"
-	.string "find it!$"
+	.string "Ho scritto un messaggio, l'ho messo\n"
+	.string "in una bottiglia e l'ho affidato al mare.\p"
+	.string "Sono sicuro che una NUOTATRICE\n"
+	.string "lo troverà!$"
 
 Route125_Text_AuronIntro:
-	.string "Hey! Was it you throwing garbage\n"
-	.string "into the sea?$"
+	.string "Ehi! Sei stato tu a gettare\n"
+	.string "spazzatura in mare?$"
 
 Route125_Text_AuronDefeat:
-	.string "Oh, you weren't throwing trash into\n"
-	.string "the sea.$"
+	.string "Ah, quindi non sei tu a gettare\n"
+	.string "rifiuti in mare.$"
 
 Route125_Text_AuronPostBattle:
-	.string "I found an unsightly bottle bobbing\n"
-	.string "in the waves earlier.\p"
-	.string "It angers me that someone would\n"
-	.string "pollute the sea!$"
+	.string "Poco fa ho trovato una bottiglia\n"
+	.string "orribile che galleggiava tra le onde.\p"
+	.string "Mi fa arrabbiare che qualcuno\n"
+	.string "inquinerebbe il mare!$"
 
 Route126_Text_BarryIntro:
-	.string "Swimming is a full-body workout!\n"
-	.string "You will get fit!$"
+	.string "Nuotare è un allenamento completo!\n"
+	.string "Ti rimetterà in forma!$"
 
 Route126_Text_BarryDefeat:
-	.string "I admit it!\n"
-	.string "You win!$"
+	.string "Lo ammetto!\n"
+	.string "Hai vinto!$"
 
 Route126_Text_BarryPostBattle:
-	.string "Thanks to my daily swimming routine…\n"
-	.string "Look! Feast your eyes on this physique!$"
+	.string "Grazie alla mia nuotata quotidiana…\n"
+	.string "Guarda! Ammira questo fisico!$"
 
 Route126_Text_DeanIntro:
-	.string "This towering white mountain of rock\n"
-	.string "is SOOTOPOLIS CITY.$"
+	.string "Questa gigantesca montagna di roccia\n"
+	.string "bianca è CITTÀ SOMMARGIA.$"
 
 Route126_Text_DeanDefeat:
-	.string "I was done in?$"
+	.string "Mi hai sconfitto?$"
 
 Route126_Text_DeanPostBattle:
-	.string "I can't find the entrance to\n"
-	.string "SOOTOPOLIS. Where could it be?$"
+	.string "Non riesco a trovare l'ingresso di\n"
+	.string "CITTÀ SOMMARGIA. Dove sarà?$"
 
 Route126_Text_NikkiIntro:
 	.string "Ufufufufu!\n"
-	.string "I'm a mermaid!$"
+	.string "Sono una sirena!$"
 
 Route126_Text_NikkiDefeat:
-	.string "My fantasy burst as if it were a bubble!\n"
+	.string "Il mio sogno è scoppiato come una bolla!\n"
 	.string "Blub, blub, blub…$"
 
 Route126_Text_NikkiPostBattle:
-	.string "You thrashed me… I want to\n"
-	.string "disappear in a wave of despair…$"
+	.string "Mi hai travolta… Vorrei scomparire\n"
+	.string "in un'ondata di disperazione…$"
 
 Route126_Text_BrendaIntro:
-	.string "Hello, kiddo!\n"
-	.string "Want a battle with me?$"
+	.string "Ciao, giovanotto!\n"
+	.string "Ti va di lottare con me?$"
 
 Route126_Text_BrendaDefeat:
-	.string "Oh, noooooh!$"
+	.string "Oh, nooooo!$"
 
 Route126_Text_BrendaPostBattle:
-	.string "I love frolicking with POKéMON in\n"
-	.string "the sea like this!$"
+	.string "Adoro giocare con i POKéMON\n"
+	.string "in mare, proprio così!$"
 
 Route126_Text_PabloIntro:
-	.string "Check out this sculpted body!\n"
-	.string "I'm more cut than a BLACK BELT!$"
+	.string "Guarda che fisico scolpito!\n"
+	.string "Sono più definito di un NEROPUGNO!$"
 
 Route126_Text_PabloDefeat:
-	.string "Whoops! Too strong!\n"
-	.string "Not bad! Not bad at all!$"
+	.string "Ops! Sei troppo forte!\n"
+	.string "Niente male! Niente male davvero!$"
 
 Route126_Text_PabloPostBattle:
-	.string "Losing to you stimulated my senses!\n"
-	.string "I'll train myself and POKéMON harder!$"
+	.string "Perdere contro di te mi ha stimolato!\n"
+	.string "Allenerò ancora più duramente me e i POKéMON!$"
 
 Route126_Text_PabloRegister:
-	.string "Yep, you're not bad at all!\n"
-	.string "I'd like to get to know you more!$"
+	.string "Già, sei davvero in gamba!\n"
+	.string "Vorrei conoscerti meglio!$"
 
 Route126_Text_PabloRematchIntro:
-	.string "Check out this beautiful body!\n"
-	.string "I'm more shapely than a SWIMMER!$"
+	.string "Guarda che bel fisico!\n"
+	.string "Ho forme migliori di una NUOTATRICE!$"
 
 Route126_Text_PabloRematchDefeat:
-	.string "Whoops! Really too strong!\n"
-	.string "Not bad! Not bad at all!$"
+	.string "Ops! Sei davvero troppo forte!\n"
+	.string "Niente male! Niente male davvero!$"
 
 Route126_Text_PabloPostRematch:
-	.string "I'm going to train even harder!\n"
-	.string "You're a great motivator!\l"
-	.string "You have to come back again!$"
+	.string "Mi allenerò ancora più duramente!\n"
+	.string "Sei una grande fonte d'ispirazione!\l"
+	.string "Devi tornare a trovarmi!$"
 
 Route126_Text_LeonardoIntro:
-	.string "I couldn't even swim last year,\n"
-	.string "but now I'm a decent SWIMMER.\p"
-	.string "I think I'm capable of anything now.$"
+	.string "L'anno scorso non sapevo nemmeno\n"
+	.string "nuotare, ma ora me la cavo bene.\p"
+	.string "Ormai credo di poter fare qualsiasi cosa.$"
 
 Route126_Text_LeonardoDefeat:
-	.string "Sheesh, getting greedy didn't do\n"
-	.string "a thing for me.$"
+	.string "Accidenti, essere troppo ambizioso\n"
+	.string "non mi è servito a niente.$"
 
 Route126_Text_LeonardoPostBattle:
-	.string "If you practice at something,\n"
-	.string "you will get better at it.\p"
-	.string "You're young--don't be afraid to\n"
-	.string "try all sorts of things!$"
+	.string "Se ti eserciti in qualcosa,\n"
+	.string "diventerai sempre più bravo.\p"
+	.string "Sei giovane: non aver paura di\n"
+	.string "provare tante cose diverse!$"
 
 Route126_Text_IsobelIntro:
-	.string "If seawater gets up your nose,\n"
-	.string "doesn't it feel terrible?$"
+	.string "Quando ti entra l'acqua di mare nel naso,\n"
+	.string "non è terribile?$"
 
 Route126_Text_IsobelDefeat:
-	.string "Ack! Why, you…\n"
+	.string "Accidenti! Ma tu…\n"
 	.string "Glub!$"
 
 Route126_Text_IsobelPostBattle:
-	.string "Ooh, I choked on some water!\n"
-	.string "It's bitter! It's salty!!$"
+	.string "Oh, ho ingoiato un po' d'acqua!\n"
+	.string "È amara! È salata!!$"
 
 Route126_Text_SiennaIntro:
 	.string "I'm throwing my whole heart\n"
