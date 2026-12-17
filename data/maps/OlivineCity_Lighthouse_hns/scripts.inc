@@ -38,15 +38,15 @@ OlivineLighthouse_EventScript_1FPokefanF::
 	end
 
 OlivineLighthouse_Text_1FSailor:
-	.string "People train at this LIGHTHOUSE.\p"
-	.string "It's not easy to climb with all\n"
-	.string "the trainers waiting inside.$"
+	.string "Gli Allenatori si allenano in questo FARO.\p"
+	.string "Non è facile salire con tutti\n"
+	.string "gli Allenatori che ti aspettano all'interno.$"
 
 OlivineLighthouse_Text_1FPokefanF:
-	.string "In the past, POKéMON used to light\n"
-	.string "the sea around OLIVINE at night.\p"
-	.string "The LIGHTHOUSE was built in honor\n"
-	.string "of those noble POKéMON.$"
+	.string "In passato, i POKéMON illuminavano\n"
+	.string "di notte il mare intorno a OLIVINOPOLI.\p"
+	.string "Il FARO è stato costruito in onore\n"
+	.string "di quei nobili POKéMON.$"
 
 @2nd floor==============================================================================================================================
 
@@ -76,46 +76,46 @@ OlivineLighthouse_EventScript_GentlemanAlfred::
     end
 
 OlivineLighthouse_Text_SailorHueySeen:
-	.string "Men of the sea are always\n"
-	.string "spoiling for a good fight!$"
+	.string "I marinai sono sempre\n"
+	.string "pronti per una bella lotta!$"
 
 OlivineLighthouse_Text_SailorHueyBeaten:
-	.string "Urf!\n"
-	.string "I lose!$"
+	.string "Uff!\n"
+	.string "Ho perso!$"
 
 OlivineLighthouse_Text_SailorHueyAfter:
-	.string "What power! How would you like\n"
-	.string "to sail the seas with me?$"
+	.string "Che forza! Che ne dici di\n"
+	.string "solcare i mari insieme a me?$"
 
 OlivineLighthouse_Text_HueyRegister:
-	.string "What power! How would you like\n"
-	.string "to sail the seas with me?$"
+	.string "Che forza! Che ne dici di\n"
+	.string "solcare i mari insieme a me?$"
 
 OlivineLighthouse_Text_HueyRematchIntro:
-	.string "Men of the sea are always\n"
-	.string "spoiling for a good fight!$"
+	.string "I marinai sono sempre\n"
+	.string "pronti per una bella lotta!$"
 
 OlivineLighthouse_Text_HueyRematchDefeat:
-	.string "Urf!\n"
-	.string "I lose!$"
+	.string "Uff!\n"
+	.string "Ho perso!$"
 
 OlivineLighthouse_Text_HueyPostRematch:
-	.string "What power! How would you like\n"
-	.string "to sail the seas with me?$"
+	.string "Che forza! Che ne dici di\n"
+	.string "solcare i mari insieme a me?$"
 
 OlivineLighthouse_Text_GentlemanAlfredSeen:
-	.string "Hm? This is no place\n"
-	.string "for playing.$"
+	.string "Mh? Questo non è un posto\n"
+	.string "per giocare.$"
 
 OlivineLighthouse_Text_GentlemanAlfredBeaten:
-	.string "Ah! I can see that you're\n"
-	.string "serious.$"
+	.string "Ah! Vedo che fai sul serio.\n"
+	.string "$"
 
 OlivineLighthouse_Text_GentlemanAlfredAfter:
-	.string "Up top is a POKéMON that keeps\n"
-	.string "the LIGHTHOUSE lit.\p"
-	.string "But I hear that it's sick now,\n"
-	.string "and can't be cured normally.$"
+	.string "In cima c'è un POKéMON che mantiene\n"
+	.string "illuminato il FARO.\p"
+	.string "Ma ho sentito che ora è malato\n"
+	.string "e che non può essere curato normalmente.$"
 
 @3rd floor==============================================================================================================================
 
@@ -136,41 +136,41 @@ OlivineLighthouse_EventScript_GentlemanPreston::
 
 
 OlivineLighthouse_Text_BirdKeeperTheoSeen:
-	.string "Why are you here? Are you just\n"
-	.string "going to gawk? I suggest you leave!$"
+	.string "Perché sei qui? Sei venuto solo\n"
+	.string "a guardare? Ti consiglio di andartene!$"
 
 OlivineLighthouse_Text_BirdKeeperTheoBeaten:
-	.string "You really are concerned about\n"
-	.string "the sick POKéMON…$"
+	.string "Sei davvero preoccupato per\n"
+	.string "il POKéMON malato…$"
 
 OlivineLighthouse_Text_BirdKeeperTheoAfter:
-	.string "How the heck do you go up?\p"
-	.string "I want to visit the sick POKéMON,\n"
-	.string "but I can't get up there…$"
+	.string "Come diavolo si fa a salire?\p"
+	.string "Vorrei andare a trovare il POKéMON malato,\n"
+	.string "ma non riesco a raggiungerlo…$"
 
 OlivineLighthouse_Text_SailorTerrellSeen:
-	.string "Sailors are both kind and strong.\n"
-	.string "How about you?$"
+	.string "I marinai sono gentili e forti.\n"
+	.string "E tu?$"
 
 OlivineLighthouse_Text_SailorTerrellBeaten:
-	.string "You are both kind and strong…$"
+	.string "Anche tu sei gentile e forte…$"
 
 OlivineLighthouse_Text_SailorTerrellAfter:
-	.string "Every time I return to OLIVINE,\n"
-	.string "I visit the GYM.\p"
-	.string "The GYM LEADER’s POKéMON type\n"
-	.string "changed without me noticing.$"
+	.string "Ogni volta che torno a OLIVINOPOLI,\n"
+	.string "vado alla PALESTRA.\p"
+	.string "Il tipo dei POKéMON della CAPOPALESTRA\n"
+	.string "è cambiato senza che me ne accorgessi.$"
 
 OlivineLighthouse_Text_GentlemanPrestonSeen:
-	.string "I travel the world to train my\n"
-	.string "POKéMON. I wish to battle you.$"
+	.string "Viaggio per il mondo per allenare i miei\n"
+	.string "POKéMON. Vorrei lottare con te.$"
 
 OlivineLighthouse_Text_GentlemanPrestonBeaten:
-	.string "…sigh… I must train some more…$"
+	.string "…sospiro… Devo allenarmi ancora…$"
 
 OlivineLighthouse_Text_GentlemanPrestonAfter:
-	.string "JASMINE used to use ROCK-type\n"
-	.string "POKéMON like ONIX.$"
+	.string "JASMINE usava POKéMON di tipo ROCCIA\n"
+	.string "come ONIX.$"
 
 @4th floor==============================================================================================================================
 
@@ -186,30 +186,30 @@ OlivineLighthouse_EventScript_LassConnie::
 
 
 OlivineLighthouse_Text_SailorKentSeen:
-	.string "JASMINE must be worried sick about\n"
-	.string "the POKéMON here.\p"
-	.string "She won't even smile these days.$"
+	.string "JASMINE dev'essere molto preoccupata per\n"
+	.string "il POKéMON qui.\p"
+	.string "Ormai non riesce nemmeno a sorridere.$"
 
 OlivineLighthouse_Text_SailorKentBeaten:
-	.string "I can't manage a smile either…$"
+	.string "Nemmeno io riesco a sorridere…$"
 
 OlivineLighthouse_Text_SailorKentAfter:
-	.string "Speaking of sick, I've heard there's\n"
-	.string "a good PHARMACY in CIANWOOD.$"
+	.string "A proposito di malattie, ho sentito che c'è\n"
+	.string "una buona FARMACIA a FIORLISOPOLI.$"
 
 OlivineLighthouse_Text_LassConnieSeen:
-	.string "JASMINE is this city's GYM LEADER.\p"
-	.string "I mean to bring her back with me.\p"
-	.string "Nobody had better get in my way!$"
+	.string "JASMINE è la CAPOPALESTRA di questa città.\p"
+	.string "Ho intenzione di riportarla qui con me.\p"
+	.string "Guai a chi proverà a fermarmi!$"
 
 OlivineLighthouse_Text_LassConnieBeaten:
-	.string "Aaack! My POKéMON!$"
+	.string "Aaah! Il mio POKéMON!$"
 
 OlivineLighthouse_Text_LassConnieAfter:
-	.string "Right. Anybody would be worried if\n"
-	.string "his or her own POKéMON were hurt.\p"
-	.string "I'll pray for the POKéMON here, so\n"
-	.string "JASMINE can come back to the GYM.$"
+	.string "Già. Chiunque sarebbe preoccupato se\n"
+	.string "il proprio POKéMON fosse ferito.\p"
+	.string "Pregherò per il POKéMON qui, così\n"
+	.string "JASMINE potrà tornare alla PALESTRA.$"
 
 @5th floor==============================================================================================================================
 
@@ -224,31 +224,31 @@ OlivineLighthouse_EventScript_BirdKeeperDenis::
     end
 
 OlivineLighthouse_Text_SailorErnestSeen:
-	.string "I wanted to battle JASMINE, but she's\n"
-	.string "not up to it now.\p"
-	.string "So, how about you?$"
+	.string "Volevo lottare con JASMINE, ma ora\n"
+	.string "non è in grado di farlo.\p"
+	.string "Che ne dici, allora?$"
 
 OlivineLighthouse_Text_SailorErnestBeaten:
-	.string "Whoa, whoa. You're overwhelming!$"
+	.string "Ehi, ehi. Sei troppo forte!$"
 
 OlivineLighthouse_Text_SailorErnestAfter:
-	.string "A GYM LEADER isn't just about being\n"
-	.string "strong.\p"
-	.string "A LEADER also needs to be\n"
-	.string "compassionate.$"
+	.string "Un CAPOPALESTRA non deve soltanto essere\n"
+	.string "forte.\p"
+	.string "Un CAPOPALESTRA deve anche essere\n"
+	.string "compassionevole.$"
 
 OlivineLighthouse_Text_BirdKeeperDenisSeen:
-	.string "We're pretty high up here. My bird\n"
-	.string "POKéMON are in prime form.$"
+	.string "Siamo piuttosto in alto. I miei POKéMON\n"
+	.string "uccello sono in splendida forma.$"
 
 OlivineLighthouse_Text_BirdKeeperDenisBeaten:
-	.string "Oops… They crashed…$"
+	.string "Ops… Sono precipitati…$"
 
 OlivineLighthouse_Text_BirdKeeperDenisAfter:
-	.string "My POKéMON learned how to use FLY in\n"
-	.string "CIANWOOD.\p"
-	.string "Well, since I'm a loser, I'll FLY\n"
-	.string "across the sea…$"
+	.string "I miei POKéMON hanno imparato VOLO a\n"
+	.string "FIORLISOPOLI.\p"
+	.string "Beh, visto che ho perso, userò VOLO\n"
+	.string "per attraversare il mare…$"
 
 @6th floor==============================================================================================================================
 
@@ -294,29 +294,29 @@ OlivineLighthouse_EventScript_AmpharosSick::
 	end
 
 OlivineLighthouse_Text_JasmineCianwoodPharmacy:
-	.string "JASMINE: …This POKéMON always kept\n"
-	.string "the sea lit at night.\p"
-	.string "…But it suddenly got sick… It's\n"
-	.string "gasping for air…\p"
-	.string "…I understand that there is a\n"
-	.string "wonderful PHARMACY in CIANWOOD…\p"
-	.string "But that's across the sea…\n"
-	.string "And I can't leave AMPHY unattended…$"
+	.string "JASMINE: …Questo POKéMON teneva sempre\n"
+	.string "illuminato il mare di notte.\p"
+	.string "…Ma all'improvviso si è ammalato… Sta\n"
+	.string "ansimando…\p"
+	.string "…So che c'è una\n"
+	.string "fantastica FARMACIA a FIORLISOPOLI…\p"
+	.string "But that's per attraversare il mare…\n"
+	.string "E non posso lasciare AMPHY da solo…$"
 
 OlivineLighthouse_Text_JasmineGetMedicine:
-	.string "…May I ask you to get some medicine\n"
-	.string "for me? Please?$"
+	.string "…Potresti procurarmi una medicina\n"
+	.string "per lui? Ti prego.$"
 
 OlivineLighthouse_Text_JasmineGetMedicine2:
-	.string "There is a wonderful PHARMACY\n"
-	.string "in CIANWOOD…\p"
-	.string "But that's across the sea…\n"
-	.string "And I can't leave AMPHY unattended…\p"
-	.string "…May I ask you to get some medicine\n"
-	.string "for me? Please?$"
+	.string "C'è una fantastica FARMACIA\n"
+	.string "a FIORLISOPOLI…\p"
+	.string "But that's per attraversare il mare…\n"
+	.string "E non posso lasciare AMPHY da solo…\p"
+	.string "…Potresti procurarmi una medicina\n"
+	.string "per lui? Ti prego.$"
 
 OlivineLighthouse_Text_JasmineCureAmphy:
-	.string "JASMINE: …Will that medicine cure\n"
+	.string "JASMINE: …Quella medicina guarirà\n"
 	.string "AMPHY?$"
 
 
@@ -384,38 +384,38 @@ OlivineLighthouse_EventScript_JasmineRefuse::
 	end
 
 OlivineLighthouse_Text_PlayerHandedSecretpotion:
-	.string "{PLAYER} handed the SECRET POTION to\n"
+	.string "{PLAYER} ha consegnato la POZIONE SEGRETA a\n"
 	.string "JASMINE.$"
 
 OlivineLighthouse_Text_JasmineDontBeOffended:
-	.string "JASMINE: …Um, please don't be\n"
-	.string "offended…\p"
-	.string "…AMPHY will not take anything from\n"
-	.string "anyone but me…$"
+	.string "JASMINE: …Ehm, non offenderti,\n"
+	.string "\p"
+	.string "…AMPHY non accetta nulla da\n"
+	.string "nessuno tranne me…$"
 
 OlivineLighthouse_Text_JasmineAmphyHowFeeling:
 	.string "JASMINE: …\p"
-	.string "AMPHY, how are you feeling?$"
+	.string "AMPHY, come ti senti?$"
 
 OlivineLighthouse_Text_JasmineThankYou:
-	.string "JASMINE: …Oh, I'm so relieved…\p"
-	.string "This is just so wonderful…\p"
-	.string "Thank you so very, very much.\p"
-	.string "…I will return to the GYM…\p"
-	.string "I'll also warn you, STEEL types\n"
-	.string "are powerful.$"
+	.string "JASMINE: …Oh, che sollievo…\p"
+	.string "È meraviglioso…\p"
+	.string "Grazie davvero, di cuore.\p"
+	.string "…Tornerò alla PALESTRA…\p"
+	.string "Ti avverto anche che i tipi ACCIAIO\n"
+	.string "sono molto forti.$"
 
 OlivineLighthouse_Text_JasmineISee:
-	.string "JASMINE: …I see…\n"
-	.string "…AMPHY, hang on!$"
+	.string "JASMINE: …Capisco…\n"
+	.string "…AMPHY, resisti!$"
 
 OlivineLighthouse_Text_AmphyPalPaloo:
 	.string "AMPHY: …\n"
-	.string "…Pa… paloo…$"
+	.string "…Pa… palù…$"
 
 OlivineLighthouse_Text_AmphyBreathingLabored:
-	.string "Its breathing is terribly\n"
-	.string "labored…$"
+	.string "Il suo respiro è terribilmente\n"
+	.string "affannoso…$"
 
 OlivineLighthouse_Text_AmphyPaluPalulu:
 	.string "AMPHY: Palu! Palulu!$"
