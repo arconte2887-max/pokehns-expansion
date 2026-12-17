@@ -1324,92 +1324,90 @@ Route111_Text_TravisIntro:
 	.string "E anche il mio POKéMON è carico!$"
 
 Route111_Text_TravisDefeat:
-	.string "My POKéMON lost its pep…$"
+	.string "Il mio POKéMON ha perso tutta la sua energia…$"
 
 Route111_Text_TravisPostBattle:
-	.string "When I see a TRAINER with a lot of pep,\n"
-	.string "I can't help looking.$"
+	.string "Quando vedo un ALLENATORE pieno\n"
+	.string "di energia, non riesco a distogliere lo sguardo.$"
 
 Route111_Text_IreneIntro:
-	.string "I don't know where you're going,\n"
-	.string "but would you like to battle?$"
+	.string "Non so dove tu sia diretto,\n"
+	.string "ma ti va di lottare?$"
 
 Route111_Text_IreneDefeat:
-	.string "Oh, you're disgustingly good!$"
+	.string "Oh, sei incredibilmente forte!$"
 
 Route111_Text_IrenePostBattle:
-	.string "I'm thinking that I should go to\n"
-	.string "MT. CHIMNEY, but the view around\l"
-	.string "here is very nice, too.$"
+	.string "Pensavo di andare sul MONTE CAMINO,\n"
+	.string "ma anche il panorama qui è bellissimo.$"
 
 Route111_Text_DaisukeIntro:
-	.string "To train myself, I challenge all\n"
-	.string "whom I meet!$"
+	.string "Per allenarmi, sfido chiunque\n"
+	.string "incontri!$"
 
 Route111_Text_DaisukeDefeat:
-	.string "Uncle! I give up!$"
+	.string "Zio! Mi arrendo!$"
 
 Route111_Text_DaisukePostBattle:
-	.string "All I can do is keep training until\n"
-	.string "I can defeat strong TRAINERS such\l"
-	.string "as yourself.$"
+	.string "Non posso fare altro che allenarmi\n"
+	.string "finché non riuscirò a battere ALLENATORI\l"
+	.string "forti come te.$"
 
 Route111_Text_WiltonIntro:
-	.string "Show me how much you've toughened\n"
-	.string "your POKéMON.$"
+	.string "Mostrami quanto hai reso forti\n"
+	.string "i tuoi POKéMON.$"
 
 Route111_Text_WiltonDefeat:
-	.string "I see, you've toughened them\n"
-	.string "considerably.$"
+	.string "Capisco, li hai resi\n"
+	.string "notevolmente più forti.$"
 
 Route111_Text_WiltonPostBattle:
-	.string "POKéMON and TRAINERS learn much\n"
-	.string "through battling.\p"
-	.string "What's important is to never give up\n"
-	.string "even if you lose.$"
+	.string "I POKéMON e gli ALLENATORI imparano\n"
+	.string "molto dalle lotte.\p"
+	.string "L'importante è non arrendersi mai,\n"
+	.string "anche quando si perde.$"
 
 Route111_Text_WiltonRegister:
-	.string "There is much to be learned from\n"
-	.string "your training style.\p"
-	.string "I request a rematch if it\n"
-	.string "behooves you.$"
+	.string "C'è molto da imparare dal tuo\n"
+	.string "metodo di allenamento.\p"
+	.string "Ti chiedo una rivincita, se ti va.$"
 
 Route111_Text_WiltonRematchIntro:
-	.string "We're training here to elevate our\n"
-	.string "game to the next level.\l"
-	.string "Stay and train with us!$"
+	.string "Ci alleniamo qui per raggiungere\n"
+	.string "un livello superiore.\l"
+	.string "Resta ad allenarti con noi!$"
 
 Route111_Text_WiltonRematchDefeat:
-	.string "Ooh, you're decent!$"
+	.string "Oh, sei piuttosto bravo!$"
 
 Route111_Text_WiltonPostRematch:
-	.string "Since you're that strong, you should\n"
-	.string "aim for the POKéMON LEAGUE.$"
+	.string "Sei così forte che dovresti puntare\n"
+	.string "alla LEGA POKéMON.$"
 
 Route111_Text_BrookeIntro:
-	.string "Oh, your POKéMON look like serious\n"
-	.string "actors.\l"
-	.string "I have to ask you for an engagement.$"
+	.string "Oh, i tuoi POKéMON sembrano attori\n"
+	.string "professionisti.\l"
+	.string "Devo chiederti un ingaggio!$"
 
 Route111_Text_BrookeDefeat:
-	.string "They didn't just look strong,\n"
-	.string "they are strong!$"
+	.string "Non sembravano soltanto forti:\n"
+	.string "lo sono davvero!$"
 
 Route111_Text_BrookePostBattle:
-	.string "I thought I was raising my POKéMON\n"
-	.string "diligently, but, oh no, there is still\l"
-	.string "much to be done.$"
+	.string "Pensavo di allenare i miei POKéMON\n"
+	.string "con impegno, ma c'è ancora\l"
+	.string "molto da fare.$"
 
 Route111_Text_BrookeRegister:
-	.string "I wish I could become friends with\n"
-	.string "more strong people like you!$"
+	.string "Vorrei diventare amica di altre\n"
+	.string "persone forti come te!$"
 
 Route111_Text_BrookeRematchIntro:
-	.string "You can make POKéMON stronger or\n"
-	.string "weaker depending on the moves you\l"
-	.string "teach them.\p"
-	.string "What kinds of moves do your POKéMON\n"
-	.string "know?$"
+	.string "Puoi rendere i POKéMON più o meno\n"
+	.string "forti a seconda delle mosse che\l"
+	.string "insegni loro.\p"
+	.string "Che tipo di mosse conoscono\n"
+	.string "i tuoi POKéMON?$"
 
 Route111_Text_BrookeRematchDefeat:
 	.string "You've taught them good moves!$"
