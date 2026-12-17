@@ -993,82 +993,84 @@ Route109_Text_ElijahIntro:
 	.string "di POKéMON è perfetto!$"
 
 Route109_Text_ElijahDefeated:
-	.string "I'm cool even in defeat, hey?$"
+	.string "Sono figo anche quando perdo, eh?$"
 
 Route109_Text_ElijahPostBattle:
-	.string "For a guy as macho as me, a port\n"
-	.string "is the perfect setting!\p"
-	.string "I guess I'll head for SLATEPORT.$"
+	.string "Per uno macho come me, un porto\n"
+	.string "è l'ambiente perfetto!\p"
+	.string "Credo che andrò a PORTO SELCEPOLI.$"
 
 Route110_Text_JacobIntro:
-	.string "Whoa! Watch it!\n"
-	.string "I guess you're not used to BIKE racing.$"
+	.string "Ehi! Attento!\n"
+	.string "Non sei abituato alle gare in BICI?$"
 
 Route110_Text_JacobDefeated:
-	.string "Whoa!\n"
-	.string "My brakes failed!$"
+	.string "Ehi!\n"
+	.string "Mi si sono rotti i freni!$"
 
 Route110_Text_JacobPostBattle:
-	.string "Flat tires and brake problems can\n"
-	.string "cause serious injury!\l"
-	.string "Inspect your BIKE for problems!$"
+	.string "Le gomme a terra e i problemi ai freni\n"
+	.string "possono causare incidenti gravi!\l"
+	.string "Controlla sempre la tua BICI!$"
 
 Route110_Text_AnthonyIntro:
-	.string "Yo, you!\n"
-	.string "Can you keep up with my speed?$"
+	.string "Ehi, tu!\n"
+	.string "Riesci a tenere il mio ritmo?$"
 
 Route110_Text_AnthonyDefeated:
-	.string "Crash and burn!$"
+	.string "Schianto e fiamme!$"
 
 Route110_Text_AnthonyPostBattle:
-	.string "Speed alone won't let me win at POKéMON.\n"
-	.string "I need to reconsider this…$"
+	.string "La velocità da sola non mi farà\n"
+	.string "vincere nelle lotte POKéMON.\n"
+	.string "Devo ripensarci…$"
 
 Route110_Text_BenjaminIntro:
-	.string "Don't panic if your BIKE's going fast!$"
+	.string "Non farti prendere dal panico se\n"
+	.string "la tua BICI va troppo veloce!$"
 
 Route110_Text_BenjaminDefeated:
-	.string "I shouldn't panic during POKéMON\n"
-	.string "battles…$"
+	.string "Non dovrei farmi prendere dal panico\n"
+	.string "durante le lotte POKéMON…$"
 
 Route110_Text_BenjaminPostBattle:
-	.string "There's no need to panic or stress.\n"
-	.string "Take it easy. There's plenty of time.$"
+	.string "Non serve agitarsi o stressarsi.\n"
+	.string "Prenditela comoda. C'è tutto il tempo.$"
 
 Route110_Text_BenjaminRegister:
-	.string "I'll keep chugging on without stressing.\n"
-	.string "Give me a shout if you're up to it.$"
+	.string "Continuerò senza stressarmi.\n"
+	.string "Chiamami se ti va di lottare.$"
 
 Route110_Text_BenjaminRematchIntro:
-	.string "Aren't you going a little too fast?\n"
-	.string "Take it easy and let's battle.$"
+	.string "Non stai andando un po' troppo veloce?\n"
+	.string "Prenditela comoda e lottiamo.$"
 
 Route110_Text_BenjaminRematchDefeated:
-	.string "I didn't panic, but I still lost…$"
+	.string "Non mi sono agitato, ma ho perso lo stesso…$"
 
 Route110_Text_BenjaminRematchPostBattle:
-	.string "There's no need to panic or stress.\n"
-	.string "Take it easy. There's plenty of time.$"
+	.string "Non serve agitarsi o stressarsi.\n"
+	.string "Prenditela comoda. C'è tutto il tempo.$"
 
 Route110_Text_AbigailIntro:
-	.string "The triathlon is hard in the extreme.\p"
-	.string "You have to complete the three events\n"
-	.string "of swimming, cycling, and running.$"
+	.string "Il triathlon è estremamente faticoso.\p"
+	.string "Devi completare tre prove:\n"
+	.string "nuoto, ciclismo e corsa.$"
 
 Route110_Text_AbigailDefeated:
-	.string "POKéMON battles are hard, too!$"
+	.string "Anche le lotte POKéMON sono dure!$"
 
 Route110_Text_AbigailPostBattle:
-	.string "I'm exhausted, so I need a break.\n"
-	.string "It's important to get proper rest.$"
+	.string "Sono esausta, devo riposarmi.\n"
+	.string "È importante recuperare le energie.$"
 
 Route110_Text_AbigailRegister:
-	.string "You know, I like you!\n"
-	.string "Let's have a rematch on CYCLING ROAD.$"
+	.string "Sai, mi piaci!\n"
+	.string "Rilottiamo sulla PISTA CICLABILE.$"
 
 Route110_Text_AbigailRematchIntro:
-	.string "Isn't it neat to hold a battle while\n"
-	.string "cycling?$"
+	.string "Non è fantastico lottare mentre\n"
+	.string "si va in BICI?$"
 
 Route110_Text_AbigailRematchDefeated:
 	.string "Wow…\n"
