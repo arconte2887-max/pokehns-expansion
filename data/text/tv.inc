@@ -470,25 +470,25 @@ gTV3CheersForPokeblocksText02::
 
 gTV3CheersForPokeblocksText03::
 	.string "GULPIN: Gubi! Gubii!\p"
-	.string "MC: Hmm… It's too {STR_VAR_1}.\n"
-	.string "GULPIN says it tastes “{STR_VAR_2}!”\p"
-	.string "It looks like {STR_VAR_3}'s errors\n"
-	.string "hurt the blending quality…$"
+	.string "CONDUTTORE: Hmm… È troppo {STR_VAR_1}.\n"
+	.string "GULPIN dice che il sapore è «{STR_VAR_2}»!\p"
+	.string "A quanto pare gli errori di {STR_VAR_3}\n"
+	.string "hanno compromesso la qualità della miscela…$"
 
 gTV3CheersForPokeblocksText04::
-	.string "It's too bad that {STR_VAR_1}'s\n"
-	.string "leading effort went to waste.\p"
-	.string "Let's hope {STR_VAR_2} can turn in\n"
-	.string "a better showing next time!$"
+	.string "Peccato che gli sforzi di {STR_VAR_1}\n"
+	.string "non abbiano dato i risultati sperati.\p"
+	.string "Speriamo che {STR_VAR_2} faccia meglio\n"
+	.string "la prossima volta!$"
 
 gTV3CheersForPokeblocksText05::
-	.string "Tune in next time!\n"
-	.string "Our slogan is “3 CHEERS FOR {POKEBLOCK}S!”$"
+	.string "Alla prossima puntata!\n"
+	.string "Il nostro motto è «VIVA LE {POKEBLOCK}!»$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer::
-	.string "Hi, there!\p"
-	.string "I'm a big fan of {STR_VAR_1}.\n"
-	.string "What's your opinion of {STR_VAR_1}?$"
+	.string "Salve!\p"
+	.string "Sono un grande fan di {STR_VAR_1}.\n"
+	.string "Tu cosa ne pensi di {STR_VAR_1}?$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ThatsWhatYouThink::
 	.string "Capisco, capisco. Questa è la tua\n"
