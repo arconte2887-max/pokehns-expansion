@@ -149,98 +149,99 @@ BattleFrontier_BattleTowerLobby_Text_DescribeYourBattle::
 	.string "una sola frase, quale sarebbe?$"
 
 BattleFrontier_BattleTowerLobby_Text_ThatsGreatLine::
-	.string "Oh, that is stunningly cool!\p"
-	.string "That's a great line!\n"
-	.string "I hope you'll do great next time, too.\p"
-	.string "I hope to see you again!$"
+	.string "Oh, è incredibilmente bella!\p"
+	.string "È una frase fantastica!\n"
+	.string "Spero che la prossima volta vada altrettanto bene.\p"
+	.string "Spero di rivederla!$"
 
 BattleFrontier_BattleTowerLobby_Text_SilentType::
-	.string "Oh, I see…\p"
-	.string "Still, being the silent type is also\n"
-	.string "cool, isn't it?\p"
-	.string "I hope you'll give me the opportunity\n"
-	.string "to share your thoughts again!$"
+	.string "Oh, capisco…\p"
+	.string "Comunque, anche essere una persona\n"
+	.string "silenziosa ha il suo fascino, no?\p"
+	.string "Spero che mi darà ancora l'occasione\n"
+	.string "di conoscere i suoi pensieri!$"
 
 BattleFrontier_BattleTowerLobby_Text_LookingForwardToNextBattle::
-	.string "I'll be looking forward to your\n"
-	.string "next battle!$"
+	.string "Attenderò con ansia la sua\n"
+	.string "prossima lotta!$"
 
 BravoTrainerBattleTower_Text_Intro::
-	.string "Yeah!\n"
-	.string "It's BRAVO TRAINER time!\p"
-	.string "Today, we're going to profile {STR_VAR_1},\n"
-	.string "who took the BATTLE TOWER challenge!\p"
-	.string "For the challenge, {STR_VAR_1} entered\n"
-	.string "one wicked {STR_VAR_2}.$"
+	.string "Sì!\n"
+	.string "È il momento di ALLENATORE BRAVO!\p"
+	.string "Oggi vi presenteremo {STR_VAR_1},\n"
+	.string "che ha affrontato la TORRE LOTTA!\p"
+	.string "Per la sfida, {STR_VAR_1} ha scelto\n"
+	.string "un formidabile {STR_VAR_2}.$"
 
 BravoTrainerBattleTower_Text_NewRecord::
-	.string "The pair set a new record of {STR_VAR_2} wins\n"
-	.string "in a row in {STR_VAR_1} competition!\l"
-	.string "Bravo, TRAINER!$"
+	.string "La coppia ha stabilito un nuovo record:\n"
+	.string "{STR_VAR_2} vittorie consecutive\l"
+	.string "nella competizione {STR_VAR_1}!\n"
+	.string "Complimenti, ALLENATORE!$"
 
 BravoTrainerBattleTower_Text_Lost::
-	.string "The twosome finally succumbed to\n"
-	.string "{STR_VAR_1} in match number {STR_VAR_2}.\l"
-	.string "Nice try, TRAINER!\p"
-	.string "But, hey, it's just bad luck to run into\n"
-	.string "{STR_VAR_1} so early in the challenge.\p"
-	.string "We asked the TRAINER for impressions\n"
-	.string "on the match with {STR_VAR_1}.$"
+	.string "La coppia è stata infine sconfitta da\n"
+	.string "{STR_VAR_1} nell'incontro numero {STR_VAR_2}.\l"
+	.string "Bel tentativo, ALLENATORE!\p"
+	.string "Ma è stata sfortuna incontrare\n"
+	.string "{STR_VAR_1} così presto nella sfida.\p"
+	.string "Abbiamo chiesto all'ALLENATORE un\n"
+	.string "commento sulla lotta contro {STR_VAR_1}.$"
 
 BravoTrainerBattleTower_Text_Won::
-	.string "The twosome won it all by defeating\n"
-	.string "{STR_VAR_1}'s {STR_VAR_2} thoroughly.\l"
-	.string "Bravo, TRAINER!\p"
-	.string "Knocking off even {STR_VAR_1}…\n"
-	.string "It defies belief! Simply astounding!\p"
-	.string "We asked the TRAINER for impressions\n"
-	.string "on the moment of glory.$"
+	.string "La coppia ha vinto tutto sconfiggendo\n"
+	.string "nettamente {STR_VAR_2} di {STR_VAR_1}.\l"
+	.string "Complimenti, ALLENATORE!\p"
+	.string "Sconfiggere persino {STR_VAR_1}…\n"
+	.string "È incredibile! Semplicemente straordinario!\p"
+	.string "Abbiamo chiesto all'ALLENATORE un\n"
+	.string "commento su questo momento di gloria.$"
 
 BravoTrainerBattleTower_Text_LostFinal::
-	.string "After a string of wins, the pair finally\n"
-	.string "succumbed to {STR_VAR_1}'s {STR_VAR_2},\l"
-	.string "their final hurdle.\p"
-	.string "Nice try, TRAINER!\p"
-	.string "Still, you have to give credit.\n"
-	.string "You don't see many famous combinations\l"
-	.string "like {STR_VAR_1} and {STR_VAR_2}.\p"
-	.string "We asked the TRAINER for impressions\n"
-	.string "on battling the celebrity pair.$"
+	.string "Dopo una serie di vittorie, la coppia è\n"
+	.string "stata sconfitta da {STR_VAR_2} di {STR_VAR_1},\l"
+	.string "il suo ultimo ostacolo.\p"
+	.string "Bel tentativo, ALLENATORE!\p"
+	.string "Bisogna comunque riconoscere il merito.\n"
+	.string "Non si vedono spesso coppie famose\l"
+	.string "come {STR_VAR_1} e {STR_VAR_2}.\p"
+	.string "Abbiamo chiesto all'ALLENATORE un\n"
+	.string "commento sulla lotta contro i celebri rivali.$"
 
 BravoTrainerBattleTower_Text_Satisfied::
-	.string "This is what the TRAINER had to say:\n"
-	.string "“I'm satisfied!”\p"
-	.string "Now isn't that a refreshing reply?\n"
-	.string "Bravo, TRAINER!\p"
-	.string "Isn't it out-and-out awesome to be\n"
-	.string "able to battle to full satisfaction?\p"
-	.string "I found out exactly how satisfied\n"
-	.string "when I heard the TRAINER say this:$"
+	.string "Ecco cosa ha dichiarato l'ALLENATORE:\n"
+	.string "«Sono soddisfatto!»\p"
+	.string "Non è una risposta incoraggiante?\n"
+	.string "Complimenti, ALLENATORE!\p"
+	.string "Non è fantastico poter lottare\n"
+	.string "con piena soddisfazione?\p"
+	.string "Ho capito quanto fosse soddisfatto\n"
+	.string "ascoltando queste parole:$"
 
 BravoTrainerBattleTower_Text_Unsatisfied::
-	.string "This is what the TRAINER had to say:\n"
-	.string "“I'm not satisfied…”\p"
-	.string "Our TRAINER was obviously a little down\n"
-	.string "when that was uttered.\p"
-	.string "Still, it's not easy to be able to battle\n"
-	.string "with complete satisfaction, am I right?\p"
-	.string "Anyway, I found out how dissatisfied\n"
-	.string "our TRAINER was when I heard this:$"
+	.string "Ecco cosa ha dichiarato l'ALLENATORE:\n"
+	.string "«Non sono soddisfatto…»\p"
+	.string "Il nostro ALLENATORE sembrava\n"
+	.string "chiaramente un po' abbattuto.\p"
+	.string "Comunque, non è facile lottare\n"
+	.string "con piena soddisfazione, vero?\p"
+	.string "Ho capito quanto fosse deluso\n"
+	.string "ascoltando queste parole:$"
 
 BravoTrainerBattleTower_Text_None1::
-	.string "None$"
+	.string "Nessuno$"
 
 BravoTrainerBattleTower_Text_None2::
-	.string "None$"
+	.string "Nessuno$"
 
 BravoTrainerBattleTower_Text_None3::
-	.string "None$"
+	.string "Nessuno$"
 
 BravoTrainerBattleTower_Text_None4::
-	.string "None$"
+	.string "Nessuno$"
 
 BravoTrainerBattleTower_Text_Response::
-	.string "“{STR_VAR_1}.”$"
+	.string "«{STR_VAR_1}».$"
 
 BravoTrainerBattleTower_Text_ResponseSatisfied::
 	.string "“{STR_VAR_1}.”\n"
