@@ -4402,192 +4402,192 @@ Route131_Text_SusiePostBattle:
 	.string "He's hopelessly in love with the sea!$"
 
 Route131_Text_KaraIntro:
-	.string "Why do men love bathing suits so much?\p"
-	.string "They all ogle me!$"
+	.string "Perché gli uomini amano tanto i costumi da bagno?\p"
+	.string "Mi fissano tutti!$"
 
 Route131_Text_KaraDefeat:
-	.string "I'm out of my depth!$"
+	.string "Sono finita in acque troppo profonde!$"
 
 Route131_Text_KaraPostBattle:
-	.string "Maybe it's not my bathing suit that\n"
-	.string "makes men look. It must be my beauty!$"
+	.string "Forse non è il costume da bagno ad\n"
+	.string "attirare gli sguardi, ma la mia bellezza!$"
 
 Route131_Text_ReliIntro:
-	.string "RELI: We'll work together as siblings\n"
-	.string "to take you on!$"
+	.string "RELI: Faremo squadra come fratello e\n"
+	.string "sorella per affrontarti!$"
 
 Route131_Text_ReliDefeat:
-	.string "RELI: We couldn't win even though we\n"
-	.string "worked together…$"
+	.string "RELI: Non siamo riusciti a vincere\n"
+	.string "nemmeno collaborando…$"
 
 Route131_Text_ReliPostBattle:
-	.string "RELI: The people of PACIFIDLOG are\n"
-	.string "together with the sea and POKéMON from\l"
-	.string "the time they are born.$"
+	.string "RELI: Gli abitanti di PORTO SELVAGGIO\n"
+	.string "vivono in armonia con il mare e i POKéMON\l"
+	.string "fin dal giorno in cui nascono.$"
 
 Route131_Text_ReliNotEnoughMons:
-	.string "RELI: You don't have two POKéMON?\n"
-	.string "We can't enjoy a battle, then.$"
+	.string "RELI: Non hai due POKéMON?\n"
+	.string "Allora non possiamo divertirci a lottare.$"
 
 Route131_Text_IanIntro:
-	.string "IAN: I'm doing my best together with\n"
-	.string "my sis!$"
+	.string "IAN: Sto dando il meglio di me\n"
+	.string "insieme a mia sorella!$"
 
 Route131_Text_IanDefeat:
-	.string "IAN: I did my best with my sis,\n"
-	.string "but we still couldn't win…$"
+	.string "IAN: Mi sono impegnato con mia sorella,\n"
+	.string "ma non siamo riusciti a vincere…$"
 
 Route131_Text_IanPostBattle:
-	.string "IAN: You know how PACIFIDLOG is\n"
-	.string "a floating town?\p"
-	.string "So, wherever there is the sea,\n"
-	.string "that's a part of PACIFIDLOG!$"
+	.string "IAN: Sai che PORTO SELVAGGIO è\n"
+	.string "una città galleggiante?\p"
+	.string "Perciò, ovunque ci sia il mare,\n"
+	.string "quella è una parte di PORTO SELVAGGIO!$"
 
 Route131_Text_IanNotEnoughMons:
-	.string "IAN: If you have two POKéMON,\n"
-	.string "we'll take you on!$"
+	.string "IAN: Se hai due POKéMON,\n"
+	.string "accetteremo la sfida!$"
 
 Route131_Text_TaliaIntro:
-	.string "If you can beat me, I'll give you some\n"
-	.string "great information!$"
+	.string "Se riuscirai a battermi, ti darò\n"
+	.string "un'informazione molto interessante!$"
 
 Route131_Text_TaliaDefeat:
 	.string "Oh?\n"
-	.string "Did I lose?$"
+	.string "Ho perso?$"
 
 Route131_Text_TaliaPostBattle:
-	.string "There is an odd place nearby.\n"
-	.string "There's a huge tower there.\l"
-	.string "Why don't you go take a look?$"
+	.string "Qui vicino c'è un posto insolito.\n"
+	.string "Lì si trova un'enorme torre.\l"
+	.string "Perché non vai a dare un'occhiata?$"
 
 Route131_Text_KevinIntro:
-	.string "The people of PACIFIDLOG are\n"
-	.string "a peaceful bunch.\p"
-	.string "They never get angry.\n"
-	.string "That goes for me, too.$"
+	.string "Gli abitanti di PORTO SELVAGGIO\n"
+	.string "sono gente pacifica.\p"
+	.string "Non si arrabbiano mai.\n"
+	.string "Nemmeno io.$"
 
 Route131_Text_KevinDefeat:
-	.string "Oops!$"
+	.string "Ops!$"
 
 Route131_Text_KevinPostBattle:
-	.string "Tch! …Oh, wait.\n"
-	.string "I'm not angry. Honestly!\p"
-	.string "But, boy, you're strong!\n"
-	.string "Hahaha!$"
+	.string "Tsk! …Oh, aspetta.\n"
+	.string "Non sono arrabbiato, davvero!\p"
+	.string "Però, accidenti, sei forte!\n"
+	.string "Ahahaha!$"
 
 Route132_Text_GilbertIntro:
-	.string "I used to catch colds all the time as\n"
-	.string "a kid, but I became totally fit after\l"
-	.string "I started swimming.$"
+	.string "Da bambino prendevo sempre il\n"
+	.string "raffreddore, ma sono diventato\l"
+	.string "molto robusto da quando nuoto.$"
 
 Route132_Text_GilbertDefeat:
-	.string "I crave more power…$"
+	.string "Desidero più potere…$"
 
 Route132_Text_GilbertPostBattle:
-	.string "TRAINERS travel the fields and\n"
-	.string "mountains, so they must be fit, too.$"
+	.string "Gli ALLENATORI viaggiano per campi\n"
+	.string "e montagne, quindi devono essere in forma.$"
 
 Route132_Text_DanaIntro:
-	.string "I try not to swim where the currents\n"
-	.string "are too strong.$"
+	.string "Cerco di non nuotare dove le correnti\n"
+	.string "sono troppo forti.$"
 
 Route132_Text_DanaDefeat:
-	.string "Oh, please, no!$"
+	.string "Oh, ti prego, no!$"
 
 Route132_Text_DanaPostBattle:
-	.string "If I get swept away, I'll lose all my\n"
-	.string "sense of place…$"
+	.string "Se la corrente mi trascina via,\n"
+	.string "perderò ogni orientamento…$"
 
 Route132_Text_RonaldIntro:
-	.string "Win or lose, you'll never know until\n"
-	.string "you try!$"
+	.string "Non puoi sapere se vincerai o perderai\n"
+	.string "finché non ci provi!$"
 
 Route132_Text_RonaldDefeat:
-	.string "Waah!\n"
-	.string "I sank in defeat!$"
+	.string "Uaaah!\n"
+	.string "Sono affondato nella sconfitta!$"
 
 Route132_Text_RonaldPostBattle:
-	.string "I never battle when I know I'll win.\n"
-	.string "I like to battle at the razor's edge of\l"
-	.string "victory and defeat!$"
+	.string "Non lotto mai quando so già che vincerò.\n"
+	.string "Mi piace stare sul filo tra la vittoria\l"
+	.string "e la sconfitta!$"
 
 Route132_Text_KiyoIntro:
-	.string "I contemplate POKéMON 24 hours a day.\n"
-	.string "How could you possibly beat me?$"
+	.string "Rifletto sui POKéMON ventiquattr'ore\n"
+	.string "al giorno. Come potresti battermi?$"
 
 Route132_Text_KiyoDefeat:
-	.string "I lose.\n"
-	.string "I will concede defeat.$"
+	.string "Ho perso.\n"
+	.string "Accetto la sconfitta.$"
 
 Route132_Text_KiyoPostBattle:
 	.string "Urggh…\n"
-	.string "You're a POKéMON fanatic, aren't you?\p"
-	.string "You must contemplate POKéMON 24 hours\n"
-	.string "a day, don't you?$"
+	.string "Sei un fanatico dei POKéMON, vero?\p"
+	.string "Devi pensarci ventiquattr'ore\n"
+	.string "al giorno, proprio come me!$"
 
 Route132_Text_MakaylaIntro:
-	.string "I'm always with my husband,\n"
-	.string "but I can win even without him.$"
+	.string "Sono sempre insieme a mio marito,\n"
+	.string "ma posso vincere anche senza di lui.$"
 
 Route132_Text_MakaylaDefeat:
-	.string "Oh, I guess I wasn't good enough.$"
+	.string "Oh, a quanto pare non sono stata abbastanza brava.$"
 
 Route132_Text_MakaylaPostBattle:
-	.string "That young man over there looks just\n"
-	.string "like my husband when he was young.\p"
-	.string "He's making me blush!$"
+	.string "Quel giovanotto laggiù assomiglia\n"
+	.string "proprio a mio marito da giovane.\p"
+	.string "Mi fa arrossire!$"
 
 Route132_Text_JonathanIntro:
-	.string "Someone's been watching me intently.\n"
-	.string "Was it you?$"
+	.string "Qualcuno mi sta osservando con\n"
+	.string "insistenza. Sei tu?$"
 
 Route132_Text_JonathanDefeat:
 	.string "Wow!\n"
-	.string "That's pretty strong, all right!$"
+	.string "Sei davvero forte!$"
 
 Route132_Text_JonathanPostBattle:
-	.string "I can't shake this feeling that\n"
-	.string "someone's watching me.\p"
-	.string "I can't concentrate!$"
+	.string "Non riesco a togliermi dalla testa\n"
+	.string "la sensazione che qualcuno mi osservi.\p"
+	.string "Non riesco a concentrarmi!$"
 
 Route132_Text_PaxtonIntro:
-	.string "Now where could my wife have gone?\n"
-	.string "I'm always with her.\l"
-	.string "I wonder if I can win on my own.$"
+	.string "Dove sarà finita mia moglie?\n"
+	.string "Siamo sempre insieme.\l"
+	.string "Chissà se riuscirò a vincere da solo.$"
 
 Route132_Text_PaxtonDefeat:
-	.string "Ah, I see that I couldn't manage\n"
-	.string "to win on my own after all.$"
+	.string "Ah, a quanto pare non sono riuscito\n"
+	.string "a vincere da solo.$"
 
 Route132_Text_PaxtonPostBattle:
-	.string "My wife must be looking for me.\n"
-	.string "I'd best go find her right away.$"
+	.string "Mia moglie mi starà cercando.\n"
+	.string "È meglio che vada subito a trovarla.$"
 
 Route132_Text_DarcyIntro:
-	.string "I liked training here by myself.\n"
-	.string "It's awful that all these people came!$"
+	.string "Mi piaceva allenarmi qui da solo.\n"
+	.string "È terribile che sia arrivata tutta questa gente!$"
 
 Route132_Text_DarcyDefeat:
-	.string "Okay! I won't complain about other\n"
-	.string "people being here.$"
+	.string "Va bene! Non mi lamenterò più\n"
+	.string "della presenza degli altri.$"
 
 Route132_Text_DarcyPostBattle:
-	.string "I suppose I can partner up with that\n"
-	.string "old man and challenge that other team.$"
+	.string "Potrei fare squadra con quel vecchio\n"
+	.string "e sfidare l'altro gruppo.$"
 
 Route133_Text_FranklinIntro:
-	.string "Did the currents carry you here, too?\n"
-	.string "This must have been fated.\l"
-	.string "Let's battle!$"
+	.string "Anche tu sei stato trascinato qui\n"
+	.string "dalle correnti? Dev'essere destino.\l"
+	.string "Lottiamo!$"
 
 Route133_Text_FranklinDefeat:
-	.string "Strong!\n"
-	.string "Too much so!$"
+	.string "Forte!\n"
+	.string "Fin troppo!$"
 
 Route133_Text_FranklinPostBattle:
-	.string "It's just my luck that a tough TRAINER\n"
-	.string "like you would drift here…\l"
-	.string "I must be cursed…$"
+	.string "Che sfortuna: proprio un ALLENATORE\n"
+	.string "forte come te doveva arrivare qui…\l"
+	.string "Devo essere maledetto…$"
 
 Route133_Text_DebraIntro:
 	.string "I've led a life of woe and misery…\n"
