@@ -2308,196 +2308,197 @@ Route116_Text_DawsonPostBattle:
 	.string "Ora dovrò chiamare il parrucchiere!$"
 
 Route116_Text_DevanIntro:
-	.string "We'll rock you hard!$"
+	.string "Ti faremo vedere i sorci verdi!$"
 
 Route116_Text_DevanDefeat:
-	.string "Aiyiyi!\n"
-	.string "No contest at all!$"
+	.string "Ahi ahi!\n"
+	.string "Non c'è stata partita!$"
 
 Route116_Text_DevanPostBattle:
-	.string "I should try different POKéMON\n"
-	.string "types, that's what I ought to do.$"
+	.string "Dovrei provare POKéMON\n"
+	.string "di tipi diversi.$"
 
 Route116_Text_JohnsonIntro:
-	.string "It's a dead end up here.\n"
-	.string "I'm bored, so can we battle?$"
+	.string "Qui la strada finisce.\n"
+	.string "Mi annoio, ti va di combattere?$"
 
 Route116_Text_JohnsonDefeat:
-	.string "That was fun even though I lost.$"
+	.string "È stato divertente anche se ho perso.$"
 
 Route116_Text_JohnsonPostBattle:
-	.string "Want to stay here and keep\n"
-	.string "me company?$"
+	.string "Vuoi restare qui a farmi\n"
+	.string "compagnia?$"
 
 Route117_Text_IsaacIntro:
-	.string "Listen, could I get you to battle\n"
-	.string "the POKéMON I'm raising?$"
+	.string "Ascolta, potresti sfidare\n"
+	.string "i POKéMON che sto allevando?$"
 
 Route117_Text_IsaacDefeat:
-	.string "You've raised yours superbly…$"
+	.string "Hai allevato i tuoi in modo eccellente…$"
 
 Route117_Text_IsaacPostBattle:
-	.string "POKéMON isn't all about power.\p"
-	.string "Polishing a unique aspect of one's\n"
-	.string "character is another way of enjoying\l"
-	.string "POKéMON.$"
+	.string "I POKéMON non sono solo una questione di forza.\p"
+	.string "Valorizzare un tratto unico del proprio\n"
+	.string "carattere è un altro modo per godersi\l"
+	.string "il mondo dei POKéMON.$"
 
 Route117_Text_IsaacRegister:
-	.string "I'm going to redouble my training.\n"
-	.string "Would you come look in on us?$"
+	.string "Raddoppierò gli allenamenti.\n"
+	.string "Verresti a vedere come stiamo?$"
 
 Route117_Text_IsaacRematchIntro:
-	.string "The POKéMON I've been raising are\n"
-	.string "looking good, just like before.$"
+	.string "I POKéMON che sto allevando\n"
+	.string "stanno crescendo bene, proprio come prima.$"
 
 Route117_Text_IsaacRematchDefeat:
-	.string "You know how to raise them properly.\n"
-	.string "You might have DAY CARE skills…$"
+	.string "Sai come allevarli nel modo giusto.\n"
+	.string "Hai talento per la pensione…$"
 
 Route117_Text_IsaacPostRematch:
-	.string "Your POKéMON are growing good!\n"
-	.string "You should enter them in CONTESTS.$"
+	.string "I tuoi POKéMON stanno crescendo bene!\n"
+	.string "Dovresti iscriverli alle GARE!$"
 
 Route117_Text_LydiaIntro:
-	.string "Please, allow me to evaluate if you\n"
-	.string "have raised your POKéMON properly.$"
+	.string "Permettimi di valutare se hai allevato\n"
+	.string "correttamente i tuoi POKéMON.$"
 
 Route117_Text_LydiaDefeat:
-	.string "Yes, they are growing properly.$"
+	.string "Sì, stanno crescendo bene.$"
 
 Route117_Text_LydiaPostBattle:
-	.string "Try raising POKéMON with more\n"
-	.string "attention to their character traits.$"
+	.string "Prova ad allevare i POKéMON prestando\n"
+	.string "più attenzione ai tratti del loro carattere.$"
 
 Route117_Text_LydiaRegister:
-	.string "I'm glad I met a superb TRAINER in you.\n"
-	.string "I hope to see you again.$"
+	.string "Sono felice di aver incontrato\n"
+	.string "un'ALLENATRICE eccellente come te. A presto!$"
 
 Route117_Text_LydiaRematchIntro:
-	.string "Allow me to reevaluate if you have\n"
-	.string "raised your POKéMON properly.$"
+	.string "Permettimi di valutare di nuovo se hai\n"
+	.string "allevato correttamente i tuoi POKéMON.$"
 
 Route117_Text_LydiaRematchDefeat:
-	.string "They are growing admirably.$"
+	.string "Stanno crescendo in modo ammirevole.$"
 
 Route117_Text_LydiaPostRematch:
-	.string "POKéMON seem to like different kinds\n"
-	.string "of {POKEBLOCK}S, depending on their nature.$"
+	.string "A quanto pare, i POKéMON preferiscono\n"
+	.string "gusti diversi di {POKEBLOCK} a seconda della natura.$"
 
 Route117_Text_DylanIntro:
-	.string "I'm in the middle of a triathlon, but,\n"
-	.string "whatever, let's have a battle!$"
+	.string "Sono nel bel mezzo di un triathlon, ma\n"
+	.string "pazienza, facciamo una lotta!$"
 
 Route117_Text_DylanDefeat:
-	.string "I ran out of energy!$"
+	.string "Ho esaurito le energie!$"
 
 Route117_Text_DylanPostBattle:
-	.string "I may have blown it…\p"
-	.string "I might have dropped to last during\n"
-	.string "that battle…$"
+	.string "Forse ho combinato un disastro…\p"
+	.string "Durante la lotta potrei essere\n"
+	.string "scivolato all'ultimo posto…$"
 
 Route117_Text_DylanRegister:
-	.string "POKéMON have to be strong, too?\n"
-	.string "I'd like you to train me!$"
+	.string "Anche i POKéMON devono essere forti?\n"
+	.string "Vorrei che mi allenassi!$"
 
 Route117_Text_DylanRematchIntro:
-	.string "I'm smack in the middle of a triathlon,\n"
-	.string "but I'm comfortably ahead.\l"
-	.string "Let's make this a quick battle!$"
+	.string "Sono nel bel mezzo di un triathlon,\n"
+	.string "ma sono comodamente in testa.\l"
+	.string "Facciamo una lotta veloce!$"
 
 Route117_Text_DylanRematchDefeat:
-	.string "I ran out of energy again!$"
+	.string "Ho esaurito di nuovo le energie!$"
 
 Route117_Text_DylanPostRematch:
-	.string "I was tops in swimming and cycling,\n"
-	.string "but I'm not quite that confident with\l"
-	.string "POKéMON yet.$"
+	.string "Sono stato il migliore nel nuoto e nel ciclismo,\n"
+	.string "ma con i POKéMON non ho ancora\l"
+	.string "la stessa sicurezza.$"
 
 Route117_Text_MariaIntro:
-	.string "I do my triathlon training with POKéMON,\n"
-	.string "so I'm pretty confident about my speed.$"
+	.string "Mi alleno per il triathlon con i POKéMON,\n"
+	.string "quindi sono piuttosto sicura della mia velocità.$"
 
 Route117_Text_MariaDefeat:
-	.string "I need to get more practices in,\n"
-	.string "I guess.$"
+	.string "Credo che debba allenarmi\n"
+	.string "ancora un po'.$"
 
 Route117_Text_MariaPostBattle:
-	.string "Training is meaningful only if you\n"
-	.string "keep it up regularly.\p"
-	.string "Okay! I'll resume my training!\n"
-	.string "Tomorrow!$"
+	.string "L'allenamento serve solo se\n"
+	.string "lo fai con regolarità.\p"
+	.string "Bene! Riprenderò ad allenarmi!\n"
+	.string "Domani!$"
 
 Route117_Text_MariaRegister:
-	.string "You appear to be training properly…\n"
-	.string "If you'd like, I'll battle you later!$"
+	.string "Sembra che tu ti alleni nel modo giusto…\n"
+	.string "Se vuoi, combatteremo un'altra volta!$"
 
 Route117_Text_MariaRematchIntro:
-	.string "Are you keeping up with your training?\n"
-	.string "I sure am!\l"
-	.string "Let me show you the evidence!$"
+	.string "Continui ad allenarti?\n"
+	.string "Io sì!\l"
+	.string "Lascia che te lo dimostri!$"
 
 Route117_Text_MariaRematchDefeat:
-	.string "I need to get more practices in,\n"
-	.string "I guess.$"
+	.string "Credo che debba allenarmi\n"
+	.string "ancora un po'.$"
 
 Route117_Text_MariaPostRematch:
-	.string "I'll resume training tomorrow.\n"
-	.string "Let's battle again sometime!$"
+	.string "Riprenderò ad allenarmi domani.\n"
+	.string "Combattiamo di nuovo, prima o poi!$"
 
 Route117_Text_DerekIntro:
-	.string "Once a BUG CATCHER!\n"
-	.string "And now a BUG MANIAC!\p"
-	.string "But my love for POKéMON remains\n"
-	.string "unchanged!$"
+	.string "Un tempo ero un POKéMONER!\n"
+	.string "Ora sono un FANATICO COLEOTTERI!\p"
+	.string "Ma il mio amore per i POKéMON\n"
+	.string "è rimasto immutato!$"
 
 Route117_Text_DerekDefeat:
-	.string "My ineptitude also remains\n"
-	.string "unchanged…$"
+	.string "Anche la mia incapacità è rimasta\n"
+	.string "immutata…$"
 
 Route117_Text_DerekPostBattle:
-	.string "All I did was follow my heart, and now\n"
-	.string "they call me a BUG MANIAC…\p"
-	.string "Still, I am an expert on BUG POKéMON,\n"
-	.string "so it's only natural that they call me\l"
-	.string "a BUG MANIAC.$"
+	.string "Ho solo seguito il mio cuore e ora\n"
+	.string "mi chiamano FANATICO COLEOTTERI…\p"
+	.string "Comunque sono un esperto di POKéMON\n"
+	.string "COLEOTTERO, quindi è naturale che mi\l"
+	.string "chiamino così.$"
 
 Route117_Text_AnnaIntro:
-	.string "ANNA: I'm with my pretty junior student\n"
-	.string "partner. I have to do good!$"
+	.string "ANNA: Sono con la mia graziosa\n"
+	.string "allieva più giovane. Devo fare bella figura!$"
 
 Route117_Text_AnnaDefeat:
-	.string "ANNA: I'm with my pretty junior student\n"
-	.string "partner! Let me win!$"
+	.string "ANNA: Sono con la mia graziosa\n"
+	.string "allieva! Lasciami vincere!$"
 
 Route117_Text_AnnaPostBattle:
-	.string "ANNA: Your POKéMON have some good\n"
-	.string "combinations.\p"
-	.string "I'd say you're second only to us!$"
+	.string "ANNA: I tuoi POKéMON hanno delle\n"
+	.string "buone combinazioni.\p"
+	.string "Direi che siete secondi solo a noi!$"
 
 Route117_Text_AnnaAndMegRegister:
-	.string "ANNA: We can't take this lying down!\n"
-	.string "You will come back, won't you?$"
+	.string "ANNA: Non possiamo lasciar correre!\n"
+	.string "Tornerai, vero?$"
 
 Route117_Text_AnnaNotEnoughMons:
-	.string "ANNA: If you want to battle us,\n"
-	.string "bring two POKéMON with you.$"
+	.string "ANNA: Se vuoi combattere con noi,\n"
+	.string "porta due POKéMON.$"
 
 Route117_Text_MegIntro:
-	.string "MEG: I'm going to tag up with my super\n"
-	.string "senior student partner and beat you!$"
+	.string "MEG: Farò squadra con la mia\n"
+	.string "superiore e ti batteremo!$"
 
 Route117_Text_MegDefeat:
 	.string "MEG: Oh, no!\n"
-	.string "I'm sorry, ANNA! I let you down…$"
+	.string "Scusami, ANNA! Ti ho delusa…$"
 
 Route117_Text_MegPostBattle:
-	.string "MEG: I dragged ANNA down…\n"
-	.string "If I didn't, she would have won!$"
+	.string "MEG: Ho trascinato ANNA nella sconfitta…\n"
+	.string "Se non fosse stato per me, avrebbe vinto!$"
 
 Route117_Text_MegNotEnoughMons:
-	.string "MEG: Do you only have one POKéMON?\n"
-	.string "We can't battle with you, then.\p"
-	.string "We want to have a 2-on-2 battle.$"
+	.string "MEG: Hai un solo POKéMON?\n"
+	.string "Allora non possiamo combattere con te.\p"
+	.string "Vogliamo fare una lotta due contro due.$"
+
 
 Route117_Text_AnnaRematchIntro:
 	.string "ANNA: I can't keep losing in front of\n"
