@@ -4102,16 +4102,16 @@ Route127_Text_KojiDefeat:
 	.string "Mi è finito un sassolino sotto l'unghia!$"
 
 Route127_Text_KojiPostBattle:
-	.string "Camminare scalzi è fantastico.\n"
+	.string "Correre a piedi nudi è fantastico.\n"
 	.string "Ma anche le tue SCARPE DA CORSA sono belle.$"
 
 Route127_Text_KojiRegister:
-	.string "Questo è ciò che faccio a chi mi batte!\n"
-	.string "Spero che potremo rifarlo!$"
+	.string "È così che tratto chi mi batte!\n"
+	.string "Spero che potremo rifarlo.$"
 
 Route127_Text_KojiRematchIntro:
-	.string "Continuo a correre scalzo ogni giorno.\n"
-	.string "Ho le piante dei piedi resistenti!$"
+	.string "Corro ancora ogni giorno a piedi nudi.\n"
+	.string "Ho le piante dei piedi durissime!$"
 
 Route127_Text_KojiRematchDefeat:
 	.string "Ahi!\n"
