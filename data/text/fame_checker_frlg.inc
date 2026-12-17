@@ -203,20 +203,10 @@ gFameCheckerFlavorText_Erika1:: @ 0x81AE072
 	.string "I miei POKéMON sono tutti di tipo\n"
 	.string "ERBA.$"
 
-
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am a student of the art of\n"
-	.string "flower arranging.\p"
-	.string "My POKéMON are solely of the\n"
-	.string "GRASS type.$"
-
 gFameCheckerFlavorText_Erika2:: @ 0x81AE0F3
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Com'è questa persona?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}La nostra CAPOPALESTRA ERIKA è\n"
 	.string "silenziosa, ma è famosa qui.$"
-
-
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Our LEADER ERIKA might be quiet,\n"
-	.string "but she's famous around here.$"
 
 gFameCheckerFlavorText_Erika3:: @ 0x81AE15B
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Com'è questa persona?\p"
@@ -225,20 +215,10 @@ gFameCheckerFlavorText_Erika3:: @ 0x81AE15B
 	.string "Perché? Li usiamo anche per creare\n"
 	.string "composizioni floreali!$"
 
-
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}We only use GRASS-type POKéMON at\n"
-	.string "our GYM.\p"
-	.string "Why? We also use them for making\n"
-	.string "flower arrangements!$"
-
 gFameCheckerFlavorText_Erika4:: @ 0x81AE1E5
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo di POKéMON preferito?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Non collezionerei mai POKéMON se\n"
 	.string "non fossero belli.$"
-
-
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I would never collect POKéMON if\n"
-	.string "they were unattractive.$"
 
 gFameCheckerFlavorText_Erika5:: @ 0x81AE247
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Si dice che…\p"
@@ -246,21 +226,11 @@ gFameCheckerFlavorText_Erika5:: @ 0x81AE247
 	.string "di AZZURROPOLI, si possa spesso\l"
 	.string "vedere ERIKA sonnecchiare.$"
 
-
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Rumor has it that if you peek into\n"
-	.string "CELADON GYM, you can often\l"
-	.string "see ERIKA snoozing.$"
-
 gFameCheckerFlavorText_Koga0:: @ 0x81AE2B6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Di cosa si occupa questa persona?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}CAPOPALESTRA di FUC-\n"
 	.string "KOGA\l"
 	.string "Il maestro ninja del veleno!$"
-
-
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}FUCHSIA CITY POKéMON GYM\n"
-	.string "LEADER: KOGA\l"
-	.string "The Poisonous Ninja Master$"
 
 gFameCheckerFlavorText_Koga1:: @ 0x81AE31D
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p"
