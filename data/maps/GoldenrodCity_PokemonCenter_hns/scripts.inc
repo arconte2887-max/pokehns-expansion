@@ -140,23 +140,23 @@ GoldenrodCity_PokemonCenter_EventScript_LinkNpc_End::
 	end
 
 GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro:
-	.string "LINK CORNER\p"
-	.string "SELECT LINK TYPE.$"
+	.string "ANGOLO LINK\p"
+	.string "SELEZIONA IL TIPO DI LINK.$"
 
 GoldenrodCity_PokemonCenter_LinkNpc_Text_BattleMode:
-	.string "SELECT BATTLE TYPE.$"
+	.string "SELEZIONA IL TIPO DI LOTTA.$"
 
 GoldenrodCity_PokemonCenter_LinkNpc_Text_Goodbye:
-	.string "GOODBYE.$"
+	.string "ARRIVEDERCI.$"
 
 GoldenrodCity_PokemonCenter_EventScript_LinkExplainerNpc::
 	msgbox GoldenrodCity_PokemonCenter_Text_LinkExplainer, MSGBOX_NPC
 	end
 
 GoldenrodCity_PokemonCenter_Text_LinkExplainer:
-	.string "You can use this machine to trade\n"
-	.string "or battle with other local players.\p"
-	.string "Isn't technology wonderful?$"
+	.string "Puoi usare questa macchina per scambiare\n"
+	.string "o lottare con altri giocatori nelle vicinanze.\p"
+	.string "La tecnologia è meravigliosa, vero?$"
 
 GoldenrodCity_PokemonCenter_EventScript_GbaKid1::
 	lock
@@ -191,60 +191,60 @@ GoldenrodCity_PokemonCenter_EventScript_Lass::
 	end
 
 GoldenrodCity_PokemonCenter_GrannyText:
-    .string "I just love living in the big city!\n"
-    .string "I moved here when I was a young\l"
-    .string "trainer, like you!$"
+    .string "Adoro vivere nella grande città!\n"
+    .string "Mi sono trasferito qui quando ero un giovane\l"
+    .string "Allenatore, proprio come te!$"
 
 GoldenrodCity_PokemonCenter_GameboyKidText1:
-    .string "This is a special POKéMON CENTER.\n"
-    .string "The roof is made of gold!$"
+    .string "Questo è un CENTRO POKéMON speciale.\n"
+    .string "Il tetto è d'oro!$"
 
 GoldenrodCity_PokemonCenter_GameboyKidText2:
-    .string "I told my brother that the roof is\n"
-    .string "made of real gold. He'll believe\l"
-	.string "anything!$"
+    .string "Ho detto a mio fratello che il tetto è\n"
+    .string "d'oro vero. Ci crederà\l"
+	.string "qualsiasi cosa!$"
 
 GoldenrodCity_PokemonCenter_LassText:
-    .string "A higher level POKéMON doesn't\n"
-    .string "always win.\p"
-    .string "After all, it may have a type\n"
-    .string "disadvantage.\p"
-    .string "I don't think there is a single\n"
-    .string "POKéMON that is the toughest.$"
+    .string "Un POKéMON di livello più alto non\n"
+    .string "vince sempre.\p"
+    .string "Dopotutto, potrebbe avere uno svantaggio\n"
+    .string "di tipo.\p"
+    .string "Non credo esista un solo\n"
+    .string "POKéMON che sia il più forte in assoluto.$"
 
 GoldenrodPokeCenter_LinkReceptionistPleaseAcceptGSBallText:
-    .string "{PLAYER}, isn't it?\p"
-    .string "Congratulations!\p"
-    .string "As a special deal, a GS BALL has\n"
-    .string "been sent just for you!\p"
-    .string "Please accept it!$"
+    .string "{PLAYER}, giusto?\p"
+    .string "Congratulazioni!\p"
+    .string "Come offerta speciale, ti è stata inviata una GS BALL\n"
+    .string "solo per te!\p"
+    .string "Accettala, per favore!$"
 
 GoldenrodPokeCenter_LinkReceptionistPleaseDoComeAgainText:
-    .string "Please do come again!$"
+    .string "Torna a trovarci!$"
 
 GoldenrodCity_PokemonCenter_PokefanFDoYouHaveEonMailText:
-    .string "Oh my, your pack looks so heavy!\p"
-    .string "Oh! Do you happen to have\n"
-    .string "something named EON MAIL?\p"
-    .string "My daughter is after one.\p"
-    .string "You can part with one, can't you?$"
+    .string "Oh, la tua borsa sembra così pesante!\p"
+    .string "Oh! Per caso hai\n"
+    .string "qualcosa chiamato LETTERA EONE?\p"
+    .string "Mia figlia ne desidera una.\p"
+    .string "Potresti cederne una, vero?$"
 
 GoldenrodCity_PokemonCenter_AskGiveAwayAnEonMailText:
-    .string "Give away an EON MAIL?$"
+    .string "Vuoi cedere una LETTERA EONE?$"
 
 GoldenrodCity_PokemonCenter_PokefanFThisIsForYouText:
-    .string "Oh, that's great! Thank you,\n"
-    .string "honey!\p"
-    .string "Here, this is for you in return!$"
+    .string "Oh, magnifico! Grazie,\n"
+    .string "caro!\p"
+    .string "Ecco, questo è per te in cambio!$"
 
 GoldenrodCity_PokemonCenter_PokefanFDaughterWillBeDelightedText:
-    .string "My daughter will be delighted!$"
+    .string "Mia figlia sarà felicissima!$"
 
 GoldenrodCity_PokemonCenter_PokefanFTooBadText:
-    .string "Oh? You don't have one? Too bad.$"
+    .string "Oh? Non ne hai una? Peccato.$"
 
 GoldenrodCity_PokemonCenter_PokefanFAnotherTimeThenText:
-    .string "Oh… Well, another time, then.$"
+    .string "Oh… Beh, sarà per un'altra volta.$"
 
 GoldenrodCity_PokemonCenter_PlayerGaveAwayTheEonMailText:
-    .string "{PLAYER} gave away the EON MAIL.$"
+    .string "{PLAYER} ha ceduto la LETTERA EONE.$"
