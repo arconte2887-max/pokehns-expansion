@@ -27,8 +27,7 @@ gFameCheckerFlavorText_ProfOak4:: @ 0x81AD2B9
 	.string "molto a te, ragazzo.\p"
 	.string "Un tempo quel vecchio era forte e\n"
 	.string "affascinante.\p"
-	.string "Ma parliamo di decenni fa.
-"
+	.string "Ma parliamo di decenni fa.\n"
 	.string "Non è più quello di una volta.$"
 
 gFameCheckerFlavorText_ProfOak5:: @ 0x81AD377
@@ -53,8 +52,7 @@ gFameCheckerFlavorText_Daisy2:: @ 0x81AD516
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Com'è questa persona?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Stava pettinando dolcemente i\n"
 	.string "POKéMON… Era un piccolo angelo.\p"
-	.string "Quella bambina si chiamava…
-"
+	.string "Quella bambina si chiamava…\n"
 	.string "Credo DAISY.$"
 
 gFameCheckerFlavorText_Daisy3:: @ 0x81AD5A7
@@ -158,30 +156,30 @@ gFameCheckerFlavorText_LtSurge0:: @ 0x81ADD3C
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Di cosa si occupa questa persona?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}CAPOPALESTRA di ARANCIOPOLI\n"
 	.string "LT. SURGE\l"
-	.string "Il fulmine americano!$
+	.string "Il fulmine americano!$"
 
 gFameCheckerFlavorText_LtSurge1:: @ 0x81ADDA7
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo di POKéMON preferito?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Te lo dico, ragazzo: i POKéMON\n"
-	.string "ELETTRO mi salvarono durante la guerra!$
+	.string "ELETTRO mi salvarono durante la guerra!$"
 
 gFameCheckerFlavorText_LtSurge2:: @ 0x81ADE0B
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Com'è questa persona?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando ero nell'esercito, LT. SURGE\n"
 	.string "era il mio severo comandante.\p"
-	.string "Era un uomo molto esigente.$
+	.string "Era un uomo molto esigente.$"
 
 gFameCheckerFlavorText_LtSurge3:: @ 0x81ADE82
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Com'è questa persona?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LT. SURGE era famoso nell'esercito\n"
-	.string "per la sua prudenza.$
+	.string "per la sua prudenza.$"
 
 gFameCheckerFlavorText_LtSurge4:: @ 0x81ADEEC
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Com'è questa persona?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LT. SURGE ha installato di persona\n"
 	.string "le trappole nella PALESTRA.\p"
 	.string "Ha predisposto serrature doppie\n"
-	.string "dappertutto.$
+	.string "dappertutto.$"
 
 gFameCheckerFlavorText_LtSurge5:: @ 0x81ADF6A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Si dice che…\p"
