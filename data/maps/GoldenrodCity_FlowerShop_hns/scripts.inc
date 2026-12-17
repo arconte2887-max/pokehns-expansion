@@ -144,7 +144,7 @@ GoldenrodCity_FlowerShop_Text_Owner2:
 .string "Oh, lascia perdere. Tienilo!$"
 
 GoldenrodCity_FlowerShop_Text_Owner3:
-.string "The odd tree is sul PERCORSO 36.\n"
+.string "Lo strano albero si trova sul PERCORSO 36.\n"
 .string "Fai attenzione!$"
 
 GoldenrodCity_FlowerShop_Text_Owner4:
