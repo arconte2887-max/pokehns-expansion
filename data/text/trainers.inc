@@ -2247,49 +2247,49 @@ Route116_Text_JerryPostRematch:
 	.string "Altrimenti ROXANNE si arrabbierà.$"
 
 Route116_Text_KarenIntro:
-	.string "I study at school, and I study on\n"
-	.string "the way home, too!$"
+	.string "Studio a scuola e continuo a studiare\n"
+	.string "anche mentre torno a casa!$"
 
 Route116_Text_KarenDefeat:
-	.string "Sono sconvolta: ho perso?$"
+	.string "Sono sconvolta… Ho perso?$"
 
 Route116_Text_KarenPostBattle:
-	.string "Uffa, non diventerò mai un'elegante\n"
-	.string "ALLENATRICE come ROXANNE così!$"
+	.string "Uffa, così non diventerò mai\n"
+	.string "un'ALLENATRICE elegante come ROXANNE!$"
 
 Route116_Text_KarenRegister1:
 	.string "Oh, wow! Quello è un POKéNAV?\n"
-	.string "Ce l'ho anch'io! Registrami!$"
+	.string "Ne ho uno anch'io! Registrami!$"
 
 Route116_Text_KarenRegister2:
 	.string "Oh, wow! Quello è un POKéNAV?\n"
-	.string "Ce l'ho anch'io! Registrami!$"
+	.string "Ne ho uno anch'io! Registrami!$"
 
 Route116_Text_KarenRematchIntro:
-	.string "Da quando ci siamo viste ho studiato\n"
+	.string "Da quando ci siamo visti ho studiato\n"
 	.string "tantissimo. Devi vedere i miei progressi!$"
 
 Route116_Text_KarenRematchDefeat:
-	.string "Sono sconvolta.\n"
+	.string "Sono sconvolta…\n"
 	.string "Ho perso di nuovo?$"
 
 Route116_Text_KarenPostRematch:
-	.string "Hai sconfitto ROXANNE?\n"
+	.string "Hai battuto ROXANNE?\n"
 	.string "Allora non posso ancora batterti.$"
 
 Route116_Text_SarahIntro:
-	.string "Sappi che non sono mai stata\n"
-	.string "sconfitta da nessuno in niente.$"
+	.string "Tanto per essere chiari, non sono mai\n"
+	.string "stata sconfitta in nulla da nessuno.$"
 
 Route116_Text_SarahDefeat:
-	.string "Oh, cielo.\n"
-	.string "È un'esperienza nuova per me.$"
+	.string "Oh, cielo!\n"
+	.string "È un'esperienza del tutto nuova per me.$"
 
 Route116_Text_SarahPostBattle:
 	.string "La mia vita agiata mi offre tutto\n"
 	.string "ciò che potrei desiderare.\p"
-	.string "Ma con i POKéMON, la mia ricchezza\n"
-	.string "non ha alcun valore.$"
+	.string "Ma quando si tratta di POKéMON,\n"
+	.string "la mia ricchezza non conta nulla.$"
 
 Route116_Text_DawsonIntro:
 	.string "Quando vedrai il magnifico pelo dei\n"
