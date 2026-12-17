@@ -28,7 +28,7 @@ Route3_Text_JamesRematchIntro::
 	.string "che ho iniziato ad allenare.$"
 
 Route3_Text_RobinRematchIntro::
-	.string "Eek!\n"
+	.string "Aaah!\n"
 	.string "Mi hai spinto?$"
 
 Route4_Text_CrissyRematchIntro::
