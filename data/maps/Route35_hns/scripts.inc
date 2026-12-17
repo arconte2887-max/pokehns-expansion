@@ -109,135 +109,135 @@ Route35_EventScript_Item_ParalyzeHeal::
 	end
 
 Route35_Text_CamperIvanSeen:
-	.string "I've been getting POKéMON data off\n"
-	.string "my radio. I think I'm good.$"
+	.string "Sto raccogliendo dati sui POKéMON\n"
+	.string "dalla radio. Me la cavo bene.$"
 
 Route35_Text_CamperIvanBeaten:
-	.string "I give!$"
+	.string "Mi arrendo!$"
 
 Route35_Text_CamperIvanAfter:
-	.string "Music on the radio changes the\n"
-	.string "moods of wild POKéMON.$"
+	.string "La musica alla radio cambia\n"
+	.string "l'umore dei POKéMON selvatici.$"
 
 Route35_Text_CamperElliotSeen:
-	.string "I'm gonna show my girlfriend I'm\n"
-	.string "hot stuff!$"
+	.string "Farò vedere alla mia ragazza\n"
+	.string "di che pasta sono fatto!$"
 
 Route35_Text_CamperElliotBeaten:
-	.string "I wish you would have lost for me…$"
+	.string "Avrei voluto che perdessi per me…$"
 
 Route35_Text_CamperElliotAfter:
-	.string "I was humiliated in front of my\n"
-	.string "girlfriend…$"
+	.string "Mi hai umiliato davanti alla mia\n"
+	.string "ragazza…$"
 
 Route35_Text_PicnickerBrookeSeen:
-	.string "My boyfriend's weak, so I can't rely\n"
-	.string "on him.$"
+	.string "Il mio ragazzo è debole, non posso contare\n"
+	.string "su di lui.$"
 
 Route35_Text_PicnickerBrookeBeaten:
-	.string "Oh, my! You're so strong!$"
+	.string "Oh, cielo! Sei fortissimo!$"
 
 Route35_Text_PicnickerBrookeAfter:
-	.string "I can count on my POKéMON more than\n"
-	.string "my boyfriend.$"
+	.string "Posso contare sui miei POKéMON più che\n"
+	.string "sul mio ragazzo.$"
 
 Route35_Text_PicnickerKimSeen:
-	.string "Are you going to the GYM? Me too!$"
+	.string "Vai alla PALESTRA? Anch'io!$"
 
 Route35_Text_PicnickerKimBeaten:
-	.string "Oh. I couldn't win…$"
+	.string "Oh. Non sono riuscita a vincere…$"
 
 Route35_Text_PicnickerKimAfter:
-	.string "The GYM BADGES are pretty. I collect\n"
-	.string "them.$"
+	.string "Le MEDAGLIE della PALESTRA sono belle. Le colleziono.\n"
+	.string "$"
 
 Route35_Text_BirdKeeperBryanSeen:
-	.string "What kinds of BALLS do you use?$"
+	.string "Che tipo di BALL usi?$"
 
 Route35_Text_BirdKeeperBryanBeaten:
-	.string "Yikes! Not fast enough!$"
+	.string "Accidenti! Non sei stato abbastanza veloce!$"
 
 Route35_Text_BirdKeeperBryanAfter:
-	.string "Some POKéMON flee right away.\p"
-	.string "Try catching them with KURT's\n"
-	.string "FAST BALL.\p"
-	.string "Whenever I find a ASPEAR BERRY, I\n"
-	.string "take it to KURT.\p"
-	.string "He turns it into a custom BALL.$"
+	.string "Alcuni POKéMON scappano subito.\p"
+	.string "Prova a catturarli con le\n"
+	.string "VELOCIBALL di FRANZ.\p"
+	.string "Quando trovo una BACCA GELO, la\n"
+	.string "porto a FRANZ.\p"
+	.string "Lui la trasforma in una BALL speciale.$"
 
 Route35_Text_JugglerIrwinSeen:
-	.string "Behold my graceful BALL dexterity!$"
+	.string "Ammira la mia abilità con le BALL!$"
 
 Route35_Text_JugglerIrwinBeaten:
-	.string "Whew! That was a jolt!$"
+	.string "Uff! Che scossa!$"
 
 Route35_Text_JugglerIrwinAfter:
-	.string "I was going to dazzle you with my\n"
-	.string "prize POKéMON.\p"
-	.string "But your prowess electrified me!$"
+	.string "Volevo stupirti con il mio\n"
+	.string "POKéMON premio.\p"
+	.string "Ma la tua bravura mi ha elettrizzato!$"
 
 Route35_Text_BugCatcherArnieSeen:
-	.string "I'll go anywhere if bug POKéMON\n"
-	.string "appear there.$"
+	.string "Vado ovunque pur di trovare\n"
+	.string "POKéMON Coleottero.$"
 
 Route35_Text_BugCatcherArnieBeaten:
-	.string "Huh? I shouldn't have lost that…$"
+	.string "Eh? Non avrei dovuto perdere…$"
 
 Route35_Text_BugCatcherArnieAfter:
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "Il mio VENONAT mi ha fatto vincere la\n"
+	.string "gara Pigliamosche al PARCO NAZIONALE.$"
 
 Route35_Text_IrwinRegister:
-	.string "I was going to dazzle you with my\n"
-	.string "prize POKéMON.\p"
-	.string "But your prowess electrified me!$"
+	.string "Volevo stupirti con il mio\n"
+	.string "POKéMON premio.\p"
+	.string "Ma la tua bravura mi ha elettrizzato!$"
 
 Route35_Text_ArnieRegister:
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "Il mio VENONAT mi ha fatto vincere la\n"
+	.string "gara Pigliamosche al PARCO NAZIONALE.$"
 
 Route35_Text_ArnieRematchIntro:
-	.string "I'll go anywhere if bug POKéMON\n"
-	.string "appear there.$"
+	.string "Vado ovunque pur di trovare\n"
+	.string "POKéMON Coleottero.$"
 
 Route35_Text_ArnieRematchDefeat:
-	.string "Huh? I shouldn't have lost that…$"
+	.string "Eh? Non avrei dovuto perdere…$"
 
 Route35_Text_ArniePostRematch:
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "Il mio VENONAT mi ha fatto vincere la\n"
+	.string "gara Pigliamosche al PARCO NAZIONALE.$"
 
 Route35_Text_BugCatcherArnieYanma:
-	.string "Wow… Look at all those YANMA!\p"
-	.string "I'm so blown away, I can't move.$"
+	.string "Wow… Guarda quanti YANMA!\p"
+	.string "Sono così stupito che non riesco a muovermi.$"
 
 Route35_Text_FirebreatherWaltSeen:
-	.string "I'm practicing my fire breathing.$"
+	.string "Mi sto esercitando a sputare fuoco.$"
 
 Route35_Text_FirebreatherWaltBeaten:
-	.string "Ow! I scorched the tip of my nose!$"
+	.string "Ahi! Mi sono bruciato la punta del naso!$"
 
 Route35_Text_FirebreatherWaltAfter:
-	.string "The POKéMON March on the radio\n"
-	.string "lures wild POKéMON.$"
+	.string "La Marcia POKéMON alla radio\n"
+	.string "attira i POKéMON selvatici.$"
 
 Route35_Text_OfficerDirkSeen:
-	.string "Danger lurks in the night!$"
+	.string "Di notte si nascondono dei pericoli!$"
 
 Route35_Text_OfficerDirkBeaten:
-	.string "Whoops!$"
+	.string "Ops!$"
 
 Route35_Text_OfficerDirkAfter:
-	.string "You know, night time is fun in its\n"
-	.string "own ways.\p"
-	.string "But don't overdo it, OK?$"
+	.string "Sai, anche la notte ha i suoi lati\n"
+	.string "divertenti.\p"
+	.string "Ma non esagerare, d'accordo?$"
 
 Route35_Text_OfficerDirkTough:
-	.string "Your POKéMON look pretty tough.\p"
-	.string "You could go anywhere safely.$"
+	.string "I tuoi POKéMON sembrano molto forti.\p"
+	.string "Potresti andare ovunque senza problemi.$"
 
 Route35_Text_Sign:
-	.string "ROUTE 35$"
+	.string "PERCORSO 35$"
 
 Route35_Text_Sign2:
-	.string "NATIONAL PARK GATE$"
+	.string "INGRESSO DEL PARCO NAZIONALE$"
