@@ -1,63 +1,63 @@
 @ Only contains the text for the Mauville Man named Giddy. The rest is in scripts/mauville_man.inc
 GiddyText_SoPretty::
-	.string " so pretty!$"
+	.string " così bello!$"
 
 GiddyText_SoDarling::
-	.string " so darling!$"
+	.string " così adorabile!$"
 
 GiddyText_SoRelaxed::
-	.string " so relaxed!$"
+	.string " così rilassante!$"
 
 GiddyText_SoSunny::
-	.string " so sunny!$"
+	.string " così solare!$"
 
 GiddyText_SoDesirable::
-	.string " so desirable!$"
+	.string " così desiderabile!$"
 
 GiddyText_SoExciting::
-	.string " so exciting!$"
+	.string " così emozionante!$"
 
 GiddyText_SoAmusing::
-	.string " so amusing!$"
+	.string " così divertente!$"
 
 GiddyText_SoMagical::
-	.string " so magical!$"
+	.string " così magico!$"
 
 GiddyText_Is::
-	.string " is$"
+	.string " è$"
 
 GiddyText_DontYouAgree::
 	.string "\n"
-	.string "Don't you agree?$"
+	.string "Non sei d'accordo?$"
 
 GiddyText_ISoWantToGoOnAVacation::
-	.string "I so want to go on a vacation.\n"
-	.string "Would you happen to know a nice place?$"
+	.string "Vorrei tanto andare in vacanza.\n"
+	.string "Conosci un bel posto da consigliarmi?$"
 
 GiddyText_IBoughtCrayonsWith120Colors::
-	.string "I bought crayons with 120 colors!\n"
-	.string "Don't you think that's nice?$"
+	.string "Ho comprato una scatola di pastelli\n"
+	.string "con 120 colori! Non è fantastico?$"
 
 GiddyText_WouldntItBeNiceIfWeCouldFloat::
-	.string "Wouldn't it be nice if we could float\n"
-	.string "away on a cloud of bubbles?$"
+	.string "Non sarebbe bello fluttuare via\n"
+	.string "su una nuvola di bolle?$"
 
 GiddyText_WhenYouWriteOnASandyBeach::
-	.string "When you write on a sandy beach,\n"
-	.string "they wash away. It makes me sad.$"
+	.string "Quando scrivi sulla sabbia in spiaggia,\n"
+	.string "le parole svaniscono. Mi rattrista.$"
 
 GiddyText_WhatsTheBottomOfTheSeaLike::
-	.string "What's the bottom of the sea like?\n"
-	.string "Just once I would so love to go!$"
+	.string "Chissà com'è il fondale marino…\n"
+	.string "Vorrei tanto vederlo almeno una volta!$"
 
 GiddyText_WhenYouSeeTheSettingSunDoesIt::
-	.string "When you see the setting sun, does it\n"
-	.string "make you want to go home?$"
+	.string "Quando vedi il sole tramontare,\n"
+	.string "ti viene voglia di tornare a casa?$"
 
 GiddyText_LyingBackInTheGreenGrass::
-	.string "Lying back in the green grass…\n"
-	.string "Oh, it's so, so nice!$"
+	.string "Sdraiarsi sull'erba verde…\n"
+	.string "Oh, è così piacevole!$"
 
 GiddyText_SecretBasesAreSoWonderful::
-	.string "SECRET BASES are so wonderful!\n"
-	.string "Can't you feel the excitement?$"
+	.string "Le BASI SEGRETE sono meravigliose!\n"
+	.string "Non senti che emozione?$
