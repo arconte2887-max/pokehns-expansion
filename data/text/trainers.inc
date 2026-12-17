@@ -2675,7 +2675,7 @@ Route118_Text_DeandreIntro:
 	.string "POKéMON 1, 2 e 3!$"
 
 Route118_Text_DeandreDefeat:
-	.string "Rientrate, POKéMON! State bene?\n"
+	.string "Tornate indietro, POKéMON! State bene?\n"
 	.string "POKéMON 1, 2 e 3?!$"
 
 Route118_Text_DeandrePostBattle:
@@ -2684,63 +2684,63 @@ Route118_Text_DeandrePostBattle:
 	.string "Puoi imitarmi, non mi dispiace!$"
 
 Route119_Text_BrentIntro:
-	.string "We're the MIMIC CIRCLE!\n"
-	.string "We MIMIC what you do!$"
+	.string "Siamo il CIRCOLO DEGLI IMITATORI!\n"
+	.string "Imitiamo tutto ciò che fai!$"
 
 Route119_Text_BrentDefeat:
-	.string "Whoopsie!\n"
-	.string "I lost!$"
+	.string "Ops!\n"
+	.string "Ho perso!$"
 
 Route119_Text_BrentPostBattle:
-	.string "What's so good about mimicry?\p"
+	.string "Cosa c'è di bello nell'imitare?\p"
 	.string "Fufufu…\n"
-	.string "You'll never understand…$"
+	.string "Non lo capirai mai…$"
 
 Route119_Text_DonaldIntro:
-	.string "So, we finally meet!\n"
-	.string "My BUG POKéMON will keep you company!$"
+	.string "Finalmente ci incontriamo!\n"
+	.string "I miei POKéMON COLEOTTERO ti faranno compagnia!$"
 
 Route119_Text_DonaldDefeat:
-	.string "I wish we'd never met…$"
+	.string "Vorrei non averti mai incontrato…$"
 
 Route119_Text_DonaldPostBattle:
-	.string "I want to MIMIC you some more.\n"
-	.string "Can you hurry up and move?$"
+	.string "Voglio imitarti ancora un po'.\n"
+	.string "Puoi muoverti più in fretta?$"
 
 Route119_Text_TaylorIntro:
-	.string "If you step forward, we step forward.\p"
-	.string "If you turn right, we turn, too…$"
+	.string "Se fai un passo avanti, lo facciamo anche noi.\p"
+	.string "Se giri a destra, giriamo anche noi…$"
 
 Route119_Text_TaylorDefeat:
-	.string "But if you win, I lose…$"
+	.string "Ma se vinci tu, io perdo…$"
 
 Route119_Text_TaylorPostBattle:
-	.string "I can't MIMIC you winning the match.\n"
-	.string "That's just impossible…\l"
-	.string "It's burning me up…$"
+	.string "Non posso imitarti quando vinci.\n"
+	.string "È semplicemente impossibile…\l"
+	.string "Mi fa ribollire il sangue…$"
 
 Route119_Text_DougIntro:
-	.string "Yep, you've finally caught me!\n"
-	.string "Or were you trying to avoid me?$"
+	.string "Già, alla fine mi hai trovato!\n"
+	.string "O stavi cercando di evitarmi?$"
 
 Route119_Text_DougDefeat:
-	.string "Whoop, that was a great match!$"
+	.string "Wow, che bella lotta!$"
 
 Route119_Text_DougPostBattle:
-	.string "We're the MIMIC CIRCLE!\n"
-	.string "I hope you enjoyed our performance.$"
+	.string "Siamo il CIRCOLO DEGLI IMITATORI!\n"
+	.string "Spero che lo spettacolo ti sia piaciuto.$"
 
 Route119_Text_GregIntro:
-	.string "You don't know who I am, do you?\p"
-	.string "But, I also don't know you.\n"
-	.string "So, we'll battle!$"
+	.string "Non sai chi sono, vero?\p"
+	.string "Ma nemmeno io so chi sei tu.\n"
+	.string "Quindi lottiamo!$"
 
 Route119_Text_GregDefeat:
-	.string "You're pretty strong!$"
+	.string "Sei piuttosto forte!$"
 
 Route119_Text_GregPostBattle:
-	.string "Until you go away somewhere, we'll\n"
-	.string "keep on mimicking your every move.$"
+	.string "Finché non te ne andrai,\n"
+	.string "continueremo a imitare ogni tua mossa.$"
 
 Route119_Text_KentIntro:
 	.string "The MIMIC CIRCLE was formed by people\n"
