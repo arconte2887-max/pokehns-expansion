@@ -1171,193 +1171,191 @@ Route110_Text_IsabelRegister:
 
 
 Route110_Text_IsabelRematchIntro:
-	.string "Ahahahaha! I would be happy to show\n"
-	.string "off my POKéMON as often as you like!$"
+	.string "Ahahahaha! Sarò felice di mostrarti\n"
+	.string "i miei POKéMON tutte le volte che vorrai!$"
 
 Route110_Text_IsabelRematchDefeated:
-	.string "Oh, dear, this won't do.$"
+	.string "Oh, cielo, non va affatto bene.$"
 
 Route110_Text_IsabelRematchPostBattle:
-	.string "I don't think that I could ever stop\n"
-	.string "from showing off my POKéMON.\p"
-	.string "But I like to battle, too!$"
+	.string "Non credo che smetterò mai\n"
+	.string "di mostrare i miei POKéMON.\p"
+	.string "Ma piace anche a me combattere!$"
 
 Route110_Text_TimmyIntro:
-	.string "I found some cool POKéMON in the grass\n"
-	.string "around here!$"
+	.string "Ho trovato dei POKéMON fantastici\n"
+	.string "nell'erba qui intorno!$"
 
 Route110_Text_TimmyDefeated:
-	.string "Being cool isn't enough to win…$"
+	.string "Essere forti non basta per vincere…$"
 
 Route110_Text_TimmyPostBattle:
-	.string "It's hard to battle with POKéMON you\n"
-	.string "just caught.$"
+	.string "È difficile lottare con POKéMON\n"
+	.string "che hai appena catturato.$"
 
 Route110_Text_AlyssaIntro:
-	.string "I fell off CYCLING ROAD…\p"
-	.string "I'll get over my embarrassment by\n"
-	.string "battling with you!$"
+	.string "Sono caduta dalla PISTA CICLABILE…\p"
+	.string "Supererò l'imbarazzo combattendo\n"
+	.string "con te!$"
 
 Route110_Text_AlyssaDefeated:
-	.string "Oops!\n"
-	.string "I ended up losing!$"
+	.string "Ops!\n"
+	.string "Alla fine ho perso!$"
 
 Route110_Text_AlyssaPostBattle:
-	.string "Falling… Losing…\n"
-	.string "This is so humiliating for me!$"
+	.string "Cadere… Perdere…\n"
+	.string "Che umiliazione!$"
 
 Route110_Text_JosephIntro:
-	.string "Okay! Full-throttle time! If you can't\n"
-	.string "groove, you get left behind!$"
+	.string "Bene! È ora di dare tutto! Se non\n"
+	.string "riesci a stare al passo, resti indietro!$"
 
 Route110_Text_JosephDefeated:
-	.string "You got into the groove all right…$"
+	.string "Tu sì che hai saputo stare al passo…$"
 
 Route110_Text_JosephPostBattle:
-	.string "This isn't going to bring me down!\n"
-	.string "Losing has made me a better man!$"
+	.string "Questo non mi abbatterà!\n"
+	.string "Perdere mi ha reso un uomo migliore!$"
 
 Route110_Text_KalebIntro:
-	.string "When cute POKéMON help each other…\n"
-	.string "You won't see a more adorable sight!$"
+	.string "Quando i POKéMON carini si aiutano…\n"
+	.string "Non c'è spettacolo più adorabile!$"
 
 Route110_Text_KalebDefeated:
-	.string "Have you no compassion or pity?$"
+	.string "Non hai un briciolo di compassione?$"
 
 Route110_Text_KalebPostBattle:
-	.string "Okay, okay, you've done the best you\n"
-	.string "could, my pretties.$"
+	.string "Va bene, va bene, avete fatto del vostro\n"
+	.string "meglio, miei tesorucci.$"
 
 Route111_Text_DrewIntro:
-	.string "Oh, hey! Those GO-GOGGLES suit you.\n"
-	.string "But I think they look better on me.\p"
-	.string "Let's decide who they look better on\n"
-	.string "with a battle!$"
+	.string "Ehi! Quegli OCCHIALI DA DESERTO ti stanno bene.\n"
+	.string "Ma secondo me stanno meglio a me.\p"
+	.string "Decidiamo chi li porta meglio\n"
+	.string "con una lotta!$"
 
 Route111_Text_DrewDefeat:
-	.string "I couldn't see what was happening at\n"
-	.string "my sides because of the GO-GOGGLES.$"
+	.string "A causa degli OCCHIALI DA DESERTO non\n"
+	.string "riuscivo a vedere cosa succedeva ai lati.$"
 
 Route111_Text_DrewPostBattle:
-	.string "The GO-GOGGLES make it possible to\n"
-	.string "get through sandstorms.\l"
-	.string "That makes me happy!$"
+	.string "Gli OCCHIALI DA DESERTO permettono\n"
+	.string "di attraversare le tempeste di sabbia.\l"
+	.string "E questo mi rende felice!$"
 
 Route111_Text_HeidiIntro:
-	.string "I'm having a picnic in the desert.\p"
-	.string "You can always find a TRAINER,\n"
-	.string "so I can enjoy a battle here, too!$"
+	.string "Sto facendo un picnic nel deserto.\p"
+	.string "Qui si trova sempre un ALLENATORE,\n"
+	.string "quindi posso anche godermi una lotta!$"
 
 Route111_Text_HeidiDefeat:
-	.string "Ohhh! You're mean!$"
+	.string "Ohhh! Sei cattivo!$"
 
 Route111_Text_HeidiPostBattle:
-	.string "When you're battling in a sandstorm,\n"
-	.string "watch out for your POKéMON's HP.\p"
-	.string "It can faint if you don't keep\n"
-	.string "an eye on it!$"
+	.string "Quando combatti durante una tempesta\n"
+	.string "di sabbia, tieni d'occhio i PS dei POKéMON.\p"
+	.string "Potrebbero finire KO se non li controlli!$"
 
 Route111_Text_BeauIntro:
-	.string "Wearing these GO-GOGGLES makes me\n"
-	.string "feel like a superhero.\l"
-	.string "Right now, nobody can beat me!$"
+	.string "Con questi OCCHIALI DA DESERTO\n"
+	.string "mi sento un supereroe.\l"
+	.string "In questo momento nessuno può battermi!$"
 
 Route111_Text_BeauDefeat:
-	.string "I can't win on spirit alone…$"
+	.string "Il solo entusiasmo non basta per vincere…$"
 
 Route111_Text_BeauPostBattle:
-	.string "I'm going to be a real hero one day.\n"
-	.string "I'm going to work harder to make me\l"
-	.string "and my POKéMON stronger.$"
+	.string "Un giorno diventerò un vero eroe.\n"
+	.string "Mi impegnerò di più per rendere\l"
+	.string "più forti me e i miei POKéMON.$"
 
 Route111_Text_BeckyIntro:
-	.string "I heard there are fossils to be found\n"
-	.string "in the desert. Where could they be?$"
+	.string "Ho sentito che nel deserto si trovano\n"
+	.string "dei fossili. Chissà dove?$"
 
 Route111_Text_BeckyDefeat:
-	.string "I came up short…$"
+	.string "Non ce l'ho fatta…$"
 
 Route111_Text_BeckyPostBattle:
-	.string "If they can find fossils in the desert,\n"
-	.string "it must have been a sea before.$"
+	.string "Se nel deserto si trovano fossili,\n"
+	.string "significa che un tempo qui c'era il mare.$"
 
 Route111_Text_DustyIntro:
-	.string "For thirty years I have searched for\n"
-	.string "ancient ruins!\l"
-	.string "I am to be challenged?$"
+	.string "Da trent'anni cerco\n"
+	.string "antiche rovine!\l"
+	.string "Vuoi sfidarmi?$"
 
 Route111_Text_DustyDefeat:
-	.string "While I have searched for ruins,\n"
-	.string "I've not searched for strong POKéMON.$"
+	.string "Ho cercato rovine per anni,\n"
+	.string "ma non POKéMON forti.$"
 
 Route111_Text_DustyPostBattle:
-	.string "For thirty years I have searched for\n"
-	.string "ancient ruins!\p"
-	.string "No, wait, was that forty years?\n"
-	.string "Which was it now?$"
+	.string "Da trent'anni cerco\n"
+	.string "antiche rovine!\p"
+	.string "No, aspetta, erano quarant'anni?\n"
+	.string "Quanti erano?$"
 
 Route111_Text_DustyRegister:
-	.string "I haven't been searching for any\n"
-	.string "tough POKéMON.\p"
-	.string "But, for some reason, I sure do like\n"
-	.string "POKéNAVS.$"
+	.string "Non ho cercato POKéMON forti.\p"
+	.string "Ma, per qualche ragione, mi piacciono\n"
+	.string "molto i POKéNAV.$"
 
 Route111_Text_DustyRematchIntro:
-	.string "For thirty years I have searched for\n"
-	.string "ancient ruins!\p"
-	.string "No, wait, was that forty years?\n"
-	.string "Anyway, am I to be challenged?$"
+	.string "Da trent'anni cerco\n"
+	.string "antiche rovine!\p"
+	.string "No, aspetta, erano quarant'anni?\n"
+	.string "Comunque, vuoi sfidarmi?$"
 
 Route111_Text_DustyRematchDefeat:
-	.string "I've found no ruins, nor have I found\n"
-	.string "any strong POKéMON…$"
+	.string "Non ho trovato rovine e nemmeno\n"
+	.string "POKéMON forti…$"
 
 Route111_Text_DustyPostRematch:
-	.string "For thirty years I have searched for\n"
-	.string "ancient ruins!\p"
-	.string "No, wait, was that forty years\n"
-	.string "I've searched?\p"
-	.string "Hmm… It could even be fifty…\n"
-	.string "How long have I been at this?$"
+	.string "Da trent'anni cerco\n"
+	.string "antiche rovine!\p"
+	.string "No, aspetta, da quanti anni\n"
+	.string "le cerco? Quaranta?\p"
+	.string "Mmh… Forse persino cinquanta…\n"
+	.string "Da quanto tempo va avanti?$"
 
 Route111_Text_TravisIntro:
-	.string "I'm full of pep!\n"
-	.string "And my POKéMON is peppy, too!$"
+	.string "Sono pieno di energia!\n"
+	.string "E anche il mio POKéMON lo è!$"
 
 Route111_Text_TravisDefeat:
-	.string "My POKéMON lost its pep…$"
+	.string "Il mio POKéMON ha perso tutta la sua energia…$"
 
 Route111_Text_TravisPostBattle:
-	.string "When I see a TRAINER with a lot of pep,\n"
-	.string "I can't help looking.$"
+	.string "Quando vedo un ALLENATORE pieno di energia,\n"
+	.string "non riesco a fare a meno di guardarlo.$"
 
 Route111_Text_IreneIntro:
-	.string "I don't know where you're going,\n"
-	.string "but would you like to battle?$"
+	.string "Non so dove tu sia diretto,\n"
+	.string "ma ti andrebbe di combattere?$"
 
 Route111_Text_IreneDefeat:
-	.string "Oh, you're disgustingly good!$"
+	.string "Oh, sei incredibilmente bravo!$"
 
 Route111_Text_IrenePostBattle:
-	.string "I'm thinking that I should go to\n"
-	.string "MT. CHIMNEY, but the view around\l"
-	.string "here is very nice, too.$"
+	.string "Pensavo di andare al MONTE CAMINO,\n"
+	.string "ma anche il panorama qui è molto bello.$"
 
 Route111_Text_DaisukeIntro:
-	.string "To train myself, I challenge all\n"
-	.string "whom I meet!$"
+	.string "Per allenarmi, sfido tutti\n"
+	.string "quelli che incontro!$"
 
 Route111_Text_DaisukeDefeat:
-	.string "Uncle! I give up!$"
+	.string "Zio! Mi arrendo!$"
 
 Route111_Text_DaisukePostBattle:
-	.string "All I can do is keep training until\n"
-	.string "I can defeat strong TRAINERS such\l"
-	.string "as yourself.$"
+	.string "Non posso fare altro che continuare ad allenarmi\n"
+	.string "finché non riuscirò a sconfiggere ALLENATORI\l"
+	.string "forti come te.$"
 
 Route111_Text_WiltonIntro:
-	.string "Show me how much you've toughened\n"
-	.string "your POKéMON.$"
+	.string "Fammi vedere quanto sono diventati\n"
+	.string "forti i tuoi POKéMON.$"
+
 
 Route111_Text_WiltonDefeat:
 	.string "I see, you've toughened them\n"
