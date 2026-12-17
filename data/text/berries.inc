@@ -8,7 +8,7 @@ Route104_Text_PlantBerriesInSoilTakeThis:
 	.string "nel terreno fertile, puoi raccoglierle.\p"
 	.string "Ma ricordati di piantare un'altra\n"
 	.string "BACCA nello stesso punto. È buona\l"
-	.string "educazione.$"
+	.string "educazione.\p"
 	.string "Ecco, voglio condividere questa con te.$"
 
 Route104_Text_TrainersOftenMakeMonHoldBerries:
