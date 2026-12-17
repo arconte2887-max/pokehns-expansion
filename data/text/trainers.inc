@@ -2119,194 +2119,193 @@ Route115_Text_JaidenIntro:
 
 Route115_Text_JaidenDefeat:
 
-	.string "Waaah!\n"
-	.string "Our strategy failed!$"
+	.string "Uaaah!\n"
+	.string "La nostra strategia è fallita!$"
 
 Route115_Text_JaidenPostBattle:
-	.string "But my POKéMON were ultra,\n"
-	.string "weren't they?$"
+	.string "Ma i miei POKéMON erano fortissimi,\n"
+	.string "non è vero?$"
 
 Route115_Text_HeleneIntro:
-	.string "My POKéMON have black belt-level\n"
-	.string "strength!$"
+	.string "I miei POKéMON hanno la forza\n"
+	.string "di una cintura nera!$"
 
 Route115_Text_HeleneDefeat:
-	.string "This is too humiliating!$"
+	.string "È troppo umiliante!$"
 
 Route115_Text_HelenePostBattle:
-	.string "I rarely meet anyone who's better\n"
-	.string "than me…\p"
-	.string "I get it now!\n"
-	.string "You're a GYM LEADER, aren't you?$"
+	.string "Raramente incontro qualcuno più forte\n"
+	.string "di me…\p"
+	.string "Ora ho capito!\n"
+	.string "Sei un CAPOPALESTRA, vero?$"
 
 Route115_Text_AlixIntro:
-	.string "Our eyes met!\n"
-	.string "There's no getting away now!$"
+	.string "I nostri sguardi si sono incrociati!\n"
+	.string "Ormai non puoi scappare!$"
 
 Route115_Text_AlixDefeat:
 	.string "Gah!\n"
-	.string "Not bad!$"
+	.string "Niente male!$"
 
 Route115_Text_AlixPostBattle:
-	.string "Oh, well.\n"
-	.string "I think I will TELEPORT home.$"
+	.string "Pazienza.\n"
+	.string "Credo che userò TELETRASPORTO per tornare a casa.$"
 
 Route115_Text_MarleneIntro:
-	.string "You've disturbed my meditation…\n"
-	.string "You'll be punished for it.$"
+	.string "Hai disturbato la mia meditazione…\n"
+	.string "Ora sarai punito.$"
 
 Route115_Text_MarleneDefeat:
-	.string "You've broken my concentration!$"
+	.string "Hai interrotto la mia concentrazione!$"
 
 Route115_Text_MarlenePostBattle:
-	.string "I was meditating with my POKéMON.\n"
-	.string "But this place isn't very peaceful…$"
+	.string "Stavo meditando con i miei POKéMON.\n"
+	.string "Ma questo posto non è molto tranquillo…$"
 
 Route116_Text_ClarkIntro:
-	.string "If the tunnel doesn't go through, then\n"
-	.string "I'll just go over the top.$"
+	.string "Se il tunnel non attraversa la montagna,\n"
+	.string "allora passerò dalla cima.$"
 
 Route116_Text_ClarkDefeat:
-	.string "Gasp… Gasp…\n"
-	.string "Losing made me tired…$"
+	.string "Ans… ans…\n"
+	.string "Perdere mi ha stancato…$"
 
 Route116_Text_ClarkPostBattle:
-	.string "It's no big deal if there's no tunnel.\n"
-	.string "To a HIKER, mountains are roads!$"
+	.string "Non importa se non c'è un tunnel.\n"
+	.string "Per un ESCURSIONISTA, le montagne sono strade!$"
 
 Route116_Text_JoeyIntro:
-	.string "My POKéMON rule!\n"
-	.string "Check them out!$"
+	.string "I miei POKéMON sono fantastici!\n"
+	.string "Dagli un'occhiata!$"
 
 Route116_Text_JoeyDefeat:
-	.string "Ouch! A scrape!\n"
-	.string "I have to put on a bandage!$"
+	.string "Ahi! Mi sono sbucciato!\n"
+	.string "Devo mettere un cerotto!$"
 
 Route116_Text_JoeyPostBattle:
-	.string "Bandages are signs of toughness!\n"
-	.string "I've got another one!$"
+	.string "Le bende sono un segno di forza!\n"
+	.string "Ne ho un'altra!$"
 
 Route116_Text_JoseIntro:
-	.string "My BUG POKéMON are tough!\n"
-	.string "Let's battle!$"
+	.string "I miei POKéMON COLEOTTERO sono forti!\n"
+	.string "Combattiamo!$"
 
 Route116_Text_JoseDefeat:
-	.string "I lost!\n"
-	.string "I thought I had you!$"
+	.string "Ho perso!\n"
+	.string "Pensavo di averti in pugno!$"
 
 Route116_Text_JosePostBattle:
-	.string "BUG POKéMON evolve quickly.\n"
-	.string "So they get strong quickly, too.$"
+	.string "I POKéMON COLEOTTERO si evolvono in fretta.\n"
+	.string "Perciò diventano forti rapidamente.$"
 
 Route116_Text_JaniceIntro:
-	.string "Let me teach you how strong my\n"
-	.string "adorable POKéMON is!$"
+	.string "Lascia che ti mostri quanto è forte\n"
+	.string "il mio adorabile POKéMON!$"
 
 Route116_Text_JaniceDefeat:
-	.string "You're a notch above me…$"
+	.string "Sei un gradino sopra di me…$"
 
 Route116_Text_JanicePostBattle:
-	.string "POKéMON that possess cuteness and\n"
-	.string "power, that's ideal, I think.$"
+	.string "Credo che l'ideale siano POKéMON\n"
+	.string "che uniscono bellezza e potenza.$"
 
 Route116_Text_JerryIntro:
-	.string "We learn all sorts of things at the\n"
-	.string "TRAINER'S SCHOOL.\p"
-	.string "I want to test things out for real!$"
+	.string "Alla SCUOLA ALLENATORI impariamo\n"
+	.string "un sacco di cose.\p"
+	.string "Voglio mettere in pratica ciò che ho imparato!$"
 
 Route116_Text_JerryDefeat:
-	.string "I slacked off in school…\n"
-	.string "That's why I lost.$"
+	.string "A scuola non mi sono impegnato…\n"
+	.string "Ecco perché ho perso.$"
 
 Route116_Text_JerryPostBattle:
-	.string "I'll have to redo some courses at\n"
-	.string "the TRAINER'S SCHOOL.\l"
-	.string "If I don't, ROXANNE will be steamed.$"
+	.string "Dovrò ripetere alcuni corsi\n"
+	.string "alla SCUOLA ALLENATORI.\l"
+	.string "Altrimenti ROXANNE si arrabbierà.$"
 
 Route116_Text_JerryRegister1:
-	.string "I learned at the TRAINER'S SCHOOL\n"
-	.string "that a POKéNAV can register TRAINERS.\p"
-	.string "I don't really get what that means,\n"
-	.string "so can I just try it?$"
+	.string "Alla SCUOLA ALLENATORI ho imparato\n"
+	.string "che il POKéNAV può registrare gli ALLENATORI.\p"
+	.string "Non ho capito bene cosa significhi,\n"
+	.string "posso provare?$"
 
 Route116_Text_JerryRegister2:
-	.string "I learned at the TRAINER'S SCHOOL\n"
-	.string "that a POKéNAV can register TRAINERS.\p"
-	.string "I don't really get what that means,\n"
-	.string "so can I just try it?$"
+	.string "Alla SCUOLA ALLENATORI ho imparato\n"
+	.string "che il POKéNAV può registrare gli ALLENATORI.\p"
+	.string "Non ho capito bene cosa significhi,\n"
+	.string "posso provare?$"
 
 Route116_Text_JerryRematchIntro:
-	.string "I've been studying seriously at the\n"
-	.string "TRAINER'S SCHOOL.\l"
-	.string "I won't lose like I did last time.$"
+	.string "Ho studiato seriamente alla SCUOLA\n"
+	.string "ALLENATORI.\l"
+	.string "Non perderò come l'altra volta.$"
 
 Route116_Text_JerryRematchDefeat:
-	.string "Hunh?\n"
-	.string "I studied diligently.$"
+	.string "Eh?\n"
+	.string "Eppure ho studiato con impegno.$"
 
 Route116_Text_JerryPostRematch:
-	.string "I'll have to redo some courses at\n"
-	.string "the TRAINER'S SCHOOL.\l"
-	.string "If I don't, ROXANNE will be steamed.$"
+	.string "Dovrò ripetere alcuni corsi\n"
+	.string "alla SCUOLA ALLENATORI.\l"
+	.string "Altrimenti ROXANNE si arrabbierà.$"
 
 Route116_Text_KarenIntro:
-	.string "I study at school, and I study on\n"
-	.string "the way home, too!$"
+	.string "Studio a scuola e continuo a studiare\n"
+	.string "anche mentre torno a casa!$"
 
 Route116_Text_KarenDefeat:
-	.string "I'm in shock--I lost?$"
+	.string "Sono sconvolta: ho perso?$"
 
 Route116_Text_KarenPostBattle:
-	.string "Awww, I'll never become an elegant\n"
-	.string "TRAINER like ROXANNE this way!$"
+	.string "Uffa, così non diventerò mai\n"
+	.string "un'ALLENATRICE elegante come ROXANNE!$"
 
 Route116_Text_KarenRegister1:
-	.string "Oh, wow! Isn't that a POKéNAV?\n"
-	.string "I have one, too! Please register me!$"
+	.string "Oh, wow! Quello è un POKéNAV?\n"
+	.string "Ce l'ho anch'io! Registrami, per favore!$"
 
 Route116_Text_KarenRegister2:
-	.string "Oh, wow! Isn't that a POKéNAV?\n"
-	.string "I have one, too! Please register me!$"
+	.string "Oh, wow! Quello è un POKéNAV?\n"
+	.string "Ce l'ho anch'io! Registrami, per favore!$"
 
 Route116_Text_KarenRematchIntro:
-	.string "I studied a whole lot since I saw you.\n"
-	.string "You must see my achievements!$"
+	.string "Ho studiato tantissimo da quando\n"
+	.string "ci siamo visti. Devi vedere i miei progressi!$"
 
 Route116_Text_KarenRematchDefeat:
-	.string "I'm in shock.\n"
-	.string "I lost again?$"
+	.string "Sono sconvolta.\n"
+	.string "Ho perso di nuovo?$"
 
 Route116_Text_KarenPostRematch:
-	.string "You've beaten ROXANNE?\n"
-	.string "I can't beat you, then. Not yet.$"
+	.string "Hai sconfitto ROXANNE?\n"
+	.string "Allora non posso batterti. Non ancora.$"
 
 Route116_Text_SarahIntro:
-	.string "Just so you know, I've never once been\n"
-	.string "bested by anyone at anything.$"
+	.string "Tanto per essere chiari, non sono mai\n"
+	.string "stata sconfitta da nessuno in niente.$"
 
 Route116_Text_SarahDefeat:
-	.string "Oh, my goodness.\n"
-	.string "This is a new experience for me.$"
+	.string "Oh, mio Dio.\n"
+	.string "È un'esperienza del tutto nuova per me.$"
 
 Route116_Text_SarahPostBattle:
-	.string "My life of luxury affords me all that\n"
-	.string "I could possibly desire.\p"
-	.string "However, when it comes to POKéMON,\n"
-	.string "my wealth has no meaning.$"
+	.string "La mia vita agiata mi offre tutto\n"
+	.string "ciò che potrei desiderare.\p"
+	.string "Ma quando si parla di POKéMON,\n"
+	.string "la mia ricchezza non conta nulla.$"
 
 Route116_Text_DawsonIntro:
-	.string "When you lay your eyes on my POKéMON's\n"
-	.string "gorgeous fur, their beauty will render\l"
-	.string "you helpless!$"
+	.string "Quando vedrai il magnifico pelo dei miei\n"
+	.string "POKéMON, la loro bellezza ti lascerà senza parole!$"
 
 Route116_Text_DawsonDefeat:
-	.string "Oh, baby, say it isn't so!$"
+	.string "Oh, tesoro, dimmi che non è vero!$"
 
 Route116_Text_DawsonPostBattle:
 	.string "Oh, no, no, no!\n"
-	.string "You've mussed up my POKéMON's fur!\l"
-	.string "You've ruined my hairdo, too!\l"
-	.string "I'll have to call my stylist now!$"
+	.string "Hai scompigliato il pelo dei miei POKéMON!\l"
+	.string "Hai rovinato anche la mia acconciatura!\l"
+	.string "Ora dovrò chiamare il parrucchiere!$"
 
 Route116_Text_DevanIntro:
 	.string "We'll rock you hard!$"
