@@ -63,30 +63,30 @@ OlivineCity_PortInside_Movement_OakLeave:
 	step_end
 
 OlivineCity_PortInside_Text_Nationaldex1:
-	.string "PROF.OAK: Hello!\n"
-	.string "You are starting to have the\l"
-	.string "attitude of a CHAMPION, {PLAYER}!\p"
-	.string "It's time for your POKéDEX to\n"
-	.string "match who you are.\p"
-	.string "Let me see your POKéDEX for a\n"
-	.string "second.\p"
-	.string "I'll upgrade your POKéDEX with the\n"
-	.string "NATIONAL MODE.$"
+	.string "PROF. OAK: Salve!\n"
+	.string "Stai cominciando ad avere l'\l"
+	.string "atteggiamento di un CAMPIONE, {PLAYER}!\p"
+	.string "È ora che il tuo POKéDEX\n"
+	.string "sia all'altezza di ciò che sei.\p"
+	.string "Fammi vedere il tuo POKéDEX per un\n"
+	.string "secondo.\p"
+	.string "Aggiornerò il tuo POKéDEX con la\n"
+	.string "MODALITÀ NAZIONALE.$"
 OlivineCity_PortInside_Text_Nationaldex2:
-	.string "{PLAYER}'s POKéDEX was upgraded\n"
-	.string "with the NATIONAL MODE!$"
+	.string "Il POKéDEX di {PLAYER} è stato aggiornato\n"
+	.string "con la MODALITÀ NAZIONALE!$"
 OlivineCity_PortInside_Text_Nationaldex3:
-	.string "PROF.OAK: It won't be easy to\n"
-	.string "complete the NATIONAL POKéDEX...\p"
-	.string "However, I'm sure you will make\n"
-	.string "honest attempt on our behalf!$"
+	.string "PROF. OAK: Non sarà facile\n"
+	.string "completare il POKéDEX NAZIONALE...\p"
+	.string "Tuttavia, sono certo che farai\n"
+	.string "un tentativo sincero per tutti noi!$"
 OlivineCity_PortInside_Text_Nationaldex4:
-	.string "Oh, time flies!\p"
-	.string "I have a radio show to record at\n"
-	.string "GOLDENROD RADIO TOWER.\p"
-	.string "You must be heading for KANTO.\p"
-	.string "If you come near PALLET TOWN, do\n"
-	.string "drop by my POKéMON RESEARCH LAB!$"
+	.string "Oh, il tempo vola!\p"
+	.string "Devo registrare un programma radiofonico alla\n"
+	.string "TORRE RADIO di FIORDOROPOLI.\p"
+	.string "Devi essere diretto a KANTO.\p"
+	.string "Se passi vicino a BIANCAVILLA,\n"
+	.string "vieni a trovarmi al LABORATORIO POKéMON!$"
 
 OlivinePort_EventScript_CooltrainerF::
 	msgbox OlivinePort_Text_CooltrainerF, MSGBOX_NPC
@@ -254,62 +254,62 @@ OlivinePort_Movement_BoatLeave:
 	step_end
 
 OlivinePort_Text_NoPass:
-    .string "{PLAYER} tried to show the\n"
+    .string "{PLAYER} ha cercato di mostrare\n"
     .string "{STR_VAR_1}…\p"
-    .string "…But no {STR_VAR_1}!\p"
-    .string "Sorry!\n"
-    .string "You may board only if you have an\l"
+    .string "…Ma non ha {STR_VAR_1}!\p"
+    .string "Mi dispiace!\n"
+    .string "Puoi salire a bordo soltanto se possiedi un\l"
     .string "{STR_VAR_1}.$"
 
 OlivinePort_Text_SailorGetOnBoard:
-    .string "We're departing soon.\n"
-    .string "Please get on board.$"
+    .string "La partenza è imminente.\n"
+    .string "Sali a bordo, per favore.$"
 
 OlivinePort_Text_CantBoard:
-    .string "Sorry. You can't board now.$"
+    .string "Mi dispiace. Ora non puoi salire a bordo.$"
 
 OlivinePort_Text_WhereSail:
-    .string "Where would you like to sail?$"
+    .string "Dove desideri andare?$"
 
 OlivinePort_Text_AskBoard:
-    .string "Welcome to FAST SHIP S.S.AQUA.\p"
-    .string "Will you be boarding today?$"
+    .string "Benvenuto sulla NAVE VELOCE S.S. AQUA.\p"
+    .string "Vuoi imbarcarti oggi?$"
 
 OlivinePort_Text_AskTicket:
-    .string "May I see your S.S.TICKET?$"
+    .string "Posso vedere il tuo BIGLIETTO NAVE?$"
 
 OlivinePort_Text_ComeAgain:
-    .string "We hope to see you again!$"
+    .string "Speriamo di rivederti presto!$"
 
 OlivinePort_Text_FlashTicket:
-    .string "{PLAYER} flashed the S.S.TICKET.\p"
-    .string "That's it. Thank you!$"
+    .string "{PLAYER} ha mostrato il BIGLIETTO NAVE.\p"
+    .string "Perfetto. Grazie!$"
 
 OlivinePort_Text_NoTicket:
-    .string "{PLAYER} tried to show the\n"
-    .string "S.S.TICKET…\p"
-    .string "…But no TICKET!\p"
-    .string "Sorry!\n"
-    .string "You may board only\l"
-    .string "if you have an S.S.TICKET.$"
+    .string "{PLAYER} ha cercato di mostrare\n"
+    .string "il BIGLIETTO NAVE…\p"
+    .string "…Ma non ha il BIGLIETTO!\p"
+    .string "Mi dispiace!\n"
+    .string "Puoi salire a bordo soltanto\l"
+    .string "se possiedi un BIGLIETTO NAVE.$"
 
 OlivinePort_Text_FishingGuru1:
-    .string "SHELLDER are easy to catch here.\p"
-    .string "They're kind of rare elsewhere.$"
+    .string "Qui è facile catturare SHELLDER.\p"
+    .string "Altrove sono piuttosto rari.$"
 
 OlivinePort_Text_FishingGuru2:
-    .string "How many RODS do you have?\p"
-    .string "Different RODS catch different\n"
-    .string "POKéMON.$"
+    .string "Quante CANNE da pesca possiedi?\p"
+    .string "Canne diverse permettono di catturare\n"
+    .string "POKéMON diversi.$"
 
 OlivinePort_Text_Youngster:
-    .string "S.S.AQUA uses jets to skim\n"
-    .string "over the waves!$"
+    .string "La S.S. AQUA usa dei motori a reazione per\n"
+    .string "sfrecciare sulle onde!$"
 
 OlivinePort_Text_CooltrainerF:
-    .string "There are lots of POKéMON in KANTO.\p"
-    .string "I wish I could go…$"
+    .string "A KANTO ci sono tantissimi POKéMON.\p"
+    .string "Magari potessi andarci…$"
 
 OlivinePort_Text_SailorBeforeHOF:
-    .string "We don't want you to fall into the\n"
-    .string "sea, so you're not allowed in.$"
+    .string "Non vogliamo che tu cada in\n"
+    .string "mare, quindi non puoi entrare.$"
