@@ -3120,103 +3120,102 @@ Route120_Text_CalliePostBattle:
 	.string "Però è così carino anche com'è.$"
 
 Route120_Text_LeonelIntro:
-	.string "Your party POKéMON…\n"
-	.string "Do you have different types?$"
+	.string "I POKéMON della tua squadra…\n"
+	.string "Hai tipi diversi?$"
 
 Route120_Text_LeonelDefeat:
-	.string "I've seen your policy in action!$"
+	.string "Ho visto la tua strategia in azione!$"
 
 Route120_Text_LeonelPostBattle:
-	.string "I think it's awesome you're so strong\n"
-	.string "battling with your favorite POKéMON.$"
+	.string "Trovo fantastico che tu sia così forte\n"
+	.string "lottando con i tuoi POKéMON preferiti.$"
 
 Route121_Text_VanessaIntro:
-	.string "Will you play with my delightfully\n"
-	.string "pretty POKéMON?$"
+	.string "Vuoi giocare con i miei POKéMON\n"
+	.string "deliziosamente graziosi?$"
 
 Route121_Text_VanessaDefeat:
-	.string "This isn't what I meant!$"
+	.string "Non intendevo questo!$"
 
 Route121_Text_VanessaPostBattle:
-	.string "I'm going to a CONTEST in LILYCOVE.\p"
-	.string "My POKéMON should have no problem\n"
-	.string "sweeping the MASTER CLASS.$"
+	.string "Sto andando a una GARA a PORTOVECCHIO.\p"
+	.string "I miei POKéMON non avranno problemi\n"
+	.string "a conquistare la MASTER CLASS.$"
 
 Route121_Text_WalterIntro:
-	.string "With my POKéMON, I have traveled\n"
-	.string "to the world's four corners.\p"
-	.string "You might say I have some confidence\n"
-	.string "in my abilities.$"
+	.string "Con i miei POKéMON ho viaggiato\n"
+	.string "nei quattro angoli del mondo.\p"
+	.string "Si può dire che abbia una certa\n"
+	.string "fiducia nelle mie capacità.$"
 
 Route121_Text_WalterDefeat:
-	.string "Ah, well played.$"
+	.string "Ah, ben giocato.$"
 
 Route121_Text_WalterPostBattle:
-	.string "I would like to circle the globe once\n"
-	.string "again with my POKéMON.$"
+	.string "Vorrei fare di nuovo il giro del mondo\n"
+	.string "insieme ai miei POKéMON.$"
 
 Route121_Text_WalterRegister:
-	.string "Your POKéMON prowess is remarkable.\n"
-	.string "Allow me to register you as a memento.$"
+	.string "La tua abilità con i POKéMON è notevole.\n"
+	.string "Permettimi di registrarti come ricordo.$"
 
 Route121_Text_WalterRematchIntro:
-	.string "With my POKéMON, I have traveled\n"
-	.string "to the world's four corners.\p"
-	.string "You might say I have some confidence\n"
-	.string "in my abilities.$"
+	.string "Con i miei POKéMON ho viaggiato\n"
+	.string "nei quattro angoli del mondo.\p"
+	.string "Si può dire che abbia una certa\n"
+	.string "fiducia nelle mie capacità.$"
 
 Route121_Text_WalterRematchDefeat:
-	.string "Ah, well played.$"
+	.string "Ah, ben giocato.$"
 
 Route121_Text_WalterPostRematch:
-	.string "Your POKéMON and you…\p"
-	.string "Your prowess together will be\n"
-	.string "considered strong, even overseas.$"
+	.string "Tu e i tuoi POKéMON…\p"
+	.string "La vostra abilità sarà considerata\n"
+	.string "notevole anche all'estero.$"
 
 Route121_Text_TammyIntro:
-	.string "There are powers beyond our\n"
-	.string "understanding in the world…$"
+	.string "Nel mondo esistono poteri che vanno\n"
+	.string "oltre la nostra comprensione…$"
 
 Route121_Text_TammyDefeat:
-	.string "I have lost…$"
+	.string "Ho perso…$"
 
 Route121_Text_TammyPostBattle:
-	.string "MT. PYRE…\n"
-	.string "There is a mysterious power\l"
-	.string "at work there…$"
+	.string "MONTE PIRA…\n"
+	.string "Lì è all'opera una forza misteriosa…$"
 
 Route121_Text_KateIntro:
-	.string "KATE: Together, we're fearless!\n"
-	.string "We'll demonstrate how tough we are!$"
+	.string "KATE: Insieme non temiamo nessuno!\n"
+	.string "Ti mostreremo quanto siamo forti!$"
 
 Route121_Text_KateDefeat:
-	.string "KATE: I blew it in front of my junior\n"
-	.string "student partner…$"
+	.string "KATE: Ho fatto una figuraccia davanti\n"
+	.string "alla mia allieva più giovane…$"
 
 Route121_Text_KatePostBattle:
-	.string "KATE: When someone's relying on me,\n"
-	.string "I get this urge to look cool in front\l"
-	.string "of them…$"
+	.string "KATE: Quando qualcuno conta su di me,\n"
+	.string "sento il bisogno di fare bella figura\l"
+	.string "davanti a lui…$"
 
 Route121_Text_KateNotEnoughMons:
-	.string "KATE: If you've only got one POKéMON,\n"
-	.string "we can't battle with you.\p"
-	.string "That would be bullying.$"
+	.string "KATE: Se hai un solo POKéMON,\n"
+	.string "non possiamo lottare con te.\p"
+	.string "Sarebbe come fare i prepotenti.$"
 
 Route121_Text_JoyIntro:
-	.string "JOY: Together, we're fearless!\n"
-	.string "We'll demonstrate how tough we are!$"
+	.string "JOY: Insieme non temiamo nessuno!\n"
+	.string "Ti mostreremo quanto siamo forti!$"
 
 Route121_Text_JoyDefeat:
-	.string "JOY: Please forgive me, KATE!$"
+	.string "JOY: Perdonami, KATE!$"
 
 Route121_Text_JoyPostBattle:
-	.string "JOY: Ehehe, I'll have to train with KATE,\n"
-	.string "my senior student partner, again.$"
+	.string "JOY: Ehehe, dovrò allenarmi ancora\n"
+	.string "con KATE, la mia compagna più esperta.$"
 
 Route121_Text_JoyNotEnoughMons:
-	.string "JOY: You need at least two POKéMON\n"
-	.string "if you're going to challenge us!$"
+	.string "JOY: Devi avere almeno due POKéMON\n"
+	.string "per sfidarci!$"
 
 Route121_Text_JessicaIntro:
 	.string "Stop! Have a good look at my precious\n"
