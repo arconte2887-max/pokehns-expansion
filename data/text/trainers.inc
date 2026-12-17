@@ -2785,8 +2785,8 @@ Route119_Text_JacksonPostRematch:
 
 Route119_Text_CatherineIntro:
 	.string "Oh? Guarda un po'.\p"
-	.string "Per essere in viaggio, porti\n"
-	.string "davvero poche cose.$"
+	.string "Per essere in viaggio,\n"
+	.string "hai davvero pochi bagagli.$"
 
 Route119_Text_CatherineDefeat:
 	.string "Gli incidenti capitano quando\n"
@@ -2795,7 +2795,7 @@ Route119_Text_CatherineDefeat:
 Route119_Text_CatherinePostBattle:
 	.string "Viaggi leggero, ma hai tutto ciò\n"
 	.string "che ti serve.\p"
-	.string "Sei in forma sia mentalmente\n"
+	.string "Sei preparato sia mentalmente\n"
 	.string "che fisicamente.$"
 
 Route119_Text_CatherineRegister:
@@ -2812,92 +2812,93 @@ Route119_Text_CatherineRematchDefeat:
 	.string "Mi manca ancora qualcosa…$"
 
 Route119_Text_CatherinePostRematch:
-	.string "Come tu, ALLENATORE, fai affidamento\n"
-	.string "sui tuoi POKéMON, anche loro\l"
-	.string "fanno affidamento su di te.$"
+	.string "Come tu, da ALLENATORE, fai\n"
+	.string "affidamento sui tuoi POKéMON,\l"
+	.string "anche loro fanno affidamento su di te.$"
 
 Route119_Text_HughIntro:
 	.string "L'immenso cielo è pieno di promesse!\p"
 	.string "Niente è paragonabile all'emozione\n"
-	.string "di volare!$"
+	.string "pura del volo!$"
 
 Route119_Text_HughDefeat:
-	.string "Sono a terra!$"
+	.string "Sono fuori combattimento!$"
 
 Route119_Text_HughPostBattle:
-	.string "I miei POKéMON UCCELLO hanno realizzato\n"
-	.string "il mio sogno di volare!$"
+	.string "I miei POKéMON VOLANTI hanno\n"
+	.string "realizzato il mio sogno di volare!$"
 
 Route119_Text_PhilIntro:
-	.string "I'll show you the true potential of me\n"
-	.string "and my BIRD POKéMON!$"
+	.string "Ti mostrerò il vero potenziale mio\n"
+	.string "e dei miei POKéMON VOLANTI!$"
 
 Route119_Text_PhilDefeat:
-	.string "We lacked potential…$"
+	.string "Non abbiamo saputo esprimere\n"
+	.string "il nostro potenziale…$"
 
 Route119_Text_PhilPostBattle:
-	.string "Ever since I was a little kid, I always\n"
-	.string "admired BIRD POKéMON…$"
+	.string "Fin da piccolo ho sempre ammirato\n"
+	.string "i POKéMON VOLANTI…$"
 
 Route119_Text_YasuIntro:
-	.string "To lurk in shadows, and live in\n"
-	.string "darkness… That is my destiny.\p"
-	.string "I emerge to challenge you!$"
+	.string "Vivere nell'ombra e nell'oscurità…\n"
+	.string "Questo è il mio destino.\p"
+	.string "Ora emergo per sfidarti!$"
 
 Route119_Text_YasuDefeat:
-	.string "I admit defeat!$"
+	.string "Ammetto la sconfitta!$"
 
 Route119_Text_YasuPostBattle:
-	.string "Those defeated in battle withdraw\n"
-	.string "quietly back into the shadows.\l"
-	.string "That, too, is destiny…$"
+	.string "Chi viene sconfitto si ritira\n"
+	.string "silenziosamente nell'ombra.\l"
+	.string "Anche questo è destino…$"
 
 Route119_Text_TakashiIntro:
-	.string "If you're not on your guard,\n"
-	.string "you're in for some pain!$"
+	.string "Se non stai attento,\n"
+	.string "ti farai male!$"
 
 Route119_Text_TakashiDefeat:
-	.string "You're surprisingly good!$"
+	.string "Sei sorprendentemente bravo!$"
 
 Route119_Text_TakashiPostBattle:
-	.string "My surprise attack ended in\n"
-	.string "failure…$"
+	.string "Il mio attacco a sorpresa è\n"
+	.string "fallito…$"
 
 Route119_Text_HideoIntro:
-	.string "To hide a tree, use a forest!$"
+	.string "Per nascondere un albero, usa una foresta!$"
 
 Route119_Text_HideoDefeat:
-	.string "I bow to your superiority.$"
+	.string "Mi inchino alla tua superiorità.$"
 
 Route119_Text_HideoPostBattle:
-	.string "To hide a tree, use a forest!\n"
-	.string "To hide a POKéMON, use a POKéMON!\p"
-	.string "There is no deep, hidden meaning\n"
-	.string "to that.$"
+	.string "Per nascondere un albero, usa una foresta!\n"
+	.string "Per nascondere un POKéMON, usa un POKéMON!\p"
+	.string "Non c'è alcun significato profondo\n"
+	.string "in queste parole.$"
 
 Route119_Text_ChrisIntro:
-	.string "You spoke to me…\n"
-	.string "So you want to challenge me!\p"
-	.string "Sure! I'll try out the POKéMON I caught\n"
-	.string "while SURFING!$"
+	.string "Mi hai rivolto la parola…\n"
+	.string "Quindi vuoi sfidarmi!\p"
+	.string "Va bene! Proverò i POKéMON che ho\n"
+	.string "catturato mentre facevo SURF!$"
 
 Route119_Text_ChrisDefeat:
-	.string "I don't have a clue about what it\n"
-	.string "takes to win.$"
+	.string "Non ho la minima idea di cosa\n"
+	.string "serva per vincere.$"
 
 Route119_Text_ChrisPostBattle:
-	.string "Go for a SURF on my POKéMON…\p"
-	.string "Then fish off its back…\p"
-	.string "It's an indescribably luxuriant moment!$"
+	.string "Fare SURF sul dorso del mio POKéMON…\p"
+	.string "Poi pescare dalla sua schiena…\p"
+	.string "È un momento di lusso indescrivibile!$"
 
 Route119_Text_FabianIntro:
-	.string "Hit me with a power chord!\n"
-	.string "Victory is mine!\l"
-	.string "It's our time to shine, whoa, yeah!$"
+	.string "Suonami un accordo potente!\n"
+	.string "La vittoria sarà mia!\l"
+	.string "È il nostro momento di brillare, yeah!$"
 
 Route119_Text_FabianDefeat:
-	.string "You showed me who's the boss!\n"
-	.string "We'll have to take the loss, oh, no!$"
+	.string "Mi hai mostrato chi comanda!\n"
+	.string "Dovremo accettare la sconfitta, oh no!$"
 
 Route119_Text_FabianPostBattle:
 	.string "Hit me with another power chord!\n"
