@@ -107,10 +107,10 @@ MortyWinLossText:
 	.string "Bene. Questa MEDAGLIA è tua.$"
 
 Text_ReceivedFogBadge:
-	.string "{PLAYER} ha ricevuto la MEDAGLIA FOSCHIA.$"
+	.string "{PLAYER} ha ricevuto la MEDAGLIA NEBBIA.$"
 
 MortyText_FogBadgeSpeech:
-	.string "Con la MEDAGLIA FOSCHIA, i POKéMON fino al\n"
+	.string "Con la MEDAGLIA NEBBIA, i POKéMON fino al\n"
 	.string "livello 50 ti obbediranno.\p"
 	.string "Inoltre, ogni POKéMON che conosce\n"
 	.string "SURF potrà usarla\l"
