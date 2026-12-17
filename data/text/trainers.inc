@@ -4018,195 +4018,195 @@ Route126_Text_SiennaIntro:
 	.string "into this!$"
 
 Route126_Text_SiennaDefeat:
-	.string "You had more heart!$"
+	.string "Hai avuto più determinazione!$"
 
 Route126_Text_SiennaPostBattle:
-	.string "I need to cool down now…\n"
-	.string "I think I'll go for a dive.$"
+	.string "Ora devo rinfrescarmi…\n"
+	.string "Credo che farò un'immersione.$"
 
 Route127_Text_CamdenIntro:
-	.string "I can see it in your face.\n"
-	.string "You want to challenge me.$"
+	.string "Lo vedo dalla tua espressione.\n"
+	.string "Vuoi sfidarmi.$"
 
 Route127_Text_CamdenDefeat:
 	.string "Awawawawawa…$"
 
 Route127_Text_CamdenPostBattle:
-	.string "A well-played match leaves me feeling\n"
-	.string "refreshed and serene.$"
+	.string "Una lotta ben combattuta mi lascia\n"
+	.string "rinfrescato e sereno.$"
 
 Route127_Text_DonnyIntro:
-	.string "Do you have a rival whom you just\n"
-	.string "hate to lose against?$"
+	.string "Hai un rivale contro cui proprio\n"
+	.string "non sopporti di perdere?$"
 
 Route127_Text_DonnyDefeat:
 	.string "Arrrgh!\n"
-	.string "I hate losing!$"
+	.string "Odio perdere!$"
 
 Route127_Text_DonnyPostBattle:
-	.string "If you have a rival, don't you get the\n"
-	.string "feeling that you have to keep getting\l"
-	.string "better?$"
+	.string "Quando hai un rivale, non senti\n"
+	.string "il bisogno di migliorarti sempre\l"
+	.string "di più?$"
 
 Route127_Text_JonahIntro:
-	.string "Through fishing, I have attained a\n"
-	.string "state of becalmed serenity…\p"
-	.string "Please, allow me to demonstrate…$"
+	.string "Grazie alla pesca ho raggiunto\n"
+	.string "uno stato di serena tranquillità…\p"
+	.string "Permettimi di mostrartelo…$"
 
 Route127_Text_JonahDefeat:
-	.string "Though I have lost, my heart remains\n"
-	.string "calm…$"
+	.string "Anche se ho perso, il mio cuore\n"
+	.string "rimane calmo…$"
 
 Route127_Text_JonahPostBattle:
-	.string "It matters not that I catch nothing.\n"
-	.string "The line remains in the water…$"
+	.string "Non importa se non pesco nulla.\n"
+	.string "La lenza resta in acqua…$"
 
 Route127_Text_HenryIntro:
-	.string "Whoops! Don't tell me I snagged\n"
-	.string "a SURFING POKéMON?$"
+	.string "Ops! Non dirmi che ho abboccato\n"
+	.string "un POKéMON che fa SURF?$"
 
 Route127_Text_HenryDefeat:
-	.string "I can't keep up!$"
+	.string "Non riesco a starti dietro!$"
 
 Route127_Text_HenryPostBattle:
-	.string "It'd be a handful if I hooked\n"
-	.string "your tough POKéMON!$"
+	.string "Sarebbe una bella impresa riuscire\n"
+	.string "a pescare i tuoi POKéMON così forti!$"
 
 Route127_Text_RogerIntro:
-	.string "Well, hey! This is a match between\n"
-	.string "a POKéMON fan and a fishing buff!$"
+	.string "Ehi, salve! Questa è una sfida tra\n"
+	.string "un appassionato di POKéMON e un pescatore!$"
 
 Route127_Text_RogerDefeat:
-	.string "No! My line's all tangled!\n"
-	.string "The party's over!$"
+	.string "No! La lenza si è aggrovigliata!\n"
+	.string "La festa è finita!$"
 
 Route127_Text_RogerPostBattle:
-	.string "My fishing line's doing a dance!\n"
-	.string "The tangle tango! Hahaha, snarl!$"
+	.string "La mia lenza sta ballando!\n"
+	.string "Un tango tutto ingarbugliato! Ahahaha!$"
 
 Route127_Text_AidanIntro:
-	.string "BIRD POKéMON have excellent vision.\n"
-	.string "They spot prey from great heights.$"
+	.string "I POKéMON UCCELLO hanno una vista\n"
+	.string "eccellente. Individuano le prede dall'alto.$"
 
 Route127_Text_AidanDefeat:
-	.string "Whew… I give up.$"
+	.string "Uff… Mi arrendo.$"
 
 Route127_Text_AidanPostBattle:
-	.string "There're lots of diving spots in\n"
-	.string "the sea around here.\p"
-	.string "You can spot them easily from the sky\n"
-	.string "because of their darker color.$"
+	.string "Qui intorno ci sono molti punti\n"
+	.string "in cui fare IMMERSIONE.\p"
+	.string "Dal cielo si distinguono facilmente\n"
+	.string "perché hanno un colore più scuro.$"
 
 Route127_Text_KojiIntro:
-	.string "Run in your bare feet.\n"
-	.string "That will toughen up your soles!$"
+	.string "Corri a piedi nudi.\n"
+	.string "Così irrobustirai le piante dei piedi!$"
 
 Route127_Text_KojiDefeat:
-	.string "Yowch!\n"
-	.string "I got a pebble under a toenail!$"
+	.string "Ahi!\n"
+	.string "Mi è finito un sassolino sotto l'unghia!$"
 
 Route127_Text_KojiPostBattle:
-	.string "Going barefoot feels great.\n"
-	.string "But your RUNNING SHOES are cool, too.$"
+	.string "Correre a piedi nudi è fantastico.\n"
+	.string "Ma anche le tue SCARPE DA CORSA sono belle.$"
 
 Route127_Text_KojiRegister:
-	.string "This is what I do to people who beat me!\n"
-	.string "I hope we can do this again.$"
+	.string "Questo è ciò che faccio a chi mi batte!\n"
+	.string "Spero che potremo rifarlo.$"
 
 Route127_Text_KojiRematchIntro:
-	.string "I still run in my bare feet daily.\n"
-	.string "My soles are tough!$"
+	.string "Corro ancora ogni giorno a piedi nudi.\n"
+	.string "Ho le piante dei piedi resistenti!$"
 
 Route127_Text_KojiRematchDefeat:
-	.string "Yowch!\n"
-	.string "Pebbles dug into my arches!$"
+	.string "Ahi!\n"
+	.string "I sassolini mi hanno fatto male alla pianta del piede!$"
 
 Route127_Text_KojiPostRematch:
-	.string "Want to go barefoot for a while?\n"
-	.string "So I can try your RUNNING SHOES?$"
+	.string "Ti va di camminare un po' a piedi nudi?\n"
+	.string "Così potrò provare le tue SCARPE DA CORSA!$"
 
 Route127_Text_AthenaIntro:
-	.string "We should have a slow and methodical\n"
-	.string "match.$"
+	.string "Dovremmo affrontare una lotta\n"
+	.string "lenta e metodica.$"
 
 Route127_Text_AthenaDefeat:
-	.string "You didn't give me the chance to\n"
-	.string "do any strategizing.$"
+	.string "Non mi hai dato il tempo di\n"
+	.string "elaborare una strategia.$"
 
 Route127_Text_AthenaPostBattle:
-	.string "When I'm surrounded by the blue sea\n"
-	.string "and sky, it feels as if time slows down.$"
+	.string "Quando sono circondata dal mare\n"
+	.string "e dal cielo azzurro, il tempo sembra rallentare.$"
 
 Route128_Text_IsaiahIntro:
-	.string "EVER GRANDE CITY is still a long ways\n"
-	.string "away…$"
+	.string "CITTÀ CORTESE è ancora molto\n"
+	.string "lontana…$"
 
 Route128_Text_IsaiahDefeat:
-	.string "My first victory seems to be far\n"
-	.string "away, too…$"
+	.string "Anche la mia prima vittoria sembra\n"
+	.string "ancora lontana…$"
 
 Route128_Text_IsaiahPostBattle:
-	.string "My whole life has been about losing,\n"
-	.string "but I will never give up!$"
+	.string "La mia vita è stata una serie di\n"
+	.string "sconfitte, ma non mi arrenderò mai!$"
 
 Route128_Text_IsaiahRegister:
-	.string "I know I'm not good now, but I think\n"
-	.string "I can win eventually.\p"
-	.string "Please register me in your POKéNAV.$"
+	.string "So di non essere bravo per ora, ma\n"
+	.string "credo che prima o poi vincerò.\p"
+	.string "Registrami nel tuo POKéNAV, per favore.$"
 
 Route128_Text_IsaiahRematchIntro:
-	.string "I'm still feeling good. I'll keep on\n"
-	.string "swimming to EVER GRANDE CITY.$"
+	.string "Mi sento ancora in forma. Continuerò\n"
+	.string "a nuotare fino a CITTÀ CORTESE.$"
 
 Route128_Text_IsaiahRematchDefeat:
-	.string "I've yet to taste my first victory…$"
+	.string "Non ho ancora assaporato la mia prima vittoria…$"
 
 Route128_Text_IsaiahPostRematch:
-	.string "I'll eventually reach EVER GRANDE CITY\n"
-	.string "where I can eventually win…$"
+	.string "Prima o poi raggiungerò CITTÀ CORTESE\n"
+	.string "e finalmente riuscirò a vincere…$"
 
 Route128_Text_KatelynIntro:
-	.string "You have to swim, cycle, and then run\n"
-	.string "a marathon in a triathlon.\p"
-	.string "It's a grueling race that consists\n"
-	.string "of three events.$"
+	.string "In un triathlon devi nuotare, andare\n"
+	.string "in bicicletta e poi correre una maratona.\p"
+	.string "È una gara estenuante composta\n"
+	.string "da tre discipline.$"
 
 Route128_Text_KatelynDefeat:
-	.string "A POKéMON battle is grueling, too…$"
+	.string "Anche una lotta POKéMON è estenuante…$"
 
 Route128_Text_KatelynPostBattle:
-	.string "I have to ride a BIKE next, but…\n"
-	.string "I'm about to throw in the towel…$"
+	.string "Ora dovrei andare in BICI, ma…\n"
+	.string "sto per gettare la spugna…$"
 
 Route128_Text_KatelynRegister:
-	.string "Well, I may as well make the best\n"
-	.string "of this. I'd like a rematch sometime.$"
+	.string "A questo punto tanto vale dare\n"
+	.string "il meglio. Vorrei una rivincita, prima o poi.$"
 
 Route128_Text_KatelynRematchIntro:
-	.string "A triathlon is long. But I guess the\n"
-	.string "road to become the POKéMON CHAMPION\l"
-	.string "is also a long and grueling one.$"
+	.string "Un triathlon è lungo. Ma anche il\n"
+	.string "cammino per diventare CAMPIONE\l"
+	.string "POKéMON è lungo e faticoso.$"
 
 Route128_Text_KatelynRematchDefeat:
-	.string "A POKéMON battle really is harsh\n"
-	.string "and unforgiving…$"
+	.string "Una lotta POKéMON è davvero dura\n"
+	.string "e spietata…$"
 
 Route128_Text_KatelynPostRematch:
-	.string "You should give serious thought to\n"
-	.string "challenges on VICTORY ROAD.$"
+	.string "Dovresti pensare seriamente alle\n"
+	.string "sfide del PERCORSO VITTORIA.$"
 
 Route128_Text_AlexaIntro:
-	.string "We've been working so hard to mount\n"
-	.string "a POKéMON LEAGUE challenge…\p"
-	.string "We can't afford to lose now!$"
+	.string "Abbiamo lavorato così duramente per\n"
+	.string "partecipare alla sfida della LEGA POKéMON…\p"
+	.string "Non possiamo permetterci di perdere ora!$"
 
 Route128_Text_AlexaDefeat:
 	.string "Oh!\n"
-	.string "How could this happen?!$"
+	.string "Come può essere successo?!$"
 
 Route128_Text_AlexaPostBattle:
-	.string "After all I've done to get here,\n"
-	.string "I won't give up after one setback.$"
+	.string "Dopo tutto quello che ho fatto per\n"
+	.string "arrivare fin qui, non mi arrenderò per una sconfitta.$"
 
 Route128_Text_RubenIntro:
 	.string "There is no stronger TRAINER than I!$"
