@@ -122,135 +122,133 @@ Route30_EventScript_Mailbox::
 	end
 
 Route30_Text_Mailbox:
-	.string "MR.POKéMON's House$"
+	.string "CASA DI MR. POKéMON$"
 
 Route30_Text_UseTackle:
-	.string "Go, RATTATA!\p"
-	.string "TACKLE!$"
+	.string "Vai, RATTATA!\p"
+	.string "AZIONE!$"
 
 Route30_Text_ThisIsABigBattle:
-	.string "What? This is a big battle!\n"
-	.string "Leave me alone!$"
+	.string "Cosa? È una lotta importante!\n"
+	.string "Lasciami in pace!$"
 
 Route30_Text_YoungsterJoey1Seen:
-	.string "I just lost, so I'm trying to\n"
-	.string "find more POKéMON.\p"
-	.string "Wait! You look weak! Come on,\n"
-	.string "let's battle!$"
+	.string "Ho appena perso, quindi sto cercando\n"
+	.string "altri POKéMON.\p"
+	.string "Ehi! Sembri debole! Forza,\n"
+	.string "lottiamo!$"
 
 Route30_Text_YoungsterJoey1Beaten:
-	.string "Ack! I lost again!\n"
-	.string "Doggone it!$"
+	.string "Accidenti! Ho perso di nuovo!\n"
+	.string "Maledizione!$"
 
 Route30_Text_YoungsterJoey1After:
-	.string "Do I have to have more POKéMON\n"
-	.string "in order to battle better?\p"
-	.string "No! I'm sticking with this one\n"
-	.string "no matter what!$"
+	.string "Per lottare meglio dovrei avere\n"
+	.string "più POKéMON?\p"
+	.string "No! Continuerò a usare questo,\n"
+	.string "qualunque cosa accada!$"
 
 Route30_Text_YoungsterMikeySeen:
-	.string "You're a POKéMON trainer,\n"
-	.string "right?\p"
-	.string "Then you have to battle!$"
+	.string "Sei un ALLENATORE POKéMON,\n"
+	.string "vero?\p"
+	.string "Allora devi lottare!$"
 
 Route30_Text_YoungsterMikeyBeaten:
-	.string "That's strange.\n"
-	.string "I won before.$"
+	.string "Che strano.\n"
+	.string "Prima avevo vinto.$"
 
 Route30_Text_YoungsterMikeyAfter:
-	.string "Becoming a good trainer is\n"
-	.string "really tough.\p"
-	.string "I'm going to battle other\n"
-	.string "people to get better.$"
+	.string "Diventare un bravo ALLENATORE\n"
+	.string "è davvero difficile.\p"
+	.string "Affronterò altri ALLENATORI\n"
+	.string "per migliorare.$"
 
 Route30_Text_BugCatcherDonSeen:
-	.string "Instead of a bug POKéMON,\n"
-	.string "I found a trainer!$"
+	.string "Invece di trovare un POKéMON\n"
+	.string "COLEOTTERO, ho trovato un ALLENATORE!$"
 
 Route30_Text_BugCatcherDonBeaten:
-	.string "Argh! You're too strong!$"
+	.string "Argh! Sei troppo forte!$"
 
 Route30_Text_BugCatcherDonAfter:
-	.string "I ran out of POKé BALLS while\n"
-	.string "I was catching POKéMON.\p"
-	.string "I should've bought some more…$"
+	.string "Ho finito le POKé BALL mentre\n"
+	.string "catturavo POKéMON.\p"
+	.string "Avrei dovuto comprarne altre…$"
 
 Route30_Text_YoungsterDirectionsToMrPokemon:
-	.string "MR. POKéMON's house?\n"
-	.string "It's a bit farther ahead.$"
+	.string "La casa di MR. POKéMON?\n"
+	.string "È poco più avanti.$"
 
 Route30_Text_YoungsterEveryoneIsBattling:
-	.string "Everyone's having fun\n"
-	.string "battling!\p"
-	.string "You should too!$"
+	.string "Tutti si stanno divertendo\n"
+	.string "a lottare!\p"
+	.string "Dovresti farlo anche tu!$"
 
 Route30_Text_CooltrainerF:
-	.string "I'm not a trainer.\p"
-	.string "But if you look one in the\n"
-	.string "eyes, prepare to battle.$"
+	.string "Non sono un'ALLENATRICE.\p"
+	.string "Ma se guardi qualcuno negli occhi,\n"
+	.string "preparati a lottare.$"
 
 Route30_Text_Sign:
-	.string "ROUTE 30\p"
-	.string "VIOLET CITY - CHERRYGROVE CITY$"
+	.string "PERCORSO 30\p"
+	.string "VIOLAPOLI - FIORPESCOPOLI$"
 
 Route30_Text_MrPokemonsHouseDirectionsSign:
-	.string "MR. POKéMON'S HOUSE\n"
-	.string "STRAIGHT AHEAD!$"
+	.string "CASA DI MR. POKéMON\n"
+	.string "SEMPRE DRITTO!$"
 
 Route30_Text_MrPokemonsHouseSign:
-	.string "MR. POKéMON'S HOUSE$"
+	.string "CASA DI MR. POKéMON$"
 
 Route30_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "No stealing other people's\n"
-	.string "POKéMON!\p"
-	.string "POKé BALLS are to be thrown\n"
-	.string "only at wild POKéMON!$"
+	.string "CONSIGLI PER ALLENATORI\p"
+	.string "Non rubare i POKéMON degli altri!\p"
+	.string "Le POKé BALL vanno lanciate\n"
+	.string "solo contro i POKéMON selvatici!$"
 
 Route30_Text_JoeyRegister:
-	.string "You're pretty good!\p"
-	.string "My RATTATA's raring to go,\n"
-	.string "just like always.\p"
-	.string "It's the only one I have.\n"
-	.string "I'm going to become a great\l"
-	.string "TRAINER with it!\p"
-	.string "Let's battle again sometime!$"
+	.string "Sei davvero bravo!\p"
+	.string "Il mio RATTATA non vede l'ora\n"
+	.string "di lottare, come sempre.\p"
+	.string "È l'unico POKéMON che ho.\n"
+	.string "Diventerò un grande ALLENATORE\l"
+	.string "insieme a lui!\\p"
+	.string "Lottiamo di nuovo qualche volta!$"
 
 Route30_Text_JoeyRematchIntro:
-	.string "I promised things would be\n"
-	.string "different! Let's battle!$"
+	.string "Ho promesso che stavolta sarebbe\n"
+	.string "andata diversamente! Lottiamo!$"
 
 Route30_Text_JoeyRematchDefeat:
-	.string "Ack! I lost again!\n"
-	.string "Doggone it!$"
+	.string "Accidenti! Ho perso di nuovo!\n"
+	.string "Maledizione!$"
 
 Route30_Text_JoeyPostRematch:
-	.string "I'm checking out my\n"
-	.string "RATTATA's moves and devising\l"
-	.string "some strategies.\p"
-	.string "When I come up with a good\n"
-	.string "one, let's battle!$"
+	.string "Sto studiando le mosse del mio\n"
+	.string "RATTATA e preparando\l"
+	.string "qualche strategia.\\p"
+	.string "Quando ne troverò una buona,\n"
+	.string "lottiamo!$"
 
 Route30_Text_YoungsterJoeyGiveHPUp:
-	.string "I lost again…\n"
-	.string "Gee, you're tough!\p"
-	.string "Oh yeah, I almost forgot that\n"
-	.string "I had to give you this.\p"
-	.string "Use it to get even tougher,\n"
-	.string "OK?\p"
-	.string "I'm going to get tougher too.$"
+	.string "Ho perso di nuovo…\n"
+	.string "Accidenti, sei forte!\\p"
+	.string "Ah, quasi dimenticavo: dovevo\n"
+	.string "darti questo.\\p"
+	.string "Usalo per diventare ancora più forte,\n"
+	.string "va bene?\\p"
+	.string "Anch'io diventerò più forte!$"
 
 Route30_Text_ElmName:
-	.string "PROF.ELM$"
+	.string "PROF. ELM$"
 
 Route30_Text_Elm_Disaster:
-	.string "PROF.ELM: H-hello? {PLAYER}? It's\n"
-	.string "a disaster!\p"
-	.string "Uh, um, it's just terrible!\p"
-	.string "What should I do? It…\n"
-	.string "Oh, no…\p"
-	.string "Please get back here now!$"
-
+	.string "PROF. ELM: P-pronto? {PLAYER}? È\n"
+	.string "successo un disastro!\\p"
+	.string "Ehm, è una cosa terribile!\\p"
+	.string "Che cosa devo fare? È…\n"
+	.string "Oh, no…\\p"
+	.string "Torna subito qui!$"
 
 Route30_Text_Poliwag:
 	.string "POLIWAG: Wag waag!$"
