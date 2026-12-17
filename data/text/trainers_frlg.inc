@@ -502,71 +502,71 @@ Route19_Text_MatthewRematchIntro::
 	.string "Tu invece sembri il tipo da surf.$"
 
 Route19_Text_DouglasRematchIntro::
-	.string "What's beyond the horizon?\n"
-	.string "Have you seen?$"
+	.string "Cosa c'è oltre l'orizzonte?\n"
+	.string "L'hai mai visto?$"
 
 Route19_Text_DavidRematchIntro::
-	.string "I tried diving for POKéMON again,\n"
-	.string "but it was a no-go like before.$"
+	.string "Ho provato di nuovo a immergermi\n"
+	.string "per cercare POKéMON, ma niente da fare.$"
 
 Route19_Text_TonyRematchIntro::
-	.string "I look at the sea to forget all\n"
-	.string "the bad things that happened.\p"
-	.string "…Like losing to you the last time!$"
+	.string "Guardo il mare per dimenticare\n"
+	.string "tutte le cose brutte che mi sono capitate.\p"
+	.string "…Come aver perso contro di te l'altra volta!$"
 
 Route19_Text_AnyaRematchIntro::
-	.string "You always get to ride your\n"
+	.string "Tu puoi sempre cavalcare i tuoi\n"
 	.string "POKéMON…\p"
-	.string "It looks so relaxing.\n"
-	.string "Can I have it if I win?$"
+	.string "Sembra così rilassante.\n"
+	.string "Me lo darai se vinco?$"
 
 Route19_Text_AliceRematchIntro::
-	.string "Swimming's great!\n"
-	.string "Sunburns aren't!$"
+	.string "Nuotare è fantastico!\n"
+	.string "Le scottature solari no!$"
 
 Route19_Text_AxleRematchIntro::
-	.string "These waters are treacherous!\n"
-	.string "You shouldn't come back here!$"
+	.string "Queste acque sono pericolose!\n"
+	.string "Non dovresti tornare qui!$"
 
 Route19_Text_ConnieRematchIntro::
-	.string "I swam here with my friends…\n"
-	.string "I'm tired…\l"
-	.string "Must we really battle again?$"
+	.string "Ho nuotato qui con i miei amici…\n"
+	.string "Sono stanca…\l"
+	.string "Dobbiamo proprio lottare ancora?$"
 
 Route19_Text_LiaRematchIntro::
-	.string "LIA: You know my brother just\n"
-	.string "became a TRAINER, right?\p"
-	.string "I want to make him better, so I\n"
-	.string "need your help again.$"
+	.string "LIA: Sai che mio fratello è appena\n"
+	.string "diventato ALLENATORE?\p"
+	.string "Voglio aiutarlo a migliorare, quindi\n"
+	.string "ho ancora bisogno del tuo aiuto.$"
 
 Route19_Text_LucRematchIntro::
-	.string "LUC: My big sis taught me all\n"
-	.string "about POKéMON.\p"
-	.string "I wonder if I'm better?$"
+	.string "LUC: Mia sorella maggiore mi ha\n"
+	.string "insegnato tutto sui POKéMON.\p"
+	.string "Mi chiedo se sono più bravo.$"
 
 Route20_Text_BarryRematchIntro::
-	.string "The water is shallow here.\n"
-	.string "There are many people swimming.$"
+	.string "Qui l'acqua è bassa.\n"
+	.string "Ci sono tante persone che nuotano.$"
 
 Route20_Text_ShirleyRematchIntro::
-	.string "Are you jealous that I'm\n"
-	.string "vacationing on SEAFOAM?$"
+	.string "Sei geloso perché sono in vacanza\n"
+	.string "alle ISOLE SPUMARINE?$"
 
 Route20_Text_TiffanyRematchIntro::
-	.string "I love floating with the fishes\n"
-	.string "here among the waves.$"
+	.string "Adoro galleggiare tra i pesci\n"
+	.string "qui, in mezzo alle onde.$"
 
 Route20_Text_IreneRematchIntro::
-	.string "Were you on vacation, too?$"
+	.string "Anche tu sei in vacanza?$"
 
 Route20_Text_DeanRematchIntro::
-	.string "Check out my physique!\p"
-	.string "It's even more buff than ever\n"
-	.string "before!$"
+	.string "Guarda che fisico!\p"
+	.string "Sono ancora più muscoloso\n"
+	.string "di prima!$"
 
 Route20_Text_DarrinRematchIntro::
-	.string "Why are you riding a POKéMON?\n"
-	.string "Haven't you learned to swim yet?$"
+	.string "Perché cavalchi un POKéMON?\n"
+	.string "Non hai ancora imparato a nuotare?$"
 
 Route20_Text_RogerRematchIntro::
 	.string "I rode my bird POKéMON here.$"
