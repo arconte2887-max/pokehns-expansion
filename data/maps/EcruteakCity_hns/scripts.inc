@@ -366,7 +366,7 @@ EcruteakCity_Text_TinTowerSign:
 	.string "leggendario.$"
 
 EcruteakCity_Text_OfficeSign:
-	.string "Barrier Station to TORRE CAMPANA\p"
+	.string "STAZIONE DI ACCESSO ALLA TORRE CAMPANA\p"
 	.string "Vietato l'accesso agli indegni.$"
 
 EcruteakCity_Text_GymSign:
