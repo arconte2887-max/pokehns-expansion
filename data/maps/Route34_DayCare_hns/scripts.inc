@@ -486,7 +486,7 @@ Route34_Text_DoYouWantEgg:
 	.string "Lo vuoi, vero?$"
 
 Route34_Text_YourMonIsDoingFine:
-	.string "Ah, sei tu! Good to see you.\n"
+	.string "Ah, sei tu! Che piacere rivederti.\n"
 	.string "Il tuo {STR_VAR_1} sta benissimo.$"
 
 Route34_Text_IllKeepIt:
@@ -517,7 +517,7 @@ Route34_Text_SeeWifeIfYouWantToPickUpMon:
 	.string "con mia moglie.$"
 
 Route34_Text_YourMonsAreDoingFine:
-	.string "Ah, sei tu! Your {STR_VAR_1} and\n"
+	.string "Ah, sei tu! Il tuo {STR_VAR_1} e\n"
 	.string "{STR_VAR_2} stanno benissimo.$"
 
 Route34_Text_IWillKeepDoYouWantIt:
@@ -561,7 +561,7 @@ Route34_DayCare_Text_ComeAgain:
 	.string "Torna a trovarci.$"
 
 Route34_DayCare_Text_GoodToSeeYou:
-	.string "Ah, sei tu! Good to see you.\n"
+	.string "Ah, sei tu! Che piacere rivederti.\n"
 	.string "Il tuo POKéMON non può che stare bene!$"
 
 Route34_DayCare_Text_YourMonHasGrownXLevels:
